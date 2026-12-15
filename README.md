@@ -8,6 +8,8 @@
 
 > **[첫차 토스트 · 검토판](첫차%20토스트/prototype/README.md)** — Windows에서 `첫차 토스트/prototype/build.cmd`를 실행한 뒤 `%TEMP%\ToastMake-review.zip`을 풀고 `Toast.exe`를 실행하세요. [1배속 영상](첫차%20토스트/prototype/review/sale-3days/live.mp4)과 [검증 기록](첫차%20토스트/prototype/review/sale-3days/README.md)을 함께 볼 수 있습니다.
 
+[손님 대기열과 선조리 재평가](review/queue/README.md)에서 순차 응대의 설계 근거, 첫 3일 기록을 이용한 가상 대기 계산, 다음 비교 실험안을 확인할 수 있습니다.
+
 |설계할 때 묻는 질문|찾아볼 곳|
 |---|---|
 |어디까지 출시됐고 어떤 숫자를 써도 되는가|플랫폼별 범위와 용어, 02 장별 달력|
