@@ -342,7 +342,7 @@ export class DaySession {
           res.tip = r.rnd(job.bill * B.rate * mult);
           if (hits >= B.sealGoal && res.timing !== '지각') res.memberTip = B.memberTip;
         }
-        if (!s.asked) res.insight = B.insight;
+        if (!s.asked && !s.revealed) res.insight = B.insight;
         res.stars = res.timing === '빠름' ? B.stars[2] : B.stars[1];
         this.carry.hits[person] = hits + 1;
         res.line = res.timing === '지각' ? r.data.voice.late : job.order.thanks;
@@ -375,7 +375,7 @@ export class DaySession {
     s.phase = 'done';
     s.endReal = endReal;
     if (job.type === 'booking') this.bookingLockReal += endReal - s.beginReal;
-    this.results.push({ job, res, asked: s.asked, elapsed: s.elapsed, shift: s.shift, submitted: s.submitted || [], draws: [...s.draws] });
+    this.results.push({ job, res, asked: s.asked, revealed: !!s.revealed, elapsed: s.elapsed, shift: s.shift, submitted: s.submitted || [], draws: [...s.draws] });
     this.rec?.row('orders', {
       day: this.day, job_no: s.no, order_id: job.key, job_type: job.type, person: job.order.person, name: job.name,
       products: job.n, menus: job.items.map((i) => i.menu).join('+'),

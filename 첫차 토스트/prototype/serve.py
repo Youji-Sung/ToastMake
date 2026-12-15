@@ -1,4 +1,4 @@
-"""《첫차 토스트》 조리 시제품 로컬 서버.
+﻿"""《첫차 토스트》 조리 시제품 로컬 서버.
 
     python serve.py            # http://127.0.0.1:8765/prototype/ 를 연다
     python serve.py --lan      # 같은 와이파이의 태블릿에서 접속(터치 측정용)
@@ -36,8 +36,10 @@ def target_file(table, header):
 
 
 class Handler(SimpleHTTPRequestHandler):
+    protocol_version = 'HTTP/1.1'
+
     def end_headers(self):
-        self.send_header('Cache-Control', 'no-store')
+        self.send_header('Cache-Control', 'private, max-age=3600' if self.path.endswith('.webp') else 'no-store')
         super().end_headers()
 
     def log_message(self, fmt, *args):

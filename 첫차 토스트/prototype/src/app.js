@@ -9,30 +9,41 @@ import { installPointer } from './ui/pointer.js';
 
 const app = document.getElementById('app');
 const ov = document.getElementById('overlay');
-const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const esc = (s) =>
+  String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const won = (n) => `${Number(n).toLocaleString('ko-KR')}원`;
 const sec = (ms) => (ms / 1000).toFixed(1);
 
-let R = null;          // rules
-let S = null;          // 현재 DaySession
-let rec = null;        // 브라우저 세션 기록
-let sel = null;        // 탭-선택된 출처 {id, t}
-let modal = null;      // 조리 중 열린 창: notebook | dex | pause | confirmShort | confirmCancel
+let R = null; // rules
+let S = null; // 현재 DaySession
+let rec = null; // 브라우저 세션 기록
+let sel = null; // 탭-선택된 출처 {id, t}
+let modal = null; // 조리 중 열린 창: notebook | dex | pause | confirmShort | confirmCancel
 let botRun = null;
 let lastSummary = null;
-const ui = { day: 1, assume: { priorHits: 'none', choice: 0, prevStars: 'none', perk: '', dirty: false, cash: null, shiftCount: 0 },
-  bot: { hand: 1, react: 0, ask: false, speed: 4 } };
+const ui = {
+  day: 1,
+  assume: { priorHits: 'none', choice: 0, prevStars: 'none', perk: '', dirty: false, cash: null, shiftCount: 0 },
+  bot: { hand: 1, react: 0, ask: false, speed: 4 },
+};
 
 // ---------- 기록 저장 ----------
 const outbox = {};
 let logState = '대기';
-function sink(table, cols, arr) { (outbox[table] ||= { cols, rows: [] }).rows.push(arr); }
+function sink(table, cols, arr) {
+  (outbox[table] ||= { cols, rows: [] }).rows.push(arr);
+}
 async function flush() {
   for (const [table, q] of Object.entries(outbox)) {
     if (!q.rows.length) continue;
     const rows = q.rows.splice(0);
     try {
-      const res = await fetch('/log', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ table, header: q.cols, rows }), keepalive: true });
+      const res = await fetch('/log', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ table, header: q.cols, rows }),
+        keepalive: true,
+      });
       if (!res.ok) throw new Error(res.status);
       const j = await res.json();
       logState = `파일 저장: prototype/logs/${j.file}`;
@@ -61,20 +72,35 @@ async function boot() {
   R = createRules(data, extra);
   const id = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
   rec = new Recorder({ session: id, mode: 'manual', sink });
-  installPointer({ onDrop, onTap, onCut, cutPending: (c) => toast('반대쪽 끝을 누르세요'), cutMiss: () => toast('칼을 가이드 반대쪽 끝 표적까지 그어요'), clearSelect: () => { sel = null; } });
+  installPointer({
+    onDrop,
+    onTap,
+    onCut,
+    cutPending: (c) => toast('반대쪽 끝을 누르세요'),
+    cutMiss: () => toast('칼을 가이드 반대쪽 끝 표적까지 그어요'),
+    clearSelect: () => {
+      sel = null;
+    },
+  });
   document.addEventListener('visibilitychange', () => S?.setPaused('hidden', document.hidden));
   requestAnimationFrame(frame);
-  if(demo){
-    addEventListener('pagehide',save)
-    document.addEventListener('visibilitychange',()=>{lastT=performance.now();save()})
-    home()
-  }else showSelect()
+  if (demo) {
+    addEventListener('pagehide', save);
+    document.addEventListener('visibilitychange', () => {
+      lastT = performance.now();
+      save();
+    });
+    home();
+  } else showSelect();
 }
-boot().catch((e) => { app.innerHTML = `<div class="screen"><h2>자료를 읽지 못했습니다</h2><pre>${esc(e.stack || e)}</pre><p>python serve.py 로 실행했는지 확인하세요.</p></div>`; });
+boot().catch((e) => {
+  app.innerHTML = `<div class="screen"><h2>자료를 읽지 못했습니다</h2><pre>${esc(e.stack || e)}</pre><p>python serve.py 로 실행했는지 확인하세요.</p></div>`;
+});
 
 function toast(msg) {
   const d = document.createElement('div');
-  d.className = 'toast-msg'; d.textContent = msg;
+  d.className = 'toast-msg';
+  d.textContent = msg;
   document.body.appendChild(d);
   setTimeout(() => d.remove(), 1400);
 }
@@ -83,26 +109,48 @@ function toast(msg) {
 function dayLoad(day) {
   const keys = [...R.visits(day)];
   if (R.BOOK[day]) keys.push(R.BOOK[day].id);
-  let load = 0, products = 0;
-  for (const k of keys) for (const i of R.ORD[k].items) {
-    products++;
-    load += (i.toast !== '보통') + (i.pack !== '즉석') + (i.cut !== '통') + (i.label !== '무표') + (i.press ? 1 : 0) + i.steps.length + i.changes.length + (i.position !== '자유');
-  }
+  let load = 0,
+    products = 0;
+  for (const k of keys)
+    for (const i of R.ORD[k].items) {
+      products++;
+      load +=
+        (i.toast !== '보통') +
+        (i.pack !== '즉석') +
+        (i.cut !== '통') +
+        (i.label !== '무표') +
+        (i.press ? 1 : 0) +
+        i.steps.length +
+        i.changes.length +
+        (i.position !== '자유');
+    }
   return { load, products, halls: R.visits(day).length };
 }
 
 function showSelect() {
-  S = null; ov.hidden = true; modal = null;
+  S = null;
+  ov.hidden = true;
+  modal = null;
   const loads = R.DAYS.map((d) => ({ d, ...dayLoad(d) }));
-  const top = [...loads].sort((a, b) => b.load - a.load).slice(0, 6).map((x) => x.d);
-  const a = ui.assume, B = R.B;
+  const top = [...loads]
+    .sort((a, b) => b.load - a.load)
+    .slice(0, 6)
+    .map((x) => x.d);
+  const a = ui.assume,
+    B = R.B;
   const prev = ui.day - 1;
   const perkOpts = B.support[String(prev)] ? Object.entries(B.support[String(prev)]) : [];
   app.innerHTML = `<div class="screen">
     <h1>첫차 토스트 · 조리 시제품</h1>
     <p class="muted">날짜를 고르고 시작합니다. 칸의 숫자: 홀 방문 / 제품 수(예약 포함) / 요구 수. 요구 수 상위 6일은 색으로 표시. 보라 '예'는 예약일.</p>
-    <div class="days">${loads.map((x) => `<div class="day ${x.d === ui.day ? 'sel' : ''} ${top.includes(x.d) ? 'heavy' : ''}" data-day="${x.d}">
-      <b>${x.d}</b>${R.CAL[x.d].chapter}장 ${R.BOOK[x.d] ? '<span class="bk">예</span>' : ''}${R.CAL[x.d].works ? ' 공사' : ''}<br>${x.halls}명 / ${x.products}개 / 요구 ${x.load}</div>`).join('')}</div>
+    <div class="days">${loads
+      .map(
+        (
+          x,
+        ) => `<div class="day ${x.d === ui.day ? 'sel' : ''} ${top.includes(x.d) ? 'heavy' : ''}" data-day="${x.d}">
+      <b>${x.d}</b>${R.CAL[x.d].chapter}장 ${R.BOOK[x.d] ? '<span class="bk">예</span>' : ''}${R.CAL[x.d].works ? ' 공사' : ''}<br>${x.halls}명 / ${x.products}개 / 요구 ${x.load}</div>`,
+      )
+      .join('')}</div>
     <div class="row" style="align-items:flex-start;gap:16px">
     <div class="panel"><h3>${ui.day}일 앞의 상태 가정</h3>
       <div class="form">
@@ -120,30 +168,54 @@ function showSelect() {
       <button class="primary" id="go" style="font-size:18px">${ui.day}일 시작</button>
       <p class="muted">기록: ${esc(logState)}<br>세션 ${esc(rec.session)}</p>
     </div></div></div>`;
-  const setv = (id, v) => { document.getElementById(id).value = v; };
-  setv('a-hits', a.priorHits); setv('a-choice', String(a.choice)); setv('a-stars', a.prevStars);
+  const setv = (id, v) => {
+    document.getElementById(id).value = v;
+  };
+  setv('a-hits', a.priorHits);
+  setv('a-choice', String(a.choice));
+  setv('a-stars', a.prevStars);
   if (perkOpts.some(([k]) => k === a.perk)) setv('a-perk', a.perk);
-  app.querySelectorAll('[data-day]').forEach((el) => el.onclick = () => { readAssume(); ui.day = +el.dataset.day; showSelect(); });
-  document.getElementById('go').onclick = () => { readAssume(); startDay(); };
+  app.querySelectorAll('[data-day]').forEach(
+    (el) =>
+      (el.onclick = () => {
+        readAssume();
+        ui.day = +el.dataset.day;
+        showSelect();
+      }),
+  );
+  document.getElementById('go').onclick = () => {
+    readAssume();
+    startDay();
+  };
 }
 function readAssume() {
   const g = (id) => document.getElementById(id);
   const a = ui.assume;
-  a.priorHits = g('a-hits').value; a.choice = +g('a-choice').value; a.prevStars = g('a-stars').value;
-  a.perk = g('a-perk').value; a.dirty = g('a-dirty').checked; a.cash = +g('a-cash').value; a.shiftCount = +g('a-shift').value;
+  a.priorHits = g('a-hits').value;
+  a.choice = +g('a-choice').value;
+  a.prevStars = g('a-stars').value;
+  a.perk = g('a-perk').value;
+  a.dirty = g('a-dirty').checked;
+  a.cash = +g('a-cash').value;
+  a.shiftCount = +g('a-shift').value;
 }
 
 function startDay(carry = null, house = null) {
-  const a = ui.assume, B = R.B;
+  const a = ui.assume,
+    B = R.B;
   const day = ui.day;
   if (!carry) {
     carry = initialCarry(R, day, {
-      priorHits: a.priorHits, choice: a.choice >= 0 ? a.choice : null, cash: a.cash,
-      prevStars: a.prevStars === 'none' ? null : B.starsCut, shiftCount: a.shiftCount,
+      priorHits: a.priorHits,
+      choice: a.choice >= 0 ? a.choice : null,
+      cash: a.cash,
+      prevStars: a.prevStars === 'none' ? null : B.starsCut,
+      shiftCount: a.shiftCount,
     });
   }
   const perk = {};
-  if (a.perk && B.support[String(day - 1)]?.[a.perk] !== undefined) perk[a.perk] = B.support[String(day - 1)][a.perk];
+  if (a.perk && B.support[String(day - 1)]?.[a.perk] !== undefined)
+    perk[a.perk] = B.support[String(day - 1)][a.perk];
   rec.mode = 'manual';
   S = new DaySession(R, { day, carry, perk, dirty: a.dirty, recorder: rec, now: () => performance.now(), house });
   S.on(onSessionEvent);
@@ -152,7 +224,10 @@ function startDay(carry = null, house = null) {
 
 // ---------- 아침 ----------
 function showMorning() {
-  const day = S.day, cal = S.cal, V = R.data.voice, B = R.B;
+  const day = S.day,
+    cal = S.cal,
+    V = R.data.voice,
+    B = R.B;
   const chStart = R.chapterStartDay(cal.chapter) === day;
   const lessons = V.helpDays.map((d, i) => (d === day ? V.lesson[i] : null)).filter(Boolean);
   const newIng = R.data.ingredients.filter((i) => i.day === day);
@@ -160,7 +235,12 @@ function showMorning() {
   const tag = R.markedTag(day);
   const bk = R.BOOK[day];
   const fills = R.openFillings(day);
-  const prevNote = lastSummary && lastSummary.day === day - 1 ? `전날 결과: 정답 ${lastSummary.correct}/${lastSummary.halls} · ${esc(lastSummary.review)}` : day === 1 ? esc(V.firstReport) : '';
+  const prevNote =
+    lastSummary && lastSummary.day === day - 1
+      ? `전날 결과: 정답 ${lastSummary.correct}/${lastSummary.halls} · ${esc(lastSummary.review)}`
+      : day === 1
+        ? esc(V.firstReport)
+        : '';
   app.innerHTML = `<div class="screen">
     <div class="row"><h2>${day}일 · ${cal.chapter}장${chStart ? ` 「${esc(V.chapter[cal.chapter - 1])}」` : ''}</h2><button id="back">날짜 선택</button></div>
     ${day === 1 ? `<p class="panel">${esc(V.open)}</p>` : ''}
@@ -169,7 +249,14 @@ function showMorning() {
     ${cal.works ? `<p class="panel">🚧 ${esc(V.weather)} (배기 ${B.worksVent}초)</p>` : ''}
     ${lessons.length ? `<div class="panel"><b>오늘의 안내</b><ol>${lessons.map((l) => `<li>${esc(l)}</li>`).join('')}</ol></div>` : ''}
     ${newIng.length || newMenu.length ? `<p class="panel">새 재료: ${newIng.map((i) => `${esc(i.name)}(${esc(i.art)}, ${i.kind}${i.tags.length ? ', ' + i.tags.join('·') : ''})`).join(', ') || '없음'}<br>새 메뉴: ${newMenu.map((m) => `${m.id}(${R.ING[m.bread].name}: ${m.layers.map((l) => R.ING[l].name).join('→')})`).join(', ') || '없음'}</p>` : ''}
-    ${tag ? `<p class="panel">📈 오늘 '${esc(tag)}' 표지 유상 인출 ×${B.markup}: ${R.openIngs(day).filter((i) => R.ING[i].tags.includes(tag)).map((i) => `${R.ING[i].name} ${won(R.rnd(B.food[i]))} → ${won(R.rnd(B.food[i] * B.markup))}`).join(', ')}</p>` : ''}
+    ${
+      tag
+        ? `<p class="panel">📈 오늘 '${esc(tag)}' 표지 유상 인출 ×${B.markup}: ${R.openIngs(day)
+            .filter((i) => R.ING[i].tags.includes(tag))
+            .map((i) => `${R.ING[i].name} ${won(R.rnd(B.food[i]))} → ${won(R.rnd(B.food[i] * B.markup))}`)
+            .join(', ')}</p>`
+        : ''
+    }
     ${bk ? `<p class="panel">🔔 예약 · ${esc(bk.name)}: “${esc(R.ORD[bk.id].request)}” — 첫 손님 수락 전에 받을지 정합니다. 조리 시작부터 ${R.pickupLimit()}초 안에 전달.</p>` : ''}
     ${cal.shift ? `<p class="panel">🤝 교대 제안: ${esc(R.personName(R.ORD[cal.shift.order]))}의 주문을 ${esc(cal.shift.recipient)}에게. 현재 ${S.carry.shiftCount}/${B.shiftGoal}</p>` : ''}
     <div class="panel"><b>공동 부엌 준비</b> (한 가지 속, ${B.prep}${S.perk.stock ? '+' + S.perk.stock : ''}단위 무료)
@@ -189,10 +276,15 @@ function showMorning() {
   document.getElementById('back').onclick = showSelect;
   document.getElementById('prep').onchange = (e) => S.setPrep(e.target.value);
   if (S.houseEditable()) bindHouse();
-  document.getElementById('open').onclick = () => { S.openDoor(); showService(); };
+  document.getElementById('open').onclick = () => {
+    S.openDoor();
+    showService();
+  };
   document.getElementById('bot').onclick = () => {
-    ui.bot.hand = +document.getElementById('b-hand').value; ui.bot.react = +document.getElementById('b-react').value;
-    ui.bot.ask = document.getElementById('b-ask').checked; ui.bot.speed = +document.getElementById('b-speed').value;
+    ui.bot.hand = +document.getElementById('b-hand').value;
+    ui.bot.react = +document.getElementById('b-react').value;
+    ui.bot.ask = document.getElementById('b-ask').checked;
+    ui.bot.speed = +document.getElementById('b-speed').value;
     rec.mode = 'bot';
     S.openDoor();
     startBot();
@@ -202,25 +294,41 @@ function showMorning() {
 function houseEditor() {
   const day = S.day;
   return `<div class="panel"><b>간판 ‘우리집’</b> (빵 한 종 + 속 1~${R.B.limit}개, 아래부터) 현재: ${esc(R.ING[S.house.bread].name)} | ${S.house.layers.map((l) => esc(R.ING[l].name)).join(' → ')}
-    <div class="row">빵 <select id="h-bread">${R.openBreads(day).map((b) => `<option value="${b}" ${b === S.house.bread ? 'selected' : ''}>${esc(R.ING[b].name)}</option>`).join('')}</select>
-    속 추가 ${R.openFillings(day).map((i) => `<button data-hadd="${i}">${esc(R.ING[i].name)}</button>`).join('')}
+    <div class="row">빵 <select id="h-bread">${R.openBreads(day)
+      .map((b) => `<option value="${b}" ${b === S.house.bread ? 'selected' : ''}>${esc(R.ING[b].name)}</option>`)
+      .join('')}</select>
+    속 추가 ${R.openFillings(day)
+      .map((i) => `<button data-hadd="${i}">${esc(R.ING[i].name)}</button>`)
+      .join('')}
     <button id="h-pop">맨 위 빼기</button></div></div>`;
 }
 function bindHouse() {
-  document.getElementById('h-bread').onchange = (e) => { S.setHouse({ ...S.house, bread: e.target.value }); showMorning(); };
-  app.querySelectorAll('[data-hadd]').forEach((b) => b.onclick = () => {
-    if (S.house.layers.length >= R.B.limit) return toast(`속은 ${R.B.limit}개까지`);
-    S.setHouse({ ...S.house, layers: [...S.house.layers, b.dataset.hadd] }); showMorning();
-  });
+  document.getElementById('h-bread').onchange = (e) => {
+    S.setHouse({ ...S.house, bread: e.target.value });
+    showMorning();
+  };
+  app.querySelectorAll('[data-hadd]').forEach(
+    (b) =>
+      (b.onclick = () => {
+        if (S.house.layers.length >= R.B.limit) return toast(`속은 ${R.B.limit}개까지`);
+        S.setHouse({ ...S.house, layers: [...S.house.layers, b.dataset.hadd] });
+        showMorning();
+      }),
+  );
   document.getElementById('h-pop').onclick = () => {
     if (S.house.layers.length <= 1) return toast('속은 1개 이상');
-    S.setHouse({ ...S.house, layers: S.house.layers.slice(0, -1) }); showMorning();
+    S.setHouse({ ...S.house, layers: S.house.layers.slice(0, -1) });
+    showMorning();
   };
 }
 
 // ---------- 자동 입력 ----------
 function startBot() {
-  const opt = { handMs: Math.round(ui.bot.hand * 1000), reactMs: Math.round(ui.bot.react * 1000), ask: ui.bot.ask };
+  const opt = {
+    handMs: Math.round(ui.bot.hand * 1000),
+    reactMs: Math.round(ui.bot.react * 1000),
+    ask: ui.bot.ask,
+  };
   const gen = botDay(S, opt);
   if (!ui.bot.speed) {
     for (let st = gen.next(); !st.done; st = gen.next()) if (st.value > 0) S.advance(st.value);
@@ -233,12 +341,20 @@ function startBot() {
   const step = () => {
     if (!botRun) return;
     const st = gen.next();
-    if (st.done) { botRun = null; if (S.phase === 'settled') showSettle(); return; }
+    if (st.done) {
+      botRun = null;
+      if (S.phase === 'settled') showSettle();
+      return;
+    }
     const w = st.value || 0;
     const go = () => {
       if (!botRun) return;
-      if (S.paused.size) { setTimeout(go, 100); return; }
-      S.advance(w); step();
+      if (S.paused.size) {
+        setTimeout(go, 100);
+        return;
+      }
+      S.advance(w);
+      step();
     };
     setTimeout(go, w / ui.bot.speed);
   };
@@ -246,31 +362,51 @@ function startBot() {
 }
 
 // ---------- 시계 ----------
-let lastT = performance.now(), acc = 0, dirty = true, lastRender = 0;
+let lastT = performance.now(),
+  acc = 0,
+  dirty = true,
+  lastRender = 0;
 function frame(t) {
   const dt = Math.min(t - lastT, 250);
   lastT = t;
   if (S && S.phase === 'service' && !botRun) {
-    acc += dt*(demo&&prefs[0]?R.B.slow:1);
+    acc += dt * (demo && prefs[0] ? R.B.slow : 1);
     const step = Math.floor(acc);
     acc -= step;
     S.advance(step);
   }
-  if (S && S.phase === 'service' && document.getElementById('svc') && (dirty || t - lastRender > 100)) {
-    renderService(); dirty = false; lastRender = t;
+  if (
+    S &&
+    S.phase === 'service' &&
+    (!demo || dirty || (!modal && S.state.phase === 'cooking')) &&
+    document.getElementById('svc') &&
+    (dirty || t - lastRender > 100)
+  ) {
+    renderService();
+    dirty = false;
+    lastRender = t;
   }
   requestAnimationFrame(frame);
 }
 
+function answerText(job) {
+  return [job.wants, ...job.alts].map((items) => items.map((w) => specText(R, w)).join('<br>')).join('<br>또는 ');
+}
+
 function onSessionEvent(evt) {
+  if (demo && evt.type === 'job' && prefs[1]) S.state.revealed = true;
   dirty = true;
-  if (['job', 'result', 'booking', 'accept', 'ask'].includes(evt.type)) { pair=null; sel = null; renderOverlay(); }
-  if(evt.type==='settled'&&!botRun){
-    ov.hidden=true
-    if(demo)screen('settle')
-    else showSettle()
+  if (['job', 'result', 'booking', 'accept', 'ask'].includes(evt.type)) {
+    pair = null;
+    sel = null;
+    renderOverlay();
   }
-  if(demo&&scene==='service')save()
+  if (evt.type === 'settled' && !botRun) {
+    ov.hidden = true;
+    if (demo) screen('settle');
+    else showSettle();
+  }
+  if (demo && scene === 'service') save();
 }
 
 // ---------- 영업 화면 ----------
@@ -281,13 +417,20 @@ function showService() {
   renderOverlay();
 }
 
-function stateClass(s) { return `st-${s}`; }
+function stateClass(s) {
+  return `st-${s}`;
+}
 
 function renderService() {
   const s = S.state;
   if (!s) return;
-  if(demo)document.body.classList.toggle('counter',s.phase!=='cooking')
-  const job = s.job, k = s.kitchen, B = R.B;
+  const scroll = demo
+    ? ['left', 'plate', 'board', 'paper'].map((id) => [id, document.getElementById(id)?.scrollTop || 0])
+    : [];
+  if (demo) document.body.classList.toggle('counter', s.phase !== 'cooking');
+  const job = s.job,
+    k = s.kitchen,
+    B = R.B;
   // 상단
   let clock = '';
   if (s.phase === 'cooking' || s.phase === 'done') {
@@ -301,7 +444,8 @@ function renderService() {
     }
   }
   const jobsLeft = S.jobs.length - S.idx - 1;
-  document.getElementById('topbar').innerHTML = `<b>${S.day}일</b> <span>${s.no}번째 · ${job.type === 'booking' ? '예약 ' : ''}${esc(job.name)} (남은 순번 ${jobsLeft})</span>
+  document.getElementById('topbar').innerHTML =
+    `<b>${S.day}일</b> <span>${s.no}번째 · ${job.type === 'booking' ? '예약 ' : ''}${esc(job.name)} (남은 순번 ${jobsLeft})</span>
     ${clock} <span style="flex:1"></span>${S.paused.size ? '<b>⏸ 멈춤</b>' : ''} ${botRun ? '<b>🤖 자동 입력</b>' : ''}
     <button data-btn="pause">일시정지</button>`;
   // 왼쪽
@@ -315,41 +459,78 @@ function renderService() {
     <div class="band">말이 없으면: ${esc(R.ING[R.extra.plainBread].name)} 두 장 · 네 면 보통 · 통째 · 즉석 · 무표 · 누르지 않음 · 손질 없음. 위치를 말하지 않으면 속 순서는 자유.</div>
     <div class="muted">제품 ${job.n}개 · 대금 ${won(job.bill)}${s.shift === true ? ' · 교대 맡김' : ''}</div>
     <div style="flex:1"></div>
-    ${s.phase === 'cooking' ? `<button class="primary" data-btn="deliver" style="font-size:17px">${job.type === 'booking' ? '예약 전달' : '건네기'}</button>
-    <button class="danger" data-btn="cancel">주문 취소</button>` : ''}`;
+    ${
+      s.phase === 'cooking'
+        ? `<button class="primary" data-btn="deliver" style="font-size:17px">${job.type === 'booking' ? '예약 전달' : '건네기'}</button>
+    <button class="danger" data-btn="cancel">주문 취소</button>`
+        : ''
+    }`;
   // 작업대
   const W = document.getElementById('work');
-  if (!k) { W.innerHTML = `<div class="zone" style="grid-row:1/5;display:flex;align-items:center;justify-content:center;color:#ccc">${job.type === 'booking' ? '예약 대기 중: 다음 손님은 예약이 끝난 뒤에 받습니다' : '주문을 읽는 중'}</div>`; }
-  else {
+  if (!k) {
+    W.innerHTML = `<div class="zone" style="grid-row:1/5;display:flex;align-items:center;justify-content:center;color:#ccc">${job.type === 'booking' ? '예약 대기 중: 다음 손님은 예약이 끝난 뒤에 받습니다' : '주문을 읽는 중'}</div>`;
+  } else {
     const isSel = (id) => (sel && sel.id === id ? 'sel' : '');
     const breadItem = (g, src, tapAttr) => {
       const max = B.burn * 1.15 * 1000;
-      const down = g.faces[g.down], up = g.faces[1 - g.down];
-      const ds = R.breadFaceState(down / 1000), us = R.breadFaceState(up / 1000);
+      const down = g.faces[g.down],
+        up = g.faces[1 - g.down];
+      const ds = R.breadFaceState(down / 1000),
+        us = R.breadFaceState(up / 1000);
       const fillCol = { 설익음: '#e8dcb5', 보통: '#e2b45a', 바삭: '#a8692a', 탐: '#111' }[ds];
       return `<div class="item ${isSel(src)}" data-src="${src}" ${tapAttr}>
         <b>${esc(R.ING[g.ing].name)}</b>${g.window ? ' ▢창' : ''}
         <div>윗면 <span class="face ${stateClass(us)}">${us}</span></div>
         <div class="gauge"><div class="fill" style="width:${Math.min(100, (down / max) * 100)}%;background:${fillCol}"></div>
-          ${[B.face, B.crisp, B.burn].map((m) => `<div class="mark" style="left:${(m * 1000 / max) * 100}%"></div>`).join('')}</div>
+          ${[B.face, B.crisp, B.burn].map((m) => `<div class="mark" style="left:${((m * 1000) / max) * 100}%"></div>`).join('')}</div>
         <div>굽는 면 <span class="face ${stateClass(ds)}">${ds}</span></div></div>`;
     };
     const panItem = (g, src, tapAttr) => {
-      const max = B.char * 1.15 * 1000, st = R.panState(g.heat / 1000);
+      const max = B.char * 1.15 * 1000,
+        st = R.panState(g.heat / 1000);
       const fillCol = { 설익음: '#e8c9c0', 알맞음: '#d9795f', 탐: '#111' }[st];
       return `<div class="item pan ${isSel(src)}" data-src="${src}" ${tapAttr}><b>${esc(R.ING[g.ing].name)}</b>
         <div class="gauge"><div class="fill" style="width:${Math.min(100, (g.heat / max) * 100)}%;background:${fillCol}"></div>
-        ${[B.pan, B.char].map((m) => `<div class="mark" style="left:${(m * 1000 / max) * 100}%"></div>`).join('')}</div>
+        ${[B.pan, B.char].map((m) => `<div class="mark" style="left:${((m * 1000) / max) * 100}%"></div>`).join('')}</div>
         <span class="face ${stateClass(st)}">${st}</span></div>`;
     };
-    const slots = k.griddle.map((g, i) => `<div class="slot" data-drop="griddle:${i}">${!g ? '<span class="muted">빈 칸</span>'
-      : g.kind === 'bread' ? breadItem(g, `grid:${i}`, `data-tap="flip:${i}"`) + `<button data-btn="take:${i}">건지기</button>`
-        : panItem(g, `grid:${i}`, `data-tap="take:${i}"`)}</div>`).join('');
-    const prep = S.stepsOpen.has('창내기') ? `<div class="prepboard" data-drop="prep"><div class="ttl" style="font-size:12px;color:#fff">창내기 틀</div>${k.prep ? `<div class="item ${isSel('prep')}" data-src="prep"><b>${esc(R.ING[k.prep.ing].name)}</b> ▢창<br><span class="muted">철판으로</span></div>` : ''}</div>` : '';
-    const tray = k.tray.map((p) => `<div class="item ${p.kind} ${k.usable(p) ? '' : 'bad'} ${isSel('tray:' + p.uid)}" data-src="tray:${p.uid}">${partHtml(k, p)}</div>`).join('');
+    const slots = k.griddle
+      .map(
+        (g, i) =>
+          `<div class="slot" data-drop="griddle:${i}">${
+            !g
+              ? '<span class="muted">빈 칸</span>'
+              : g.kind === 'bread'
+                ? breadItem(g, `grid:${i}`, `data-tap="flip:${i}"`) +
+                  `<button data-btn="take:${i}">건지기</button>`
+                : panItem(g, `grid:${i}`, `data-tap="take:${i}"`)
+          }</div>`,
+      )
+      .join('');
+    const prep = S.stepsOpen.has('창내기')
+      ? `<div class="prepboard" data-drop="prep"><div class="ttl" style="font-size:12px;color:#fff">창내기 틀</div>${k.prep ? `<div class="item ${isSel('prep')}" data-src="prep"><b>${esc(R.ING[k.prep.ing].name)}</b> ▢창<br><span class="muted">철판으로</span></div>` : ''}</div>`
+      : '';
+    const tray = k.tray
+      .map(
+        (p) =>
+          `<div class="item ${p.kind} ${k.usable(p) ? '' : 'bad'} ${isSel('tray:' + p.uid)}" data-src="tray:${p.uid}">${partHtml(k, p)}</div>`,
+      )
+      .join('');
     const asm = k.asm.map((st, i) => asmHtml(k, st, i, isSel)).join('');
-    const rack = k.rack.map((r, i) => r ? `<div class="bag ${isSel('rack:' + i)}" data-src="rack:${i}">💧 배기 ${sec(r.remain)}초<div class="ventbar" style="width:${(r.remain / r.total) * 100}%"></div><span class="muted">끌어서 회수</span></div>` : '<span class="muted">빈 망</span>').join('');
-    const bags = k.bags.map((b, i) => b ? `<div class="bag ${isSel('bag:' + i)}" data-src="bag:${i}" data-tap="label:${i}"><b>${b.pack === '도시락' ? '🍱 도시락' : '🛍 즉석'}</b> <span class="lb">${{ 무표: '무표', 시장: '시장○', 병원: '병원□' }[b.label]}</span><br>${esc(specText(R, b.spec))}</div>` : `<span class="muted">빈 봉투 칸</span>`).join('');
+    const rack = k.rack
+      .map((r, i) =>
+        r
+          ? `<div class="bag ${isSel('rack:' + i)}" data-src="rack:${i}">💧 배기 ${sec(r.remain)}초<div class="ventbar" style="width:${(r.remain / r.total) * 100}%"></div><span class="muted">끌어서 회수</span></div>`
+          : '<span class="muted">빈 망</span>',
+      )
+      .join('');
+    const bags = k.bags
+      .map((b, i) =>
+        b
+          ? `<div class="bag ${isSel('bag:' + i)}" data-src="bag:${i}" data-tap="label:${i}"><b>${b.pack === '도시락' ? '🍱 도시락' : '🛍 즉석'}</b> <span class="lb">${{ 무표: '무표', 시장: '시장○', 병원: '병원□' }[b.label]}</span><br>${esc(specText(R, b.spec))}</div>`
+          : `<span class="muted">빈 봉투 칸</span>`,
+      )
+      .join('');
     W.innerHTML = `
       <div class="zone"><div class="ttl">철판 (빵: 탭=뒤집기 / 판 속: 탭=건지기 / 끌어서 트레이·조립 칸)</div><div class="griddle">${slots}${prep}</div></div>
       <div class="zone"><div class="ttl">트레이 (${k.tray.length}/${k.trayCap})</div><div class="tray" data-drop="tray">${tray}</div></div>
@@ -363,34 +544,57 @@ function renderService() {
   // 재료함
   const day = S.day;
   const tag = R.markedTag(day);
-  document.getElementById('bins').innerHTML = R.openIngs(day).map((i) => {
-    const g = R.ING[i];
-    const mk = tag && g.tags.includes(tag);
-    const free = S.free?.[i] || 0;
-    const cost = R.rnd(B.food[i] * (mk ? B.markup : 1));
-    return `<div class="bin k-${g.kind} ${mk ? 'mk' : ''} ${sel && sel.id === 'bin:' + i ? 'sel' : ''}" data-src="bin:${i}"><b>${esc(g.name)}</b> <span class="tg2">${g.kind}</span><br>
+  document.getElementById('bins').innerHTML = R.openIngs(day)
+    .map((i) => {
+      const g = R.ING[i];
+      const mk = tag && g.tags.includes(tag);
+      const free = S.free?.[i] || 0;
+      const cost = R.rnd(B.food[i] * (mk ? B.markup : 1));
+      return `<div class="bin k-${g.kind} ${mk ? 'mk' : ''} ${sel && sel.id === 'bin:' + i ? 'sel' : ''}" data-src="bin:${i}"><b>${esc(g.name)}</b> <span class="tg2">${g.kind}</span><br>
       <span class="tg2">${esc(g.art)}${g.tags.length ? ' · ' + g.tags.join('·') : ''}</span><br>${free ? `무료 ${free}` : won(cost)}</div>`;
-  }).join('');
-  if(demo&&k)paint(k,s)
+    })
+    .join('');
+  if (demo && k) {
+    paint(k, s);
+    for (const [id, y] of scroll) if (y) document.getElementById(id).scrollTop = y;
+  }
 }
 
 function partHtml(k, p) {
-  if (p.kind === 'bread') return `<b>${esc(R.ING[p.ing].name)}</b>${p.window ? '▢창' : ''} ${p.faces.map((f) => `<span class="face ${stateClass(R.breadFaceState(f / 1000))}">${R.breadFaceState(f / 1000)}</span>`).join('')}`;
-  if (p.kind === 'pan') return `<b>${esc(R.ING[p.ing].name)}</b> <span class="face ${stateClass(R.panState(p.heat / 1000))}">${R.panState(p.heat / 1000)}</span>`;
+  if (p.kind === 'bread')
+    return `<b>${esc(R.ING[p.ing].name)}</b>${p.window ? '▢창' : ''} ${p.faces.map((f) => `<span class="face ${stateClass(R.breadFaceState(f / 1000))}">${R.breadFaceState(f / 1000)}</span>`).join('')}`;
+  if (p.kind === 'pan')
+    return `<b>${esc(R.ING[p.ing].name)}</b> <span class="face ${stateClass(R.panState(p.heat / 1000))}">${R.panState(p.heat / 1000)}</span>`;
   return `<b>${esc(R.ING[p.ing].name)}</b>`;
 }
 
 function asmHtml(k, st, i, isSel) {
-  if (!st) return `<div class="asm" data-drop="asm:${i}"><span class="muted">조립 ${i + 1}: 아랫빵을 놓으세요</span></div>`;
+  if (!st)
+    return `<div class="asm" data-drop="asm:${i}"><span class="muted">조립 ${i + 1}: 아랫빵을 놓으세요</span></div>`;
   const ly = (p, br) => `<div class="ly ${br ? 'br' : ''}">${partHtml(k, p)}</div>`;
-  const stack = [ly(st.bottom, true), ...st.layers.map((p) => ly(p)), ...(st.top ? [ly(st.top, true)] : [])].join('');
-  const status = [st.steps.includes('귀떼기') ? '귀 뗌' : '', st.pressed ? '눌림' : '', st.cut !== '통' ? st.cut + ' 자름' : '', st.steps.includes('따로싸기') ? '따로 쌈' : ''].filter(Boolean).join(' · ');
+  const stack = [ly(st.bottom, true), ...st.layers.map((p) => ly(p)), ...(st.top ? [ly(st.top, true)] : [])].join(
+    '',
+  );
+  const status = [
+    st.steps.includes('귀떼기') ? '귀 뗌' : '',
+    st.pressed ? '눌림' : '',
+    st.cut !== '통' ? st.cut + ' 자름' : '',
+    st.steps.includes('따로싸기') ? '따로 쌈' : '',
+  ]
+    .filter(Boolean)
+    .join(' · ');
   const tools = [];
   if (!st.covered) tools.push(`<button data-btn="unstack:${i}">맨 위 되돌리기</button>`);
   else {
-    if (S.stepsOpen.has('귀떼기')) tools.push(`<button data-btn="trim:${i}" ${st.steps.includes('귀떼기') || st.pressed || st.cut !== '통' ? 'disabled' : ''}>귀떼기</button>`);
+    if (S.stepsOpen.has('귀떼기'))
+      tools.push(
+        `<button data-btn="trim:${i}" ${st.steps.includes('귀떼기') || st.pressed || st.cut !== '통' ? 'disabled' : ''}>귀떼기</button>`,
+      );
     tools.push(`<button data-btn="press:${i}" ${st.pressed || st.cut !== '통' ? 'disabled' : ''}>누르기</button>`);
-    if (S.stepsOpen.has('따로싸기')) tools.push(`<button data-btn="wrap:${i}" ${st.cut === '통' || st.steps.includes('따로싸기') ? 'disabled' : ''}>따로싸기</button>`);
+    if (S.stepsOpen.has('따로싸기'))
+      tools.push(
+        `<button data-btn="wrap:${i}" ${st.cut === '통' || st.steps.includes('따로싸기') ? 'disabled' : ''}>따로싸기</button>`,
+      );
     if (st.cut === '통') tools.push(cutPad(i));
   }
   return `<div class="asm" data-drop="asm:${i}"><div class="stackwrap">
@@ -401,7 +605,9 @@ function asmHtml(k, st, i, isSel) {
 
 const CUT_POS = { T: [50, 6], B: [50, 94], TL: [6, 6], BR: [94, 94], TR: [94, 6], BL: [6, 94] };
 function cutPad(i) {
-  const tg = Object.entries(CUT_POS).map(([n, [x, y]]) => `<div class="tg" data-cut="${i}:${n}" style="left:${x}%;top:${y}%"></div>`).join('');
+  const tg = Object.entries(CUT_POS)
+    .map(([n, [x, y]]) => `<div class="tg" data-cut="${i}:${n}" style="left:${x}%;top:${y}%"></div>`)
+    .join('');
   return `<div class="cutpad" title="가이드 끝에서 반대쪽 끝까지 긋기"><svg viewBox="0 0 100 100" preserveAspectRatio="none">
     <line x1="50" y1="6" x2="50" y2="94" stroke="#8a4a10" stroke-dasharray="5,4" stroke-width="2"/>
     <line x1="6" y1="6" x2="94" y2="94" stroke="#8a4a10" stroke-dasharray="5,4" stroke-width="2"/>
@@ -422,11 +628,17 @@ const parseDst = (id) => {
 };
 const busy = () => !S || S.phase !== 'service' || botRun || modal || !ov.hidden;
 
-function report(res) { if (res && !res.ok && res.err) toast(res.err); dirty = true; }
+function report(res) {
+  if (res && !res.ok && res.err) toast(res.err + (demo ? ' · 다시 선택해 표시된 칸에 놓아요' : ''));
+  dirty = true;
+}
 
 function onDrop(srcId, dstId, meta) {
   if (busy()) return;
-  if (!dstId) { report({ ok: false, err: '놓을 곳이 아니에요' }); return; }
+  if (!dstId) {
+    report({ ok: false, err: '놓을 곳이 아니에요' });
+    return;
+  }
   report(S.route(parseSrc(srcId), parseDst(dstId), meta));
   sel = null;
 }
@@ -441,11 +653,15 @@ function onTap(el, meta) {
     const [op, v] = tap.dataset.tap.split(':');
     const name = { flip: '뒤집기', take: '건지기', label: '라벨' }[op];
     sel = null;
-    if(demo&&op==='flip'&&pair!==null){
-      if(pair===-1){pair=+v;toast('?? ?? ????');return}
-      if(pair===+v)return
-      if(safeBread(pair))S.tap(name,pair,meta)
-      pair=null
+    if (demo && op === 'flip' && pair !== null) {
+      if (pair === -1) {
+        pair = +v;
+        toast('다른 빵을 누르세요');
+        return;
+      }
+      if (pair === +v) return;
+      if (safeBread(pair)) S.tap(name, pair, meta);
+      pair = null;
     }
     return report(S.tap(name, +v, meta));
   }
@@ -459,14 +675,16 @@ function onTap(el, meta) {
   const drop = el.closest('[data-drop]');
   if (drop && sel) {
     const m = { input: meta.input + '-tap', dragMs: Math.round(performance.now() - sel.t) };
-    const s0 = sel; sel = null;
+    const s0 = sel;
+    sel = null;
     report(S.route(parseSrc(s0.id), parseDst(drop.dataset.drop), m));
   }
 }
 
 function onCut(a, b, meta) {
   if (busy()) return;
-  const [ia, pa] = a.split(':'), [ib, pb] = b.split(':');
+  const [ia, pa] = a.split(':'),
+    [ib, pb] = b.split(':');
   if (ia !== ib) return;
   const pair = [pa, pb].sort().join('-');
   const dir = { 'B-T': '세로', 'BR-TL': '사선', 'BL-TR': '사선' }[pair];
@@ -476,28 +694,65 @@ function onCut(a, b, meta) {
 
 function handleBtn(b, meta) {
   const [op, v] = b.split(':');
-  if(op==='guide'){run.guide=!run.guide;dirty=true;save();return}
-  if(op==='clear'){sel=null;dirty=true;return}
-  if(op==='pair'){pair=pair===null?-1:null;dirty=true;return}
-  if (op === 'pause') { openModal('pause'); return; }
+  if (op === 'guide') {
+    run.guide = !run.guide;
+    run.help = (run.help || 0) + 1;
+    dirty = true;
+    save();
+    return;
+  }
+  if (op === 'clear') {
+    sel = null;
+    dirty = true;
+    return;
+  }
+  if (op === 'pair') {
+    pair = pair === null ? -1 : null;
+    dirty = true;
+    return;
+  }
+  if (op === 'pause') {
+    openModal('pause');
+    return;
+  }
   if (busy()) return;
   const s = S.state;
   switch (op) {
-    case 'ask': S.ask(meta); dirty = true; break;
-    case 'notebook': openModal('notebook'); break;
-    case 'dex': openModal('dex'); break;
+    case 'ask':
+      S.ask(meta);
+      dirty = true;
+      break;
+    case 'notebook':
+      openModal('notebook');
+      break;
+    case 'dex':
+      openModal('dex');
+      break;
     case 'deliver': {
       const r = S.deliver(false, meta);
       if (r.needConfirm) openModal('confirmShort', r);
       break;
     }
-    case 'cancel': openModal('confirmCancel'); break;
-    case 'take': report(S.tap('건지기', +v, meta)); break;
-    case 'unstack': report(S.tap('되돌리기', +v, meta)); break;
-    case 'trim': report(S.tap('귀떼기', +v, meta)); break;
-    case 'press': report(S.tap('누르기', +v, meta)); break;
-    case 'wrap': report(S.tap('따로싸기', +v, meta)); break;
-    default: break;
+    case 'cancel':
+      openModal('confirmCancel');
+      break;
+    case 'take':
+      report(S.tap('건지기', +v, meta));
+      break;
+    case 'unstack':
+      report(S.tap('되돌리기', +v, meta));
+      break;
+    case 'trim':
+      report(S.tap('귀떼기', +v, meta));
+      break;
+    case 'press':
+      report(S.tap('누르기', +v, meta));
+      break;
+    case 'wrap':
+      report(S.tap('따로싸기', +v, meta));
+      break;
+    default:
+      break;
   }
   void s;
 }
@@ -516,34 +771,92 @@ function closeModal() {
 
 function recallHtml(ids, depth = 0) {
   if (!ids.length || depth > 4) return '';
-  return `<ul>${ids.map((id) => { const o = R.ORD[id]; return `<li>${o.day}일 · ${esc(R.personName(o))}: “${esc(o.request)}”${recallHtml(o.recall, depth + 1)}</li>`; }).join('')}</ul>`;
+  return `<ul>${ids
+    .map((id) => {
+      const o = R.ORD[id];
+      return `<li>${o.day}일 · ${esc(R.personName(o))}: “${esc(o.request)}”${recallHtml(o.recall, depth + 1)}</li>`;
+    })
+    .join('')}</ul>`;
 }
 
 function renderOverlay(arg) {
-  if (!S || S.phase !== 'service') { ov.hidden = true; return; }
-  const s = S.state, job = s.job, B = R.B, V = R.data.voice;
+  if (!S || S.phase !== 'service') {
+    ov.hidden = true;
+    return;
+  }
+  const s = S.state,
+    job = s.job,
+    B = R.B,
+    V = R.data.voice;
   let html = '';
   const btns = [];
   if (modal === 'pause') {
     html = `<h2>⏸ 일시정지</h2><p>철판·시계·예약 기한이 모두 멈췄습니다.</p>`;
-    btns.push(['계속', closeModal, 'primary'], ['이 날 그만두고 날짜 선택', () => { if(demo){save();home();return} modal = null; botRun = null; showSelect(); }]);
+    btns.push(
+      ['계속', closeModal, 'primary'],
+      [
+        demo ? '저장 후 타이틀' : '이 날 그만두고 날짜 선택',
+        () => {
+          if (demo) {
+            save();
+            home();
+            return;
+          }
+          modal = null;
+          botRun = null;
+          showSelect();
+        },
+      ],
+    );
   } else if (modal === 'notebook') {
     const past = R.data.orders.filter((o) => o.person === job.order.person && o.day < S.day);
     html = `<h2>수첩 ⏸</h2><h3>이 주문이 가리키는 말</h3>${recallHtml(job.order.recall) || '<p class="muted">없음</p>'}
       <h3>${esc(job.name)}의 지난 방문</h3>${past.length ? `<ul>${past.map((o) => `<li>${o.day}일: “${esc(o.request)}”</li>`).join('')}</ul>` : '<p class="muted">처음 온 손님</p>'}`;
     btns.push(['닫기', closeModal, 'primary']);
   } else if (modal === 'dex') {
-    html = `<h2>도감 ⏸</h2><h3>재료</h3><p>${R.openIngs(S.day).map((i) => { const g = R.ING[i]; return `<b>${esc(g.name)}</b>(${esc(g.art)}, ${g.kind}${g.tags.length ? ', ' + g.tags.join('·') : ''})`; }).join(' · ')}</p>
-      <h3>메뉴 (아래 → 위)</h3><p>${R.openMenus(S.day).map((m) => `<b>${m}</b> ${esc(R.ING[R.MEN[m].bread].name)}: ${R.MEN[m].layers.map((l) => esc(R.ING[l].name)).join('→') || '속 없음'}`).join('<br>')}</p>
+    html = `<h2>도감 ⏸</h2><h3>재료</h3><p>${R.openIngs(S.day)
+      .map((i) => {
+        const g = R.ING[i];
+        return `<b>${esc(g.name)}</b>(${esc(g.art)}, ${g.kind}${g.tags.length ? ', ' + g.tags.join('·') : ''})`;
+      })
+      .join(' · ')}</p>
+      <h3>메뉴 (아래 → 위)</h3><p>${R.openMenus(S.day)
+        .map(
+          (m) =>
+            `<b>${m}</b> ${esc(R.ING[R.MEN[m].bread].name)}: ${R.MEN[m].layers.map((l) => esc(R.ING[l].name)).join('→') || '속 없음'}`,
+        )
+        .join('<br>')}</p>
       ${S.houseEditable() ? `<p><b>우리집</b> ${esc(R.ING[S.house.bread].name)}: ${S.house.layers.map((l) => esc(R.ING[l].name)).join('→')}</p>` : ''}
       <h3>굽기</h3><p>빵 면: ${B.face}초 미만 설익음 · ${B.crisp}초 미만 보통 · ${B.burn}초 미만 바삭 · 이후 탐. 판 속: ${B.pan}~${B.char}초.</p>`;
     btns.push(['닫기', closeModal, 'primary']);
   } else if (modal === 'confirmShort') {
     html = `<h2>봉투가 ${arg.have}개입니다</h2><p>주문은 ${arg.want}개입니다. 이대로 건네면 오답으로 확정됩니다.</p>`;
-    btns.push(['그래도 건네기', () => { modal = null; S.setPaused('modal', false); S.deliver(true, { input: 'confirm' }); }, 'danger'], ['돌아가기', closeModal, 'primary']);
+    btns.push(
+      [
+        '그래도 건네기',
+        () => {
+          modal = null;
+          S.setPaused('modal', false);
+          S.deliver(true, { input: 'confirm' });
+        },
+        'danger',
+      ],
+      ['돌아가기', closeModal, 'primary'],
+    );
   } else if (modal === 'confirmCancel') {
     html = `<h2>주문을 취소할까요?</h2><p>대금 ${won(job.bill)}을 환불하고, 쓴 재료비는 돌아오지 않습니다.</p>`;
-    btns.push(['취소 확정', () => { modal = null; S.setPaused('modal', false); S.cancel({ input: 'confirm' }); }, 'danger'], ['돌아가기', closeModal, 'primary']);
+    btns.push(
+      [
+        '취소 확정',
+        () => {
+          modal = null;
+          S.setPaused('modal', false);
+          S.cancel({ input: 'confirm' });
+        },
+        'danger',
+      ],
+      ['돌아가기', closeModal, 'primary'],
+    );
   } else if (s.phase === 'reading') {
     const p = R.PEOPLE[job.order.person];
     const visitNo = R.data.orders.filter((o) => o.person === job.order.person && o.day <= S.day).length;
@@ -552,25 +865,57 @@ function renderOverlay(arg) {
       ${job.echo ? `<p>“${esc(job.echo)}”</p>` : ''}<p class="req" style="font-size:17px">${esc(job.order.request)}${job.reply ? `<br>${esc(job.reply)}` : ''}</p>
       ${job.order.recall.length ? `<details><summary>수첩: 이 주문이 가리키는 말</summary>${recallHtml(job.order.recall)}</details>` : ''}
       <p>${s.asked ? `<span class="hint">단서: ${esc(job.order.hint)}</span>` : `<button id="ov-ask">되묻기 (+${B.ask}초, 눈썰미 수당 없음)</button>`} 제품 ${job.n}개 · ${won(job.bill)}</p>
-      ${S.needsBookingDecision() ? `<div class="panel">🔔 <b>예약 · ${esc(S.bookingJob.name)}</b>: “${esc(S.bookingJob.order.request)}”<br>제품 ${S.bookingJob.n}개 · ${won(S.bookingJob.bill)} + 수당 ${won(B.pickupPay)} · 첫 손님 다음 차례, 조리 시작부터 ${R.pickupLimit()}초.<br>
-        <button id="bk-yes" class="primary">예약 수락</button> <button id="bk-no">지나보내기</button></div>` : S.bookingDecision === 'accepted' && S.idx === 0 ? '<p class="muted">예약 수락함: 이 손님 다음에 예약을 만듭니다.</p>' : ''}
-      ${shift ? `<div class="panel">🤝 교대 제안: 이 주문을 <b>${esc(shift.recipient)}</b>에게 맡길까요? 맡기면 팁 전체가 포장비가 되고, 정답이면 교대 기록 한 칸. 현재 ${S.carry.shiftCount}/${B.shiftGoal}.<br>
-        <label><input type="radio" name="sh" value="1" checked> 교대 맡기</label> <label><input type="radio" name="sh" value="0"> 직접 수령</label></div>` : ''}`;
-    btns.push(['수락하고 조리 시작', () => {
-      const r = S.accept({ shift: !!document.querySelector('input[name=sh]:checked')?.value && document.querySelector('input[name=sh]:checked').value === '1' }, { input: 'click' });
-      if (!r.ok) toast(r.err);
-    }, 'primary']);
+      ${
+        S.needsBookingDecision()
+          ? `<div class="panel">🔔 <b>예약 · ${esc(S.bookingJob.name)}</b>: “${esc(S.bookingJob.order.request)}”<br>제품 ${S.bookingJob.n}개 · ${won(S.bookingJob.bill)} + 수당 ${won(B.pickupPay)} · 첫 손님 다음 차례, 조리 시작부터 ${R.pickupLimit()}초.<br>
+        <button id="bk-yes" class="primary">예약 수락</button> <button id="bk-no">지나보내기</button></div>`
+          : S.bookingDecision === 'accepted' && S.idx === 0
+            ? '<p class="muted">예약 수락함: 이 손님 다음에 예약을 만듭니다.</p>'
+            : ''
+      }
+      ${
+        shift
+          ? `<div class="panel">🤝 교대 제안: 이 주문을 <b>${esc(shift.recipient)}</b>에게 맡길까요? 맡기면 팁 전체가 포장비가 되고, 정답이면 교대 기록 한 칸. 현재 ${S.carry.shiftCount}/${B.shiftGoal}.<br>
+        <label><input type="radio" name="sh" value="1" checked> 교대 맡기</label> <label><input type="radio" name="sh" value="0"> 직접 수령</label></div>`
+          : ''
+      }`;
+    btns.push([
+      '수락하고 조리 시작',
+      () => {
+        const r = S.accept(
+          {
+            shift:
+              !!document.querySelector('input[name=sh]:checked')?.value &&
+              document.querySelector('input[name=sh]:checked').value === '1',
+          },
+          { input: 'click' },
+        );
+        if (!r.ok) toast(r.err);
+      },
+      'primary',
+    ]);
   } else if (s.phase === 'bookingWait') {
     html = `<h2>🔔 예약 · ${esc(job.name)}</h2><p class="req" style="font-size:17px">${esc(job.order.request)}</p>
       <p>${s.asked ? `<span class="hint">단서: ${esc(job.order.hint)}</span>` : `<button id="ov-ask">되묻기 (시작하면 +${B.ask}초)</button>`} 제품 ${job.n}개</p>
       <p>‘예약 조리 시작’을 누르면 ${R.pickupLimit()}초 기한이 흐릅니다. 예약이 끝날 때까지 다음 손님은 받지 않습니다.</p>
       ${S.cal.works ? `<p class="muted">${esc(V.weather)}</p>` : ''}`;
-    btns.push(['예약 조리 시작', () => S.startBooking({ input: 'click' }), 'primary'], ['예약 취소(환불)', () => S.cancel({ input: 'click' }), 'danger']);
+    btns.push(
+      ['예약 조리 시작', () => S.startBooking({ input: 'click' }), 'primary'],
+      ['예약 취소(환불)', () => S.cancel({ input: 'click' }), 'danger'],
+    );
   } else if (s.phase === 'done') {
     const r = s.result;
     const good = r.kind === '정답';
     const extraLine = r.shiftLine ? `<p>🤝 ${esc(r.shiftLine)}</p>` : '';
-    const rows = [['대금', job.bill], ['팁', r.tip], ['단골 팁', r.memberTip], ['눈썰미 수당', r.insight], ['예약 수당', r.pickupPay], ['환불', -r.refund], ['이 주문 재료비', -s.drawCost]].filter(([, v]) => v);
+    const rows = [
+      ['대금', job.bill],
+      ['팁', r.tip],
+      ['단골 팁', r.memberTip],
+      ['눈썰미 수당', r.insight],
+      ['예약 수당', r.pickupPay],
+      ['환불', -r.refund],
+      ['이 주문 재료비', -s.drawCost],
+    ].filter(([, v]) => v);
     const lim = job.type === 'hall' ? `빠름 ≤${r.quick}초 · 지각 >${r.late}초` : `기한 ${r.limit}초`;
     html = `<h2 class="${good ? 'ok' : 'ng'}">${r.kind}${r.timing ? ' · ' + r.timing : ''}</h2>
       <p>걸린 시간 ${sec(s.elapsed)}초 (${lim})${s.asked ? ' · 되묻기 사용' : ''}${r.stars !== null ? ` · 별 ${r.stars}` : ''}</p>
@@ -581,24 +926,45 @@ function renderOverlay(arg) {
     const last = S.idx >= S.jobs.length - 1;
     btns.push([last ? '마감하고 정산' : '다음 손님', () => S.next(), 'primary']);
   } else {
-    ov.hidden = true; return;
+    ov.hidden = true;
+    return;
   }
-  if (botRun && !modal) { ov.hidden = true; return; }
-  if(demo){
-    if(modal==='pause')html+=settings()
-    if(!modal)html=face(job.order.person)+html
-    if(modal==='notebook')html+=run.notes.join('<br>')+S.results.map(x=>'<p>'+x.job.name+' ? '+x.job.order.request+'</p>').join('')
-    if(!modal&&s.phase==='reading'&&prefs[1])html+=job.wants.map(x=>specText(R,x)).join('<br>')
+  if (botRun && !modal) {
+    ov.hidden = true;
+    return;
+  }
+  if (demo) {
+    if (modal === 'pause') html += settings();
+    if (!modal) html = face(job.order.person) + html;
+    if (modal === 'notebook')
+      html +=
+        run.notes.join('<br>') +
+        S.results.map((x) => '<p>' + x.job.name + ' ? ' + x.job.order.request + '</p>').join('');
+    if (!modal && s.phase === 'reading') {
+      btns.push(
+        ['수첩', () => openModal('notebook')],
+        ['도감', () => openModal('dex')],
+        ['일시정지', () => openModal('pause')],
+      );
+    }
+    if (modal === 'notebook') html += '<p>오늘 방송 · ' + S.cal.news + '</p>';
+    if (!modal && s.phase === 'reading' && prefs[1]) html += answerText(job);
   }
   ov.innerHTML = `<div class="card">${html}<div class="row" style="margin-top:12px" id="ov-btns"></div></div>`;
   const box = document.getElementById('ov-btns');
   for (const [label, fn, cls] of btns) {
     const b = document.createElement('button');
-    b.textContent = label; if (cls) b.className = cls;
-    b.onclick = ()=>{if(b.isConnected)fn()};
+    b.textContent = label;
+    if (cls) b.className = cls;
+    b.onclick = () => {
+      if (b.isConnected) fn();
+    };
     box.appendChild(b);
   }
-  document.getElementById('ov-ask')?.addEventListener('click', () => { S.ask({ input: 'click' }); renderOverlay(); });
+  document.getElementById('ov-ask')?.addEventListener('click', () => {
+    S.ask({ input: 'click' });
+    renderOverlay();
+  });
   document.getElementById('bk-yes')?.addEventListener('click', () => S.decideBooking(true, { input: 'click' }));
   document.getElementById('bk-no')?.addEventListener('click', () => S.decideBooking(false, { input: 'click' }));
   ov.hidden = false;
@@ -606,12 +972,26 @@ function renderOverlay(arg) {
 
 // ---------- 정산 ----------
 function showSettle() {
-  ov.hidden = true; modal = null;
+  ov.hidden = true;
+  modal = null;
   const m = S.summary;
   lastSummary = m;
   flush();
-  const rows = [['매출(수락한 대금)', m.revenue], ['팁', m.tips], ['눈썰미 수당', m.insight], ['예약 수당', m.pickupPay], ['환불', -m.refunds], ['재료 인출', -m.draws], ['자리세', -m.rent]];
-  const list = S.results.map((x) => `<tr><td>${x.job.type === 'booking' ? '🔔' : ''}${esc(x.job.name)} <span class="muted">${x.job.key}</span></td><td>${x.res.kind}</td><td>${x.res.timing}</td><td>${sec(x.elapsed)}초</td><td>${x.asked ? '되묻기' : ''}</td><td class="muted">${esc(x.res.faultText)}</td></tr>`).join('');
+  const rows = [
+    ['매출(수락한 대금)', m.revenue],
+    ['팁', m.tips],
+    ['눈썰미 수당', m.insight],
+    ['예약 수당', m.pickupPay],
+    ['환불', -m.refunds],
+    ['재료 인출', -m.draws],
+    ['자리세', -m.rent],
+  ];
+  const list = S.results
+    .map(
+      (x) =>
+        `<tr><td>${x.job.type === 'booking' ? '🔔' : ''}${esc(x.job.name)} <span class="muted">${x.job.key}</span></td><td>${x.res.kind}</td><td>${x.res.timing}</td><td>${sec(x.elapsed)}초</td><td>${x.asked ? '되묻기' : ''}</td><td class="muted">${esc(x.res.faultText)}</td></tr>`,
+    )
+    .join('');
   app.innerHTML = `<div class="screen"><h2>${m.day}일 정산</h2>
     <div class="row" style="align-items:flex-start;gap:20px">
     <div class="panel"><table class="led">${rows.map(([n, v]) => `<tr><td>${n}</td><td>${won(v)}</td></tr>`).join('')}
@@ -626,11 +1006,15 @@ function showSettle() {
     <div class="row"><button class="primary" id="next" ${m.day >= Math.max(...R.DAYS) ? 'disabled' : ''}>다음 날 계속 (${m.day + 1}일)</button>
       <button id="sel">날짜 선택</button><button id="dl">CSV 내려받기</button></div>
     <p class="muted" id="logst">기록: ${esc(logState)}</p></div>`;
-  setTimeout(() => { const el = document.getElementById('logst'); if (el) el.textContent = '기록: ' + logState; }, 1200);
+  setTimeout(() => {
+    const el = document.getElementById('logst');
+    if (el) el.textContent = '기록: ' + logState;
+  }, 1200);
   document.getElementById('sel').onclick = showSelect;
   document.getElementById('dl').onclick = downloadCsv;
   document.getElementById('next').onclick = () => {
-    const carry = S.carryOut, house = S.house;
+    const carry = S.carryOut,
+      house = S.house;
     ui.day = m.day + 1;
     ui.assume.perk = '';
     startDay(carry, house);
@@ -640,208 +1024,464 @@ function showSettle() {
 void LABELS;
 
 // 디버그·UI 자동 시험용 읽기 핸들
-window.__proto = { get S() { return S; }, get R() { return R; }, get rec() { return rec; }, flush };
-const demo=new URLSearchParams(location.search).get('lab')!=='1'
-let run, prefs={}, audio, scene, lastSave='', warning=false
-const key='toast.v1.', food=['식빵','달걀','햄','치즈','채','딸기','버터','소금']
-const pic=i=>`<img draggable="false" src="assets/food${i}.webp">`
-const face=id=>`<img class="portrait" src="assets/guest${Number(id.slice(1))+(id[0]=='c'?8:-1)}.webp">`
-function warn(){
- if(!warning) document.body.insertAdjacentHTML('beforeend','<strong style="position:fixed;top:0;background:white;color:red;z-index:9999">저장 실패 · 창을 닫으면 진행이 사라질 수 있어요</strong>')
- warning=true
+window.__proto = {
+  get S() {
+    return S;
+  },
+  get R() {
+    return R;
+  },
+  get rec() {
+    return rec;
+  },
+  flush,
+};
+const demo = new URLSearchParams(location.search).get('lab') !== '1';
+let run,
+  prefs = {},
+  audio,
+  scene,
+  lastSave = '',
+  warning = false;
+const key = 'toast.v1.',
+  food = ['식빵', '달걀', '햄', '치즈', '채', '딸기', '버터', '소금'];
+const pic = (i) => `<img draggable="false" src="assets/food${i}.webp">`;
+const face = (id) =>
+  `<img class="portrait" src="assets/guest${Number(id.slice(1)) + (id[0] == 'c' ? 8 : -1)}.webp">`;
+function warn() {
+  if (!warning)
+    document.body.insertAdjacentHTML(
+      'beforeend',
+      '<strong style="position:fixed;top:0;background:white;color:red;z-index:9999">저장 실패 · 창을 닫으면 진행이 사라질 수 있어요</strong>',
+    );
+  warning = true;
 }
-function read(k){
- try{return JSON.parse(localStorage.getItem(key+k))}catch{return null}
-}
-function write(k,x){
- try{localStorage.setItem(key+k,JSON.stringify(x))}catch{warn()}
-}
-function valid(x){
- return x?.version===1 && x.run?.slot && x.session?.day<=3 && x.session?.carry && x.session.results instanceof Array && (x.scene!='service'||x.session.state?.job)
-}
-function save(){
- if(!demo||!run||!S)return
- const session=JSON.parse(JSON.stringify(S,(k,v)=>['r','B','paused','listeners','stepsOpen','rec'].includes(k)?undefined:v))
- const x={version:1,edition:'857a1c6',balance:R.B,session,scene,run,prefs}
- const str=JSON.stringify(x)
- if(lastSave===str)return
- const prev=read(run.slot)
- if(valid(prev))write(run.slot+'b',prev)
- write(run.slot,x)
- lastSave=str
-}
-function resume(x){
- run=x.run
- prefs=x.prefs
- const d=x.session
- start(d.day,d.carry)
- Object.assign(S,d)
- if(S.state?.kitchen){
-  const old=S.state.kitchen
-  S.openKitchen()
-  Object.assign(S.state.kitchen,old)
- }
- screen(x.scene)
- if(scene==='service')openModal('pause')
-}
-function start(day,carry){
- S=new DaySession(R,{day,carry,tools:run.owned})
- S.on(onSessionEvent)
-}
-function settings(){
- return ['느린 불','정답 전체 표시','큰 글씨','효과음'].map((n,i)=>`<label><input type=checkbox data-pref="${i}" ${prefs[i]?'checked':''}> ${n}</label>`).join(' ')
-}
-document.addEventListener('change',e=>{
- const i=e.target.dataset.pref
- if(i===undefined)return
- prefs[i]=e.target.checked
- document.body.classList.toggle('large',!!prefs[2])
- write('prefs',prefs)
- save()
-})
-function home(){
- S=run=null
- modal=sel=null
- ov.hidden=true
- prefs=read('prefs')||{}
- screen('title')
-}
-function screen(page){
- scene=page
- document.body.className='demo'+(prefs[2]?' large':'')
- const D=R.data,B=R.B,V=D.voice,d=S?.day,t=D.threads.find(t=>t.choices[0].day===d),ch=t?.choices[0],sum=S?.summary,c=S?.carryOut
- const actions=[]
- function btn(name,fn,off=false){
-  return `<button data-action="${actions.push(fn)-1}" ${off?'disabled':''}>${name}</button>`
- }
- const go=(name,next)=>btn(name,()=>screen(next))
- function card(title,body,buttons){
-  app.innerHTML=`<main><article><small>SOLJAM  ·  04:20　 /　${d?d+'일차':'솔잠결동 종점'}</small><h1>${title}</h1>${body}<footer>${buttons}</footer></article></main>`
-  app.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>{if(b.isConnected)actions[b.dataset.action]()})
- }
- const begin=i=>{
-  run={slot:i,history:[],owned:[],wear:[],notes:[],paid:[],guide:true}
-  start(1,initialCarry(R,1))
-  screen('intro')
- }
- const history=()=>run.history.map(h=>`<p>${h.day}일　${h.correct}/${h.halls}건　★ ${h.avg}　순익 ${won(h.net)}<br>${h.review}</p>`).join('')
- const balance=()=>`<p>영업외 지출　${run.paid.filter(x=>x.day===d).map(x=>x.name+' '+won(x.price)).join(' · ')||'없음'}<br><b>이월 잔액　${won(c.cash)}</b></p>`
- function pay(name,price){
-  if(price>c.cash)return false
-  c.cash-=price
-  run.paid.push({day:d,name,price})
-  return true
- }
- switch(page){
- case 'title':{
-  let slots=''
-  for(let i=1;i<=3;i++){
-   const x=read(i),backup=read(i+'b')
-   if(valid(x))slots+=btn((x.scene==='end'?'기록 다시 보기':'이어하기')+' · '+i+'번 '+x.session.day+'일',()=>resume(x))
-   else if(valid(backup))slots+=btn(i+'번 정상본 복구',()=>resume(backup))
+function read(k) {
+  try {
+    return JSON.parse(localStorage.getItem(key + k));
+  } catch {
+    return null;
   }
-  card('첫차 토스트','<p>첫 버스가 떠나기 전, 따뜻한 세 아침.</p>',go('새 게임','slots')+slots+go('설정','settings'))
-  break
- }
- case 'slots':card('새 회차','<p>저장할 자리를 골라 주세요.</p>',[1,2,3].map(i=>{
-  const used=read(i)||read(i+'b')
-  return btn(i+'번 · '+(used?'덮어쓰기':'빈 자리'),()=>{if(!used||confirm('이 자리의 기록을 덮어쓸까요?'))begin(i)})
- }).join('')+go('돌아가기','title'));break
- case 'settings':card('설정',settings(),go('돌아가기','title'));break
- case 'intro':card('어제 새벽',V.open,go('오늘로','chapter'));break
- case 'chapter':card(V.chapter[S.cal.chapter-1],'제1장　·　솔잠결동 종점',go('방송 듣기','radio'));break
- case 'radio':card('솔잠결동 모닝콜',history()+`<p>${S.cal.news}</p>잔액 ${won(S.carry.cash)}`,go('건너뛰기 · 준비','prep'));break
- case 'prep':card('개점 준비',`<p>${food.filter(i=>R.ING[i].day===d).map(i=>pic(food.indexOf(i))+R.ING[i].name).join(' ')}</p>메뉴　${R.openMenus(d).join(' · ')}<p>빵은 양면 보통, 기본은 통째로 즉석 봉투에 담아요. 따로 부탁한 경우만 바꿔 주세요.</p>`,btn('문 열기',()=>{S.openDoor();screen('service')})+go('방송 다시 읽기','radio'));break
- case 'service':showService();break
- case 'settle':
-  if(run.history.length<d)run.history.push(sum)
-  card('오늘의 장부',S.results.map(({job,res})=>`<div>${job.name}　★ ${res.stars}　${res.kind} ${res.timing} ${res.faultText||''}</div>`).join('')+`<p>${sum.review}</p>매출 ${won(sum.revenue)} + 팁·수당 ${won(sum.tips+sum.insight)}<br>환불 ${won(sum.refunds)} · 재료 ${won(sum.draws)} · 자리세 ${won(sum.rent)}<p>오늘 순익 ${won(sum.net)}　긴급 지원 ${won(sum.relief)}<br>잔액 ${won(sum.cash)}　★ ${sum.avg} ${sum.avg>=B.starsCut?'내일 '+won(B.discount)+' 할인':''}</p>`,go('마감 이야기','choice'));break
- case 'choice':card(R.PEOPLE[t.person].name,ch.prompt+balance(),ch.options.map((o,i)=>btn(o.label+' · '+(i?'무료':won(B.grant)),()=>{
-  const id=t.person+':0'
-  if(id in c.choices||(!i&&!pay('후원',B.grant)))return
-  c.choices[id]=i
-  run.notes.push(o.label+' — '+D.journal.find(j=>j.person===t.person)[i?'local':'backed'])
-  screen('after')
- },!i&&c.cash<B.grant)).join(''));break
- case 'after':card('그 뒤의 이야기',run.notes.at(-1)+balance(),go('상점','shop'));break
- case 'shop':card('종점 상점',balance()+[...D.tools,...D.decor].filter(x=>x.day<=d).map(({id,name,slot})=>{
-  const price=(slot?B.decor:B.tool)[id],own=run.owned.includes(id),on=run.wear.includes(id)
-  return `<div class="sale">${slot?'':pic(11)}${name}${btn(own?(slot?(on?'해제':'장착'):'보유 중'):won(price)+' 구매',()=>{
-   if(!run.owned.includes(id)&&pay(name,price))run.owned.push(id)
-   if(slot&&run.owned.includes(id))run.wear=on?run.wear.filter(x=>x!==id):run.wear.concat(id)
-   screen('shop')
-  },own?!slot:c.cash<price)}</div>`
- }).join(''),d===3?go('3일 결산','end'):btn('다음 날',()=>{start(d+1,c);screen('radio')}));break
- case 'end':card('세 아침의 기록',`정답 ${run.history.reduce((a,h)=>a+h.correct,0)} / 12　후원 ${run.paid.filter(x=>x.name==='후원').length}회　잔액 ${won(c.cash)}${history()}${run.notes.join('<br>')}`,btn('타이틀',home)+btn('새 회차',()=>{home();screen('slots')}));break
- }
- document.querySelector('#decor')?.remove()
- if(run)document.body.insertAdjacentHTML('beforeend',`<aside id="decor">${run.wear.map(id=>`<i class="${id}">${{d1:'',d7:'MENU　·　노을',d13:'하차'}[id]}</i>`).join('')}</aside>`)
- save()
+}
+function write(k, x) {
+  try {
+    localStorage.setItem(key + k, JSON.stringify(x));
+  } catch {
+    warn();
+  }
+}
+function valid(x) {
+  return (
+    x?.version === 1 &&
+    x.edition === '857a1c6' &&
+    x.prefs &&
+    x.run?.history instanceof Array &&
+    ['intro', 'chapter', 'radio', 'prep', 'service', 'settle', 'choice', 'after', 'shop', 'end'].includes(
+      x.scene,
+    ) &&
+    x.run?.slot &&
+    x.session?.day <= 3 &&
+    x.session?.carry &&
+    x.session.results instanceof Array &&
+    (x.scene != 'service' || x.session.state?.job)
+  );
+}
+function save() {
+  if (!demo || !run || !S) return;
+  const session = JSON.parse(
+    JSON.stringify(S, (k, v) =>
+      ['r', 'B', 'paused', 'listeners', 'stepsOpen', 'rec'].includes(k) ? undefined : v,
+    ),
+  );
+  const x = { version: 1, edition: '857a1c6', balance: R.B, session, scene, run, prefs };
+  const str = JSON.stringify(x);
+  if (lastSave === str) return;
+  const prev = read(run.slot);
+  if (valid(prev)) write(run.slot + 'b', prev);
+  write(run.slot, x);
+  lastSave = str;
+}
+// Recreate session callbacks before hydrating the saved griddle and ledger.
+function resume(x) {
+  run = x.run;
+  prefs = x.prefs;
+  const d = x.session;
+  start(d.day, d.carry);
+  Object.assign(S, d);
+  if (S.state?.kitchen) {
+    const old = S.state.kitchen;
+    S.openKitchen();
+    Object.assign(S.state.kitchen, old);
+  }
+  screen(x.scene);
+  if (scene === 'service') openModal('pause');
+}
+function start(day, carry) {
+  S = new DaySession(R, { day, carry, tools: run.owned });
+  S.on(onSessionEvent);
+}
+function settings() {
+  return ['느린 불', '정답 전체 표시 (눈썰미 수당 제외)', '큰 글씨', '효과음']
+    .map((n, i) => `<label><input type=checkbox data-pref="${i}" ${prefs[i] ? 'checked' : ''}> ${n}</label>`)
+    .join(' ');
+}
+document.addEventListener('change', (e) => {
+  const i = e.target.dataset.pref;
+  if (i === undefined) return;
+  prefs[i] = e.target.checked;
+  if (i === '1' && prefs[i] && S?.state && S.state.phase !== 'done') S.state.revealed = true;
+  dirty = true;
+  document.body.classList.toggle('large', !!prefs[2]);
+  write('prefs', prefs);
+  save();
+});
+function home() {
+  S = run = null;
+  modal = sel = null;
+  ov.hidden = true;
+  prefs = read('prefs') || {};
+  screen('title');
+}
+// Only the active scene owns its actions. Detached buttons cannot spend twice.
+function screen(page) {
+  scene = page;
+  document.body.className = 'demo' + (prefs[2] ? ' large' : '');
+  const D = R.data,
+    B = R.B,
+    V = D.voice,
+    d = S?.day,
+    t = D.threads.find((t) => t.choices[0].day === d),
+    ch = t?.choices[0],
+    sum = S?.summary,
+    c = S?.carryOut;
+  const actions = [];
+  function btn(name, fn, off = false) {
+    return `<button data-action="${actions.push(fn) - 1}" ${off ? 'disabled' : ''}>${name}</button>`;
+  }
+  const go = (name, next) => btn(name, () => screen(next));
+  function card(title, body, buttons) {
+    app.innerHTML = `<main><article><small>SOLJAM  ·  04:20　 /　${d ? d + '일차' : '솔잠결동 종점'}</small><h1>${title}</h1>${body}<footer>${buttons}</footer></article></main>`;
+    app.querySelectorAll('[data-action]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          if (b.isConnected) actions[b.dataset.action]();
+        }),
+    );
+  }
+  const begin = (i) => {
+    run = { slot: i, history: [], owned: [], wear: [], notes: [], paid: [], guide: true };
+    start(1, initialCarry(R, 1));
+    screen('intro');
+  };
+  const history = () =>
+    run.history
+      .map((h) => `<p>${h.day}일　${h.correct}/${h.halls}건　★ ${h.avg}　순익 ${won(h.net)}<br>${h.review}</p>`)
+      .join('');
+  const balance = () =>
+    `<p>영업외 지출　${
+      run.paid
+        .filter((x) => x.day === d)
+        .map((x) => x.name + ' ' + won(x.price))
+        .join(' · ') || '없음'
+    }<br><b>이월 잔액　${won(c.cash)}</b></p>`;
+  function pay(name, price) {
+    if (price > c.cash) return false;
+    c.cash -= price;
+    run.paid.push({ day: d, name, price });
+    return true;
+  }
+  switch (page) {
+    case 'title': {
+      let slots = '';
+      for (let i = 1; i <= 3; i++) {
+        const x = read(i),
+          backup = read(i + 'b');
+        if (valid(x))
+          slots += btn(
+            (x.scene === 'end' ? '기록 다시 보기' : '이어하기') + ' · ' + i + '번 ' + x.session.day + '일',
+            () => resume(x),
+          );
+        else if (valid(backup)) slots += btn(i + '번 정상본 복구', () => resume(backup));
+      }
+      card(
+        '첫차 토스트',
+        '<p>첫 버스가 떠나기 전, 따뜻한 세 아침.</p>',
+        go('새 게임', 'slots') + slots + go('설정', 'settings'),
+      );
+      break;
+    }
+    case 'slots':
+      card(
+        '새 회차',
+        '<p>저장할 자리를 골라 주세요.</p>',
+        [1, 2, 3]
+          .map((i) => {
+            const used = read(i) || read(i + 'b');
+            return btn(i + '번 · ' + (used ? '덮어쓰기' : '빈 자리'), () => {
+              if (!used || confirm('이 자리의 기록을 덮어쓸까요?')) begin(i);
+            });
+          })
+          .join('') + go('돌아가기', 'title'),
+      );
+      break;
+    case 'settings':
+      card('설정', settings(), go('돌아가기', 'title'));
+      break;
+    case 'intro':
+      card('어제 새벽', V.open, go('오늘로', 'chapter'));
+      break;
+    case 'chapter':
+      card(V.chapter[S.cal.chapter - 1], '제1장　·　솔잠결동 종점', go('방송 듣기', 'radio'));
+      break;
+    case 'radio':
+      card(
+        '솔잠결동 모닝콜',
+        history() + `<p>${S.cal.news}</p>잔액 ${won(S.carry.cash)}`,
+        go('건너뛰기 · 준비', 'prep'),
+      );
+      break;
+    case 'prep':
+      card(
+        '개점 준비',
+        `<p>${food
+          .filter((i) => R.ING[i].day === d)
+          .map((i) => pic(food.indexOf(i)) + R.ING[i].name)
+          .join(
+            ' ',
+          )}</p>메뉴　${R.openMenus(d).join(' · ')}<p>빵은 양면 보통, 기본은 통째로 즉석 봉투에 담아요. 따로 부탁한 경우만 바꿔 주세요.</p>공동 부엌 · 속 ${B.prep}개 무료 <select id="prep"><option value="">준비 안 함</option>${R.openFillings(
+          d,
+        )
+          .map((i) => `<option value="${i}" ${S.prepIng === i ? 'selected' : ''}>${R.ING[i].name}</option>`)
+          .join('')}</select>`,
+        btn('문 열기', () => {
+          S.openDoor();
+          screen('service');
+        }) + go('방송 다시 읽기', 'radio'),
+      );
+      break;
+    case 'service':
+      showService();
+      break;
+    case 'settle':
+      if (run.history.length < d) run.history.push(sum);
+      card(
+        '오늘의 장부',
+        S.results
+          .map(
+            ({ job, res }) =>
+              `<div>${job.name}　★ ${res.stars}　${res.kind} ${res.timing} ${res.faultText || ''}</div>`,
+          )
+          .join('') +
+          `<p>${sum.review}</p>매출 ${won(sum.revenue)} + 팁·수당 ${won(sum.tips + sum.insight)}<br>환불 ${won(sum.refunds)} · 재료 ${won(sum.draws)} · 자리세 ${won(sum.rent)}<p>오늘 순익 ${won(sum.net)}　긴급 지원 ${won(sum.relief)}<br>잔액 ${won(sum.cash)}　★ ${sum.avg} ${sum.avg >= B.starsCut ? '내일 ' + won(B.discount) + ' 할인' : ''}</p>`,
+        go('마감 이야기', 'choice'),
+      );
+      break;
+    case 'choice':
+      card(
+        R.PEOPLE[t.person].name,
+        ch.prompt + balance(),
+        ch.options
+          .map((o, i) =>
+            btn(
+              o.label + ' · ' + (i ? '무료' : won(B.grant)),
+              () => {
+                const id = t.person + ':0';
+                if (id in c.choices || (!i && !pay('후원', B.grant))) return;
+                c.choices[id] = i;
+                run.notes.push(
+                  o.label + ' — ' + D.journal.find((j) => j.person === t.person)[i ? 'local' : 'backed'],
+                );
+                screen('after');
+              },
+              !i && c.cash < B.grant,
+            ),
+          )
+          .join(''),
+      );
+      break;
+    case 'after':
+      card('그 뒤의 이야기', run.notes.at(-1) + balance(), go('상점', 'shop'));
+      break;
+    case 'shop':
+      card(
+        '종점 상점',
+        balance() +
+          [...D.tools, ...D.decor]
+            .filter((x) => x.day <= d)
+            .map(({ id, name, slot }) => {
+              const price = (slot ? B.decor : B.tool)[id],
+                own = run.owned.includes(id),
+                on = run.wear.includes(id);
+              return `<div class="sale">${slot ? '' : pic(11)}${name}${btn(
+                own ? (slot ? (on ? '해제' : '장착') : '보유 중') : won(price) + ' 구매',
+                () => {
+                  if (!run.owned.includes(id) && pay(name, price)) run.owned.push(id);
+                  if (slot && run.owned.includes(id))
+                    run.wear = on ? run.wear.filter((x) => x !== id) : run.wear.concat(id);
+                  screen('shop');
+                },
+                own ? !slot : c.cash < price,
+              )}</div>`;
+            })
+            .join(''),
+        d === 3
+          ? go('3일 결산', 'end')
+          : btn('다음 날', () => {
+              start(d + 1, c);
+              screen('radio');
+            }),
+      );
+      break;
+    case 'end':
+      card(
+        '세 아침의 기록',
+        `정답 ${run.history.reduce((a, h) => a + h.correct, 0)} / 12　후원 ${run.paid.filter((x) => x.name === '후원').length}회　잔액 ${won(c.cash)}${history()}${run.notes.join('<br>')}`,
+        btn('타이틀', home) +
+          btn('새 회차', () => {
+            home();
+            screen('slots');
+          }),
+      );
+      break;
+  }
+  if (page === 'prep')
+    document.querySelector('#prep').onchange = (e) => {
+      S.setPrep(e.target.value);
+      save();
+    };
+  document.querySelector('#decor')?.remove();
+  if (run)
+    document.body.insertAdjacentHTML(
+      'beforeend',
+      `<aside id="decor">${run.wear.map((id) => `<i class="${id}">${{ d1: '', d7: 'MENU　·　노을', d13: '하차' }[id]}</i>`).join('')}</aside>`,
+    );
+  save();
 }
 
-let pair=null
-function safeBread(i){return S.state.kitchen.griddle[i]?.kind==='bread'}
-function paint(k,s){
- const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)]
- const left=q('#left'),bins=q('#bins'),work=q('#work')
- const [grill,tray,board,rack,bags,trash]=all('#work .zone')
- ;[grill,tray,board,rack,bags,trash].forEach((z,i)=>z.id=['iron','plate','board','net','paper','waste'][i])
- grill.firstElementChild.textContent='철판　·　빵을 누르면 뒤집기 / 달걀·햄은 건지기'
- for(const i of food){
-  const b=q('[data-src="bin:'+i+'"]')
-  b.innerHTML=pic(food.indexOf(i))+'<b>'+R.ING[i].name+'</b> '+b.lastChild.textContent
-  bins.append(b)
- }
- function illustrate(el,p,state){
-  el.insertAdjacentHTML('afterbegin',pic(p.kind==='bread'&&state!=='설익음'?8:food.indexOf(p.ing)))
-  el.firstChild.className='heat'+state
- }
- k.griddle.forEach((p,i)=>{
-  if(!p)return
-  const el=q('[data-src="grid:'+i+'"]')
-  illustrate(el,p,p.kind==='bread'?k.faceState(p.faces[p.down]):R.panState(p.heat/1000))
- })
- all('.tray .item').forEach((el,i)=>illustrate(el,k.tray[i]))
- k.asm.forEach((a,i)=>{
-  if(!a)return
-  const parts=[a.bottom,...a.layers,...(a.top?[a.top]:[])]
-  all('.asm')[i].querySelectorAll('.ly').forEach((l,j)=>illustrate(l,parts[j]))
- })
- all('.prodhandle').forEach(el=>el.innerHTML=pic(9)+'봉투로 옮기기')
- all('.bag').forEach(el=>el.innerHTML=pic(10)+el.innerHTML.replace(/[🛍🍱💧]/gu,''))
- q('.trash').textContent='여기에 놓기'
- q('.who').innerHTML=face(s.job.order.person)+s.job.name
- left.querySelector('.band').remove()
- const a=k.asm[0],parts=k.griddle.concat(k.tray).filter(Boolean)
- const hint=k.bags[0]?'건네기로 마쳐요':a?.top?'완성품 선택 → 봉투':a?.layers.length?'남은 빵으로 덮어요':a?'트레이 달걀 → 조립 칸':parts.filter(x=>x.kind==='bread').length<2?'식빵 선택 → 철판 빈 칸에 두 장':!parts.some(x=>x.ing==='달걀')?'달걀도 철판에 올려요':k.griddle.some(x=>x?.kind==='bread'&&!x.faces[1])?'굽는 면이 보통이면 빵을 눌러 뒤집어요':k.griddle.some(Boolean)?'달걀은 알맞음에 탭, 빵은 양면 보통에 건지기':'트레이 빵 선택 → 조립 칸'
- const selected=sel?.id.split(':')[1]
- const show=run.guide&&S.day===1&&S.idx===0
- if(show){
-  const zone=k.bags[0]?bags:a?.top?bags:a||!k.griddle.some(Boolean)&&k.tray.length?board:grill
-  zone.firstElementChild.textContent=hint
-  zone.firstElementChild.classList.add('guide')
- }
- left.insertAdjacentHTML('beforeend','<div class="row"><button data-btn="guide">안내 '+(run.guide?'닫기':'보기')+'</button>'+(run.owned.includes('double')?'<button data-btn="pair">쌍집게 '+(pair===null?'선택':'해제')+'</button>':'')+'</div>')
- if(prefs[1])left.insertAdjacentHTML('afterbegin','<b>'+s.job.wants.map(x=>specText(R,x)).join('<br>')+'</b>')
- if(sel){
-  left.insertAdjacentHTML('afterbegin','<button data-btn="clear">'+(R.ING[selected]?pic(food.indexOf(selected))+R.ING[selected].name:'물품')+' 선택 취소</button>')
-  const type=sel.id.split(':')[0]
-  const areas=type==='bin'?(food.indexOf(selected)<3?['griddle']:['asm']):type==='tray'?['asm','trash']:['bags','rack','trash']
-  all('[data-drop]').filter(x=>areas.includes(x.dataset.drop.split(':')[0])&&!x.querySelector('[data-src^="grid"]')).forEach(x=>x.classList.add('target'))
- }
- q('#actions')?.remove()
- work.insertAdjacentHTML('beforeend','<div id="actions"></div>')
- for(const op of ['deliver','cancel']) {
-  const b=q('[data-btn="'+op+'"]')
-  if(b)q('#actions').append(b)
- }
+let pair = null;
+function safeBread(i) {
+  return S.state.kitchen.griddle[i]?.kind === 'bread';
 }
-document.addEventListener('pointerup',()=>{
- if(!demo||!prefs[3]||!window.AudioContext)return
- audio??=new AudioContext()
- const o=audio.createOscillator(),g=audio.createGain()
- o.connect(g).connect(audio.destination)
- g.gain.value=.055
- g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.09)
- o.start();o.stop(audio.currentTime+.1)
-})
+function paint(k, s) {
+  const q = (x) => document.querySelector(x),
+    all = (x) => [...document.querySelectorAll(x)];
+  const left = q('#left'),
+    bins = q('#bins'),
+    work = q('#work');
+  const [grill, tray, board, rack, bags, trash] = all('#work .zone');
+  [grill, tray, board, rack, bags, trash].forEach(
+    (z, i) => (z.id = ['iron', 'plate', 'board', 'net', 'paper', 'waste'][i]),
+  );
+  grill.firstElementChild.textContent = '철판　·　빵을 누르면 뒤집기 / 달걀·햄은 건지기';
+  for (const i of food) {
+    const b = q('[data-src="bin:' + i + '"]');
+    b.innerHTML = pic(food.indexOf(i)) + '<b>' + R.ING[i].name + '</b> ' + b.lastChild.textContent;
+    if (food.indexOf(i) >= 6) {
+      b.classList.add('side' + food.indexOf(i));
+      work.append(b);
+    } else bins.append(b);
+  }
+  function illustrate(el, p, state) {
+    el.insertAdjacentHTML('afterbegin', pic(p.kind === 'bread' && state !== '설익음' ? 8 : food.indexOf(p.ing)));
+    el.firstChild.className = 'heat' + state;
+  }
+  k.griddle.forEach((p, i) => {
+    if (!p) return;
+    const el = q('[data-src="grid:' + i + '"]');
+    illustrate(el, p, p.kind === 'bread' ? k.faceState(p.faces[p.down]) : R.panState(p.heat / 1000));
+  });
+  all('.tray .item').forEach((el, i) => illustrate(el, k.tray[i]));
+  k.asm.forEach((a, i) => {
+    if (!a) return;
+    const parts = [a.bottom, ...a.layers, ...(a.top ? [a.top] : [])];
+    all('.asm')
+      [i].querySelectorAll('.ly')
+      .forEach((l, j) => illustrate(l, parts[j]));
+  });
+  all('.prodhandle').forEach((el) => (el.innerHTML = pic(9) + '봉투로 옮기기'));
+  all('.bag').forEach((el) => (el.innerHTML = pic(10) + el.innerHTML.replace(/[🛍🍱💧]/gu, '')));
+  q('.trash').textContent = '여기에 놓기';
+  q('.who').innerHTML = face(s.job.order.person) + s.job.name;
+  left.querySelector('.band').remove();
+  const a = k.asm[0],
+    parts = k.griddle.concat(k.tray).filter(Boolean);
+  const hint = k.bags[0]
+    ? '건네기로 마쳐요'
+    : a?.top
+      ? '완성품 선택 → 봉투'
+      : a?.layers.length
+        ? '남은 빵으로 덮어요'
+        : a
+          ? '트레이 달걀 → 조립 칸'
+          : parts.filter((x) => x.kind === 'bread').length < 2
+            ? '식빵 선택 → 철판 빈 칸에 두 장'
+            : !parts.some((x) => x.ing === '달걀')
+              ? '달걀도 철판에 올려요'
+              : k.griddle.some((x) => x?.kind === 'bread' && !x.faces[1])
+                ? '굽는 면이 보통이면 빵을 눌러 뒤집어요'
+                : k.griddle.some(Boolean)
+                  ? '달걀은 알맞음에 탭, 빵은 양면 보통에 건지기'
+                  : '트레이 빵 선택 → 조립 칸';
+  const selected = sel?.id.split(':')[1];
+  const show = run.guide && S.day === 1 && S.idx === 0;
+  if (show) {
+    const zone = k.bags[0]
+      ? bags
+      : a?.top
+        ? bags
+        : a || (!k.griddle.some(Boolean) && k.tray.length)
+          ? board
+          : grill;
+    zone.firstElementChild.textContent = hint;
+    zone.firstElementChild.classList.add('guide');
+  }
+  left.insertAdjacentHTML(
+    'beforeend',
+    '<div class="row"><button data-btn="guide">안내 ' +
+      (run.guide ? '닫기' : '보기') +
+      '</button>' +
+      (run.owned.includes('double')
+        ? '<button data-btn="pair">쌍집게 ' + (pair === null ? '선택' : '해제') + '</button>'
+        : '') +
+      '</div>',
+  );
+  if (prefs[1]) left.insertAdjacentHTML('afterbegin', '<b>' + answerText(s.job) + '</b>');
+  if (S.day !== 1 || S.idx !== 0) left.querySelector('[data-btn="guide"]').remove();
+  if (sel) {
+    left.insertAdjacentHTML(
+      'afterbegin',
+      '<button data-btn="clear">' +
+        (R.ING[selected] ? pic(food.indexOf(selected)) + R.ING[selected].name : '물품') +
+        ' 선택 취소</button>',
+    );
+    const type = sel.id.split(':')[0];
+    const areas =
+      type === 'bin'
+        ? food.indexOf(selected) < 3
+          ? ['griddle']
+          : ['asm', 'tray']
+        : type === 'tray'
+          ? ['asm', 'trash']
+          : ['bags', 'rack', 'trash'];
+    all('[data-drop]')
+      .filter((x) => areas.includes(x.dataset.drop.split(':')[0]) && !x.querySelector('[data-src^="grid"]'))
+      .forEach((x) => x.classList.add('target'));
+  }
+  q('#actions')?.remove();
+  work.insertAdjacentHTML('beforeend', '<div id="actions"></div>');
+  for (const op of ['deliver', 'cancel']) {
+    const b = q('[data-btn="' + op + '"]');
+    if (b) q('#actions').append(b);
+  }
+}
+document.addEventListener('pointerup', () => {
+  if (!demo || !prefs[3] || !window.AudioContext) return;
+  audio ??= new AudioContext();
+  const o = audio.createOscillator(),
+    g = audio.createGain();
+  o.connect(g).connect(audio.destination);
+  g.gain.value = 0.055;
+  g.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.09);
+  o.start();
+  o.stop(audio.currentTime + 0.1);
+});
