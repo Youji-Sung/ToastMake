@@ -64,7 +64,11 @@ async function boot() {
   installPointer({ onDrop, onTap, onCut, cutPending: (c) => toast('반대쪽 끝을 누르세요'), cutMiss: () => toast('칼을 가이드 반대쪽 끝 표적까지 그어요'), clearSelect: () => { sel = null; } });
   document.addEventListener('visibilitychange', () => S?.setPaused('hidden', document.hidden));
   requestAnimationFrame(frame);
-  showSelect();
+  if(demo){
+    addEventListener('pagehide',save)
+    document.addEventListener('visibilitychange',()=>{lastT=performance.now();save()})
+    home()
+  }else showSelect()
 }
 boot().catch((e) => { app.innerHTML = `<div class="screen"><h2>자료를 읽지 못했습니다</h2><pre>${esc(e.stack || e)}</pre><p>python serve.py 로 실행했는지 확인하세요.</p></div>`; });
 
@@ -247,7 +251,7 @@ function frame(t) {
   const dt = Math.min(t - lastT, 250);
   lastT = t;
   if (S && S.phase === 'service' && !botRun) {
-    acc += dt;
+    acc += dt*(demo&&prefs[0]?R.B.slow:1);
     const step = Math.floor(acc);
     acc -= step;
     S.advance(step);
@@ -260,8 +264,13 @@ function frame(t) {
 
 function onSessionEvent(evt) {
   dirty = true;
-  if (['job', 'result', 'booking', 'accept', 'ask'].includes(evt.type)) { sel = null; renderOverlay(); }
-  if (evt.type === 'settled' && !botRun) showSettle();
+  if (['job', 'result', 'booking', 'accept', 'ask'].includes(evt.type)) { pair=null; sel = null; renderOverlay(); }
+  if(evt.type==='settled'&&!botRun){
+    ov.hidden=true
+    if(demo)screen('settle')
+    else showSettle()
+  }
+  if(demo&&scene==='service')save()
 }
 
 // ---------- 영업 화면 ----------
@@ -277,6 +286,7 @@ function stateClass(s) { return `st-${s}`; }
 function renderService() {
   const s = S.state;
   if (!s) return;
+  if(demo)document.body.classList.toggle('counter',s.phase!=='cooking')
   const job = s.job, k = s.kitchen, B = R.B;
   // 상단
   let clock = '';
@@ -361,6 +371,7 @@ function renderService() {
     return `<div class="bin k-${g.kind} ${mk ? 'mk' : ''} ${sel && sel.id === 'bin:' + i ? 'sel' : ''}" data-src="bin:${i}"><b>${esc(g.name)}</b> <span class="tg2">${g.kind}</span><br>
       <span class="tg2">${esc(g.art)}${g.tags.length ? ' · ' + g.tags.join('·') : ''}</span><br>${free ? `무료 ${free}` : won(cost)}</div>`;
   }).join('');
+  if(demo&&k)paint(k,s)
 }
 
 function partHtml(k, p) {
@@ -430,6 +441,12 @@ function onTap(el, meta) {
     const [op, v] = tap.dataset.tap.split(':');
     const name = { flip: '뒤집기', take: '건지기', label: '라벨' }[op];
     sel = null;
+    if(demo&&op==='flip'&&pair!==null){
+      if(pair===-1){pair=+v;toast('?? ?? ????');return}
+      if(pair===+v)return
+      if(safeBread(pair))S.tap(name,pair,meta)
+      pair=null
+    }
     return report(S.tap(name, +v, meta));
   }
   const src = el.closest('[data-src]');
@@ -459,6 +476,9 @@ function onCut(a, b, meta) {
 
 function handleBtn(b, meta) {
   const [op, v] = b.split(':');
+  if(op==='guide'){run.guide=!run.guide;dirty=true;save();return}
+  if(op==='clear'){sel=null;dirty=true;return}
+  if(op==='pair'){pair=pair===null?-1:null;dirty=true;return}
   if (op === 'pause') { openModal('pause'); return; }
   if (busy()) return;
   const s = S.state;
@@ -506,7 +526,7 @@ function renderOverlay(arg) {
   const btns = [];
   if (modal === 'pause') {
     html = `<h2>⏸ 일시정지</h2><p>철판·시계·예약 기한이 모두 멈췄습니다.</p>`;
-    btns.push(['계속', closeModal, 'primary'], ['이 날 그만두고 날짜 선택', () => { modal = null; botRun = null; showSelect(); }]);
+    btns.push(['계속', closeModal, 'primary'], ['이 날 그만두고 날짜 선택', () => { if(demo){save();home();return} modal = null; botRun = null; showSelect(); }]);
   } else if (modal === 'notebook') {
     const past = R.data.orders.filter((o) => o.person === job.order.person && o.day < S.day);
     html = `<h2>수첩 ⏸</h2><h3>이 주문이 가리키는 말</h3>${recallHtml(job.order.recall) || '<p class="muted">없음</p>'}
@@ -564,12 +584,18 @@ function renderOverlay(arg) {
     ov.hidden = true; return;
   }
   if (botRun && !modal) { ov.hidden = true; return; }
+  if(demo){
+    if(modal==='pause')html+=settings()
+    if(!modal)html=face(job.order.person)+html
+    if(modal==='notebook')html+=run.notes.join('<br>')+S.results.map(x=>'<p>'+x.job.name+' ? '+x.job.order.request+'</p>').join('')
+    if(!modal&&s.phase==='reading'&&prefs[1])html+=job.wants.map(x=>specText(R,x)).join('<br>')
+  }
   ov.innerHTML = `<div class="card">${html}<div class="row" style="margin-top:12px" id="ov-btns"></div></div>`;
   const box = document.getElementById('ov-btns');
   for (const [label, fn, cls] of btns) {
     const b = document.createElement('button');
     b.textContent = label; if (cls) b.className = cls;
-    b.onclick = fn;
+    b.onclick = ()=>{if(b.isConnected)fn()};
     box.appendChild(b);
   }
   document.getElementById('ov-ask')?.addEventListener('click', () => { S.ask({ input: 'click' }); renderOverlay(); });
@@ -615,3 +641,207 @@ void LABELS;
 
 // 디버그·UI 자동 시험용 읽기 핸들
 window.__proto = { get S() { return S; }, get R() { return R; }, get rec() { return rec; }, flush };
+const demo=new URLSearchParams(location.search).get('lab')!=='1'
+let run, prefs={}, audio, scene, lastSave='', warning=false
+const key='toast.v1.', food=['식빵','달걀','햄','치즈','채','딸기','버터','소금']
+const pic=i=>`<img draggable="false" src="assets/food${i}.webp">`
+const face=id=>`<img class="portrait" src="assets/guest${Number(id.slice(1))+(id[0]=='c'?8:-1)}.webp">`
+function warn(){
+ if(!warning) document.body.insertAdjacentHTML('beforeend','<strong style="position:fixed;top:0;background:white;color:red;z-index:9999">저장 실패 · 창을 닫으면 진행이 사라질 수 있어요</strong>')
+ warning=true
+}
+function read(k){
+ try{return JSON.parse(localStorage.getItem(key+k))}catch{return null}
+}
+function write(k,x){
+ try{localStorage.setItem(key+k,JSON.stringify(x))}catch{warn()}
+}
+function valid(x){
+ return x?.version===1 && x.run?.slot && x.session?.day<=3 && x.session?.carry && x.session.results instanceof Array && (x.scene!='service'||x.session.state?.job)
+}
+function save(){
+ if(!demo||!run||!S)return
+ const session=JSON.parse(JSON.stringify(S,(k,v)=>['r','B','paused','listeners','stepsOpen','rec'].includes(k)?undefined:v))
+ const x={version:1,edition:'857a1c6',balance:R.B,session,scene,run,prefs}
+ const str=JSON.stringify(x)
+ if(lastSave===str)return
+ const prev=read(run.slot)
+ if(valid(prev))write(run.slot+'b',prev)
+ write(run.slot,x)
+ lastSave=str
+}
+function resume(x){
+ run=x.run
+ prefs=x.prefs
+ const d=x.session
+ start(d.day,d.carry)
+ Object.assign(S,d)
+ if(S.state?.kitchen){
+  const old=S.state.kitchen
+  S.openKitchen()
+  Object.assign(S.state.kitchen,old)
+ }
+ screen(x.scene)
+ if(scene==='service')openModal('pause')
+}
+function start(day,carry){
+ S=new DaySession(R,{day,carry,tools:run.owned})
+ S.on(onSessionEvent)
+}
+function settings(){
+ return ['느린 불','정답 전체 표시','큰 글씨','효과음'].map((n,i)=>`<label><input type=checkbox data-pref="${i}" ${prefs[i]?'checked':''}> ${n}</label>`).join(' ')
+}
+document.addEventListener('change',e=>{
+ const i=e.target.dataset.pref
+ if(i===undefined)return
+ prefs[i]=e.target.checked
+ document.body.classList.toggle('large',!!prefs[2])
+ write('prefs',prefs)
+ save()
+})
+function home(){
+ S=run=null
+ modal=sel=null
+ ov.hidden=true
+ prefs=read('prefs')||{}
+ screen('title')
+}
+function screen(page){
+ scene=page
+ document.body.className='demo'+(prefs[2]?' large':'')
+ const D=R.data,B=R.B,V=D.voice,d=S?.day,t=D.threads.find(t=>t.choices[0].day===d),ch=t?.choices[0],sum=S?.summary,c=S?.carryOut
+ const actions=[]
+ function btn(name,fn,off=false){
+  return `<button data-action="${actions.push(fn)-1}" ${off?'disabled':''}>${name}</button>`
+ }
+ const go=(name,next)=>btn(name,()=>screen(next))
+ function card(title,body,buttons){
+  app.innerHTML=`<main><article><small>SOLJAM  ·  04:20　 /　${d?d+'일차':'솔잠결동 종점'}</small><h1>${title}</h1>${body}<footer>${buttons}</footer></article></main>`
+  app.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>{if(b.isConnected)actions[b.dataset.action]()})
+ }
+ const begin=i=>{
+  run={slot:i,history:[],owned:[],wear:[],notes:[],paid:[],guide:true}
+  start(1,initialCarry(R,1))
+  screen('intro')
+ }
+ const history=()=>run.history.map(h=>`<p>${h.day}일　${h.correct}/${h.halls}건　★ ${h.avg}　순익 ${won(h.net)}<br>${h.review}</p>`).join('')
+ const balance=()=>`<p>영업외 지출　${run.paid.filter(x=>x.day===d).map(x=>x.name+' '+won(x.price)).join(' · ')||'없음'}<br><b>이월 잔액　${won(c.cash)}</b></p>`
+ function pay(name,price){
+  if(price>c.cash)return false
+  c.cash-=price
+  run.paid.push({day:d,name,price})
+  return true
+ }
+ switch(page){
+ case 'title':{
+  let slots=''
+  for(let i=1;i<=3;i++){
+   const x=read(i),backup=read(i+'b')
+   if(valid(x))slots+=btn((x.scene==='end'?'기록 다시 보기':'이어하기')+' · '+i+'번 '+x.session.day+'일',()=>resume(x))
+   else if(valid(backup))slots+=btn(i+'번 정상본 복구',()=>resume(backup))
+  }
+  card('첫차 토스트','<p>첫 버스가 떠나기 전, 따뜻한 세 아침.</p>',go('새 게임','slots')+slots+go('설정','settings'))
+  break
+ }
+ case 'slots':card('새 회차','<p>저장할 자리를 골라 주세요.</p>',[1,2,3].map(i=>{
+  const used=read(i)||read(i+'b')
+  return btn(i+'번 · '+(used?'덮어쓰기':'빈 자리'),()=>{if(!used||confirm('이 자리의 기록을 덮어쓸까요?'))begin(i)})
+ }).join('')+go('돌아가기','title'));break
+ case 'settings':card('설정',settings(),go('돌아가기','title'));break
+ case 'intro':card('어제 새벽',V.open,go('오늘로','chapter'));break
+ case 'chapter':card(V.chapter[S.cal.chapter-1],'제1장　·　솔잠결동 종점',go('방송 듣기','radio'));break
+ case 'radio':card('솔잠결동 모닝콜',history()+`<p>${S.cal.news}</p>잔액 ${won(S.carry.cash)}`,go('건너뛰기 · 준비','prep'));break
+ case 'prep':card('개점 준비',`<p>${food.filter(i=>R.ING[i].day===d).map(i=>pic(food.indexOf(i))+R.ING[i].name).join(' ')}</p>메뉴　${R.openMenus(d).join(' · ')}<p>빵은 양면 보통, 기본은 통째로 즉석 봉투에 담아요. 따로 부탁한 경우만 바꿔 주세요.</p>`,btn('문 열기',()=>{S.openDoor();screen('service')})+go('방송 다시 읽기','radio'));break
+ case 'service':showService();break
+ case 'settle':
+  if(run.history.length<d)run.history.push(sum)
+  card('오늘의 장부',S.results.map(({job,res})=>`<div>${job.name}　★ ${res.stars}　${res.kind} ${res.timing} ${res.faultText||''}</div>`).join('')+`<p>${sum.review}</p>매출 ${won(sum.revenue)} + 팁·수당 ${won(sum.tips+sum.insight)}<br>환불 ${won(sum.refunds)} · 재료 ${won(sum.draws)} · 자리세 ${won(sum.rent)}<p>오늘 순익 ${won(sum.net)}　긴급 지원 ${won(sum.relief)}<br>잔액 ${won(sum.cash)}　★ ${sum.avg} ${sum.avg>=B.starsCut?'내일 '+won(B.discount)+' 할인':''}</p>`,go('마감 이야기','choice'));break
+ case 'choice':card(R.PEOPLE[t.person].name,ch.prompt+balance(),ch.options.map((o,i)=>btn(o.label+' · '+(i?'무료':won(B.grant)),()=>{
+  const id=t.person+':0'
+  if(id in c.choices||(!i&&!pay('후원',B.grant)))return
+  c.choices[id]=i
+  run.notes.push(o.label+' — '+D.journal.find(j=>j.person===t.person)[i?'local':'backed'])
+  screen('after')
+ },!i&&c.cash<B.grant)).join(''));break
+ case 'after':card('그 뒤의 이야기',run.notes.at(-1)+balance(),go('상점','shop'));break
+ case 'shop':card('종점 상점',balance()+[...D.tools,...D.decor].filter(x=>x.day<=d).map(({id,name,slot})=>{
+  const price=(slot?B.decor:B.tool)[id],own=run.owned.includes(id),on=run.wear.includes(id)
+  return `<div class="sale">${slot?'':pic(11)}${name}${btn(own?(slot?(on?'해제':'장착'):'보유 중'):won(price)+' 구매',()=>{
+   if(!run.owned.includes(id)&&pay(name,price))run.owned.push(id)
+   if(slot&&run.owned.includes(id))run.wear=on?run.wear.filter(x=>x!==id):run.wear.concat(id)
+   screen('shop')
+  },own?!slot:c.cash<price)}</div>`
+ }).join(''),d===3?go('3일 결산','end'):btn('다음 날',()=>{start(d+1,c);screen('radio')}));break
+ case 'end':card('세 아침의 기록',`정답 ${run.history.reduce((a,h)=>a+h.correct,0)} / 12　후원 ${run.paid.filter(x=>x.name==='후원').length}회　잔액 ${won(c.cash)}${history()}${run.notes.join('<br>')}`,btn('타이틀',home)+btn('새 회차',()=>{home();screen('slots')}));break
+ }
+ document.querySelector('#decor')?.remove()
+ if(run)document.body.insertAdjacentHTML('beforeend',`<aside id="decor">${run.wear.map(id=>`<i class="${id}">${{d1:'',d7:'MENU　·　노을',d13:'하차'}[id]}</i>`).join('')}</aside>`)
+ save()
+}
+
+let pair=null
+function safeBread(i){return S.state.kitchen.griddle[i]?.kind==='bread'}
+function paint(k,s){
+ const q=x=>document.querySelector(x),all=x=>[...document.querySelectorAll(x)]
+ const left=q('#left'),bins=q('#bins'),work=q('#work')
+ const [grill,tray,board,rack,bags,trash]=all('#work .zone')
+ ;[grill,tray,board,rack,bags,trash].forEach((z,i)=>z.id=['iron','plate','board','net','paper','waste'][i])
+ grill.firstElementChild.textContent='철판　·　빵을 누르면 뒤집기 / 달걀·햄은 건지기'
+ for(const i of food){
+  const b=q('[data-src="bin:'+i+'"]')
+  b.innerHTML=pic(food.indexOf(i))+'<b>'+R.ING[i].name+'</b> '+b.lastChild.textContent
+  bins.append(b)
+ }
+ function illustrate(el,p,state){
+  el.insertAdjacentHTML('afterbegin',pic(p.kind==='bread'&&state!=='설익음'?8:food.indexOf(p.ing)))
+  el.firstChild.className='heat'+state
+ }
+ k.griddle.forEach((p,i)=>{
+  if(!p)return
+  const el=q('[data-src="grid:'+i+'"]')
+  illustrate(el,p,p.kind==='bread'?k.faceState(p.faces[p.down]):R.panState(p.heat/1000))
+ })
+ all('.tray .item').forEach((el,i)=>illustrate(el,k.tray[i]))
+ k.asm.forEach((a,i)=>{
+  if(!a)return
+  const parts=[a.bottom,...a.layers,...(a.top?[a.top]:[])]
+  all('.asm')[i].querySelectorAll('.ly').forEach((l,j)=>illustrate(l,parts[j]))
+ })
+ all('.prodhandle').forEach(el=>el.innerHTML=pic(9)+'봉투로 옮기기')
+ all('.bag').forEach(el=>el.innerHTML=pic(10)+el.innerHTML.replace(/[🛍🍱💧]/gu,''))
+ q('.trash').textContent='여기에 놓기'
+ q('.who').innerHTML=face(s.job.order.person)+s.job.name
+ left.querySelector('.band').remove()
+ const a=k.asm[0],parts=k.griddle.concat(k.tray).filter(Boolean)
+ const hint=k.bags[0]?'건네기로 마쳐요':a?.top?'완성품 선택 → 봉투':a?.layers.length?'남은 빵으로 덮어요':a?'트레이 달걀 → 조립 칸':parts.filter(x=>x.kind==='bread').length<2?'식빵 선택 → 철판 빈 칸에 두 장':!parts.some(x=>x.ing==='달걀')?'달걀도 철판에 올려요':k.griddle.some(x=>x?.kind==='bread'&&!x.faces[1])?'굽는 면이 보통이면 빵을 눌러 뒤집어요':k.griddle.some(Boolean)?'달걀은 알맞음에 탭, 빵은 양면 보통에 건지기':'트레이 빵 선택 → 조립 칸'
+ const selected=sel?.id.split(':')[1]
+ const show=run.guide&&S.day===1&&S.idx===0
+ if(show){
+  const zone=k.bags[0]?bags:a?.top?bags:a||!k.griddle.some(Boolean)&&k.tray.length?board:grill
+  zone.firstElementChild.textContent=hint
+  zone.firstElementChild.classList.add('guide')
+ }
+ left.insertAdjacentHTML('beforeend','<div class="row"><button data-btn="guide">안내 '+(run.guide?'닫기':'보기')+'</button>'+(run.owned.includes('double')?'<button data-btn="pair">쌍집게 '+(pair===null?'선택':'해제')+'</button>':'')+'</div>')
+ if(prefs[1])left.insertAdjacentHTML('afterbegin','<b>'+s.job.wants.map(x=>specText(R,x)).join('<br>')+'</b>')
+ if(sel){
+  left.insertAdjacentHTML('afterbegin','<button data-btn="clear">'+(R.ING[selected]?pic(food.indexOf(selected))+R.ING[selected].name:'물품')+' 선택 취소</button>')
+  const type=sel.id.split(':')[0]
+  const areas=type==='bin'?(food.indexOf(selected)<3?['griddle']:['asm']):type==='tray'?['asm','trash']:['bags','rack','trash']
+  all('[data-drop]').filter(x=>areas.includes(x.dataset.drop.split(':')[0])&&!x.querySelector('[data-src^="grid"]')).forEach(x=>x.classList.add('target'))
+ }
+ q('#actions')?.remove()
+ work.insertAdjacentHTML('beforeend','<div id="actions"></div>')
+ for(const op of ['deliver','cancel']) {
+  const b=q('[data-btn="'+op+'"]')
+  if(b)q('#actions').append(b)
+ }
+}
+document.addEventListener('pointerup',()=>{
+ if(!demo||!prefs[3]||!window.AudioContext)return
+ audio??=new AudioContext()
+ const o=audio.createOscillator(),g=audio.createGain()
+ o.connect(g).connect(audio.destination)
+ g.gain.value=.055
+ g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.09)
+ o.start();o.stop(audio.currentTime+.1)
+})

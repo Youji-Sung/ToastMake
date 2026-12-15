@@ -11,6 +11,7 @@ export function installPointer(h) {
 
   document.addEventListener('pointerdown', (e) => {
     if (e.button !== undefined && e.button > 0) return;
+    if(st)return;
     const t = e.target;
     if (t.closest('#overlay')) return;
     const cut = t.closest('[data-cut]');
@@ -30,7 +31,7 @@ export function installPointer(h) {
       st.dragging = true;
       ghost = st.src.cloneNode(true);
       ghost.classList.add('ghost');
-      ghost.style.width = st.src.getBoundingClientRect().width + 'px';
+      ghost.style.width = (st.src.getBoundingClientRect().width||110) + 'px';
       document.body.appendChild(ghost);
       h.clearSelect?.();
     }
@@ -45,6 +46,7 @@ export function installPointer(h) {
   const end = (e) => {
     if (!st || e.pointerId !== st.id) return;
     const s = st; st = null;
+    if(e.type==='pointercancel'){ ghost?.remove(); ghost=null; setHot(null);cutPending=null;return }
     const meta = { input: s.input, dragMs: Math.round(performance.now() - s.t) };
     const under = at(e.clientX, e.clientY);
     if (s.cut) {
