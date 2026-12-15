@@ -1,4 +1,4 @@
-﻿// 32 bars, 4/4. The rising sixth returns over a different bass each eight bars.
+﻿// 32 bars, 4/4. The four-note theme returns after an octave variation and a syncopated passage.
 const motif = [
   [64, 67, 72, 76],
   [74, 71, 67, 62],
@@ -51,8 +51,7 @@ let ctx,
   prefs = {},
   next = 0,
   index = 0,
-  voices = [],
-  pending = '';
+  voices = [];
 const hz = (n) => 440 * 2 ** ((n - 69) / 12);
 function gain(parent, value) {
   const g = ctx.createGain();

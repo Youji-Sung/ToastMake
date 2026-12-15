@@ -676,7 +676,14 @@ function renderService() {
   if (demo) {
     const root = document.getElementById('svc');
     controls(root);
+    const active = window.document.activeElement;
+    const key = ['src', 'drop', 'btn', 'cut'].find((k) => active?.dataset[k]);
+    const identity = key && active.dataset[key];
     patch(live, root);
+    if (key && (!active.isConnected || (live.contains(active) && active.dataset[key] !== identity))) {
+      const next = live.querySelector(`[data-${key}="${CSS.escape(identity)}"]`);
+      (next || live.querySelector('[data-drop="asm:0"]'))?.focus({ preventScroll: true });
+    }
     if (s.phase === 'cooking') sound.heat(k.griddle);
   }
 }
@@ -920,7 +927,9 @@ function closeModal() {
   modal = null;
   if (demo) {
     sound.pause(false);
+    app.inert = false;
     backFocus?.focus();
+    backFocus = null;
     pointer.restoreCut(cutStart);
     lastT = performance.now();
   }
@@ -939,6 +948,7 @@ function recallHtml(ids, depth = 0) {
 }
 
 function renderOverlay(arg) {
+  if (demo) app.inert = !!modal;
   if (demo && !modal && !document.hidden) sound.pause(false);
   if (!S || S.phase !== 'service') {
     ov.hidden = true;
@@ -1084,7 +1094,27 @@ function renderOverlay(arg) {
       <table class="led">${rows.map(([n, v]) => `<tr><td>${n}</td><td>${won(v)}</td></tr>`).join('')}</table>
       <p class="muted">폐기 ${r.discarded}단위 · 남은 물품 ${r.unused}단위는 버립니다.</p>`;
     const last = S.idx >= S.jobs.length - 1;
-    btns.push([last ? '마감하고 정산' : '다음 손님', () => S.next(), 'primary']);
+    btns.push([
+      last ? '마감하고 정산' : '다음 손님',
+      () => {
+        if (demo && !prefs[4] && !last) {
+          const actor = ov.querySelector('.actor')?.cloneNode(true);
+          if (actor) {
+            actor.classList.add('leaving');
+            document.body.append(actor);
+            actor.animate(
+              [
+                { translate: '0', opacity: 1 },
+                { translate: '-28%', opacity: 0 },
+              ],
+              { duration: 210, easing: 'ease-in', fill: 'forwards' },
+            ).onfinish = () => actor.remove();
+          }
+        }
+        S.next();
+      },
+      'primary',
+    ]);
   } else {
     ov.hidden = true;
     return;
@@ -1145,6 +1175,8 @@ function renderOverlay(arg) {
   document.getElementById('bk-yes')?.addEventListener('click', () => S.decideBooking(true, { input: 'click' }));
   document.getElementById('bk-no')?.addEventListener('click', () => S.decideBooking(false, { input: 'click' }));
   ov.hidden = false;
+  if (demo && modal) ov.setAttribute('role', 'dialog');
+  else ov.removeAttribute('role');
 }
 
 // ---------- 정산 ----------
@@ -1339,6 +1371,7 @@ function home() {
 }
 // Only the active scene owns its actions. Detached buttons cannot spend twice.
 function screen(page) {
+  app.inert = false;
   resetScene();
   sound.pause(document.hidden);
   sound.volume(prefs);

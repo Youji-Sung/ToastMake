@@ -1,6 +1,6 @@
 from playwright.sync_api import sync_playwright
 from pathlib import Path
-out=Path('review/day1-3')
+out=Path('review/sale-3days')
 out.mkdir(parents=True,exist_ok=True)
 url='http://127.0.0.1:8765/prototype/'
 def shot(n):
@@ -84,9 +84,21 @@ window.requestAnimationFrame=f=>raf(t=>{if(last&&t>last)offset+=(t-last)*((windo
    reload()
    b('상점')
    if day==1:
+    b('미리 보기')
+    assert p.locator('#decor .preview').count()==1
     b('구매')
     reload()
-   if day==3:b('구매')
+   if day==3:
+    for purchase in [False,True]:
+     if purchase:b('구매')
+     prior=p.evaluate("JSON.parse(localStorage['toast.v1.1']).session.carryOut.cash")
+     b('시험')
+     b('쌍집게 선택')
+     click('#trial button')
+     assert p.locator('#trial button[data-hot="1"]').count()==2
+     b('상점으로')
+     assert prior==p.evaluate("JSON.parse(localStorage['toast.v1.1']).session.carryOut.cash")
+    reload()
    shot('shop')
    if day<3:
     b('다음 날')

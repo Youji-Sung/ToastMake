@@ -1,4 +1,4 @@
-﻿from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright
 url='http://127.0.0.1:8765/prototype/'
 with sync_playwright() as w:
  p=w.chromium.launch().new_page()
@@ -35,9 +35,11 @@ with sync_playwright() as w:
  t=state('gameMs')
  p.wait_for_timeout(260)
  assert t==state('gameMs')
+ elapsed=state('state.elapsed')
  p.reload()
  b('이어하기')
  assert state('gameMs')==t
+ assert state('state.elapsed')==elapsed
  b('계속')
  p.wait_for_selector('.slot .st-탐',timeout=16000)
  click('[data-btn="take:0"]')
@@ -63,6 +65,9 @@ with sync_playwright() as w:
  b('정상본 복구')
  b('계속')
  assert store()['session']['day']==1
+ if state('state.phase')=='done':
+  b('다음 손님')
+  b('수락하고')
  # Isolated fixture for an owned end-of-demo tool.
  p.goto(url)
  p.wait_for_selector('article')
@@ -80,11 +85,12 @@ with sync_playwright() as w:
  p.reload()
  b('이어하기')
  b('계속')
- for i in range(3):
+ remaining=state('jobs.length- window.__proto.S.idx')
+ for i in range(remaining):
   if i:b('수락하고')
   b('주문 취소')
   b('취소 확정')
-  b('다음 손님' if i<2 else '마감하고')
+  b('다음 손님' if i<remaining-1 else '마감하고')
  assert state('summary.cash')==state('B.relief')
  b('마감 이야기')
  p.evaluate("()=>{let b=document.querySelector('footer button');b.click();b.click()}")

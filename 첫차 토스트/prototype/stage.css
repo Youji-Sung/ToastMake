@@ -577,3 +577,108 @@
 .demo .stage .ledge {
   height: 19%;
 }
+
+/* Two rows keep the fourth item reachable at tablet width. */
+.demo .tray {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: minmax(44px, auto);
+  align-content: start;
+}
+.demo .tray .item {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  grid-template-rows: 22px 18px;
+  line-height: 16px;
+  align-items: center;
+  justify-items: center;
+  min-height: 44px;
+}
+.demo .tray .item b {
+  font-size: 10px;
+  white-space: nowrap;
+}
+.demo .tray .item img {
+  height: 22px;
+  max-width: 28px;
+}
+.demo .tray .item .face {
+  font-size: 10px;
+  padding: 1px;
+  white-space: nowrap;
+}
+.demo .tray .item.pan .face {
+  grid-column: span 2;
+}
+.demo #plate {
+  padding: 5px;
+}
+.demo #plate .ttl {
+  margin: 0;
+  line-height: 19px;
+}
+.demo .slot button {
+  min-height: 44px;
+}
+@media (max-width: 1100px) {
+  .demo .tray .item {
+    grid-template-columns: 1fr 1fr;
+    padding: 0;
+  }
+  .demo .tray .item.pan b {
+    font-size: 0;
+  }
+  .demo .tray .item.pan img {
+    grid-column: 1/3;
+  }
+  .demo .tray .item.pan b {
+    display: none;
+  }
+}
+.actor.leaving {
+  position: fixed;
+  pointer-events: none;
+  z-index: 502;
+  clip-path: inset(0 0 9% 0);
+  animation: none;
+}
+.demo .stage.guest .actor {
+  animation: accept-toast 0.58s ease both;
+}
+@keyframes accept-toast {
+  0% {
+    translate: 0 3%;
+  }
+  58% {
+    translate: 0 -1%;
+  }
+  100% {
+    translate: 0;
+  }
+}
+.demo .slot[data-down='1'] .item img {
+  rotate: 7deg;
+}
+.demo .slot .item:has(.st-알맞음) .face:before,
+.demo .slot .st-보통:before {
+  content: '✓ ';
+}
+.demo .slot .st-바삭:before {
+  content: '◆ ';
+}
+.demo .slot .st-탐:before {
+  content: '! ';
+}
+.demo .bag:has(.sandwich) {
+  animation: pack 0.24s ease-out;
+}
+@keyframes pack {
+  from {
+    opacity: 0;
+    translate: -16px -8px;
+  }
+}
+.demo[data-still='true'] * {
+  animation: none !important;
+  transition: none !important;
+}

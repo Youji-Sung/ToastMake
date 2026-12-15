@@ -60,7 +60,17 @@ export function controls(root) {
     el.setAttribute('role', 'button');
     el.setAttribute(
       'aria-label',
-      el.dataset.cut ? '칼 위치 ' + el.dataset.cut : el.innerText.trim() || '철판 빈칸',
+      el.dataset.cut
+        ? '칼 위치 ' + el.dataset.cut
+        : el.dataset.drop
+          ? ({ griddle: '철판', asm: '조립', tray: '트레이', bags: '봉투', rack: '식힘망', trash: '폐기' }[
+              el.dataset.drop.split(':')[0]
+            ] || '놓기') +
+            ' ' +
+            (Number(el.dataset.drop.split(':')[1]) + 1 || '')
+          : el.dataset.tap?.startsWith('flip:')
+            ? '빵 뒤집기 ' + el.innerText.trim()
+            : el.innerText.trim() || '재료',
     );
   }
 }
