@@ -1,4 +1,4 @@
-﻿# 좋은 피자, 위대한 피자 | 모바일 중심 콘텐츠 역분석
+# 좋은 피자, 위대한 피자 | 모바일 중심 콘텐츠 역분석
 
 **기준일 2026년 12월 14일 · 기준 플랫폼은 iOS와 Android 모바일판이다.** 목적은 토스트 가게의 손님과 사건을 새로 설계할 때 쓸 규칙을 찾는 것이다. 원작의 결말 방향은 포함한다.
 
@@ -6,7 +6,7 @@
 
 ## 읽는 순서
 
-> **다음 구현 세션은 [TODO.md](TODO.md)부터 읽어 주세요.** 첫 3일을 판매 품질로 완성하기 위한 작업과 검수 기준입니다. [1차 데모 작업 기록](TODO-demo-completed.md)도 보존했습니다.
+> **[첫차 토스트 · 검토판](첫차%20토스트/prototype/README.md)** — Windows에서 `첫차 토스트/prototype/build.cmd`를 실행한 뒤 `%TEMP%\ToastMake-review.zip`을 풀고 `Toast.exe`를 실행하세요. [1배속 영상](첫차%20토스트/prototype/review/sale-3days/live.mp4)과 [검증 기록](첫차%20토스트/prototype/review/sale-3days/README.md)을 함께 볼 수 있습니다.
 
 |설계할 때 묻는 질문|찾아볼 곳|
 |---|---|
