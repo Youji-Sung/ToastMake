@@ -186,7 +186,7 @@ export class DaySession {
     return { ok: true, hint: s.job.order.hint };
   }
 
-  openKitchen() {
+  openKitchen(restoring = false) {
     const s = this.state;
     s.kitchen = new Kitchen(this.r, {
       day: this.day, nProducts: s.job.n,
@@ -200,6 +200,8 @@ export class DaySession {
         return c;
       },
     });
+    // Restoring callbacks must not reopen a settled order or reset its clock.
+    if (restoring) return;
     s.elapsed = s.askPendingMs;
     s.acceptReal = this.now();
     s.lastActReal = s.acceptReal;

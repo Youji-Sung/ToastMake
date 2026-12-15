@@ -28,13 +28,12 @@ export function faultText(rules, fault) {
       }
       break;
     case 'press':
-      want = want ? '누름' : '누르지 않음';
-      got = got ? '누름' : '누르지 않음';
-      break;
+      return want ? '눌러 달라고 했는데 두꺼운 채로 왔어요.' : '누르지 않은 토스트를 부탁했어요.';
     case 'steps':
       want = want.length ? want.join('·') : '없음';
       got = got.length ? got.join('·') : '없음';
       break;
+    case 'cut': return `자르는 방향을 확인해 주세요. 요청은 ${want}, 받은 모양은 ${got}.`;
     case 'pack':
       if (want === '선택') want = '즉석이나 도시락';
       break;

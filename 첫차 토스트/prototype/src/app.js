@@ -1,11 +1,12 @@
-import * as sound from './ui/sound.js'
-import {patch,player,toastArt,controls,keyboard} from './ui/stage.js'
-let pointer,backFocus,revision,notice,cutStart
-function resetScene(){
- pointer?.resetCut()
- cutStart=null
- clearTimeout(notice)
- document.querySelectorAll('.toast-msg,.ghost').forEach(el=>el.remove())
+import { read, write as storeValue, valid } from './ui/storage.js';
+import * as sound from './ui/sound.js';
+import { patch, player, toastArt, controls, keyboard } from './ui/stage.js';
+let pointer, backFocus, revision, notice, cutStart;
+function resetScene() {
+  pointer?.resetCut();
+  cutStart = null;
+  clearTimeout(notice);
+  document.querySelectorAll('.toast-msg,.ghost').forEach((el) => el.remove());
 }
 // 시제품 화면. 버려도 되는 계층: 규칙·조리·정산은 core/에 있다.
 import { createRules, LABELS } from './core/rules.js';
@@ -81,14 +82,19 @@ async function boot() {
   R = createRules(data, extra);
   const id = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
   rec = new Recorder({ session: id, mode: 'manual', sink });
-  pointer=installPointer({
+  pointer = installPointer({
     onDrop,
     onTap,
     onCut,
-    cutPending: c=>{cutStart=c;save();toast('반대쪽 끝을 누르세요')},
+    cutPending: (c) => {
+      cutStart = c;
+      save();
+      toast('반대쪽 끝을 누르세요');
+    },
     cutMiss: () => toast('칼을 가이드 반대쪽 끝 표적까지 그어요'),
     clearSelect: (id) => {
-      sel = demo&&id?{id,t:performance.now()}:null;dirty=true;
+      sel = demo && id ? { id, t: performance.now() } : null;
+      dirty = true;
     },
   });
   document.addEventListener('visibilitychange', () => S?.setPaused('hidden', document.hidden));
@@ -99,14 +105,31 @@ async function boot() {
       lastT = performance.now();
       save();
     });
-    keyboard()
-    for(const ev of ['pointerdown','keydown'])addEventListener(ev,()=>{if(!modal)sound.unlock()},true)
-    document.addEventListener('click',e=>{if(e.detail===0&&e.target.dataset.btn)handleBtn(e.target.dataset.btn,{input:'keyboard'})})
-    const rotate=()=>{if(innerHeight>innerWidth&&S?.state?.phase==='cooking'&&!modal)openModal('pause')}
-    addEventListener('resize',rotate)
-    document.addEventListener('visibilitychange',()=>sound.pause(document.hidden||!!modal))
-    for(const name of ['window0','dawn0',...['food','ask','miss','guest'].flatMap(n=>Array.from({length:12},(_,i)=>n+i))]){
-     const img=new Image();img.src='assets/'+name+'.webp';img.decode().catch(()=>{})
+    keyboard();
+    for (const ev of ['pointerdown', 'keydown'])
+      addEventListener(
+        ev,
+        () => {
+          if (!modal) sound.unlock();
+        },
+        true,
+      );
+    document.addEventListener('click', (e) => {
+      if (e.detail === 0 && e.target.dataset.btn) handleBtn(e.target.dataset.btn, { input: 'keyboard' });
+    });
+    const rotate = () => {
+      if (innerHeight > innerWidth && S?.state?.phase === 'cooking' && !modal) openModal('pause');
+    };
+    addEventListener('resize', rotate);
+    document.addEventListener('visibilitychange', () => sound.pause(document.hidden || !!modal));
+    for (const name of [
+      'window0',
+      'dawn0',
+      ...['food', 'ask', 'miss', 'guest'].flatMap((n) => Array.from({ length: 12 }, (_, i) => n + i)),
+    ]) {
+      const img = new Image();
+      img.src = 'assets/' + name + '.webp';
+      img.decode().catch(() => {});
     }
     home();
   } else showSelect();
@@ -120,9 +143,11 @@ function toast(msg) {
   d.className = 'toast-msg';
   d.textContent = msg;
   document.body.appendChild(d);
-  clearTimeout(notice)
-  document.querySelectorAll('.toast-msg').forEach(el=>{if(el!==d)el.remove()})
-  notice=setTimeout(()=>d.remove(),1700);
+  clearTimeout(notice);
+  document.querySelectorAll('.toast-msg').forEach((el) => {
+    if (el !== d) el.remove();
+  });
+  notice = setTimeout(() => d.remove(), 1700);
 }
 
 // ---------- 날짜 선택 ----------
@@ -387,7 +412,7 @@ let lastT = performance.now(),
   dirty = true,
   lastRender = 0;
 function advance(t) {
-  t=Math.max(t,lastT);
+  t = Math.max(t, lastT);
   const dt = Math.min(t - lastT, 250);
   lastT = t;
   if (S && S.phase === 'service' && !botRun) {
@@ -397,8 +422,8 @@ function advance(t) {
     S.advance(step);
   }
 }
-function frame(t){
-  advance(t)
+function frame(t) {
+  advance(t);
   if (
     S &&
     S.phase === 'service' &&
@@ -418,23 +443,60 @@ function answerText(job) {
 }
 
 function onSessionEvent(evt) {
- if(demo){
- const st=S.state
- if(['job','accept','result'].includes(evt.type)){
- resetScene()
- sound.scene(evt.type==='accept'?'work':'street')
- sound.fx(evt.type==='job'?'door':evt.type==='accept'?'select':st.result.kind==='정답'?st.result.timing==='지각'?'late':'win':st.result.kind==='취소'?'cancel':'wrong')
- }
- if(evt.type==='kitchen'){
- const {src,dst,op,res,arg}=evt
- let effect=op?({'뒤집기':'flip','건지기':'take','누르기':'press','되돌리기':'release'}[op]|| (op.startsWith('자르기')?'cut':'select')):dst.area==='griddle'?(src.ing==='달걀'?'egg':'bread'):({rack:'rack',bags:'bag',tray:'take',trash:'release'}[dst.area]||src.ing||'bread')
- sound.fx(res.ok?effect:'error')
- if(res.ok){
- const el=op?document.querySelector('[data-src="grid:'+arg+'"] img'):document.querySelector('[data-drop="'+dst.area+(dst.slot===undefined?'':':'+dst.slot)+'"]')
- if(el&&!prefs[4])el.animate(effect==='flip'?[{transform:'rotateX(0)'},{transform:'translateY(-13px) rotateX(95deg)',filter:'drop-shadow(0 5px #994b20)'},{transform:'rotateX(180deg)'}]:[{translate:'0 -4px'},{translate:'0 2px'},{translate:'0'}],190)
- }
- }
- }
+  if (demo) {
+    const st = S.state;
+    if (['job', 'accept', 'result'].includes(evt.type)) {
+      resetScene();
+      sound.scene(evt.type === 'accept' ? 'work' : 'street');
+      sound.fx(
+        evt.type === 'job'
+          ? 'door'
+          : evt.type === 'accept'
+            ? 'select'
+            : st.result.kind === '정답'
+              ? st.result.timing === '지각'
+                ? 'late'
+                : 'win'
+              : st.result.kind === '취소'
+                ? 'cancel'
+                : 'wrong',
+      );
+    }
+    if (evt.type === 'kitchen') {
+      const { src, dst, op, res, arg } = evt;
+      let effect = op
+        ? { 뒤집기: 'flip', 건지기: 'take', 누르기: 'press', 되돌리기: 'release' }[op] ||
+          (op.startsWith('자르기') ? 'cut' : 'select')
+        : dst.area === 'griddle'
+          ? src.ing === '달걀'
+            ? 'egg'
+            : 'bread'
+          : { rack: 'rack', bags: 'bag', tray: 'take', trash: 'release' }[dst.area] || src.ing || 'bread';
+      sound.fx(res.ok ? effect : 'error');
+      if (res.ok) {
+        if ((op === '건지기' || src?.type === 'grid') && !prefs[4]) {
+          const slot = document.querySelector('[data-drop="griddle:' + (arg ?? src.slot) + '"]');
+          slot?.animate([{ boxShadow: 'inset 0 0 36px #f8a34388' }, { boxShadow: 'none' }], 850);
+        }
+        const el = op
+          ? document.querySelector('[data-src="grid:' + arg + '"] img')
+          : document.querySelector(
+              '[data-drop="' + dst.area + (dst.slot === undefined ? '' : ':' + dst.slot) + '"]',
+            );
+        if (el && !prefs[4])
+          el.animate(
+            effect === 'flip'
+              ? [
+                  { transform: 'rotateX(0)' },
+                  { transform: 'translateY(-13px) rotateX(95deg)', filter: 'drop-shadow(0 5px #994b20)' },
+                  { transform: 'rotateX(180deg)' },
+                ]
+              : [{ translate: '0 -4px' }, { translate: '0 2px' }, { translate: '0' }],
+            190,
+          );
+      }
+    }
+  }
 
   if (demo && evt.type === 'job' && prefs[1]) S.state.revealed = true;
   dirty = true;
@@ -447,6 +509,10 @@ function onSessionEvent(evt) {
     ov.hidden = true;
     if (demo) screen('settle');
     else showSettle();
+  }
+  if (demo && evt.type === 'result' && S.state.result.kind === '정답') {
+    const stamps = (run.stamps ??= []);
+    if (!S.state.asked && !S.state.revealed && !stamps.includes(S.state.job.key)) stamps.push(S.state.job.key);
   }
   if (demo && scene === 'service') save();
 }
@@ -464,10 +530,12 @@ function stateClass(s) {
 }
 
 function renderService() {
- const live=window.document.getElementById('svc')
- if(!live)return
- const document=demo?window.document.implementation.createHTMLDocument(''):window.document
- if(demo)document.body.innerHTML='<div id="svc"><div id="topbar"></div><div id="left"></div><div id="work"></div><div id="bins"></div></div>'
+  const live = window.document.getElementById('svc');
+  if (!live) return;
+  const document = demo ? window.document.implementation.createHTMLDocument('') : window.document;
+  if (demo)
+    document.body.innerHTML =
+      '<div id="svc"><div id="topbar"></div><div id="left"></div><div id="work"></div><div id="bins"></div></div>';
 
   const s = S.state;
   if (!s) return;
@@ -602,15 +670,15 @@ function renderService() {
     })
     .join('');
   if (demo && k) {
-    paint(k, s,document);
+    paint(k, s, document);
     for (const [id, y] of scroll) if (y) document.getElementById(id).scrollTop = y;
   }
- if(demo){
- const root=document.getElementById('svc')
- controls(root)
- patch(live,root)
- if(s.phase==='cooking')sound.heat(k.griddle)
- }
+  if (demo) {
+    const root = document.getElementById('svc');
+    controls(root);
+    patch(live, root);
+    if (s.phase === 'cooking') sound.heat(k.griddle);
+  }
 }
 
 function partHtml(k, p) {
@@ -682,19 +750,30 @@ const parseDst = (id) => {
 const busy = () => !S || S.phase !== 'service' || botRun || modal || !ov.hidden;
 
 function report(res) {
-  if(demo&&res&&!res.ok){
-    const recovery=/가득/.test(res.err)?'트레이에서 조립 칸으로 옮기거나 폐기하세요':/익|탄|타서|구운/.test(res.err)?'못 쓰는 재료는 폐기하고 다시 구워요':'재료를 다시 고르고 표시된 칸에 놓아요'
-    toast(res.err+' · '+recovery);dirty=true;return
+  if (demo && res && !res.ok) {
+    const recovery = /가득/.test(res.err)
+      ? '트레이에서 조립 칸으로 옮기거나 폐기하세요'
+      : /익|탄|타서|구운/.test(res.err)
+        ? '못 쓰는 재료는 폐기하고 다시 구워요'
+        : '재료를 다시 고르고 표시된 칸에 놓아요';
+    if (!prefs[4])
+      document
+        .querySelector('.sel')
+        ?.animate([{ translate: '-6px' }, { translate: '6px' }, { translate: '0' }], 170);
+    toast(res.err + ' · ' + recovery);
+    dirty = true;
+    return;
   }
   if (res && !res.ok && res.err) toast(res.err + (demo ? ' · 다시 선택해 표시된 칸에 놓아요' : ''));
   dirty = true;
 }
 
 function onDrop(srcId, dstId, meta) {
- if(demo)advance(performance.now());
+  if (demo) advance(performance.now());
   if (busy()) return;
   if (!dstId) {
-    sel=null;report({ ok: false, err: '놓을 곳이 아니에요' });
+    sel = null;
+    report({ ok: false, err: '놓을 곳이 아니에요' });
     return;
   }
   report(S.route(parseSrc(srcId), parseDst(dstId), meta));
@@ -702,7 +781,8 @@ function onDrop(srcId, dstId, meta) {
 }
 
 function onTap(el, meta) {
- if(demo)advance(performance.now());
+  if (demo && modal) return;
+  if (demo) advance(performance.now());
   if (!S || S.phase !== 'service' || botRun) return;
   const btn = el.closest('[data-btn]');
   if (btn) return handleBtn(btn.dataset.btn, meta);
@@ -728,7 +808,7 @@ function onTap(el, meta) {
   if (src) {
     const id = src.dataset.src;
     sel = sel && sel.id === id ? null : { id, t: performance.now() };
-    if(demo)sound.fx(sel?'select':'release');
+    if (demo) sound.fx(sel ? 'select' : 'release');
     dirty = true;
     return;
   }
@@ -742,7 +822,9 @@ function onTap(el, meta) {
 }
 
 function onCut(a, b, meta) {
- cutStart=null;document.querySelectorAll('.toast-msg').forEach(x=>x.remove());if(demo)advance(performance.now());
+  cutStart = null;
+  document.querySelectorAll('.toast-msg').forEach((x) => x.remove());
+  if (demo) advance(performance.now());
   if (busy()) return;
   const [ia, pa] = a.split(':'),
     [ib, pb] = b.split(':');
@@ -763,6 +845,7 @@ function handleBtn(b, meta) {
     return;
   }
   if (op === 'clear') {
+    if (demo) sound.fx('release');
     sel = null;
     dirty = true;
     return;
@@ -790,7 +873,9 @@ function handleBtn(b, meta) {
       openModal('dex');
       break;
     case 'deliver': {
-      if(demo&&s.kitchen.rack.some(Boolean))toast('김이 다 빠지고 봉투에 담길 때까지 기다려요');const r = S.deliver(false, meta);
+      if (demo && s.kitchen.rack.some(Boolean)) return toast('김이 다 빠지고 봉투에 담길 때까지 기다려요');
+      if (demo && s.kitchen.bags.some(Boolean)) sound.fx('hand');
+      const r = S.deliver(false, meta);
       if (r.needConfirm) openModal('confirmShort', r);
       break;
     }
@@ -820,14 +905,25 @@ function handleBtn(b, meta) {
 
 // ---------- 창 ----------
 function openModal(kind, arg) {
-  if(demo){backFocus=document.activeElement;pointer.resetCut();sound.fx('book');sound.pause(true)}
+  if (demo) {
+    backFocus = document.activeElement;
+    pointer.resetCut();
+    sound.fx('book');
+    sound.pause(true);
+  }
   modal = kind;
   S.setPaused('modal', true);
-  renderOverlay(arg);ov.querySelector('button')?.focus();
+  renderOverlay(arg);
+  ov.querySelector('button')?.focus();
 }
 function closeModal() {
   modal = null;
-  if(demo){sound.pause(false);backFocus?.focus();pointer.restoreCut(cutStart);lastT=performance.now()}
+  if (demo) {
+    sound.pause(false);
+    backFocus?.focus();
+    pointer.restoreCut(cutStart);
+    lastT = performance.now();
+  }
   S.setPaused('modal', false);
   renderOverlay();
 }
@@ -843,7 +939,7 @@ function recallHtml(ids, depth = 0) {
 }
 
 function renderOverlay(arg) {
- if(demo&&!modal&&!document.hidden)sound.pause(false);
+  if (demo && !modal && !document.hidden) sound.pause(false);
   if (!S || S.phase !== 'service') {
     ov.hidden = true;
     return;
@@ -999,9 +1095,23 @@ function renderOverlay(arg) {
   }
   if (demo) {
     if (modal === 'pause') html += settings();
-    ov.classList.toggle('windowView',!modal)
-    if(!modal)html=player(s)+html
-    if(!modal&&s.phase==='done')html=html.replace('<table','<details><summary>정산 내역</summary><table')+'</details>'
+    if (modal === 'notebook') html += '<p>눈썰미 도장 ' + (run.stamps?.length || 0) + '개</p>';
+    ov.classList.toggle('windowView', !modal);
+    if (!modal) html = player(s) + html;
+    if (!modal && s.phase === 'done' && s.result.kind === '오답')
+      html = html.replace(
+        '<p class="ng">',
+        '<p>“' +
+          ([
+            '제 아침이 조금 달라요.',
+            '다음 차 전에는 부탁드려요.',
+            '다음엔 같이 확인해 봐요.',
+            '내일 다시 올게요.',
+          ][S.idx] || '다시 부탁드려요.') +
+          '”</p><p class="ng">',
+      );
+    if (!modal && s.phase === 'done')
+      html = html.replace('<table', '<details><summary>정산 내역</summary><table') + '</details>';
 
     if (modal === 'notebook')
       html +=
@@ -1110,48 +1220,20 @@ let run,
   scene,
   lastSave = '',
   warning = false;
-const key = 'toast.v1.',
-  food = ['식빵', '달걀', '햄', '치즈', '채', '딸기', '버터', '소금'];
+const food = ['식빵', '달걀', '햄', '치즈', '채', '딸기', '버터', '소금'];
 const pic = (i) => `<img draggable="false" src="assets/food${i}.webp">`;
 const face = (id) =>
   `<img class="portrait" src="assets/guest${Number(id.slice(1)) + (id[0] == 'c' ? 8 : -1)}.webp">`;
-function warn() {
+function warn(conflict = false) {
   if (!warning)
     document.body.insertAdjacentHTML(
       'beforeend',
-      '<strong style="position:fixed;top:0;background:white;color:red;z-index:9999">저장 실패 · 창을 닫으면 진행이 사라질 수 있어요</strong>',
+      `<strong style="position:fixed;top:0;background:white;color:red;z-index:9999">${conflict ? '다른 탭에서 기록이 바뀌어 저장을 멈췄어요. 새로고침해서 이어 주세요.' : '저장 실패 · 창을 닫으면 진행이 사라질 수 있어요'}</strong>`,
     );
   warning = true;
 }
-function read(k) {
-  try {
-    return JSON.parse(localStorage.getItem(key + k));
-  } catch {
-    return null;
-  }
-}
 function write(k, x) {
-  try {
-    localStorage.setItem(key + k, JSON.stringify(x));
-  } catch {
-    warn();
-  }
-}
-function valid(x) {
-  return (
-    x?.version === 1 &&
-    x.edition === '857a1c6' &&
-    x.prefs &&
-    x.run?.history instanceof Array &&
-    ['intro', 'chapter', 'radio', 'prep', 'service', 'settle', 'choice', 'after', 'shop', 'end'].includes(
-      x.scene,
-    ) &&
-    x.run?.slot &&
-    x.session?.day <= 3 &&
-    x.session?.carry &&
-    x.session.results instanceof Array &&
-    (x.scene != 'service' || x.session.state?.job)
-  );
+  storeValue(k, x, warn);
 }
 function save() {
   if (!demo || !run || !S) return;
@@ -1160,47 +1242,88 @@ function save() {
       ['r', 'B', 'paused', 'listeners', 'stepsOpen', 'rec'].includes(k) ? undefined : v,
     ),
   );
-  const x = { version: 1, edition: '857a1c6', balance: R.B, session, scene, run, prefs };
+  const x = { version: 1, edition: '857a1c6', balance: R.B, session, scene, run, prefs, cutStart };
   const str = JSON.stringify(x);
   if (lastSave === str) return;
   const prev = read(run.slot);
-  if((prev?.revision||0)!==revision){warn();return}
-  x.revision=revision+1;x.saved=Date.now();x.cutStart=cutStart;
+  if ((prev?.revision || 0) !== revision) {
+    warn(true);
+    return;
+  }
+  x.revision = revision + 1;
+  x.saved = Date.now();
+  x.cutStart = cutStart;
 
   if (valid(prev)) write(run.slot + 'b', prev);
   write(run.slot, x);
-  if(read(run.slot)?.revision===x.revision){revision=x.revision;lastSave=str}
+  if (read(run.slot)?.revision === x.revision) {
+    revision = x.revision;
+    lastSave = str;
+  }
 }
 // Recreate session callbacks before hydrating the saved griddle and ledger.
 function resume(x) {
-  run = x.run;revision=read(run.slot)?.revision||0;lastSave='';
-  prefs = {...x.prefs,...read('prefs')};
+  const latest = read(x.run.slot);
+  if (valid(latest) && latest.revision !== x.revision) x = latest;
+  run = x.run;
+  revision = latest?.revision || 0;
+  lastSave = '';
+  prefs = { ...x.prefs, ...read('prefs') };
   const d = x.session;
   start(d.day, d.carry);
   Object.assign(S, d);
   if (S.state?.kitchen) {
     const old = S.state.kitchen;
-    S.openKitchen();
+    S.openKitchen(true);
     Object.assign(S.state.kitchen, old);
   }
   screen(x.scene);
-  if (scene === 'service'){openModal('pause');cutStart=x.cutStart;pointer.restoreCut(cutStart)}
+  if (scene === 'service') {
+    openModal('pause');
+    cutStart = x.cutStart;
+    pointer.restoreCut(cutStart);
+  }
 }
 function start(day, carry) {
   S = new DaySession(R, { day, carry, tools: run.owned });
   S.on(onSessionEvent);
 }
 function settings() {
-  return ['느린 불', '정답 전체 표시 (눈썰미 수당 제외)', '큰 글씨', '소리 켜기','동작 줄이기']
-    .map((n, i) => `<label><input type=checkbox data-pref="${i}" ${prefs[i] ? 'checked' : ''}> ${n}</label>`)
-    .join(' ') + '<p>'+['music','env','fx'].map((n,i)=>`<label>${['음악','환경','효과음'][i]} <input type="range" data-level="${n}" value="${prefs[n]??(i?62:48)}"></label>`).join('')+'<button id="listen">미리 듣기</button></p><details><summary>제작과 저장 안내</summary>첫차 토스트 · 원화 OpenAI 이미지 생성, 작곡·효과 Web Audio. 이 브라우저의 사이트 데이터에 저장합니다. 사이트 데이터를 지우면 모든 회차가 삭제됩니다.</details>';
+  return (
+    ['느린 불', '정답 전체 표시 (눈썰미 수당 제외)', '큰 글씨', '소리 켜기', '동작 줄이기']
+      .map((n, i) => `<label><input type=checkbox data-pref="${i}" ${prefs[i] ? 'checked' : ''}> ${n}</label>`)
+      .join(' ') +
+    '<p>' +
+    ['music', 'env', 'fx']
+      .map(
+        (n, i) =>
+          `<label>${['음악', '환경', '효과음'][i]} <input type="range" data-level="${n}" value="${prefs[n] ?? (i ? 62 : 48)}"></label>`,
+      )
+      .join('') +
+    '<button id="listen">미리 듣기</button></p><details><summary>제작과 저장 안내</summary>첫차 토스트 · 원화 OpenAI 이미지 생성, 작곡·효과 Web Audio. 이 브라우저의 사이트 데이터에 저장합니다. 사이트 데이터를 지우면 모든 회차가 삭제됩니다.</details>'
+  );
 }
-document.addEventListener('click',e=>{if(e.target.id==='listen'){sound.unlock();sound.fx('win')}})
-document.addEventListener('input',e=>{const n=e.target.dataset.level;if(n){prefs[n]=+e.target.value;sound.volume(prefs);write('prefs',prefs);save()}})
+document.addEventListener('click', (e) => {
+  if (e.target.id === 'listen') {
+    sound.unlock();
+    sound.fx('win');
+  }
+});
+document.addEventListener('input', (e) => {
+  const n = e.target.dataset.level;
+  if (n) {
+    prefs[n] = +e.target.value;
+    sound.volume(prefs);
+    write('prefs', prefs);
+    save();
+  }
+});
 document.addEventListener('change', (e) => {
   const i = e.target.dataset.pref;
   if (i === undefined) return;
-  prefs[i] = e.target.checked;sound.volume(prefs);document.body.dataset.still=!!prefs[4];
+  prefs[i] = e.target.checked;
+  sound.volume(prefs);
+  document.body.dataset.still = !!prefs[4];
   if (i === '1' && prefs[i] && S?.state && S.state.phase !== 'done') S.state.revealed = true;
   dirty = true;
   document.body.classList.toggle('large', !!prefs[2]);
@@ -1211,18 +1334,25 @@ function home() {
   S = run = null;
   modal = sel = null;
   ov.hidden = true;
-  prefs = read('prefs') || {3:true};
+  prefs = read('prefs') || { 3: true };
   screen('title');
 }
 // Only the active scene owns its actions. Detached buttons cannot spend twice.
 function screen(page) {
- resetScene()
- sound.pause(document.hidden)
- sound.volume(prefs)
- sound.scene(['settle','choice','after','shop','end'].includes(page)?'night':page==='service'&&S.state?.phase==='cooking'?'work':'street')
- if(page!==scene)sound.fx(({radio:'radio',settle:'settle',after:'choice',end:'end'})[page]||'select')
- document.body.dataset.scene=page
- document.body.dataset.still=!!prefs[4]
+  resetScene();
+  sound.pause(document.hidden);
+  sound.volume(prefs);
+  sound.scene(
+    ['settle', 'choice', 'after', 'shop', 'end'].includes(page)
+      ? 'night'
+      : page === 'service' && S.state?.phase === 'cooking'
+        ? 'work'
+        : 'street',
+  );
+  if (page !== scene)
+    sound.fx({ radio: 'radio', settle: 'settle', after: 'choice', end: 'end' }[page] || 'select');
+  document.body.dataset.scene = page;
+  document.body.dataset.still = !!prefs[4];
 
   scene = page;
   document.body.className = 'demo' + (prefs[2] ? ' large' : '');
@@ -1249,7 +1379,9 @@ function screen(page) {
     );
   }
   const begin = (i) => {
-    revision=read(i)?.revision||0;lastSave='';run = { slot: i, history: [], owned: [], wear: [], notes: [], paid: [], guide: true };
+    revision = read(i)?.revision || 0;
+    lastSave = '';
+    run = { slot: i, history: [], owned: [], wear: [], notes: [], paid: [], guide: true };
     start(1, initialCarry(R, 1));
     screen('intro');
   };
@@ -1264,9 +1396,29 @@ function screen(page) {
         .map((x) => x.name + ' ' + won(x.price))
         .join(' · ') || '없음'
     }<br><b>이월 잔액　${won(c.cash)}</b></p>`;
-  function trial(){
-    let pair=false
-    card('쌍집게 연습','장부에 남지 않아요. 쌍집게를 고르면 빵 두 장이 함께 뒤집혀요.<p id="trial">'+[0,1].map(i=>btn(pic(0),()=>{const items=app.querySelectorAll('#trial button');for(const b of pair?items:[items[i]]){b.innerHTML=pic(b.dataset.hot?0:8);b.dataset.hot=b.dataset.hot?'':'1'}sound.fx('flip')})).join('')+'</p>',btn('쌍집게 선택',()=>{pair=!pair;app.querySelector('footer button').textContent=pair?'쌍집게 해제':'쌍집게 선택'})+go('상점으로','shop'))
+  function trial() {
+    let pair = false;
+    card(
+      '쌍집게 연습',
+      '장부에 남지 않아요. 쌍집게를 고르면 빵 두 장이 함께 뒤집혀요.<p id="trial">' +
+        [0, 1]
+          .map((i) =>
+            btn(pic(0), () => {
+              const items = app.querySelectorAll('#trial button');
+              for (const b of pair ? items : [items[i]]) {
+                b.innerHTML = pic(b.dataset.hot ? 0 : 8);
+                b.dataset.hot = b.dataset.hot ? '' : '1';
+              }
+              sound.fx('flip');
+            }),
+          )
+          .join('') +
+        '</p>',
+      btn('쌍집게 선택', () => {
+        pair = !pair;
+        app.querySelector('footer button').textContent = pair ? '쌍집게 해제' : '쌍집게 선택';
+      }) + go('상점으로', 'shop'),
+    );
   }
   function pay(name, price) {
     if (price > c.cash) return false;
@@ -1282,7 +1434,25 @@ function screen(page) {
           backup = read(i + 'b');
         if (valid(x))
           slots += btn(
-            (x.scene === 'end' ? '기록 다시 보기' : '이어하기') + ' · ' + i + '번 ' + x.session.day + '일 · '+(x.scene==='service'?x.session.state.job.name:({settle:'장부',shop:'상점',end:'완료',after:'후일담',choice:'이야기'})[x.scene]||'준비')+(x.saved?' · '+new Date(x.saved).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):''),
+            (x.scene === 'end' ? '기록 다시 보기' : '이어하기') +
+              ' · ' +
+              i +
+              '번 ' +
+              x.session.day +
+              '일 · ' +
+              (x.scene === 'service'
+                ? x.session.state.job.name
+                : { settle: '장부', shop: '상점', end: '완료', after: '후일담', choice: '이야기' }[x.scene] ||
+                  '준비') +
+              (x.saved
+                ? ' · ' +
+                  new Date(x.saved).toLocaleString('ko-KR', {
+                    month: 'numeric',
+                    day: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                  })
+                : ''),
             () => resume(x),
           );
         else if (valid(backup)) slots += btn(i + '번 정상본 복구', () => resume(backup));
@@ -1320,7 +1490,9 @@ function screen(page) {
     case 'radio':
       card(
         '솔잠결동 모닝콜',
-        `<div class="dial">FM　04.20　　▏▎▍▊▌▍▏</div><p>${S.cal.news}</p>`+history()+`${run.notes.at(-1)||''}<br>잔액 ${won(S.carry.cash)}`,
+        `<div class="dial">FM　04.20　　▏▎▍▊▌▍▏</div><p>${S.cal.news}</p>` +
+          history() +
+          `${run.notes.at(-1) || ''}<br>잔액 ${won(S.carry.cash)}`,
         go('건너뛰기 · 준비', 'prep'),
       );
       break;
@@ -1350,12 +1522,13 @@ function screen(page) {
       if (run.history.length < d) run.history.push(sum);
       card(
         '오늘의 장부',
-        `<p class="review">${sum.review}</p><h3>순익 ${won(sum.net)}　잔액 ${won(sum.cash)}</h3>★ ${sum.avg}　${sum.avg>=B.starsCut?'내일 자리세 '+won(B.discount)+' 할인':''}<details><summary>주문별 성적과 장부 펼치기</summary>`+S.results
-          .map(
-            ({ job, res }) =>
-              `<div>${job.name}　★ ${res.stars}　${res.kind} ${res.timing} ${res.faultText || ''}</div>`,
-          )
-          .join('') +
+        `<p class="review">${sum.review}</p><h3>순익 ${won(sum.net)}　잔액 ${won(sum.cash)}</h3>★ ${sum.avg}　${sum.avg >= B.starsCut ? '내일 자리세 ' + won(B.discount) + ' 할인' : ''}<details><summary>주문별 성적과 장부 펼치기</summary>` +
+          S.results
+            .map(
+              ({ job, res }) =>
+                `<div>${job.name}　★ ${res.stars}　${res.kind} ${res.timing} ${res.faultText || ''}</div>`,
+            )
+            .join('') +
           `매출 ${won(sum.revenue)} + 팁 ${won(sum.tips)} + 수당 ${won(sum.insight)}<br>환불 ${won(sum.refunds)} · 재료 ${won(sum.draws)} · 자리세 ${won(sum.rent)}<p>오늘 순익 ${won(sum.net)}　긴급 지원 ${won(sum.relief)}<br>잔액 ${won(sum.cash)}　★ ${sum.avg} ${sum.avg >= B.starsCut ? '내일 ' + won(B.discount) + ' 할인' : ''}</p></details>`,
         go('마감 이야기', 'choice'),
       );
@@ -1363,7 +1536,10 @@ function screen(page) {
     case 'choice':
       card(
         R.PEOPLE[t.person].name,
-        face(t.person)+ch.prompt+'<p>첫 방법은 옆방 후원 한 건을 더하고, 두 번째는 동네의 힘을 빌려요.</p>' + balance(),
+        face(t.person) +
+          ch.prompt +
+          '<p>첫 방법은 옆방 후원 한 건을 더하고, 두 번째는 동네의 힘을 빌려요.</p>' +
+          balance(),
         ch.options
           .map((o, i) =>
             btn(
@@ -1372,9 +1548,7 @@ function screen(page) {
                 const id = t.person + ':0';
                 if (id in c.choices || (!i && !pay('후원', B.grant))) return;
                 c.choices[id] = i;
-                run.notes.push(
-                  o.label + ' — ' + t.echo[i],
-                );
+                run.notes.push(R.PEOPLE[t.person].name + ' · ' + o.label + ' — ' + t.echo[i]);
                 screen('after');
               },
               !i && c.cash < B.grant,
@@ -1396,13 +1570,25 @@ function screen(page) {
               const price = (slot ? B.decor : B.tool)[id],
                 own = run.owned.includes(id),
                 on = run.wear.includes(id);
-              return `<div class="sale">${slot ? btn('미리 보기',()=>{const a=document.querySelector('#decor');a.querySelector('.preview')?.remove();a.insertAdjacentHTML('beforeend','<i class="preview '+id+'">'+({d1:'',d7:'노을 · 맨빵',d13:'하차'})[id]+'</i>')}) : btn(pic(11)+'시험',trial)}${name}${btn(
+              return `<div class="sale">${
+                slot
+                  ? btn('미리 보기', () => {
+                      const a = document.querySelector('#decor');
+                      a.querySelector('.preview')?.remove();
+                      a.insertAdjacentHTML(
+                        'beforeend',
+                        '<i class="preview ' + id + '">' + { d1: '', d7: '노을 · 맨빵', d13: '하차' }[id] + '</i>',
+                      );
+                    })
+                  : btn(pic(11) + '시험', trial)
+              }${name}${btn(
                 own ? (slot ? (on ? '해제' : '장착') : '보유 중') : won(price) + ' 구매',
                 () => {
                   if (!run.owned.includes(id) && pay(name, price)) run.owned.push(id);
                   if (slot && run.owned.includes(id))
                     run.wear = on ? run.wear.filter((x) => x !== id) : run.wear.concat(id);
-                  sound.fx(own?'equip':'purchase');screen('shop');
+                  sound.fx(own ? 'equip' : 'purchase');
+                  screen('shop');
                 },
                 own ? !slot : c.cash < price,
               )}</div>`;
@@ -1419,7 +1605,7 @@ function screen(page) {
     case 'end':
       card(
         '세 아침의 기록',
-        `${['c01','c02','c03'].map(face).join('')}<br>정답 ${run.history.reduce((a, h) => a + h.correct, 0)} / 12　후원 ${run.paid.filter((x) => x.name === '후원').length}회　잔액 ${won(c.cash)}${history()}${run.notes.join('<br>')}`,
+        `${['c01', 'c02', 'c03'].map(face).join('')}<br>정답 ${run.history.reduce((a, h) => a + h.correct, 0)} / 12　후원 ${run.paid.filter((x) => x.name === '후원').length}회　잔액 ${won(c.cash)}${history()}${run.notes.join('<br>')}`,
         btn('타이틀', home) +
           btn('새 회차', () => {
             home();
@@ -1428,6 +1614,23 @@ function screen(page) {
       );
       break;
   }
+  if (page === 'end')
+    app
+      .querySelector('article')
+      .insertAdjacentHTML('afterbegin', '<p>첫차가 지나간 뒤에도 창구에는 세 사람의 이야기가 남았습니다.</p>');
+  if (page === 'radio')
+    app
+      .querySelector('.dial')
+      .insertAdjacentHTML(
+        'afterend',
+        '<b>' +
+          [
+            '해리의 아침, 윤슬의 첫차',
+            '이동 중에도 바삭하게 · 도시락은 망에서 식혀요',
+            '리나의 야간 근무가 끝나면 주간조의 아침이 시작돼요',
+          ][d - 1] +
+          '</b>',
+      );
   if (page === 'prep')
     document.querySelector('#prep').onchange = (e) => {
       S.setPrep(e.target.value);
@@ -1446,7 +1649,7 @@ let pair = null;
 function safeBread(i) {
   return S.state.kitchen.griddle[i]?.kind === 'bread';
 }
-function paint(k, s,document) {
+function paint(k, s, document) {
   const q = (x) => document.querySelector(x),
     all = (x) => [...document.querySelectorAll(x)];
   const left = q('#left'),
@@ -1466,7 +1669,7 @@ function paint(k, s,document) {
     } else bins.append(b);
   }
   function illustrate(el, p, state) {
-    if(el.classList.contains('ly')&&food.indexOf(p.ing)>=5)return
+    if (el.classList.contains('ly') && food.indexOf(p.ing) >= 5) return;
     el.insertAdjacentHTML('afterbegin', pic(p.kind === 'bread' && state !== '설익음' ? 8 : food.indexOf(p.ing)));
     el.firstChild.className = 'heat' + state;
   }
@@ -1483,42 +1686,61 @@ function paint(k, s,document) {
       [i].querySelectorAll('.ly')
       .forEach((l, j) => illustrate(l, parts[j]));
   });
-  all('.asm').forEach((el,i)=>{
- const a=k.asm[i];if(!a)return
- const h=el.querySelector('.prodhandle')
- if(h)h.innerHTML=toastArt(a)+'완성 · 봉투 또는 망'
- else el.insertAdjacentHTML('afterbegin',toastArt(a))
-})
-all('.slot').forEach((el,i)=>{
- const p=k.griddle[i]
- if(!p){el.innerHTML='<span class="place">'+(i+1)+'</span>';return}
- el.dataset.down=p.down??0
- if(p.kind==='bread')el.querySelector('.item').insertAdjacentHTML('beforeend','<small>눌러 뒤집기</small>')
-})
+  all('.asm').forEach((el, i) => {
+    const a = k.asm[i];
+    if (!a) return;
+    const h = el.querySelector('.prodhandle');
+    if (h) h.innerHTML = toastArt(a) + '완성 · 봉투 또는 망';
+    else el.insertAdjacentHTML('afterbegin', toastArt(a));
+  });
+  all('.slot').forEach((el, i) => {
+    const p = k.griddle[i];
+    if (!p) {
+      el.innerHTML = '<span class="place">' + (i + 1) + '</span>';
+      return;
+    }
+    el.dataset.down = p.down ?? 0;
+    if (p.kind === 'bread')
+      el.querySelector('.item').insertAdjacentHTML('beforeend', '<small>눌러 뒤집기</small>');
+  });
 
-  all('.bag').forEach((el) => (el.innerHTML = toastArt((el.dataset.src.startsWith('rack')?k.rack:k.bags)[+el.dataset.src.split(':')[1]].stack) + el.innerHTML.replace(/[🛍🍱💧]/gu, '')));
+  all('.bag').forEach(
+    (el) =>
+      (el.innerHTML =
+        toastArt((el.dataset.src.startsWith('rack') ? k.rack : k.bags)[+el.dataset.src.split(':')[1]].stack) +
+        el.innerHTML.replace(/[🛍🍱💧]/gu, '')),
+  );
   q('.trash').textContent = '여기에 놓기';
   q('.who').innerHTML = face(s.job.order.person) + s.job.name;
   left.querySelector('.band').remove();
   const a = k.asm[0],
     parts = k.griddle.concat(k.tray).filter(Boolean);
-  const hint = k.bags[0]
-    ? '건네기로 마쳐요'
-    : a?.top
-      ? '완성품 선택 → 봉투'
-      : a?.layers.length
-        ? '남은 빵으로 덮어요'
-        : a
-          ? '트레이 달걀 → 조립 칸'
-          : parts.filter((x) => x.kind === 'bread').length < 2
-            ? '식빵 선택 → 철판 빈 칸에 두 장'
-            : !parts.some((x) => x.ing === '달걀')
-              ? '달걀도 철판에 올려요'
-              : k.griddle.some((x) => x?.kind === 'bread' && !x.faces[1])
-                ? '굽는 면이 보통이면 빵을 눌러 뒤집어요'
-                : k.griddle.some(Boolean)
-                  ? '달걀은 알맞음에 탭, 빵은 양면 보통에 건지기'
-                  : '트레이 빵 선택 → 조립 칸';
+  const hint = k.tray.some((item) => !k.usable(item))
+    ? '설익거나 탄 재료는 폐기한 뒤 다시 구워요'
+    : k.griddle.some(
+          (p) =>
+            p &&
+            (p.faces?.some((h) => k.faceState(h) === '탐') ||
+              (p.kind === 'pan' && R.panState(p.heat / 1000) === '탐')),
+        )
+      ? '탄 재료를 폐기로 끌고 새로 구워요'
+      : k.bags[0]
+        ? '건네기로 마쳐요'
+        : a?.top
+          ? '완성품 선택 → 봉투'
+          : a?.layers.length
+            ? '남은 빵으로 덮어요'
+            : a
+              ? '트레이 달걀 → 조립 칸'
+              : parts.filter((x) => x.kind === 'bread').length < 2
+                ? '식빵 선택 → 철판 빈 칸에 두 장'
+                : !parts.some((x) => x.ing === '달걀')
+                  ? '달걀도 철판에 올려요'
+                  : k.griddle.some((x) => x?.kind === 'bread' && !x.faces[1])
+                    ? '굽는 면이 보통이면 빵을 눌러 뒤집어요'
+                    : k.griddle.some(Boolean)
+                      ? '달걀은 알맞음에 탭, 빵은 양면 보통에 건지기'
+                      : '트레이 빵 선택 → 조립 칸';
   const selected = sel?.id.split(':')[1];
   const show = run.guide && S.day === 1 && S.idx === 0;
   if (show) {
