@@ -33,7 +33,7 @@ export function installPointer(h) {
       ghost.classList.add('ghost');
       ghost.style.width = (st.src.getBoundingClientRect().width||110) + 'px';
       document.body.appendChild(ghost);
-      h.clearSelect?.();
+      h.clearSelect?.(st.src.dataset.src);
     }
     if (st.dragging) {
       e.preventDefault();
@@ -46,13 +46,13 @@ export function installPointer(h) {
   const end = (e) => {
     if (!st || e.pointerId !== st.id) return;
     const s = st; st = null;
-    if(e.type==='pointercancel'){ ghost?.remove(); ghost=null; setHot(null);cutPending=null;return }
+    if(e.type==='pointercancel'){h.clearSelect?.(); ghost?.remove(); ghost=null; setHot(null);cutPending=null;return }
     const meta = { input: s.input, dragMs: Math.round(performance.now() - s.t) };
     const under = at(e.clientX, e.clientY);
     if (s.cut) {
       const to = under?.closest('[data-cut]');
       h.cutHover?.(null, null);
-      if (!to) { h.cutMiss?.(); return; }
+      if (!to) {cutPending=null; h.cutMiss?.(); return; }
       if (to.dataset.cut !== s.cut.dataset.cut) { cutPending = null; h.onCut(s.cut.dataset.cut, to.dataset.cut, meta); }
       else if (to) {
         if (cutPending && cutPending.el.dataset.cut !== s.cut.dataset.cut) {
@@ -75,5 +75,7 @@ export function installPointer(h) {
   };
   document.addEventListener('pointerup', end);
   document.addEventListener('pointercancel', end);
-  return { resetCut: () => { cutPending = null; } };
+  const resetCut=()=>{cutPending=null;st=null;ghost?.remove();ghost=null;setHot(null)}
+  window.addEventListener('blur',resetCut)
+  return {resetCut,restoreCut(value){if(value)cutPending={el:{dataset:{cut:value}},t:performance.now()}}};
 }

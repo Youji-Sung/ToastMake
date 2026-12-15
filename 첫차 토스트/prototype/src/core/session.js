@@ -269,7 +269,7 @@ export class DaySession {
       name = '이동'; target = `${src.type}>${dname}`; res = { ok: false, err: '놓을 수 없음' };
     }
     this.logAction(name, target, res, meta, res.role || '');
-    this.notify({ type: 'kitchen' });
+    this.notify({ type: 'kitchen', src,dst,res });
     return res;
   }
 
@@ -294,7 +294,7 @@ export class DaySession {
       default: res = { ok: false, err: '알 수 없는 동작' };
     }
     this.logAction(name, `${op}:${arg}`, res, meta, res.label || '');
-    this.notify({ type: 'kitchen' });
+    this.notify({ type: 'kitchen', op,arg,res });
     return res;
   }
 
