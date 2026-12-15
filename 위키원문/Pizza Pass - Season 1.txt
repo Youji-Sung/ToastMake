@@ -1,0 +1,207 @@
+TITLE: Pizza Pass - Season 1
+TS: 2025-09-03T15:42:35Z
+The '''First Season''' of the '''Pizza Pass Event''' was an [[event]] available from March 8 (12:00 AM, local time) to April 6, 2023 (11:59 PM, local time). It was the first event of its kind and was available in version 4.20.0.<ref>[https://twitter.com/goodpizzagame/status/1631398145669365761 Pizza Pass Event S1 announcement (Twitter)]</ref>
+
+== Gameplay ==
+
+=== Plot ===
+The [[Veggie Man]] came to your Pizzeria and said you do not have a lot of fungus ingredients, challenging you to get some [[Truffle]]s. Meanwhile, a [[Garland|food critic]] needed your help to recover his senses of taste and smell.
+
+=== Pizza Pass ===
+In this event, you had to gain as many Pizza Pass Points ({{$||PPP}}) as possible by completing quests to increase your Pizza Pass level and get rewards. You could jump to higher levels using gems, which cost {{$|4|PG}}/{{$||PPP}}. The Chef Pass, purchasble with actual money, boosted your progress and unlocked milestones with unique rewards.
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Completed?">
+{| class="article-table"
+!Level
+!Points
+!Rewards
+!Chef Pass Rewards
+|-
+|0
+|{{$|0|PPP}}
+|{{$|10}}
+|Truffle Rose skin
+|-
+|1
+|{{$|10|PPP}}
+|60x Truffle
+|{{$|4|PG}}
+|-
+|2
+|{{$|10|PPP}}
+|{{$|2|PG}}
+|{{$|20}}
+|-
+|3
+|{{$|10|PPP}}
+|{{$|2|OT}}
+|200x Truffle
+|-
+|4
+|{{$|10|PPP}}
+|80x Truffle + Story
+|{{$|4|OT}}
+|-
+|5
+|{{$|10|PPP}}
+|{{$|15}}
+|{{$|4|PG}}
+|-
+|6
+|{{$|10|PPP}}
+|{{$|2|PG}}
+|{{Icon|Decorations Opulent Pot.png}} Opulent Pot
+|-
+|7
+|{{$|10|PPP}}
+|100x Truffle + Story
+|{{$|40}}
+|-
+|8
+|{{$|10|PPP}}
+|Truffle Buddy Upgrade
+|{{$|5|OT}}
+|-
+|9
+|{{$|10|PPP}}
+|{{$|2|OT}}
+|{{$|64|PG}}
+|-
+|10
+|{{$|10|PPP}}
+|{{$|20}}
+|{{$|60}}
+|-
+|11
+|{{$|12|PPP}}
+|120x Truffle
+|{{$|6|OT}}
+|-
+|12
+|{{$|12|PPP}}
+|{{$|2|PG}}
+|200x Truffle
+|-
+|13
+|{{$|12|PPP}}
+|{{$|3|OT}}
+|{{Icon|Decorations Luxurious Chandelier.png}} Luxurious Chandelier
+|-
+|14
+|{{$|12|PPP}}
+|{{$|20}}
+|{{$|8|PG}}
+|-
+|15
+|{{$|12|PPP}}
+|140x Truffle + Story
+|{{$|8|PG}}
+|-
+|16
+|{{$|15|PPP}}
+|{{Icon|Decorations Lavish Table Set.png}} Lavish Table Set
+|{{$|7|OT}}
+|-
+|17
+|{{$|15|PPP}}
+|{{$|3|PG}}
+|400x Truffle
+|-
+|18
+|{{$|15|PPP}}
+|{{$|25}}
+|{{Icon|Decorations Classic Telephone.png}} Classic Telephone
+|-
+|19
+|{{$|15|PPP}}
+|{{$|4|OT}}
+|{{$|100}}
+|-
+|20
+|{{$|15|PPP}}
+|160x Truffle
+|{{$|8|PG}}
+|-
+|21
+|{{$|18|PPP}}
+|{{$|3|PG}}
+|{{$|8|OT}}
+|-
+|22
+|{{$|18|PPP}}
+|{{$|30}}
+|{{Icon|BakedIn Avatar Clothes Leather Jacket.png}} Leather Jacket
+|-
+|23
+|{{$|18|PPP}}
+|{{$|3|OT}}
+|{{$|120}}
+|-
+|24
+|{{$|18|PPP}}
+|{{Icon|BakedIn Avatar Hair Long Wavy Bangs.png}} Long and wavy hair with bangs
+|600x Truffle
+|-
+|25
+|{{$|18|PPP}}
+|180x Truffle + Story
+|Clothes
+|}</table-progress-tracking>
+
+== Decorations ==
+<table-progress-tracking table-id="2" unique-column-index="2" header-label="Collected?">
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available 
+! scope="col" |Cost
+|-
+|[[File:Decorations Opulent Pot.png|80x60px|center|Lavish Table Set]]
+|Opulent Pot
+|Reach Level 6 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations Luxurious Chandelier.png|80x60px|center|Lavish Table Set]]
+|Luxurious Chandelier
+|Reach Level 13 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations Lavish Table Set.png|80x60px|center|Lavish Table Set]]
+|Lavish Table Set
+|Reach level 16 in the Pizza Pass
+|Free
+|-
+|[[File:Decorations Classic Telephone.png|80x60px|center|Classic Telephone]]
+|Classic Telephone
+|Reach Level 18 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|}</table-progress-tracking>
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Pizza Pass S1 Veggie Man in Pizzeria.png|The [[Veggie Man]] visits your pizzeria
+Pizza Pass S1 Plant Lady in Pizzeria.png|The [[Plant Lady]] visits your pizzeria
+Pizza Pass S1 Food Critic in Pizzeria.png|Garland's first visit to your pizzeria
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Pizza Pass S1 Pizza Pass Level 0.png|The Pizza Pass at level 0
+Pizza Pass S1 How to Play.png|How to play in the Pizza Pass event
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Pizza Pass S1 intro.png|The event's introduction
+Pizza Pass S1 Chef Pass Promo.png|Promo for the Chef Pass
+Pizza Pass S1 Congrats.png|The Congratulations screen, after you finish the story
+Pizza Pass S1 ending.png|The event's ending
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:Pizza Pass]]
+[[Category:2023 events]]

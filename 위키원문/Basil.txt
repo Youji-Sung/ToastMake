@@ -1,0 +1,75 @@
+TITLE: Basil
+TS: 2026-10-14T18:59:41Z
+{{Needs image}}
+{{Ingredient
+| title = Basil
+| image = <gallery>
+Ingredients Basil.png|Default
+Ingredients Skins Shamrock Basil.png|Skin 1
+Ingredients Skins Holly Basil.png|Skin 2
+Ingredients Skins Dino Basil.png|Skin 3
+Ingredients Skins Headstone Basil.png|Skin 4
+Ingredients Basil-Box.png|Box
+Recipe Basil.png|Recipe
+</gallery>
+| name = Basil
+| other_names = Herb
+| type = Vegetable
+| type2 = Green
+| unlocked = [[Chapter 2]]
+| cost_to_unlock = {{$|125}}
+| value = {{$|1.20}}/pizza
+| cost = Free (via [[garden]]ing)<br>{{$|0.90}}/pizza
+| previous = [[Ham]]
+| next = [[Shrimp]]
+}}
+'''Basil''' is a [[:Category:Vegetables|Veggie]] [[Ingredients|ingredient]] unlocked in [[Chapter 2]].
+
+== Acquisition ==
+Basil becomes available for {{$|125}} in the '''Toppings''' section of the shop on Night 28, one day after meeting the [[Stewards of Sacred Ingredients]].
+
+When you have finished [[Chapter 4]], you will be able to plant Basil in the [[Garden]]. You can buy Basil seeds in the store, which cost {{$|2}} per seed. When you obtain some basil from the Garden, a gauge will appear by the topping bin, showing how much free basil you have.
+
+== Pricing ==
+* Costs nothing if harvested Basil is stocked; otherwise, it costs {{$|0.90}} per pizza ({{$|0.05}} a piece).
+* Sells for {{$|1.20}} per pizza.
+
+== Upgrade ==
+The '''Basil Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Shamrock Basil.png|80x60px|center|Shamrock Basil]] || Shamrock Basil || [[St. Patrick's Day Event (2023)]] - '''Leprechaun's Topping Skins''' || [[Bacon]], [[Bell Pepper]]
+|-
+| [[File:Ingredients Skins Holly Basil.png|80x60px|center|Holly Basil]] || Holly Basil || [[Winter Festival (2023)]] - '''Frosty Topping Skins''' || [[Pepperoni]], [[Anchovy]]
+|-
+|[[File:Ingredients Skins Dino Basil.png|80x60px|center|Dino Basil]]
+|Dino Basil
+|Black Friday Sale - '''Jurassic Topping Skins'''
+|[[Sliced Tomato]], [[Ham]]
+|-
+|[[File:Ingredients Skins Headstone Basil.png|80x60px|center|Headstone Basil]]
+|Headstone Basil
+|[[Monster Mash (2026)]] - '''Scaredy Topping Skins'''
+|[[Anchovy]], [[Shrimp]]
+|}
+
+== Related events ==
+* [[Basil Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+{{Navbox ingredients}}
+
+[[Category:Vegetables]]
+[[Category:Green ingredients]]
+[[Category:Chapter 2 ingredients]]
+[[fr:Basilic]]
+[[id:Kemangi]]

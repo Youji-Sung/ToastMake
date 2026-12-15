@@ -1,0 +1,56 @@
+TITLE: Elon Musk
+TS: 2025-04-06T03:59:34Z
+{{Retired}}
+{{About|the [[Picture Wall]] character|the supporting character who appears in [[Chapter 4]]|Elliot St. Claire}}
+{{Character
+|title=Elon Musk
+|image=Character Profile Elon Musk.png
+|caption=
+|nicknames=
+|species=Human
+|age=
+|gender=Male
+|relationships=
+|likes=
+|dislikes=
+|affiliation=
+|occupation= Business magnate • investor
+|allies=
+|enemies=
+|appearances=* Chapter 2+ (player determined)
+|based on = [[Wikipedia:Elon Musk|Elon Musk]]
+}}
+{{Quote|I've got green in my pocket, but I need it in my body too. Can I get a pizza with green toppings? Toast it up with a flamethrower.}}
+'''Elon Musk''' is a [[:Category:Picture Wall characters|special customer]] that appears under certain conditions. He is based on the business magnate and the inventor of the same name.
+
+==Conditions==
+*Purchase the '''Speedy Oven''' [[Upgrades|upgrade]]
+*Use the Oven Booster at least one time on the '''Speedy Oven'''
+*Unlock [[Bell Pepper]]
+*Unlock [[Basil]]
+
+==Appearance==
+
+==Personality==
+
+==History==
+
+==Plot==
+
+==Gallery==
+<gallery spacing="small">
+Old picture wall retirement announcement.png|In-game announcement regarding the retirement of the current Picture Wall
+PictureWall ElonMusk.png
+ElonMusk PictureWall.jpg
+ElonMuskOrder1.jpg
+ElonMuskOrder2.jpg
+ElonMuskOrderDetails.png
+</gallery>
+
+==Trivia==
+* This character was retired on January 29, 2025 (see above gallery or the [[Picture Wall]] page for in-game announcement)
+* The line "toast it up with a flamethrower" is a likely reference to The Boring Company's Not-A Flamethrower.
+
+[[Category:Picture Wall characters]]
+[[Category:Characters based on real-life figures]]
+[[Category:Deleted characters]]

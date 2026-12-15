@@ -1,0 +1,362 @@
+TITLE: Pumpkin Harvest (2025)
+TS: 2026-05-14T03:19:08Z
+'''Pumpkin Harvest''' is the name of the Autumn [[Events|event]] for 2025 available from November 18, 2025 (12:00 AM, local time) to December 1, 2025 (11:59 PM, local time) in version 5.39.0.<ref>[https://x.com/goodpizzagame/status/1985740405040652351 Pumpkin Harvest Event announcement (x, formerly Twitter)]</ref> This event features a temporary topping: [[Pumpkin]].
+
+== Plot ==
+[[Kimmy Slice]] showed up and asked if you'd heard about the new food trend, [[Pumpkin]]. She was bummed out when you told her that you didn't have the topping, but she settled for a [[Pepperoni]] pizza instead.
+
+The following day, [[Plant Lady]] mentioned she had a friend who owned a pumpkin patch and let him know you were in need of some. She asked for a [[Cheese]] pizza before she left. That same night, Plant Lady's friend, [[Jack O'Lanter]], stopped by and said he had a lot of leftover Pumpkins from Halloween since his pumpkin patch didn't get too many visitors that year. Though he was disheartened about the lack of public interest in his pumpkin patch, he hoped your customers liked them.
+
+:; '''New Players'''
+:: Despite having the new topping on your menu, you didn't get any Pumpkin orders the next day. Jack stopped by and asked how your Pumpkin sales were going and you had to give him the bad news. He thought it was because the Pumpkin trend was all about drinks, donuts, and cookies so people might have been hesitant to try it on pizza. His pumpkin patch wasn't doing well either and it might close down for good. But Jack saved the day and came up with an idea to help both of your businesses - sell limited-time Pumpkin specials! Jack had always dreamed of having a pizza special named after him and said he has been into eating Pumpkin cheesy [[Dough|flatbread]]. He ordered one [[Pumpkin Harvest (2024)#List of orders|Jack's Special]] and said he'd ask some of his friends for ideas on other specials you could add. He also suggested redecorating the pizzeria to get more people to post about the promotion on [[Pumpkin Harvest (2024)#Pizzagram|Pizzagram]].
+
+:; '''Returning Players'''
+:: While the above is mostly followed, Jack states the lack of sales may be due to the lack of advertising and people not knowing that you are serving pumpkins again this season. He asks if we should bring back the pizza promotions from last year to attract customers to both the pizzeria and his farm. Once agreeing to help Jack out, he asks you for a [[Pumpkin Harvest (2024)#List of orders|Jack's Special]].
+
+After correctly giving Jack his pizza, you earn the related achievement [[Pumpkin Harvest (2024)#Related achievements|Jack's No. 1 Fan]] and unlock the entry into the recipe book.
+
+Kimmy Slice showed up the next day and let you know your Pumpkin pizzas were trending on Pizzagram. She said if you wanted the promotion to go well you would need to stay on Pizzagram's trending page. She gave you some expert tips on how to get Star Slices, which would determine the top trends on the social media site. She came by again the following day, saying she forgot to order a Pumpkin pizza. Jack had told her about the special promotion and asked if you could make a Pumpkin-Pepperoni special too, calling it "[[Pumpkin Harvest (2024)#List of orders|Pumpkin Pep]]."
+
+Plant Lady stopped by next and had a Pumpkin special of her own featuring her favorite fruits, a cheese pizza with Pumpkin, [[Eggplant]], and [[Olive]], which she called "[[Pumpkin Harvest (2024)#List of orders|Fruity Fall]]." She returned again the next day with Jack, who said everything looked set for the promotion and mentioned he told the [[Pizza News Network|news station]] about your collaboration.
+
+== Pizzagram ==
+In order to promote Jack's pumpkins, your Pumpkin pizzas must trend on Pizzagram. You must collect a determined number of Star Slices per in-game day. Failure to meet the number means that you lose the in-game day. However, you can use gems or watch an ad to extend the day. You can also change the difficulty to earn less (or more) Star Slices to pass the day: {{$|125|SS}} on easy mode, {{$|180|SS}} on medium, and {{$|250|SS}} on hard. Changing the difficulty of the challenge the first time per in-game day is free but changing it again on the same day will cost Pizza Gems.
+
+After reaching top ten, you will have to do another task or fulfill another requirement asked on Pizzagram. Such tasks or requirements include:
+
+* Earning a set amount of Pizza Funds
+* Serving a set number of perfect pizzas
+* Serving a set number of customers
+* No refunds
+* Not throwing away any pizzas
+* Customers' happiness levels dropping quicker
+
+== Recipes ==
+{{Main|List of orders/Archive#Pumpkin|List of orders#Pumpkin Harvest (2025)}}
+This event features the temporary topping, [[pumpkin]], which can be ordered by regular customers in addition to special orders from characters starring in the event. These Pumpkin Specials were made in collaboration with [[Jack O'Lanter]], [[Kimmy Slice]], and the [[Plant Lady]]. You must choose the correct special that the customer is describing before making their order.
+{| class="article-table sortable" style="width: 100%;"
+! class="unsortable" |Image
+!Recipe Name
+! class="unsortable" |Ingredients
+|-
+|[[File:Recipe_Jack's_Special.png|center|thumb|61x61px]]
+|'''Jack's Special'''
+|Cheese + Pumpkin
+|-
+|[[File:Recipe_Pumpkin_Pep.png|center|thumb|61x61px]]
+|'''Pumpkin Pep'''
+|Sauce + Cheese + Pepperoni + Pumpkin
+|-
+|[[File:Recipe_Fruity_Fall.png|center|thumb|61x61px]]
+|'''Fruity Fall'''
+|Sauce + Cheese + Olive + Eggplant + Pumpkin
+|}
+
+
+== Decorations ==
+{{Main|Decorations#Autumn Event|Decorations#Autumn Set}}
+
+=== Kitchen items ===
+These items were available one week prior to the main event from November 11 - December 1, 2025 in version 5.38.0.<ref>[https://x.com/goodpizzagame/status/1984637212533674013 Autumn Kitchen drop announcement (x, formerly Twitter)]</ref>
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Autumn Dough Bin.png|80x60px|center||Autumn Dough Bin]]
+|Autumn Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Autumn Topping Bin.png|80x60px|center|Autumn Topping Bin]]
+|Autumn Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Autumn Pizza Cutter.png|80x60px|center|Autumn Pizza Cutter]]
+|Autumn Pizza Cutter
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Autumn Ladle.png|80x60px|center|Autumn Ladle]]
+|Autumn Ladle
+|
+|{{$|2000}}
+|-
+|[[File:Decorations Autumn Pizza Board.png|80x60px|center|Autumn Pizza Board]]
+|Autumn Board
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Autumn Oven.png|80x60px|center|Autumn oven]]
+|Autumn Oven
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations Autumn Warmer.png|80x60px|center|Autumn warmer]]
+|Autumn Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|50|PG}}
+|-
+|[[File:Decorations Autumn Garbage Can.png|80x60px|center|Autumn Garbage Can]]
+|Autumn Garbage Can
+|
+|{{$|1200}}
+|-
+|[[File:Decorations Autumn Prep Table.png|80x60px|center|Autumn Prep Table]]
+|Autumn Prep Table
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Autumn Cutting Table.png|80x60px|center|Autumn Cutting Board]]
+|Autumn Cutting Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Autumn Boxing Table.png|80x60px|center|Autumn Boxing Table]]
+|Autumn Boxing Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Cozy_Cottage_Set.png|center|64x64px|Cozy Cottage Set]]
+|Cozy Cottage Set
+|In-app purchase
+|US$9.99
+|-
+|[[File:Decorations_Fall_Foliage_Set.png|center|64x64px|Fall Foliage Set]]
+|Fall Foliage Set
+|In-app purchase
+|US$4.99
+|}
+
+=== New items ===
+==== Interior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Barn Wall.png|80x60px|center|Barn Wall]]
+|Barn Wall
+|
+|{{$|600}}
+|-
+|[[File:Decorations Engraved Counter.png|80x60px|center|Engraved Counter]]
+|Engraved Counter
+|
+|{{$|1250}}
+|-
+|[[File:Decorations Farm Basket Tip Jar.png|80x60px|center|Farm Basket Tip Jar]]
+|Farm Basket Tip Jar
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Farmhouse Display.png|80x60px|center|Farmhouse Display]]
+|Farmhouse Display
+|
+|{{$|450}}
+|-
+|[[File:Decorations Farming Tools.png|80x60px|center|Farming Tools]]
+|Farming Tools
+|
+|{{$|280}}
+|-
+|[[File:Decorations Farnhouse Table Set.png|80x60px|center|Farmhouse Table Set]]
+|Farmhouse Table Set
+|
+|{{$|700}}
+|-
+|[[File:Decorations Floral Vase.png|80x60px|center|Floral Vase]]
+|Floral Vase
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Fungi Floor.png|80x60px|center|Fungi Floor]]
+|Fungi Floor
+|
+|{{$|550}}
+|-
+|[[File:Decorations Fungi Frame.png|80x60px|center|Fungi Frame]]
+|Fungi Frame
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Hanging Planters.png|80x60px|center|Hanging Planters]]
+|Hanging Planters
+|
+|{{$|380}}
+|-
+|[[File:Decorations Sheer Door Curtain.png|80x60px|center|Sheer Door Curtain]]
+|Sheer Door Curtain
+|
+|{{$|260}}
+|-
+|[[File:Decorations Sweet Bread Case.png|80x60px|center|Sweet Bread Case]]
+|Sweet Bread Case
+|Unlock the [[MyPad]]
+|{{$|35|PG}}
+|-
+|[[File:Decorations Table Chickadee.png|80x60px|center|Table Chickadee]]
+|Table Chickadee
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations_Tomato Plant.png|center|80x60px|Tomato Plant]]
+|Tomato Plant
+|Reach the top ten on Pizzagram
+|Free
+|-
+|[[File:Decorations_Farmhouse Light.png|center|80x60px|Farmhouse Light]]
+|Farmhouse Light
+|Reach the top on Pizzagram
+|Free
+|-
+|[[File:Decorations_Bakery Register.png|center|80x60px|Bakery Register]]
+|Bakery Register
+|Finish the "Pumpkin Harvest" story
+|Free
+|-
+|[[File:Decorations Toaster Treat.png|80x60px|center|Toaster Treat]]
+|Toaster Treat
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Cozy Topping Skins.png|80x60px|center|Cozy Topping Skins]]
+|Cozy Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Charming Fall Set.png|center|80x80px|Charming Fall Set]]
+|Charming Fall Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Farm Harvest Set.png|center|80x80px|Farm Harvest Set]]
+|Farm Harvest Set
+|In-app purchase
+|US$9.99
+|-
+|[[File:Decorations Pumpkin Farmhouse Set.png|center|80x80px|Pumpkin Farmhouse Set]]
+|Pumpkin Farmhouse Set
+|In-app purchase
+|US$8.99
+|}
+
+==== Exterior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Fungi Shop Frame.png|80x60px|center|Fungi Shop Frame]]
+|Fungi Shop Frame
+|
+|{{$|4100}}
+|-
+|[[File:Decorations Cottage Awning.png|80x60px|center|Cottage Awning]]
+|Cottage Awning
+|
+|{{$|3150}}
+|-
+|[[File:Decorations Clothesline Banner.png|80x60px|center|Clothesline Banner]]
+|Clothesline Banner
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Picnic Table Set.png|80x60px|center|Picnic Table Set]]
+|Picnic Table Set
+|
+|{{$|2900}}
+|-
+|[[File:Decorations White Fence.png|80x60px|center|White Fence]]
+|White Fence
+|
+|{{$|900}}
+|-
+|[[File:Decorations Acorn Mat.png|80x60px|center|Acorn Mat]]
+|Acorn Mat
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Harvest Crate.png|80x60px|center|Harvest Crate]]
+|Harvest Crate
+|
+|{{$|500}}
+|-
+|[[File:Decorations Community Garden.png|80x60px|center|Community Garden]]
+|Community Garden
+|
+|{{$|2300}}
+|-
+|[[File:Decorations Goose Dwelling.png|80x60px|center|Goose Dwelling]]
+|Goose Dwelling
+|
+|{{$|3000}}
+|-
+|[[File:Decorations Cottage Rooftop.png|80x60px|center|Cottage Rooftop]]
+|Cottage Rooftop
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Ginko Trees.png|80x60px|center|Ginko Trees]]
+|Ginko Trees
+|In-app purchase
+|US$0.99
+|}
+
+==== Garden ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Dreamy Rose Fence.png|80x60px|center|Dreamy Rose Fence]]
+|Dreamy Rose Fence ''(rare)''
+|Unlock the [[Garden]]
+|{{$|4500}}
+|-
+|[[File:Decorations Dreamy Reading Rug.png|80x60px|center|Dreamy Reading Rug]]
+|Dreamy Reading Rug ''(rare)''
+|Unlock the [[Garden]]
+|{{$|3600}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+=== Story ===
+<gallery spacing="small">
+File:Pumpkin Harvest 2024 Kimmy Slice in pizzeria.png|[[Kimmy Slice]] in your pizzeria
+File:Pumpkin Harvest 2024 Plant Lady in pizzeria.png|[[Plant Lady]] in your pizzeria
+File:Pumpkin Harvest 2024 Jack O'Lanter in pizzeria.png|[[Jack O'Lanter]] in your pizzeria
+File:Pumpkin Harvest 2024 Jack and Plant Lady visit.png|[[Jack O'Lanter|Jack]] and [[Plant Lady]] visit your pizzeria
+File:Pumpkin Harvest 2024 Mascot in pizzeria.png|[[Parker McDough]], your pizzeria's mascot, without his costume, complimenting you and Jack
+File:Pumpkin Harvest 2024 Buddy in pizzeria.png|[[Buddy]] and one of his bears in your pizzeria
+File:Pumpkin Harvest 2024 Kimmy Congratulations.png|[[Kimmy Slice|Kimmy]] congratulates you on reaching the top of Pizzagram
+File:Pumpkin Harvest 2024 Jack Congratulations.png|[[Jack O'Lanter|Jack]] thanks you for a successful collaboration
+File:Pumpkin Harvest 2024 Jack O'Lanter goodbye.png|[[Jack O'Lanter]] about to say goodbye
+File:Pumpkin Harvest 2025 group.PNG|Pumpkin Harvest group photo
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+File:Pumpkin Harvest (2025) kitchen deco promo.png|Autumn kitchen set promo
+File:Pumpkin Harvest (2025) promo.png|Event promo
+File:Pumpkin Harvest (2025) event intro.png|Event intro
+File:Pumpkin Harvest (2025) deco promo.png|Event shop promo
+File:Pumpkin Harvest 2025 Pizzagram.png|Pizzagram interface
+File:Pumpkin Harvest 2025 promo on GCGC.PNG|Event promo on [https://good-coffee-great-coffee.fandom.com/wiki/Good_Coffee,_Great_Coffee_Wiki Good Coffee, Great Coffee]
+File:Pumpkin Harvest 2025 ending.png|Event ending
+</gallery>
+
+== References ==
+<references/>
+[[Category:2025 events]]
+[[Category:Events]]
+[[Category:Autumn]]

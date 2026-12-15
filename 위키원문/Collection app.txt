@@ -1,0 +1,278 @@
+TITLE: Collection app
+TS: 2026-09-18T12:47:13Z
+{{stub}}
+{{App
+|title = Collection app
+|image = Collection app-icon.png
+|location = [[MyPad]]
+|features = Ability to view characters' profiles, visit characters' places; call [[Nasir]] and [[Flash]] for assistance; and view evidences, treasures, and interrogation summaries
+|unlocked = [[Chapter 5]]
+}}
+The '''Collection app''' is one of {{Count}} available apps for the [[MyPad]]. It plays a major role in the story of [[Chapter 5]].
+
+==Acquisition==
+You get this app when [[Octavia Bell]] starts the first challenge in the [[ZArena]] competition. There, you get your first tutorial on how to visit the ZArena through the app.
+
+==Character Section==
+The very first section to be unlocked on the app is the Character section, which contains mugshots of key characters in Chapter 5. By tapping on a character's mugshot, you are able to see their profile and information you have gathered about them.
+
+===Visiting Characters===
+At the corner of each character's shot, there is a button allowing you to visit their pizzeria (or the ZArena, in Octavia's case). You are allowed a free visit per in-game day. The next visit in the same in-game day costs {{$|2|PG}} or an ad, but the cost of every subsequent visit doubles and you will not be able to play an ad in lieu of paying with gems.
+
+===Calling for Help===
+In [[Nasir]]'s and [[Flash]]'s cases, you can only call them for help. You can call them an unlimited number of times each game day.
+* Call Nasir when you need to submit evidence and ask for a hint regarding the investigation. You can pay with gems for a hint, with the next hints in the same in-game day increasing in price.
+* Call Flash when you want him to investigate a suspect. While he's investigating, you will not be able to call him until he's done and returns to your pizzeria with the information he's found.
+
+==Evidence Section==
+This section shows all evidence you have collected over the course of the story. You collect evidence by tapping on it. Tapping on it (whether on characters' locations or on the app) will show the image, name, and description of the evidence. Evidence that can be used is in the "Available" section, while evidence that is not of any use anymore is in the "Used" section.
+
+{| class="article-table"
+! Image
+! Name
+! Description
+! Location
+|-
+| [[File:Collection Evidence Security Photo.png|80x60px|Security Photo|center]]
+| Security Photo
+| Looks like someone with a hoodie and baseball cap broke into the ZArena. But who?
+| Handed by [[Nasir]]
+|-
+| [[File:Collection Evidence Lockpick.png|80x60px|Lockpick|center]]
+| Lockpick
+| Old: Near the entrance of the Artifact Room. Someone must've used it to pick the lock. It has some etchings on it...<br/>Updated: This is [[Flash]]'s lockpick, but he wasn't the one to steal the Dough. Who took this from him?
+| ZArena main room
+|-
+| [[File:Collection Evidence Pizza Cutter.png|80x60px|Pizza Cutter|center]]
+| Pizza Cutter
+| Old: Looks like it was used to open the glass box containing [[Julius Cheeser]]'s Dough. The thief's biggest mistake was leaving it behind.<br/>Updated: [[Cicero Burrata|Cicero]] upgraded this family heirloom pizza cutter so she could steal the Dough. She wants to save the pizza industry against [[Julius Cheeser]].
+| ZArena Artifact Room
+|-
+| [[File:Collection Evidence Cheesella Photo.png|80x60px|Cheesella Photo|center]]
+| Cheesella Photo
+| A picture of Flash and his friends at the Cheesella Music Festival.
+| Handed by [[Flash]]
+|-
+| [[File:Collection Evidence Alicante Photo.png|80x60px|Alicante Photo|center]]
+| Alicante Photo
+| I've known [[Alicante]] for so long now, ever since I opened my pizzeria. Could he have stolen the Dough?
+| Handed by Nasir
+|-
+| [[File:Collection Evidence Keh Photo.png|80x60px|Keh Photo|center]]
+| Keh Photo
+| [[Dr. Michael Keh|Keh]] has always wanted to be the best Ovenist. Did he steal the Dough to help reach his goal?
+| Handed by Nasir
+|-
+| [[File:Collection Evidence Cicero Photo.png|80x60px|Cicero Photo|center]]
+| Cicero Photo
+| I haven't known Cicero for very long. She's friendly, but what if she stole the Dough?
+| Handed by Nasir
+|-
+| [[File:Collection Evidence School Newspaper.png|80x60px|School Newspaper|center]]
+| School Newspaper
+| Cicero's successful now, but it seems like she had a difficult time at Notre Dough.
+| Handed by Flash after investigating [[Cicero Burrata|Cicero]]
+|-
+| [[File:Collection Evidence Zucchini Seed Bag.png|80x60px|Zucchini Seed Bag|center]]
+| Zucchini Seed Bag
+| I found this at Alicante's pizza booth. Where did he get [[zucchini]] seeds?
+| [[Alicante]]'s pizza booth
+|-
+| [[File:Collection Evidence Pizza Chain Mockup.png|80x60px|Pizza Chain Mockup|center]]
+| Pizza Chain Mockup
+| Looks like Dr. Keh has been planning to establish his own pizza chain. He wants to sell frozen pizzas!
+| [[Dr. Michael Keh|Dr. Keh]]'s pizzeria
+|-
+| [[File:Collection Evidence Magazine Article.png|80x60px|Magazine Article|center]]
+| Magazine Article
+| Marinar Burrata tried to stop Julius Cheeser from ruling the pizza industry. He was exiled because of it and his betrayal has impacted Cicero's family business for generations.
+| Cicero's pizzeria
+|-
+| [[File:Collection Evidence Diary Entry (Locked).png|80x60px|Diary Entry (Locked)|center]]
+| Evidence Diary Entry (Locked)
+| I found Octavia's diary on her desk in the ZArena. I don't know how to unlock it.
+| [[Octavia Bell|Octavia]]'s desk, ZArena main room
+|-
+| [[File:Collection Evidence Diary Entry (Unlocked).png|80x60px|Diary Entry (Unlocked)|center]]
+| Diary Entry (Unlocked)
+| So, Cicero and Octavia found Julius Cheeser's Dough together but Octavia took the credit for it all. Cicero must not have liked that.
+| [[Octavia Bell|Octavia]]'s desk, ZArena main room<br>''(See [[Walkthrough:Chapter 5|walkthrough]] on how to unlock)''
+|-
+| [[File:Collection Evidence Pomperonii Photo.png|80x60px|Pomperonii Photo|center]]
+| Pomperonii Photo
+| It's a photo of Cicero and Octavia. Is that Cicero holding a pizza cutter? Where have I seen that before?
+| Inside Octavia's diary
+|-
+| [[File:Collection Evidence Ancient Stone Tablet (Complete).png|80x60px|Ancient Stone Tablet (Complete)|center]]
+| Ancient Stone Tablet (Complete)
+| Old: This is a piece of a stone tablet, but there's some kind of drawing on it. I need to find the other pieces.<br/>Updated: The Dough needs to be encased in ice with certain toppings. Only then, will Julius Cheeser's power be nullified.
+| ''See [[Walkthrough:Chapter 5|walkthrough]] for locations''
+|-
+| [[File:Collection Evidence Ice Crystal Medallion.png|80x60px|Ice Crystal Medallion|center]]
+| Ice Crystal Medallion
+| [[Jingles]] said this will give anything a power boost. I should use this for Dr. Keh's freezer.
+| Given by the polar bear
+|}
+
+==Treasure Section==
+This section shows all the treasures you have "collected" in the game. you "collect" them by interacting with them in the ZArena. Non-evidence items found in the other characters' pizzerias are "collected" here too. Tapping on a treasure (whether on characters' locations or on the app) will show the image, name, and description of the treasure.
+
+===ZArena===
+{| class="article-table"
+! Image
+! Name
+! Description
+! Location
+|-
+| [[File:Collection Treasure Julius Cheeser Statue.png|80x60px|Julius Cheeser Statue|center]]
+| Julius Cheeser Statue
+| Julius Cheeser was a Romano dictator who believed pizza should only consist of the highest quality dough, sauce, and cheese. He named his shop "The Trifecta," and battled against anyone who criticized his pizza purity beliefs.
+| Main Room
+|-
+| [[File:Collection Treasure Romano Artwork.png|80x60px|Romano Artwork|center]]
+| Romano Artwork
+| This Romano painting was found amongst the Pomperonii ruins. It depicts an ancient cooking method closely resembling modern wood fire ovens. Researchers say Julius Cheeser was displeased with the pepperoni and had the artist exiled.
+| Main Room
+|-
+| [[File:Collection Treasure Romano Soldier Helmet.png|80x60px|Romano Soldier Helmet|center]]
+| Romano Soldier Helmet
+| The red and gold detail on the Romano helmet worn by Master Ovenist Julius Cheeser represents his classic tomato sauce and cheese pizza.
+| Artifact Room
+|-
+| [[File:Collection Treasure Shield and Spear.png|80x60px|Shield and Spear|center]]
+| Shield and Spear
+| Julius Cheeser was known for wielding his weapons outside of battle, striking fear in all who crossed his path. The cheese shield was indestructible and the pizza cutter spear proved to be effective due to its rolling blade mechanism.
+| Artifact Room
+|-
+| [[File:Collection Treasure Ancient Romano Vase.png|80x60px|Ancient Romano Vase|center]]
+| Ancient Romano Vase
+| An ancient Romano vase, often used to store food such as olive oil, preserved fruits, or wine. Researchers say Julius Cheeser would use this vase to store his signature tomato sauce. His friend Marcus Anchovious guarded it 24/7.
+| Artifact Room
+|-
+| [[File:Collection Treasure Bust Sculpture.png|80x60px|Bust Sculpture|center]]
+| Bust Sculpture
+| A marble bust of Julius Cheeser. After a quick victory in the Battle of 'Za, he famously said, "I charged, I sliced, I conquered."
+| Artifact Room
+|-
+| [[File:Collection Treasure Ancient Dough.png|80x60px|Ancient Dough|center]]
+| Ancient Dough
+| According to Cicero's ancestor, Julius Cheeser forged the Dough in the fires of Mount Yeast and infused it with his mind. Whoever eats it succumbs to his control. Freezing it is the only way to seal its power!
+| Formerly Artifact Room<br>Given by Octavia after defeating [[Julius Cheeser]]
+|}
+
+===[[Alicante's Pizzeria|Alicante's booth]]===
+{| class="article-table"
+! Image
+! Name
+! Description
+|-
+| [[File:Collection Treasure Photo with Valentina.png|80x60px|Photo with Valentina|center]]
+| Photo with Valentina
+| It looks like [[Alicante]] has always been a [[Valentina|momma]]'s boy!
+|-
+| [[File:Collection Treasure Daughter's Dance Trophy.png|80x60px|Daughter's Dance Trophy|center]]
+| Daughter's Dance Trophy
+| Aww! His daughter's dance team must have won this trophy with Alicante's help.
+|-
+| [[File:Collection Treasure No Bear Sign.png|80x60px|No Bear Sign|center]]
+| No Bear Sign
+| It'd be nice if Alicante could get along with the bears... I doubt it'll ever happen.
+|-
+| [[File:Collection Treasure Self-Affirmation Note 1.png|80x60px|Self-Affirmation Note 1|center]]
+| Self-Affirmation Note 1
+| Don't Let The Bears Get To You!
+|-
+| [[File:Collection Treasure Self-Affirmation Note 2.png|80x60px|Self-Affirmation Note 2|center]]
+| Self-Affirmation Note 2
+| You're The Best Master Ovenist
+|-
+| [[File:Collection Treasure Self-Affirmation Note 3.png|80x60px|Self-Affirmation Note 3|center]]
+| Self-Affirmation Note 3
+| Your Mustache Looks Great Today!
+|-
+| [[File:Collection Treasure Self-Affirmation Note 4.png|80x60px|Self-Affirmation Note 4|center]]
+| Self-Affirmation Note 4
+| Your Pizza Belongs <3
+|}
+
+===Keh-Lifornia Pizza Kitchen ([[Dr. Michael Keh|Dr. Keh]]'s pizzeria)===
+{| class="article-table"
+! Image
+! Name
+! Description
+|-
+| [[File:Collection Treasure Special Sauce Bottles.png|80x60px|Special Sauce Bottles|center]]
+| Special Sauce Bottles
+| Is this a flavor enhancing ingredient? Dr. Keh may not be as reformed as he claims.
+|-
+| [[File:Collection Treasure NIT Degree.png|80x60px|NIT Degree|center]]
+| NIT Degree
+| Dr. Keh went to one of the highest-ranking universities in the country: The National Institute of Toppings!
+|-
+| [[File:Collection Treasure Fancy Cutter and Ladle.png|80x60px|Fancy Cutter and Ladle|center]]
+| Fancy Cutter and Ladle
+| Imported from Italy and custom-made for Dr. Keh. These are really premium items!
+|-
+| [[File:Collection Treasure PizzaPalooza Trophies.png|80x60px|PizzaPalooza Trophies|center]]
+| PizzaPalooza Trophies
+| And to think Dr. Keh won all of these by cheating with his flavor enhancing formulas.
+|-
+| [[File:Collection Treasure Letter from Angelica.png|80x60px|Letter from Angelica|center]]
+| Letter from Angelica
+| Wait, this a letter from [[Angelica Béchamel|Angelica]]! What are they doing, writing to each other?
+|-
+| [[File:Collection Treasure Picture of Dr. Keh.png|80x60px|Picture of Dr. Keh|center]]
+| Picture of Dr. Keh
+| After the last PizzaCon, I heard Dr. Keh considered dying his hair a different color.
+|}
+
+===Burrata's Pizzeria ([[Cicero Burrata|Cicero]]'s pizzeria)===
+{| class="article-table"
+! Image
+! Name
+! Description
+|-
+| [[File:Collection Treasure Family Photo.png|80x60px|Family Photo|center]]
+| Family Photo
+| Generations of Ovenists! I wonder how they reacted to Cicero pursing archaeology.
+|-
+| [[File:Collection Treasure Notre Dough Degree.png|80x60px|Notre Dough Degree|center]]
+| Notre Dough Degree
+| No wonder Cicero's so successful. She's worked hard to get where she's at.
+|-
+| [[File:Collection Treasure Ancient Recipe Scroll.png|80x60px|Ancient Recipe Scroll|center]]
+| Ancient Recipe Scroll
+| Cicero's known for revamping ancient pizza recipes with a modern twist. Yum!
+|-
+| [[File:Collection Treasure Vintage Pizza Peel.png|80x60px|Vintage Pizza Peel|center]]
+| Vintage Pizza Peel
+| It looks like a family heirloom. They must have so many old pizza memorabilia!
+|-
+| [[File:Collection Treasure Nic's Band Demo Album.png|80x60px|Nic's Band Demo Album|center]]
+| Nic's Band Demo Album
+| Cicero's a fan of [[Nic]]'s band? Cool! I'll have to introduce them sometime.
+|-
+| [[File:Collection Treasure Small Artifacts.png|80x60px|Small Artifacts|center]]
+| Small Artifacts
+| These must be from Cicero's archaeologists excavations. Amazing...
+|-
+| [[File:Collection Treasure Cicero's Note.png|80x60px|Cicero's Note|center]]
+| Cicero's Note
+| "Dough is dangerous. Cheeser controls whoever eats it. Octavia ate a piece in Pomperonii and he took over her mind. Press button behind my graduation photo for Dough. Take stone piece, complete the tablet, and defeat him!"
+|}
+
+==Interrogation Summary Section==
+This section shows the summaries of interrogations done on a particular in-game day. A summary only displays the character being interrogated with the evidence submitted to them.
+
+==Gallery==
+<gallery spacing="small">
+Collection Character Screen.png|The Character Selection screen
+Collection Evidence.png|The Evidence section
+Collection Treasure.png|The Treasure section
+Collection Interrogation.png|The Interrogation Summary section
+</gallery>
+
+==Trivia==
+*Despite you and other characters already knowing Nasir's name, his name is only displayed as "N" on his mugshot. However, tapping on his profile shows his full name: Nasir Amin.
+
+[[Category:Game mechanics]]

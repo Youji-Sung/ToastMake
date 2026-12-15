@@ -1,0 +1,164 @@
+TITLE: Bunny Basket (2023)
+TS: 2025-09-04T21:04:49Z
+The '''Bunny Basket''' event is an [[event]] running from April 4 (12:00 AM) to April 17 (11:59 PM) local time. It is the name of the Easter event and the first of its kind. It is available in version 4.22.0.<ref>[https://twitter.com/goodpizzagame/status/1640524093224112129 Bunny Basket event announcement (Twitter)]</ref>
+
+== Gameplay ==
+=== Plot ===
+[[Oats]] comes to your pizzeria, feeling misled, saying that her new house is littered with eggs. She asks you for help with getting rid of them while she does her errands. Moreover, you can sometimes get Painted Eggs from customers.
+
+=== Event activities ===
+There are three types of activities you can do during the event: collect 100 Painted Eggs, use 4 Oven Boosts, and complete 4 quests.
+{| class="article-table"
+!Level
+!Collect 100 Painted Eggs
+!Use 4 Oven Boosts
+!Finish 4 Quests
+|-
+|1
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|2
+|{{$|30}}
+|{{$|30}}
+|{{$|30}}
+|-
+|3
+|{{Icon|Decorations Painted Egg Neon.png}} '''Painted Egg Neon'''
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|5
+|colspan=3; style="text-align:center"|{{Icon|Decorations Hatched Bunny Box.png}} '''Hatched Bunny Box'''
+|-
+|6
+|{{$|5|OT}}
+|{{$|5|OT}}
+|{{$|5|OT}}
+|-
+|7
+|{{Icon|Decorations Table Egg Baskets.png}} '''Table Egg Baskets'''
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|75}}
+|{{$|75}}
+|{{$|75}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+|colspan=3; style="text-align:center"|{{Icon|Decorations Big Bunny Buddy.png}} '''Big Bunny Buddy'''
+|}
+
+=== Oats' House ===
+You can visit Oats' house and play the Easter Egg Hunt mini game. You must collect all 5 Painted Eggs, each of which is worth {{$|10|PE}}, within 30 seconds. If you fail, you can either watch an ad or pay {{$|1|PG}} for extra time or leave and come back to the house. You can play this mini game multiple times, but you can only get 5 eggs ({{$|10|PE}}) from the house daily and repeated plays within the same day will not add to the amount of Painted Eggs you have.
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Carrot Wall Light.png|80x60px|center|Carrot Wall Light]]
+|Carrot Wall Light
+|
+|{{$|5|PG}}
+|-
+|[[File:Decorations Cottontail Table Set.png|80x60px|center|Cottontail Table Set]]
+|Cottontail Table Set
+|
+|{{$|150}}
+|-
+|[[File:Decorations Bubble Bushes.png|80x60px|center|Bubble Bushes]]
+|Bubble Bushes
+|
+|{{$|180}}
+|-
+|[[File:Decorations Spring Ceiling Garland.png|80x60px|center|Spring Ceiling Garland]]
+|Spring Ceiling Garland
+|
+|{{$|300}}
+|-
+|[[File:Decorations Minty Counter.png|80x60px|center|Minty Counter]]
+|Minty Counter
+|
+|{{$|500}}
+|-
+|[[File:Decorations Grassy Floor.png|80x60px|center|Grassy Floor]]
+|Grassy Floor
+|
+|{{$|200}}
+|-
+|[[File:Decorations Painted Egg Neon.png|80x60px|center|Painted Egg Neon]]
+|Painted Egg Neon
+|Collect 300 Painted Eggs
+|Free
+|-
+|[[File:Decorations Table Egg Baskets.png|80x60px|center|Table Egg Baskets]]
+|Table Egg Baskets
+|Collect 700 Painted Eggs
+|Free
+|-
+|[[File:Decorations Hatched Bunny Box.png|80x60px|center|Hatched Bunny Box]]
+|Hatched Bunny Box
+|Reach level 5 in all event activities
+|Free
+|-
+|[[File:Decorations Big Bunny Buddy.png|80x60px|center|Big Bunny Buddy]]
+|Big Bunny Buddy
+|Reach level 10 in all event activities
+|Free
+|-
+|[[File:Decorations Floppy Case.png|80x60px|center|Floppy Case]]
+|Floppy Case
+|In-app purchase
+| US$1.49
+|-
+|[[File:Decorations Hoppy Roly-Poly.png|80x60px|center|Hoppy Roly-Poly]]
+|Hoppy Roly-Poly
+|In-app purchase
+| US$1.49
+|}
+</table-progress-tracking>
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Bunny Basket 2023 Oats in Pizzeria.png|[[Oats]] visits your pizzeria
+Bunny Basket 2023 Oats in Pizzeria ending.png
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Bunny Basket 2023 event uncompleted.png|The uncompleted event activities
+Bunny Basket 2023 Oats' House.png|[[Oats]]' House/Easter Egg hunt game mode
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Bunny Basket 2023 intro.png|The event's introduction
+Bunny Basket 2023 Deco Promo.png|Promo for decorations
+Bunny Basket 2023 ending.png|The event's ending
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:Easter]]
+[[Category:2023 events]]

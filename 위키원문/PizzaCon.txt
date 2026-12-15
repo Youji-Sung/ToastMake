@@ -1,0 +1,29 @@
+TITLE: PizzaCon
+TS: 2025-02-25T20:46:05Z
+{{Stub}}
+{{Chapter event
+| image = Chapter 3 Events PizzaCon.png
+| occurs = [[Chapter 3]]
+| prev = [[Hawaiian Festival]]
+| next = [[Fig Challenge]]
+}}
+'''PizzaCon''' is a [[:Category:Chapter events|chapter event]] that occurs in [[Chapter 3]]. Unlike other chapter events, it takes place over the course of several in-game days.
+
+== Acquisition ==
+
+== Gameplay ==
+Similar to a regular day, the event has you serving customers who visit the restaurant, although some may also be PizzaCon attendees and wear themed attire, such as PizzaCon hats and badges. Additionally, the restaurant will be more crowded and customer happiness will start from 80% after the first customer of the day.
+
+== Theme ==
+[[File:Chapter 3 Events PizzaCon decor.jpg|right|200px]]
+Red and brown streamers will be set up and banners depicting the PizzaCon logo will be hanging from the ceiling.{{-}}
+
+== Appearances ==
+=== In [[PNN]] news ===
+
+=== In dialogue ===
+
+[[Category:Chapter events]]
+[[Category:Chapter 3]]
+[[pl:PizzaCon]]
+[[pt-br:PizzaCon]]

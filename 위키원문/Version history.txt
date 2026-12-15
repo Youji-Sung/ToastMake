@@ -1,0 +1,427 @@
+TITLE: Version history
+TS: 2025-02-25T20:15:19Z
+This page lists '''version history''' information for ''[[Good Pizza, Great Pizza]]''.
+
+== 2018 ==
+=== Version 2.7.1 ===
+<small>(Released September 25, 2018)</small>
+* Improved overall gameplay
+* Fixed several bugs
+
+=== Version 2.8.1 ===
+<small>(Released October 11, 2018)</small>
+* Added new Quest System
+* Adjusted some UI
+* Adjusted customer wait time
+* Adjusted play time
+* Added on/off functions for most of upgrade options
+* Fixed other minor bugs/issues
+
+=== Version 2.8.3 ===
+<small>(Released October 31, 2018)</small>
+* Added some decorations
+* Added some more quests
+* Improvements and bug fixes
+
+=== Version 2.8.5 ===
+<small>(Released November 23, 2018)</small>
+* Added Character Collection
+* Added some more orders
+* Improvements and bug fixes
+
+=== Version 2.9.0 ===
+<small>(Released December 15, 2018)</small>
+* New Winter Festival event
+
+== 2019 ==
+=== Version 2.9.1 ===
+<small>(Released January 6, 2019)</small>
+* Fixed minor bugs
+
+=== Version 2.9.2 ===
+<small>(Released January 28, 2019)</small>
+* New Lunar New Year event
+* Added Traditional Chinese localization
+
+=== Version 2.9.5 ===
+<small>(Released February 18, 2019)</small>
+* Fixed minor bugs
+
+=== Version 2.9.6 ===
+<small>(Released March 5, 2019)</small>
+* Added Indonesian localization
+* Added ability to replay quests
+* Added some UI improvements
+* Added option to purchase toppings and upgrades at the splash screen
+
+=== Version 2.9.7 ===
+<small>(Released March 16, 2019)</small>
+* Fixed minor bugs
+
+=== Version 2.9.8 ===
+<small>(Released April 2, 2019)</small>
+* Added Polish localization
+* Added ability to touch to speed up dialog texts
+* Fixed some translations
+* Oven booster ads now show right before oiling the oven
+
+=== Version 2.9.9 ===
+<small>(Released May 13, 2019)</small>
+* Fixed minor bugs
+
+=== Version 3.0.0 ===
+<small>(Released June 12, 2019)</small>
+* Added Chapter 3:
+** PizzaCon, the world's largest pizza conference
+** ZaZoom delivery app
+** Dozens of new characters
+** A new rival to challenge your pizza cooking skills
+
+=== Version 3.0.5 ===
+<small>(Released July 5, 2019)</small>
+* Fixed minor bugs
+
+=== Version 3.0.7 ===
+<small>(Released July 14, 2019)</small>
+* Fixed minor bugs
+
+=== Version 3.0.8 ===
+<small>(Released July 27, 2019)</small>
+* Fixed minor bugs
+
+=== Version 3.0.9 ===
+<small>(Released August 24, 2019)</small>
+* Fixed minor bugs
+
+=== Version 3.1.0 ===
+<small>(Released October 15, 2019)</small>
+* Added new Achievement System
+* Added Recipe Book
+* Added some characters and decorations
+* Added Update Reward
+* A lot of Bug Fixes and Improvements
+* Translation Improvements
+
+=== Version 3.2.5 ===
+<small>(Released November 23, 2019)</small>
+* Fixed minor bugs
+
+== 2020 ==
+=== Version 3.3.9 ===
+<small>(Released April 13, 2020)</small>
+* Gameplay improvements
+* Bug fixes
+* Changed the way of getting decorations
+
+=== Version 3.4.3 ===
+<small>(Released June 24, 2020)</small>
+* Added PNN Timer
+* Data loss issue improved
+* Sponsored ad issue improved
+* Minor changes in confusing orders
+* Minor bugs and errors fixed
+
+=== Version 3.4.4 ===
+<small>(Released June 27, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.4.5 ===
+<small>(Released July 21, 2020)</small>
+* Added new MyPad Skins
+* Added "What?" Tutorial
+* Added FAQ
+* Gradual level increase in first few game days
+* Re-watchable ads for bankruptcy
+* Improvements on minor translation issues
+* Minor bugs and order error fix
+
+=== Version 3.4.6 ===
+<small>(Released August 5, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.4.7 ===
+<small>(Released August 18, 2020)</small>
+* Added new Summer Event
+* Added gardening feature
+* Improvements on minor translation issues
+* Minor bugs and order error fix
+
+=== Version 3.4.8 ===
+<small>(Released August 20, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.4.9 ===
+<small>(Released August 22, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.4.10 ===
+<small>(Released August 27, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.4.11 ===
+<small>(Released September 3, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.4.12 ===
+<small>(Released September 11, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.4.13 ===
+<small>(Released September 21, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.4.14 ===
+<small>(Released October 12, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.5.0 ===
+<small>(Released October 23, 2020)</small>
+* New Halloween event (10/26 - 11/8)
+* New area
+* Limited time decors
+* Minor translation issues
+* iOS 14 issues
+* Peppertiti quest fix
+* Minor order bug fix
+
+=== Version 3.5.1 ===
+<small>(Released October 25, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.5.2 ===
+<small>(Released October 28, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.5.5 ===
+<small>(Released November 11, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.5.6 ===
+<small>(Released November 16, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.5.7 ===
+<small>(Released December 9, 2020)</small>
+* Renovated purchase shop
+* Coins/funds for ad
+* New "Sponsor" app
+* Oven design improvement
+* Improvements on minor translation issues
+* Minor bugs and order error fix
+
+=== Version 3.5.8 ===
+<small>(Released December 18, 2020)</small>
+* New Winter Festival event
+* Winter Festival decors
+* New visitor
+* Wintermint trade
+* Improvements on minor translation issues
+
+=== Version 3.5.9 ===
+<small>(Released December 21, 2020)</small>
+* Fixed minor bugs
+
+=== Version 3.5.10 ===
+<small>(Released December 22, 2020)</small>
+* Fixed minor bugs
+
+== 2021 ==
+=== Version 3.5.11 ===
+<small>(Released January 4, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.6.0 ===
+<small>(Released January 17, 2021)</small>
+* Added limited time gold decorations (1/25 - 1/29)
+* Added pause button
+
+=== Version 3.6.1 ===
+<small>(Released January 26, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.7.0 ===
+<small>(Released February 7, 2021)</small>
+* Added Undo Toppings button
+* Added limited time Lunar Decorations (2/10 - 2/18)
+* Added limited time Valentine's Day event (2/12 - 2/24)
+* Pesto is now purchasable after chapter 1
+* Fixed bugged 'half no sauce' orders
+
+=== Version 3.7.2 ===
+<small>(Released February 13, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.7.3 ===
+<small>(Released February 14, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.7.4 ===
+<small>(Released February 23, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.7.5 ===
+<small>(Released March 1, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.8.1 ===
+<small>(Released March 13, 2021)</small>
+* Added limited time St. Patrick's Day decorations (3/15 - 3/19)
+
+=== Version 3.8.2 ===
+<small>(Released April 11, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.8.4 ===
+<small>(Released April 20, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.8.5 ===
+<small>(Released April 25, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.8.6 ===
+<small>(Released April 27, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.8.7 ===
+<small>(Released May 6, 2021)</small>
+* Added limited time Mother's Day event and decorations (5/6 - 5/10)
+* Bug fixes:
+** All reported ads without exits blocked
+** Minor translations issues and optimization
+
+=== Version 3.8.8 ===
+<small>(Released May 30, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.9.0 ===
+<small>(Released June 23, 2021)</small>
+* Added new currency: Pizza Gems
+* Revamped in-app purchase shop
+* Minor issue fixes and optimization
+
+=== Version 3.9.1 ===
+<small>(Released June 26, 2021)</small>
+* Added limited time Summer event (6/25 - 7/8)
+* Renewed gardening and story (6/25 - 7/8)
+* Improved gardening mechanics
+* Crash issues fixed
+
+=== Version 3.9.2 ===
+<small>(Released July 1, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.9.3 ===
+<small>(Released July 14, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.9.4 ===
+<small>(Released July 20, 2021)</small>
+* Fixed minor bugs
+
+=== Version 3.9.5 ===
+<small>(Released July 31, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.0.0 ===
+<small>(Released September 2, 2021)</small>
+* Added Chapter 4:
+** New ingredients, story, decorations, and characters
+** New achievements
+* Improved gardening mechanics
+* Google Play, Facebook and TapBlaze ID backup available
+* Minor bugs and errors fixed
+
+=== Version 4.0.1 ===
+<small>(Released September 20, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.0.2 ===
+<small>(Released October 23, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.0.3 ===
+<small>(Released October 24, 2021)</small>
+* Added limited time Halloween event and decorations (10/25 - 11/7)
+* Bug fixes:
+** Fruity pig pizza bug
+** Achievements not stacking
+** Minor issues and optimization
+
+=== Version 4.0.4 ===
+<small>(Released October 29, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.0.5 ===
+<small>(Released November 5, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.0.6 ===
+<small>(Released November 9, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.0.7 ===
+<small>(Released November 11, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.1.0 ===
+<small>(Released November 23, 2021)</small>
+* Added limited time autumn event and decorations (11/23 - 12/7)
+* Bug fixes:
+** Crash fix
+** Minor issues and optimization
+
+=== Version 4.1.1 ===
+<small>(Released November 24, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.1.2 ===
+<small>(Released December 6, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.2.0 ===
+<small>(Released December 19, 2021)</small>
+* Added limited time Winter Festival event, decorations, and daily rewards (12/22 - 1/4)
+* Fixed minor translation issues and optimization
+
+=== Version 4.2.1 ===
+<small>(Released December 20, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.2.2 ===
+<small>(Released December 24, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.2.3 ===
+<small>(Released December 28, 2021)</small>
+* Fixed minor bugs
+
+=== Version 4.2.4 ===
+<small>(Released December 30, 2021)</small>
+* Fixed minor bugs
+
+== 2022 ==
+=== Version 4.2.5 ===
+<small>(Released January 20, 2022)</small>
+* Fixed minor bugs
+
+=== Version 4.3.0 ===
+<small>(Released January 28, 2022)</small>
+* Added limited time Lunar New Year event, decorations, and daily rewards (1/31 - 2/13)
+* Bug fixes:
+** Chapter progression fix
+** Ad bug fix
+** Minor translation issues and optimization
+
+=== Version 4.3.3 ===
+<small>(Released February 1, 2022)</small>
+* Fixed minor bugs
+
+=== Version 4.4.0 ===
+<small>(Released February 13, 2022)</small>
+* Added limited time Valentine's Day event, decorations, and quest rewards (2/14 - 2/27)
+* Bug fixes:
+** Ad bug fix
+** Minor translation issues and optimization
+
+[[Category:Good Pizza, Great Pizza]]

@@ -1,0 +1,87 @@
+TITLE: Mushroom
+TS: 2026-08-12T20:45:53Z
+{{Needs image}}
+{{Ingredient
+| title = Mushroom
+| image = <gallery>
+Ingredients Mushroom.png|Default
+Ingredients Skins SkullShroom.png|Skin 1
+Ingredients Skins Shroom Shells.png|Skin 2
+Ingredients Skins Snowman Mushroom.png|Skin 3
+Ingredients Skins Seagull Mushroom.png|Skin 4
+Ingredients Skins Dog Mushroom.png|Skin 5
+Ingredients Mushroom-Box.png|Box
+Recipe Mushroom.png|Recipe
+Recipe Mushroom Halloween.png|Halloween
+</gallery>
+| name = Mushroom
+| other_names = Shrooms
+| type = Fungus
+| type2 = White
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = {{$|35}}
+| value = {{$|1.60}}/pizza
+| cost = {{$|1.44}}/pizza
+| previous = [[Sausage]]
+| next = [[Eggplant]]
+}}
+'''Mushroom''' is a [[:Category:Fungi|Fungus]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]]. It is the third topping available in the game.
+
+== Acquisition ==
+Mushroom can be unlocked for {{$|35}} on Night 5 in the '''Toppings''' section of the shop.
+
+== Pricing ==
+* Costs {{$|1.44}} per pizza ({{$|0.08}} a piece).
+* Sells for {{$|1.60}} per pizza.
+
+== Upgrade ==
+The '''Mushroom Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins SkullShroom.png|80x60px|center|SkullShroom]] 
+| SkullShroom 
+| [[Monster Mash (2022)]] - '''Halloween Topping Trio''' 
+| [[Onion]], [[Eggplant]]
+|-
+| [[File:Ingredients Skins Shroom Shells.png|80x60px|center|Shroom Shells]] 
+| Shroom Shells 
+| [[Bonfyre Fest (2024)]] - '''Tropical Topping Skins''' 
+| [[Sausage]], [[Avocado]]
+|-
+| [[File:Ingredients Skins Snowman Mushroom.png|80x60px|center|Snowman Mushroom]] 
+| Snowman Mushroom
+| [[Winter Festival (2025)]] - '''Festive Topping Skins'''
+| [[Shrimp]], [[Chicken]]
+|-
+| [[File:Ingredients Skins Seagull Mushroom.png|80x60px|center|Seagull Mushroom]] 
+| Seagull Mushroom
+| [[Bonfyre Fest (2026)]] - '''Beach Day Skins'''
+| [[Avocado]], [[Shrimp]]
+|-
+| [[File:Ingredients Skins Dog Mushroom.png|80x60px|center|Dog Mushroom]]
+| Dog Mushroom
+| [[Pet Spectacular (2026)]] - '''Pet Topping Skins'''
+| [[Artichoke]], [[Jalapeno]]
+|}
+
+== Related events ==
+* [[Mushroom Ceremony]]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+{{Navbox ingredients}}
+
+[[Category:Fungi]]
+[[Category:White ingredients]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Champignon]]
+[[id:Jamur]]
+[[pt-br: Cogumelo]]

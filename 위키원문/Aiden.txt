@@ -1,0 +1,47 @@
+TITLE: Aiden
+TS: 2026-10-31T09:06:43Z
+{{Character
+| title = Aiden
+| image = Character Profile Firefighter.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = 
+| likes = 
+| dislikes = 
+| affiliation = 
+| occupation = Firefighter
+| appearances = 
+| height = 
+}}
+'''Aiden'''{{Ref|Artbook|65}} is a firefighter in Pizza City.
+
+== Appearance ==
+The firefighter is a tall character with a big nose, ears, and little eyes. He wears normal firefighter clothes such as an orange structural suit and a red helmet.
+
+== Plot ==
+He is a special character who comes to the pizzeria randomly. After you complete his first order, you will unlock his achievement "Respect". After you complete all his orders, he will become a semi-regular customer with his own order.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery hideaddbutton="true" spacing="small">
+Fireman's First Appearance.png|The first appearance of the fireman in the game.
+Fireman's Standard Order.png|The fireman's standard order
+</gallery>
+
+== Related Orders ==
+* [https://good-pizza-great-pizza.fandom.com/wiki/List_of_orders#Fireman/Firefighter Firefighter's List of Orders]
+
+== Trivia ==
+* He is the only special character who becomes a semi-regular after completing the story.
+* He (along with [[Iris]]) are the regular customers to not accept flowers.
+
+==References==
+<references/>
+
+[[Category:Minor characters]]
+[[Category:Regular characters]]

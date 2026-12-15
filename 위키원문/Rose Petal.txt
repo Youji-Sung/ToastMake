@@ -1,0 +1,32 @@
+TITLE: Rose Petal
+TS: 2026-02-08T14:37:41Z
+{{Ingredient
+| title = Rose Petal
+| image = <gallery>
+Ingredients Rose Petal-Box.png|Box
+Recipe Rose Petal.png|Recipe
+</gallery>
+| name = Rose Petal
+| other_names = 
+| type = Vegetable
+| unlocked = Valentine's Day Event ([[Valentine's Day Event (2024)|2024]], [[Valentine's Day Event (2024)|2025,2026]])
+| cost_to_unlock = Free
+| value = 
+| cost = 
+| previous = [[Pumpkin]]
+| next = [[Duck]]
+}}
+'''Rose Petal''' is a temporary [[Ingredients|ingredient]] which was introduced in the [[Valentine's Day Event (2024)|2024 Valentine's Day]] [[event]] as the twenty-eighth topping in the game. As roses are parts of a plant which are not fruits, Rose Petals are classified as a [[:Category:Vegetables|vegetable]].
+
+== Acquisition ==
+Rose Petals were introduced by [[Kevin]] in Level 1 of the Wedding Venue mode of the 2024 Valentine's Day event and could only be used in that mode.
+
+Rose Petals returned again on [[Valentine's Day Event (2025)]], and they could still only be used the same way as last year's event. If you made a Rose Petal pizza, its recipe would appear in both your main game and event recipe books. The event recipe book would also show that they are a vegetable.
+
+Rose Petals returned again on [[Valentine's Day Event (2026)]].
+
+{{Navbox ingredients}}
+
+[[Category:Vegetables]]
+[[Category:Temporary ingredients]]
+[[fr:Pétale de rose]]

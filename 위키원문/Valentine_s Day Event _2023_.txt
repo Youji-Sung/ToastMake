@@ -1,0 +1,297 @@
+TITLE: Valentine's Day Event (2023)
+TS: 2025-09-04T21:02:27Z
+{{Stub}}
+The '''2023 Valentine's Day Event''' was an [[event]] available from February 8 (12:00 AM) to February 14, 2023 (11:59 PM) local time. The event was released in version 4.19.0 beginning February 6–7.<ref>[https://twitter.com/goodpizzagame/status/1620850705962795010 Valentine's Day 2023 announcement and device requirements (Twitter)]</ref>
+
+== Gameplay ==
+=== Plot ===
+
+=== Event activities ===
+Unlike the event, the activities could be done in the span of two weeks. The activities you could do were: serve 30 happy customers, make 70 pizzas, and use 10 Oven Boosts.
+{| class="article-table"
+! Level
+! Serve 30 Happy Customers
+! Make 70 Pizzas
+! Use 10 Oven Boosts
+|-
+| 1 || {{$|20}} || {{$|20}} || {{$|20}}
+|-
+| 2 || {{$|3|OT}} || {{$|3|OT}} || {{$|3|OT}}
+|-
+| 3 || {{$|4|PG}} || {{$|4|PG}} || {{$|4|PG}}
+|-
+| 4 || {{$|50}} || {{$|50}} || {{$|50}}
+|-
+| 5 || {{$|8|PG}} || {{$|8|PG}} || {{$|8|PG}}
+|-
+| 6 || {{Icon|Decorations Giant Tulip.png}} Giant Tulip || {{Icon|Decorations Carnival Balloon Floats.png}} Carnival Balloon Floats || {{$|15|PG}}
+|}
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Sweetheart Box.png|80x60px|center|Sweetheart Box]]
+|Sweetheart Box
+|
+|{{$|75}}
+|-
+| [[File:Decorations Pink Wood.png|80x60px|center|Pink Wood]]
+|Pink Wood
+|
+|{{$|25}}
+|-
+|[[File:Decorations Heart Wall.png|80x60px|center|Heart Wall]]
+|Heart Wall
+|
+|{{$|50}}
+|-
+|[[File:Decorations Plum Heart.png|80x60px|center|Plum Heart]]
+|Plum Heart
+|
+| {{$|100}}
+|-
+|[[File:Decorations Choose Poster.png|80x60px|center|Choose Poster]]
+|Choose Poster
+|
+|{{$|25}}
+|-
+|[[File:Decorations Table Roses.png|80x60px|center|Table Roses]]
+|Table Roses
+|
+|{{$|30}}
+|-
+| [[File:Decorations Heart Wreath.png|80x60px|center|Heart Wreath]]
+|Heart Wreath
+|
+|{{$|40}}
+|-
+|[[File:Decorations Valentines Bouquet.png|80x60px|center|Valentines Bouquet]]
+|Valentines Bouquet
+|
+|{{$|8|PG}}
+|-
+|[[File:Decorations Door Hearts.png|80x60px|center|Door Hearts]]
+|Door Hearts
+|
+|{{$|50}}
+|-
+|[[File:Decorations Heart Balloons.png|80x60px|center|Heart Balloons]]
+|Heart Balloons
+|
+|{{$|50}}
+|-
+|[[File:Decorations Fresh Wildflowers.png|80x60px|center|Fresh Wildflowers]]
+|Fresh Wildflowers
+|
+|{{$|50}}
+|-
+|[[File:Decorations Twinkle Ceiling Drapes.png|80x60px|center|Twinkle Ceiling Drapes]]
+|Twinkle Ceiling Drapes
+|
+|{{$|12|PG}}
+|-
+|[[File:Decorations Mailbox Neon.png|80x60px|center|Mailbox Neon]]
+|Mailbox Neon
+|
+| {{$|80}}
+|-
+|[[File:Decorations Floral Tip Jar.png|80x60px|center|Floral Tip Jar]]
+|Floral Tip Jar
+|
+|{{$|80}}
+|-
+|[[File:Decorations Love Letter Sticker.png|80x60px|center|Love Letter Sticker]]
+|Love Letter Sticker
+|
+|{{$|90}}
+|-
+|[[File:Decorations Pizza Heart Sign.png|80x60px|center|Pizza Heart Sign]]
+|Pizza Heart Sign
+|
+|{{$|100}}
+|-
+|[[File:Decorations Melting Heart Neon.png|80x60px|center|Melting Heart Neon]]
+|Melting Heart Neon
+|
+|{{$|125}}
+|-
+|[[File:Decorations Blooming Neon.png|80x60px|center|Blooming Neon]]
+|Blooming Neon
+|
+|{{$|125}}
+|-
+|[[File:Decorations Heart Topiary.png|80x60px|center|Heart Topiary]]
+|Heart Topiary
+|
+|{{$|150}}
+|-
+|[[File:Decorations Rose Garland.png|80x60px|center|Rose Garland]]
+|Rose Garland
+|
+|{{$|200}}
+|-
+|[[File:Decorations Pink Frame.png|80x60px|center|Pink Frame]]
+|Pink Frame
+|
+|{{$|214}}
+|-
+| [[File:Decorations Valentine Table Set.png|80x60px|center|Valentine Table Set]]
+|Valentine Table Set
+|
+|{{$|214}}
+|-
+|[[File:Decorations Love Birds.png|80x60px|center|Love Birds]]
+|Love Birds
+|
+|{{$|648}}
+|-
+| [[File:Decorations Vinyl Record.png|80x60px|center|Vinyl Record]]
+|Vinyl Record
+|
+|Free
+|-
+|[[File:Decorations We're Engaged Box.png|80x60px|center|We're Engaged Box]]
+|We're Engaged Box
+|
+|Free
+|-
+| [[File:Decorations Romantic Floral Rug.png|80x60px|center|Romantic Floral Rug]]
+|Romantic Floral Rug
+|
+|{{$|180}}
+|-
+|[[File:Decorations Half Pink Heart Wall.png|80x60px|center|Half Pink Heart Wall]]
+|Half Pink Heart Wall
+|
+|{{$|180}}
+|-
+|[[File:Decorations Ceiling Heart Balloons.png|80x60px|center|Ceiling Heart Balloons]]
+|Ceiling Heart Balloons
+|
+|Free
+|-
+|[[File:Decorations Romantic Side Table.png|80x60px|center|Romantic Side Table]]
+|Romantic Side Table
+|
+|{{$|200}}
+|-
+|[[File:Decorations Ceiling Fairy Lights.png|80x60px|center|Ceiling Fairy Lights]]
+|Ceiling Fairy Lights
+|
+|{{$|214}}
+|-
+|[[File:Decorations Wax Floor Candles.png|80x60px|center|Wax Floor Candles]]
+|Wax Floor Candles
+|
+|{{$|250}}
+|-
+|[[File:Decorations Special Event Cake.png|80x60px|center|Special Event Cake]]
+|Special Event Cake
+|
+|{{$|500}}
+|-
+|[[File:Decorations Romantic Floral Curtains.png|80x60px|center|Romantic Floral Curtains]]
+|Romantic Floral Curtains
+|
+|Free
+|-
+|data-row-id="1"| [[File:Decorations Special Event Cake Upgraded.png|80x60px|center|Special Event Cake]]
+|Special Event Cake
+|
+|Free
+|-
+|[[File:Decorations Romantic Topping Skins.png|80x60px|center|Romantic Topping Skins]]
+|Romantic Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Blooming Mascot.png|80x60px|center|Blooming Mascot]]
+|Blooming Mascot
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations Terracotta Pot.png|80x60px|center|Terracotta Pot]]
+|Terracotta Pot
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Slice of Valentine Set.png|80x60px|center|Slice of Valentine Set]]
+|Slice of Valentine Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Table Bud Vase.png|80x60px|center|Table Bud Vase]]
+|Table Bud Vase
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Bucket of Flowers.png|80x60px|center|Bucket of Flowers]]
+|Bucket of Flowers
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Floral Round Table.png|80x60px|center|Floral Round Table]]
+|Floral Round Table
+|
+|{{$|200}}
+|-
+|[[File:Decorations Hanging Flower Vine.png|80x60px|center|Hanging Flower Vine]]
+|Hanging Flower Vine
+|
+|{{$|214}}
+|-
+|[[File:Decorations Tiffany Glass Frame.png|80x60px|center|Tiffany Glass Frame]]
+|Tiffany Glass Frame
+|
+|{{$|300}}
+|-
+|[[File:Decorations Mint Floral Wall.png|80x60px|center|Mint Floral Wall]]
+|Mint Floral Wall
+|
+|{{$|214}}
+|-
+|[[File:Decorations Berry Checkers.png|80x60px|center|Berry Checkers]]
+|Berry Checkers
+|
+|{{$|214}}
+|-
+|[[File:Decorations Cupid's Arrow.png|80x60px|center|Cupid's Arrow]]
+|Cupid's Arrow
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Giant Tulip.png|80x60px|center|Giant Tulip]]
+|Giant Tulip
+|Serve 180 happy customers
+| Free
+|-
+|[[File:Decorations Lovely Bunny Tip Jar.png|80x60px|center|Lovely Bunny Tip Jar]]
+|Lovely Bunny Tip Jar
+|Complete the "Will You Marry Me?" story
+| Free
+|}
+</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+Valentine's Day 2023 promo.png|Promo for the event
+Valentine's Day 2023 Deco promo.png|Promo for the event
+Valentine's Day 2023 Premium Deco promo.png|Promo for the event
+Valentine's Day 2022 introduction.png|Starting the event
+Valentine's Day 2023 Valentine's Event incomplete.png|The full activity list for the Valentine's Day Event. The decorations are for both the Valentine's Day and Carnival Events
+</gallery>
+
+== Trivia ==
+*The prices of some decorations being {{$|214}} is a reference to the date of Valentine's Day written in the US American date format, i.e. 2/14.
+
+==References==
+<references/>
+
+[[Category:Events]]
+[[Category:2023 events]]
+[[Category:Valentine's Day]]

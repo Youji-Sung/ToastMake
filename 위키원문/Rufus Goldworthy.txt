@@ -1,0 +1,74 @@
+TITLE: Rufus Goldworthy
+TS: 2025-06-13T16:51:10Z
+{{About|the second homeless character who appears in Chapter 1|the other homeless character|Homeless Buddy}}
+{{Character
+| title = Rufus Goldworthy
+| image = <gallery>
+Character Profile RufusGoldworthy.png|Default
+Character Profile RufusGoldworthy2.png|ZaZoom CEO
+</gallery>
+| name = Rufus Goldworthy
+| relationships = [[Buddy]] (close friend){{Ref|Artbook|41}}
+| species = Human
+| gender = Male
+| affiliation = ZaZoom
+| occupation = ZaZoom founder and CEO
+| appearances = * [[Chapter 1]]
+* [[Chapter 2]]
+* [[Chapter 3]] (mentioned)
+| birthday = May 18<ref>[https://x.com/goodpizzagame/status/1924118297596792934 Rufus Goldworthy's birthday announcement (Twitter)]</ref>
+| height = 173&nbsp;cm{{Ref|Artbook|41}}
+}}
+{{Quote|But wouldn’t you do whatever it took to turn a dream into reality?}}
+'''Rufus Goldworthy''' is the second homeless [[:Category:Supporting characters|character]] you meet who makes his first appearance in [[Chapter 1]]. He returns in [[Chapter 2]] to pitch an idea for a new app and is briefly mentioned at the beginning of [[Chapter 3]]. He is the founder of [[ZaZoom]] and the company's CEO.
+
+== Appearance ==
+He has light brown hair parted to the left and an unkempt beard. He wears a dark brown, worn jacket over a gray shirt.
+
+If he is successful in [[Walkthrough:Chapter 2#Rufus Goldworthy|launching his startup business]], he shows up with a fresh haircut and trimmed beard. He will be wearing a blue dress shirt with a pair of black aviator sunglasses hanging from the front pocket.
+
+== Personality ==
+Rufus has shown himself to be a straightforward, honest, and generous person. He admits early on that he is trying to get his life back together and asks for help. Later, if you help him with his startup business, he shows he is willing to pay back your kindness even if it means he will have to find a new place to sleep and skip meals for a month. Once his business takes off, he ultimately reimburses more than your initial investment to show his gratitude.
+
+== History ==
+<!-- Section needs expansion -->
+It is not revealed how he became homeless, but during a [[Pizza News Network]] story about him an anchor says he has been homeless for years.
+
+== Plot ==
+=== Chapter 1 ===
+{{See also|Walkthrough:Chapter 1}}
+Rufus comes to the pizzeria several times in Chapter 1. Each time, he will ask for a free pizza as he does not have the means to support himself yet. Near the end of the chapter, he will visit once more and say that things are a lot better, and he will give you {{$|50}} for helping him out.
+
+=== Chapter 2 ===
+{{See also|Walkthrough:Chapter 2}}
+Rufus will make another appearance in Chapter 2, although he is no longer begging for food. He will ask for a pizza on the house to help him collect data for an app idea he has come up with recently. On his next visit to the pizzeria, Rufus will say he has hit a major breakthrough thanks to the pizza, but he needs {{$|100}} to help ''Pizzapedia'' finally get its worldwide release.<ref>Although not explained in the story, ''Pizzapedia'' is most likely an encyclopedia of pizzas that users can browse through, similar to the in-game [[Recipe Book]].</ref>
+
+The next time Rufus returns, he has bad news. Unfortunately, things did not pan out with the app release. He offers {{$|50}} back, otherwise you can let him keep the money. If he keeps it, he will be grateful, saying he will not have to find a new place to sleep or skip meals that month.
+
+When Rufus returns again, he announces that he has come up with another business idea. He asks for {{$|150}} to get it going. His new idea is for a delivery app, which he is more than confident will be a success. If given money, Rufus will thank you profusely and give you a poster advertising the upcoming app to hang on the wall of the pizzeria, unlocking the '''ZaZoom Poster'''.
+
+On his last visit, Rufus shows up to the pizzeria with a clean haircut and sporting new clothes. He thanks you once more, admitting if it was not for your help, he might still be living on the streets. He will give you {{$|340}} at the end for helping him get his new app off the ground, which he says will do wonders for the pizzeria's business.
+
+=== Chapter 3 ===
+He is mentioned in [[Chapter 3]] when you receive the free Pizza Warmer [[Upgrades|upgrade]] and [[ZaZoom app]] on the [[MyPad]].
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Characters RufusGoldworthy-001.jpg|First meeting in Chapter 1
+Characters RufusGoldworthy-002.jpg|Collecting data and asking for a pizza in Chapter 2
+Characters RufusGoldworthy-003.jpg|Giving you a free poster in Chapter 2
+Characters RufusGoldworthy-004.jpg|Announcing the app's success in Chapter 2
+</gallery>
+
+== References and notes ==
+<references />
+
+[[Category:Supporting characters]]
+[[Category:Chapter 1 characters]]
+[[Category:Chapter 2 characters]]
+[[Category:Allies]]
+[[pl:Rufus Goldworthy]]
+[[pt-br:Rufus Goldworthy]]

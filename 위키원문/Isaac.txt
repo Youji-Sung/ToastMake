@@ -1,0 +1,45 @@
+TITLE: Isaac
+TS: 2026-06-02T21:56:57Z
+{{Character
+| title = Isaac
+| image = <gallery>
+Character Profile Isaac.png|Default
+Character Profile Isaac PPS2.png|Pizza Pass S2
+Character Profile Isaac Children's Day.png|Children's Day
+</gallery>
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = 
+| likes = [[Parker McDough]] (hero)
+| dislikes =
+| affiliation = [[Wheatfield Elementary School]]
+| occupation = Student
+| allies =
+| enemies = 
+| appearances = * [[Pizza Pass - Season 2]]
+* Little Ovenists Event ([[Little Ovenists Event (2025)|2025]], [[Little Ovenists Event (2026)|2026]])
+| height = }}
+'''Isaac''' is a [[:Category:Characters|character]] that appears randomly as a regular customer. In the [[Pizza Pass - Season 2|second season]] of the Pizza Pass [[event]], it is revealed he is a fan of [[Parker McDough]], even considering him a hero, and aspires to be a pizzeria mascot like Parker.
+
+==Appearance==
+Isaac is a young boy with fair skin and blonde hair. He has small wide eyes, flat blonde eyebrows, and a small nose. He wears a horizontal-striped teal shirt and matching beanie. In the second season of Pizza Pass, he is shown holding a small gold-colored triangular flag featuring Parker McDough in his default costume.
+
+==Personality==
+
+==Plot==
+===Pizza Pass - Season 2===
+{{Main|Pizza Pass - Season 2}}
+Knowing that his idol, Parker McDough, works for you, Isaac is very happy when he eats in your pizzeria. However, he is so nervous when he finally gets to meet Parker. The next day, they meet once again. He tells Parker about his dreams and they both share a [[:Category:Fungi|fungi]] pizza together.
+
+==Gallery==
+<gallery spacing="small">
+Pizza Pass S2 Isaac in pizzeria.png|Isaac's first appearance as a character in [[Pizza Pass - Season 2]]
+Pizza Pass S2 Parker and Isaac meet.png|Isaac and his hero, Parker McDough, finally meet each other
+Isaac introduces himself.png|Isaac introducing himself
+</gallery>
+[[Category:Event characters]]
+[[Category:Pizza Pass]]
+[[Category:Regular characters]]

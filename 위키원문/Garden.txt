@@ -1,0 +1,358 @@
+TITLE: Garden
+TS: 2026-11-30T12:34:00Z
+The '''Garden''' is unlocked on Day 13 of [[Chapter 1]] and is where harvestables can be planted. It is accessible from both the start and side menus.
+
+== Acquisition ==
+The Garden is unlocked on Day 13 of [[Chapter 1]]. New topping types can be planted as they are acquired through normal game progression.
+
+== Gameplay ==
+=== Garden beds ===
+Garden beds are where seeds can be planted. At the start, only two garden beds will be available. The third and fourth garden beds are available after [[#Upgrades|upgrading the garden]]. The fourth bed became available in version 4.26.0.<ref>[https://twitter.com/goodpizzagame/status/1674468464243646464 GPGP version 4.26.0 features (Twitter)]</ref>
+
+=== Buying seeds ===
+Seeds are bought from the Shop using [[Currency|Pizza Funds]]. You can buy four seeds of each plant you can plant in the Seeds section. The list can be refreshed up to five times per real-life day; the first time is free, while the rest cost 1 [[Pizza Gem]] each time. You can only refresh the list once you buy at least one thing from it.
+
+{| class="article-table sortable"
+!  class="unsortable" | Image
+! Seed Name
+! Price/Seed
+|-
+| [[File:Seeds Eggplant.png|80x60px|center|Eggplant]]
+| Eggplant
+| {{$|2.50}}
+|-
+| [[File:Seeds Olive.png|80x60px|center|Olive]]
+| Olive
+| {{$|3}}
+|-
+| [[File:Seeds Onion.png|80x60px|center|Onion]]
+| Onion
+| {{$|3}}
+|-
+| [[File:Seeds Bell Pepper.png|80x60px|center|Bell Pepper]]
+| Bell Pepper
+| {{$|3.50}}
+|-
+| [[File:Seeds Basil.png|80x60px|center|Basil]]
+| Basil
+| {{$|1.50}}
+|-
+| [[File:Seeds Garlic.png|80x60px|center|Garlic]]
+| Garlic
+| {{$|7}}
+|-
+| [[File:Seeds Tomato.png|80x60px|center|Tomato]]
+| Tomato
+| {{$|6}}
+|-
+| [[File:Seeds Jalapeno.png|80x60px|center|Jalapeno]]
+| Jalapeno
+| {{$|8}}
+|-
+| [[File:Seeds Fig.png|80x60px|center|Fig]]
+| Fig
+| {{$|8.50}}
+|-
+| [[File:Seeds Zucchini.png|80x60px|center|Zucchini]]
+| Zucchini
+| {{$|7.50}}
+|-
+| [[File:Seeds Artichoke.png|80x60px|center|Artichoke]]
+| Artichoke
+| {{$|10.50}}
+|-
+| [[File:Seeds Avocado.png|80x60px|center|Avocado]]
+| Avocado
+| {{$|4.50}}
+|-
+| [[File:Seeds Peach.png|80x60px|center|Peach]]
+| Peach
+| {{$|11.50}}
+|-
+| [[File:Seeds Apple.png|80x60px|center|Apple]]
+| Apple
+| {{$|11.50}}
+|-
+| [[File:Seeds Pumpkin.png|80x60px|center|Pumpkin]]
+| Pumpkin
+| {{$|8.50}}
+|}
+
+=== Growth time ===
+When seeds are planted in a garden bed, they will take real time to fully grow, after which the player gets about 50 pieces of the grown ingredient per plant. Buying the refined seeds upgrade for each plant will make each plant give about 60 pieces and grow 10% faster. The player can also purchase some fertilizer for {{$|3|PG}} to speed up the growth time. As of version 5.35.0, each regular seed or refined seeds allow you to harvest around 50 or 60 pieces of topping per plant respectively, instead of a consistent number of 50 or 60.
+
+{| class="article-table sortable"
+! rowspan=2|Plant Name
+! colspan=2|Mobile
+! colspan=2|Steam
+|-
+! Regular Seeds
+! Refined Seeds
+! Regular Seeds
+! Refined Seeds
+|-
+| Eggplant
+| 10 hours
+| 9 hours
+| 2 h 30 min
+| 2 h 15 min
+|-
+| Olive
+| 5 hours
+| 4 h 30 min
+| 1 h 15 min
+| 1 h 7 min 30 s
+|-
+| Onion
+| 5 hours
+| 4 h 30 min
+| 1 h 15 min
+| 1 h 7 min 30 s
+|-
+| Bell Pepper
+| 5 hours
+| 4 h 30 min
+| 1 h 15 min
+| 1 h 7 min 30 s
+|-
+| Basil
+| 8 hours
+| 7 h 12 min
+| 2 hours
+| 1 h 48 min
+|-
+| Garlic
+| 12 hours
+| 10 h 48 min
+| 3 hours
+| 2 h 42 min
+|-
+| Tomato
+| 10 hours
+| 9 hours
+| 2 h 30 min
+| 2 h 15 min
+|-
+| Jalapeno
+| 8 hours
+| 7 h 12 min
+| 2 hours
+| 1 h 48 min
+|-
+| Fig
+| 6 hours
+| 5 h 24 min
+| 1 h 30 min
+| 1 h 21 min
+|-
+| Zucchini
+| 6 hours
+| 5 h 24 min
+| 1 h 30 min
+| 1 h 21 min
+|-
+| Artichoke
+| 6 hours
+| 5 h 24 min
+| 1 h 30 min
+| 1 h 21 min
+|-
+| Avocado
+| 6 hours
+| 5 h 24 min
+| 1 h 30 min
+| 1 h 21 min
+|-
+| Peach
+| 10 hours
+| 9 hours
+| 2 h 30 min
+| 2 h 15 min
+|-
+| Apple
+| 10 hours
+| 9 hours
+| 2 h 30 min
+| 2 h 15 min
+|-
+|Pumpkin
+|10 hours
+|9 hours
+|2 h 30 min
+|2 h 15 min
+|}
+
+=== Weeding beds ===
+[[File:Garden Basil bed with one weed.png|thumb|A bed of [[Basil]] plants with one of them having a weed (circled with red).]]
+Occasionally, you can find weeds in your garden bed. To weed them out, you only need to tap on it. You don't have to worry about not weeding them, as whether you do it or not has no consequences to your plants. However, getting rid of weeds allow you to earn some rewards, such as Pizza Funds and seeds.
+
+== Upgrades ==
+Starting version 4.8.6.,<ref>[https://twitter.com/goodpizzagame/status/1549482419937390594?s=20&t=gDNqIVtCEHikQ3wmc25bkg Update 4.8.6 Promotion (Twitter)]</ref> you can purchase upgrades for the Garden after completing the following tasks:
+#Harvest 300 plants.
+#Serve 300 pizzas with ingredients from the Garden.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Description
+! scope="col" |Mobile Cost
+! scope="col" |Steam Cost
+|-
+|[[File:Upgrades Extra Bed.png|80x60px|center|Third Bed]]
+|Third Bed
+|More space to plant!
+|{{$|25|PG}}
+|{{$|25|PG}}
+|-
+|[[File:Upgrades Extra Bed.png|80x60px|center|Fourth Bed]]
+|Fourth Bed
+|More space to plant!
+|{{$|40|PG}}
+|{{$|40|PG}}
+|-
+|[[File:Upgrades Refined Eggplant Seeds.png|80x60px|center|Refined Eggplant Seeds]]
+|Refined Eggplant Seeds
+|Produce more eggplant.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Tomato Seeds.png|80x60px|center|Refined Tomato Seeds]]
+|Refined Tomato Seeds
+|Produce more sliced tomato.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Basil Seeds.png|80x60px|center|Refined Basil Seeds]]
+|Refined Basil Seeds
+|Produce more basil.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Jalapeno Seeds.png|80x60px|center|Refined Jalapeno Seeds]]
+|Refined Jalapeno Seeds
+|Produce more jalapeno.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Garlic Seeds.png|80x60px|center|Refined Garlic Seeds]]
+|Refined Garlic Seeds
+|Produce more garlic.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Onion Seeds.png|80x60px|center|Refined Onion Seeds]]
+|Refined Onion Seeds
+|Produce more onion.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Olive Seeds.png|80x60px|center|Refined Olive Seeds]]
+|Refined Olive Seeds
+|Produce more olive.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Bell Pepper Seeds.png|80x60px|center|Refined Bell Pepper Seeds]]
+|Refined Bell Pepper Seeds
+|Produce more bell pepper.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Avocado Seeds.png|80x60px|center|Refined Avocado Seeds]]
+|Refined Avocado Seeds<ref name="avolicense">Obtain the Avocado License in Bonfyre Fest (2023) to unlock</ref>
+|Produce more avocado.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Fig Seeds.png|80x60px|center|Refined Fig Seeds]]
+|Refined Fig Seeds<ref name="figlicense">Obtain the Fig License by accepting [[Octavia Bell|Octavia]]'s first challenge to unlock</ref>
+|Produce more figs.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Zucchini Seeds.png|80x60px|center|Refined Zucchini Seeds]]
+|Refined Zucchini Seeds<ref name="zucchinilicense">Obtain the Zucchini License to unlock</ref>
+|Produce more zucchini.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Artichoke Seeds.png|80x60px|center|Refined Artichoke Seeds]]
+|Refined Artichoke Seeds<ref name="artichokelicense">Obtain the Artichoke License to unlock</ref>
+|Produce more artichoke.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Green Thumb.png|80x60px|center|Green Thumb]]
+|Green Thumb
+|Receive a free fertilizer every 48 plants harvested!
+| {{$|40|PG}}
+| {{$|40|PG}}
+|-
+|[[File:Upgrades Refined Peach Seeds.png|80x60px|center|Refined Peach Seeds]]
+|Refined Peach Seeds<ref name="peach">Unlock [[Peach]] in [[Pizza Pass - Season 3]]</ref>
+|Produce more peach.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Apple Seeds.png|80x60px|center|Refined Apple Seeds]]
+|Refined Apple Seeds<ref name="apple">Unlock [[Apple]] in [[Pizza Pass - Season 4]]</ref>
+|Produce more apple.
+| {{$|500}}
+| {{$|500}}
+|-
+|[[File:Upgrades Refined Pumpkin Seeds.png|80x60px|center|Refined Pumpkin Seeds]]
+|Refined Pumpkin Seeds<ref name="pumpkin">Unlock [[Pumpkin]] in [[Feast of Friendship (2026)]]</ref>
+|Produce more pumpkin.
+| {{$|500}}
+| {{$|500}}
+|}
+
+== Decorations ==
+{{Main|Decorations#Garden}}
+After finishing Chapter 4, garden decorations will become available and players can customize their Garden area with different items. Similar to pizzeria decorations, garden items cannot be moved and are placed in specific locations.
+
+== Related achievements ==
+{{Related achievements}}
+
+== PNN Broadcasts ==
+<gallery spacing="small">
+PNN Gardening1.png|If you have a garden or the ability to start one, we highly recommend going out and getting your hands dirty!
+PNN Gardening2.png|Studies show that gardening is not only a great way to get cheap organic produce, but it also helps lower stress!
+</gallery>
+
+== Gallery ==
+<gallery spacing="small">
+Garden 4 beds full.png|A fully-planted garden with four beds
+Garden seeds UI.png|The seeds section in the garden shop
+</gallery>
+
+===Beds===
+<gallery spacing="small">
+Garden Olive Bed.png|A garden bed full of olive plants
+Garden Onion Bed.png|A garden bed full of onion plants
+Garden Bell Pepper Bed.png|A garden bed full of bell pepper plants
+Garden Basil Bed.png|A garden bed full of basil plants
+Garden Eggplant Bed.png|A garden bed full of eggplants
+Garden Garlic Bed.png|A garden bed full of garlic plants
+Garden Tomato Bed.png|A garden bed full of tomato plants
+Garden Jalapeno Bed.png|A garden bed full of jalapeno plants
+Garden Fig Bed.png|A garden bed full of fig plants
+Garden Zucchini Bed.png|A garden bed full of zucchini plants
+Garden Artichoke Bed.png|A garden bed full of artichoke plants
+Garden Avocado Bed.png|A garden bed full of avocado plants
+Garden Pumpkin Bed.png|A garden bed full of pumpkin plants
+Garden Peach Bed.png|A garden bed full of peach plants
+Garden Apple Bed.png|A garden bed full of apple plants
+</gallery>
+
+== Trivia ==
+* The Garden was first introduced in the [[Summer Event (2020)|2020 Summer Event]] by [[Plant Lady]]. During the event, players could plant [[Eggplant]], [[Basil]] for [[Pesto Sauce]], and Tomatoes for [[Tomato Sauce]]. It later became a permanent feature after the release of [[Chapter 4]].
+* The Garden used to be unlocked in Chapter 4, until version 5.35.2 made it available in Chapter 1.
+* [[Olive]], [[Onion]], and [[Bell Pepper]] were able to be planted starting from version 4.26.0 (mobile; 1.26.0 on Steam).
+* As of version 5.34.0, the only plants you cannot plant in the garden are [[Pineapple]] and [[Corn]].
+
+== References and notes ==
+<references/>
+
+[[Category:Garden]]
+[[fr:Jardin]]
+[[pl:Ogród]]

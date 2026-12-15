@@ -1,0 +1,246 @@
+TITLE: Thankful Hearts (2021)
+TS: 2025-09-04T21:44:02Z
+'''Thankful Hearts''' was the name of the 2021 Autumn [[event]] and the first event of its kind. It was available from November 23, 2021 until December 6, 2021.<ref>[https://twitter.com/goodpizzagame/status/1460809230676488197?s=20 Thankful Hearts 2021 promotion (Twitter)]</ref>
+
+The event was available in the 4.1.0 update and was accessible in the Story app on the [[MyPad]].
+
+== Story ==
+In the beginning of each in-game day, you received an order request from a customer to make a pizza for someone they were thankful for. There were seven requests in total and you had to complete the previous request to progress. If you could not correctly make the order, you had to restart the day until it was correct. When you completed all requests, one of the game's developers visited the pizzeria, rewarding you the '''Autumn Box'''.
+
+=== Character appearances ===
+*[[Owen]]
+*[[Ollie Gaden]]
+*[[Ollie Gaden's mother]]
+*Dog Owner
+*[[Kimmy Slice]]
+*Robbed Lady
+
+== List of orders ==
+{{Main|List of orders#Autumn Event 2021}}
+
+== Event activities ==
+{| class="article-table"
+! Level
+! Make 25 Pizzas
+! Play 8 Game Days
+! Earn 500 Pizza Funds
+|-
+| 1 || {{$|1|OT}} || {{$|1|OT}} || {{$|1|OT}}
+|-
+| 2 || {{$|10}} || {{$|10}} || {{$|10}}
+|-
+| 3 || {{$|3|PG}} || {{$|3|PG}} || {{$|3|PG}}
+|-
+| 4 || {{$|25}} || {{$|25}} || {{$|25}}
+|-
+| 5 || {{$|40}} || {{$|40}} || {{$|40}}
+|-
+| 6 || {{$|10|PG}} || {{$|10|PG}} || {{$|10|PG}}
+|-
+| '''Grand Prize''' || {{Icon|Currency Tip-Jar.png}} +50% tips for 24 hours || {{Icon|Decorations Victorian Grey.png}} Victorian Grey || {{Icon|Decorations Cozy Autumn Wall.png}} Cozy Autumn Wall
+|}
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Table Dried Wheat.png|80x60px|center|Table Dried Wheat]]
+|Table Dried Wheat
+|
+|{{$|50}}
+|-
+|[[File:Decorations Dry Flower Tip Jar.png|80x60px|center|Dry Flower Tip Jar]]
+|Dry Flower Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Autumn Wreath.png|80x60px|center|Autumn Wreath]]
+|Autumn Wreath
+|
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Leaf Open.png|80x60px|center|Autumn Leaf Open]]
+|Autumn Leaf Open
+|
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Cornucopia.png|80x60px|center|Autumn Cornucopia]]
+|Autumn Cornucopia
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Ancient Plant Pot.png|80x60px|center|Autumn Ancient Plant Pot]]
+|data-row-id="1" |Autumn Cornucopia
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Pumpkin String Lights.png|80x60px|center|Pumpkin String Lights]]
+|Pumpkin String Lights
+|
+|{{$|200}}
+|-
+|[[File:Decorations Cozy Table Set.png|80x60px|center|Cozy Table Set]]
+|Cozy Table Set
+|
+|{{$|200}}
+|-
+|[[File:Decorations Edging Pumpkins.png|80x60px|center|Edging Pumpkins]]
+|Edging Pumpkins
+| Unlock the [[Garden]]
+|{{$|50}}
+|-
+|[[File:Decorations Icelandic Rug.png|80x60px|center|Icelandic Rug]]
+|Icelandic Rug
+| Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Patio Deck.png|80x60px|center|Autumn Patio Deck]]
+|Autumn Patio Deck
+| Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Cheeky Scarecrow.png|80x60px|center|Cheeky Scarecrow]]
+|Cheeky Scarecrow
+| Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Garden Haystack.png|80x60px|center|Garden Haystack]]
+|Garden Haystack
+| Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Purple Flower Barrel.png|80x60px|center|Purple Flower Barrel]]
+|Purple Flower Barrel
+| Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Autumn Stepping Stones.png|80x60px|center|Autumn Stepping Stones]]
+|Autumn Stepping Stones
+| Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Tickseed Flower Bushes.png|80x60px|center|Tickseed Flower Bushes]]
+|Tickseed Flower Bushes
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Golden Maple Trees.png|80x60px|center|Golden Maple Trees]]
+|Golden Maple Trees
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Wooden Ranch Fence.png|80x60px|center|Wooden Ranch Fence]]
+|Wooden Ranch Fence
+| Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Autumn Box.png|80x60px|center|Autumn Box]]
+|Autumn Box
+| Complete all Thankful Hearts 2021 Story app quests
+|Free
+|-
+|[[File:Decorations Victorian Grey.png|80x60px|center|Victorian Grey]]
+|Victorian Grey
+| Play 48 in-game days during the Thankful Hearts 2021 event
+|Free
+|-
+|[[File:Decorations Cozy Autumn Wall.png|80x60px|center|Cozy Autumn Wall]]
+|Cozy Autumn Wall
+| Earn {{$|3,000}} during the Thankful Hearts 2021 event
+|Free
+|}
+</table-progress-tracking>
+
+== Decoration Boost ==
+During the 14 days of Thankful Hearts, there were Decor Boosts where you got boosts based on how many Autumn decorations you collected in the pizzeria and in the [[garden]]. In the pizzeria, the more pizzeria Autumn decorations you collected, the more tips you earned and the longer customers happiness lasted. In the garden, the more garden Autumn decorations you collected, the more amount per plant you could harvest and the faster the plants could be harvested. These boosts wore off when Thankful Hearts was over, but the decorations stayed.
+
+{| class="article-table sortable"
+! Item
+! Decoration Boost
+|-
+| Table Dried Wheat
+| Customer Happiness duration +4%
+|-
+| Dry Flower Tip Jar
+| Tip Amount increase +10%
+|-
+| Autumn Wreath
+| Tip Amount increase +4%
+|-
+| Autumn Leaf Open
+| Customer Happiness duration +6%
+|-
+| Autumn Cornucopia
+| Tip Amount increase +8%
+|-
+| Ancient Plant Pot
+| Customer Happiness duration +10%
+|-
+| Pumpkin String Lights
+| Tip Amount increase +6%
+|-
+| Cozy Table Set
+| Customer Happiness duration +8%
+|-
+| Autumn Box
+| Customer Happiness duration +7%
+|-
+| Victorian Grey
+| Tip Amount increase +6%
+|-
+| Cozy Autumn Wall
+| Tip Amount increase +6%
+|}
+
+== Gallery ==
+=== Requests ===
+<gallery spacing="small">
+Thankful Hearts 2021 Owen1.png|Owen in the pizzeria
+Thankful Hearts 2021 Owen2.png|Owen giving you {{$|5|OT}}
+Thankful Hearts 2021 A+ Kid1.png|A+ kid's request
+Thankful Hearts 2021 Mom1.png|The Kid's mom in the pizzeria
+Thankful Hearts 2021 Mom2.png|The mom's request
+Thankful Hearts 2021 Dog Owner1.png|The dog owner's request
+Thankful Hearts 2021 Dog Owner2.png
+Thankful Hearts 2021 Kimmy Slice1.png|[[Kimmy Slice]] in the pizzeria
+Thankful Hearts 2021 Kimmy Slice2.png|[[Kimmy Slice]]'s request
+Thankful Hearts 2021 Robbed Lady1.png|The robbed lady in the pizzeria
+Thankful Hearts 2021 Robbed Lady2.png|The lady describing her situation
+Thankful Hearts 2021 Robbed Lady3.png
+Thankful Hearts 2021 Robbed Lady4.png|The lady's request and her description of the person who helped her
+Thankful Hearts 2021 Dev1.png|One of the game's developers giving us a present
+Thankful Hearts 2021 Dev2.png
+Thankful Hearts 2021 Dev3.png
+Thankful Hearts 2021 Dev4.png
+</gallery>
+
+=== Story App ===
+<gallery spacing="small">
+Thankful Hearts 2021 Story Owen.png
+Thankful Hearts 2021 Story A+ Kid.png
+Thankful Hearts 2021 Story Mom.png
+Thankful Hearts 2021 Story Dog Owner.png
+Thankful Hearts 2021 Story Kimmy Slice.png
+Thankful Hearts 2021 Story Robbed Lady.png
+Thankful Hearts 2021 Story Robbed Lady2.png
+Thankful Hearts 2021 Story Complete.png|The Thankful Hearts 2021 Story App with all quests completed
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Thankful Hearts 2021 Event Incomplete.png|An incomplete Thankful Hearts 2021 event activity list
+Thankful Hearts 2021 Decor Boost Pizzeria.png|The promo for the Thankful Hearts 2021 Deco Boost for the pizzeria
+Thankful Hearts 2021 Decor Boost Garden.png|The promo for the Thankful Hearts 2021 Deco Boost for the [[garden]]
+Thankful Hearts 2021 Over Dialogue Box.png|Ending dialogue box
+</gallery>
+
+== References ==
+<references />
+[[Category:Events]]
+[[Category:Autumn]]
+[[Category:2021 events]]

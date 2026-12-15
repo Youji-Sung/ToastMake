@@ -1,0 +1,42 @@
+TITLE: Pippin
+TS: 2025-12-23T19:26:10Z
+{{Character
+| title = Pippin
+| image = Character Profile Pippin.png
+| caption =
+| nicknames =
+| species = Penguin
+| birthday = 
+| gender = Female
+| relationships =
+| likes = *[[Olive]] pizzas
+| dislikes =
+| affiliation =
+| occupation =
+| allies =
+| enemies =
+| appearances = Winter Festival ([[Winter Festival (2023)|2023]], [[Winter Festival (2024)|2024]], [[Winter Festival (2025)|2025]])
+}}
+'''Pippin the Penguin''' is one of the seven animal friends that first visited Pizza City in the [[Winter Festival (2023)|2023 Winter Festival]] [[event]] and appeared if [[Olive]] was unlocked. She appears again in [[Winter Festival (2024)]].
+
+== Appearance ==
+Pippin is a small black-and-white feathered penguin. She has large eyes, curved eyebrows, rosy cheeks, an orange beak and feet, and black flippers. She wears red-and-white earmuffs, a red-and-gray patterned scarf around her neck, and red mittens with white fuzzy cuffs over her flippers.
+
+== Plot ==
+Pippin first visited your pizzeria telling you that she was very excited to be vacationing in Pizza City. She told you that there was so much to do.
+
+In [[Winter Festival (2023)]], if you gave her {{$|45|HE}}, she would give you a '''Pippin Poster''' in return. If you give her {{$|45|HE}} in [[Winter Festival (2024)|Winter Festival]], she will give you '''Table Pippin'''.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Pippin Thanks 01.png|Pippin saying thank you 1
+Pippin Thanks 02.png|Pippin saying thank you 2
+Pippin Thanks 03.png|Pippin saying thank you 3
+Pippin Thanks 04.png|Pippin saying thank you 4
+</gallery>
+
+[[Category:Event characters]]
+[[Category:Christmas]]

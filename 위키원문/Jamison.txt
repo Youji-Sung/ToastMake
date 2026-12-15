@@ -1,0 +1,30 @@
+TITLE: Jamison
+TS: 2025-10-17T13:24:43Z
+{{Character
+| image = Character Profile Jamison.png
+| title = Jamison
+| species = Human
+| gender = Male
+| appearances = Random
+}}
+'''Jamison''', also called '''Jami''', is a special [[:Category:Characters|character]] introduced in Version 4.25.1 (Mobile) or 1.25.1 (Steam).<ref name="4251releasenotes">[https://twitter.com/goodpizzagame/status/1668723865369956354 Version 4.25.1 release notes (Twitter)]</ref> He is a character created by Reddit user u/lvrboyjpg, the winner of ''Good Pizza, Great Pizza''<nowiki>'</nowiki>s Character Contest.<ref name="charactercontestwinner">[https://twitter.com/goodpizzagame/status/1649600274233982977 GPGP Character Contest winner and runner up announcement (Twitter)]</ref>
+
+== Appearance ==
+Jamison is a man of short, stocky build. He has fair skin, small eyes, thick eyebrows, and a large round nose. He has a short Hollywoodian beard with sideburns. His dark brown curly hair is covered by a green baseball cap, which features a pepperoni pizza and what appears to be a wing behind it, with one of the seven pepperoni pieces replaced with a star. He wears a mint-green Hawaiian shirt with a white t-shirt underneath it.
+
+== Orders ==
+{{Main|List of orders#Jamison}}
+Jamison has three special orders when he first visits your pizzeria. After making the three orders, Jamison will still visit your pizzeria just like a regular customer and continue to order pizzas.
+
+== Gallery ==
+<gallery spacing="small">
+Jamison introducing himself.png|Jamison introduces himself the first time he visits your pizzeria
+</gallery>
+
+== Trivia ==
+*Jamison's nose is smaller in his original design.<ref name="charactercontestwinner"/>
+*His hat is based on a green New England Patriots hat the real-life Jamison wore, borrowing the star on the tricorne hat from the Patriots logo and replacing the "waving flag" with wings.<ref name="charactercontestwinner"/>
+
+== References ==
+<references/>
+[[Category:Regular characters]]

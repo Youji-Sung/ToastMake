@@ -1,0 +1,16 @@
+{
+  "_note": "data/에 없고 기획서 본문에만 있는 규칙 값. 기획서 '정답과 회계'와 '말이 두 가지로 들리는 다섯 주문' 표, 검수/proto.py RULES에서 옮겼다. data에 정식 필드가 생기면 이 파일을 지운다.",
+  "houseMenu": "우리집",
+  "houseDefaultMenu": "출근",
+  "freeMenu": "자유",
+  "freePriceMenu": "출근",
+  "plainBread": "식빵",
+  "tagMenus": { "해물전부": "해물", "밭전부": "밭", "고기전부": "고기" },
+  "also": {
+    "s54": { "index": 1, "patch": { "menu": "달토끼", "changes": ["~배"] } },
+    "g58_2": { "index": 0, "patch": { "press": true } },
+    "g58_3": { "index": 0, "patch": { "press": true } },
+    "g22_3": { "index": 0, "patch": { "toast": "바삭" } },
+    "g40_3": { "index": 0, "patch": { "changes": ["+고추", "+고추"] } }
+  }
+}

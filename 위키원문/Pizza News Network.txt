@@ -1,0 +1,46 @@
+TITLE: Pizza News Network
+TS: 2026-09-10T18:04:05Z
+{{CustomTabs
+|tab1=Overview
+|tab2=Broadcasts
+}}
+
+{{Group
+| image = Group PNN-logo.png
+| aliases = PNN
+| type = News station
+| appearances = * [[Chapter 1]]
+* [[Chapter 2]]
+* [[Chapter 3]]
+* [[Chapter 4]]
+* [[Lunar New Year]]
+* [[Mother's Day]]
+* [[Summer Event|Summer Event (2020)]]
+* [[Monster Mash]]
+* [[Thankful Hearts]]
+}}
+{{Quote|That's all for today. Good pizza, great pizza.}}
+'''Pizza News Network''', also known by the acronym '''PNN''', is a fictional [[:Category:Groups and organizations|organization]] in the game and advertises itself as the first newscast about all things pizza. It makes its first appearance in [[Chapter 1]] at the beginning of Day 2.
+
+== Gameplay ==
+PNN makes an appearance every in-game day starting Chapter 1, Day 2. Its segments are scheduled before each game day (or before 12:00 PM in-game time). In a broadcast, a random newscaster will be shown reporting on 1–3 stories, with images related to the stories shown beside them on a monitor. If a story isn't available for that day, the newscaster will say so.
+
+Each broadcast ends with their trademark slogan: "That's all for today. Good pizza, great pizza."
+
+== Broadcasts ==
+{{Main|Pizza News Network/Broadcasts}}
+PNN covers stories about upcoming [[:Category:Chapter events|festivals and conventions]], and reveals facts or behind-the-scenes information about recurring or important [[:Category:Characters|characters]] and events in the story. Your pizzeria is occasionally mentioned in broadcasts as you progress through the game.
+
+[[Event|Special events]] may also include new broadcasts, which follow the event's theme or story, available only while the event is active.
+
+== Gallery ==
+<gallery spacing="small">
+PNN Pi Day.jpg|A PNN news broadcast
+</gallery>
+
+[[Category:Groups and organizations]]
+[[Category:Chapter 1 groups and organizations]]
+[[Category:Chapter 2 groups and organizations]]
+[[Category:Chapter 3 groups and organizations]]
+[[Category:Chapter 4 groups and organizations]]
+[[Category:Game mechanics]]

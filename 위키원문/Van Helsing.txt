@@ -1,0 +1,35 @@
+TITLE: Van Helsing
+TS: 2025-10-17T21:44:28Z
+{{Character
+| image = Character Profile Van Helsing.png
+| title = Abraham van Helsing
+| species = Human
+| gender = Male
+| appearances = *Monster Mash ([[Monster Mash (2022)|2022]] (first appearance), [[Monster Mash (2023)|2023]], [[Monster Mash (2024)|2024]], [[Monster Mash (2025)|2025]])
+| occupation = Vampire hunter
+| enemies = [[Dracula]] (formerly)
+}}
+'''Abraham Van Helsing''', simply known as '''Van Helsing''', is a vampire hunter who first appeared in the 2022 run of [[Monster Mash (disambiguation)|Monster Mash]], based on the protagonist of the 1897 horror novel by Bram Stoker. He goes to [[Dracula]]'s castle to hunt him and the other supernatural partygoers during the Monster Mash event.
+
+== Appearance ==
+Van Helsing is a man of average build with medium skin tone. He has a rectangular face, small eyes, thick eyebrows, a large nose, and a protruding chin. He has brown hair and eyebrows. On his head, he wears a gray-brown fedora, with two gray bands, each having a white buckle. He wears a light blue waistcoat with gray buttons, underneath which he wears a peacoat-colored turtleneck shirt. Over all of those, he wears a gray-brown overcoat, with a golden chain connecting one lapel to the other. On his left side of the chain, there is a golden Celtic cross with all four of its ends pointed like an arrow. He wears a black belt, with a silver-colored buckle and metal loops, and peacoat-colored pants.
+
+== Plot ==
+=== Monster Mash (2022-2023) ===
+{{Main|Monster Mash (2022)|Monster Mash (2023)}}
+Van Helsing first appeared in [[Monster Mash (2022)]]. He goes inside Dracula's castle in an attempt to hunt him and the other partygoers down. He tries to blend in, on order not to gain suspicion, only for Dracula to feel suspicious about him a few nights later. However, as time progresses, he becomes more and more charmed by Dracula, not hunting anyone in the end.
+
+He reappears in [[Monster Mash (2023)]] with the same mission.
+
+=== Monster Mash (2024-2025) ===
+Van Helsing shows up in Dracula's castle, having been invited by Dracula this time, and is at a loss for what to do if he isn't monster hunting. Once the castle starts being disturbed by ghosts, Dracula recruits him to help get to the root of the matter. He and Dracula eventually manage to lure in the culprit responsible for summoning the ghosts, [[Oliver Gaden]], with pizza and math homework.
+
+In [[Monster Mash (2025)]], Van Helsing returns with the same plotline. He also runs into [[Medusa]], who he is irritated with because she (temporarily) petrified him for hours during a past encounter, causing him to miss a movie. This time, he is wearing anti-petrification glasses, and suggests the player do the same.
+
+== Trivia ==
+* Van Helsing is based on the 1897 "Dracula" novel character of the same name.<ref name="vanhelsingwiki">[[Wikipedia:Abraham Van Helsing|Abraham Van Helsing]] at Wikipedia</ref>
+
+== References ==
+<references/>
+[[Category:Halloween]]
+[[Category:Event characters]]

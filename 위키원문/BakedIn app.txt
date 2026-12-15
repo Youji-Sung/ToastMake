@@ -1,0 +1,1822 @@
+TITLE: BakedIn app
+TS: 2026-11-21T00:47:05Z
+{{App
+|title = BakedIn app
+|image = BakedIn app-icon.png
+|location = [[MyPad]]
+|features = Ability to create your avatar and visit friends' pizzerias
+|unlocked = Day 9
+}}
+The '''BakedIn app''' is one of {{Count}} available apps for the [[MyPad]]. It allows you to make and customize your avatar, as well as add and visit other players. This app was introduced in version 4.10.0.<ref>[https://twitter.com/goodpizzagame/status/1562291579577982977?s=20&t=tr_Zdcrnn-JZKQ22lGjVww Version 4.10.0 launch promo (Twitter)]</ref>
+
+== Acquisition ==
+You get this app after finishing [[Chapter 2]]. [[Alicante]] will appear in the pizzeria, saying he's surprised your business still survives, despite not having the app on their [[MyPad]]. Afterwards, you immediately get the app and are prompted to follow the tutorial for the app.
+
+== Homepage ==
+When opening the app, you are always directed to the Home section. This shows your username, avatar, progress, and friends. It also shows how many stars you have earned. As of version 4.17.3., you can change your BakedIn nickname.
+
+==Avatar customization==
+The second section in the app is the avatar customization menu. In this section, you are able to create and customize your own avatar. As of version 4.10.0., you can customize your avatar's head, face, body, skin tone, hairstyle, hair color, and outfit. Some of the customizations are unlocked by paying with gems or by watching ads.
+
+=== Head ===
+==== Face shapes ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Head Oval.png|80x60px|center]]
+| Oval face shape
+|
+| Free
+|-
+| [[File:BakedIn Avatar Head Triangle.png|80x60px|center]]
+| Triangle face shape
+|
+| Free
+|-
+| [[File:BakedIn Avatar Head Square.png|80x60px|center]]
+| Square face shape
+|
+| Free
+|-
+| [[File:BakedIn Avatar Head Long.png|80x60px|center]]
+| Long face shape
+|
+| Free
+|-
+| [[File:BakedIn Avatar Head Round.png|80x60px|center]]
+| Round face shape
+|
+| Free
+|-
+| [[File:BakedIn Avatar Head Wide.png|80x60px|center]]
+| Wide face shape
+|
+| Free
+|-
+| [[File:BakedIn Avatar Head Heart.png|80x60px|center]]
+| Heart face shape
+|
+| Free
+|-
+| [[File:BakedIn Avatar Head Long Heart.png|80x60px|center]]
+| Long heart face shape
+|
+| Free 
+|-
+| [[File:BakedIn Avatar Head Medium Oval.png|80x60px|center]]
+| Medium oval face shape
+|
+| Free
+|-
+| [[File:BakedIn Avatar Head Long Square.png|80x60px|center]]
+| Long square face shape
+| [[Bonfyre Fest (2026)]]
+| Free 
+|-
+| [[File:BakedIn Avatar Head Wide Oval.png|80x60px|center]]
+| Wide oval face shape
+| [[Pizza Party (2026)]]
+| Free 
+|}
+
+==== Eyes ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Eyes Round.png|80x60px|center]]
+| Round eyes
+|
+| Free
+|-
+| [[File:BakedIn Avatar Eyes Round Lashes.png|80x60px|center]]
+| Round eyes with lashes
+|
+| Free
+|-
+| [[File:BakedIn Avatar Eyes Almond.png|80x60px|center]]
+| Almond eyes
+|
+| Free
+|-
+| [[File:BakedIn Avatar Eyes Downturned.png|80x60px|center]]
+| Downturned eyes
+|
+| Free
+|-
+| [[File:BakedIn Avatar Eyes Wide Lashes.png|80x60px|center]]
+| Wide eyes with lashes
+|
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Wide Downturned.png|80x60px|center]]
+| Wide downturned eyes
+|
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Close-Set Round.png|80x60px|center]]
+| Round close-set eyes
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Close-Set Almond.png|80x60px|center]]
+| Almond close-set eyes
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Medium Lashes.png|80x60px|center]]
+| Medium-sized eyes with lashes
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Large.png|80x60px|center]]
+| Large eyes
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Lash Makeup.png|80x60px|center]]
+| Eyelash makeup
+| [[Valentine's Day Event (2024)]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Excited.png|80x60px|center]]
+| Excited eyes
+| 2024 Summer Olympics
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Lash Blush.png|80x60px|center]]
+| Visible lashes and blush
+| 2024 Summer Olympics
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Round Large Thick Lashes.png|80x60px|center]]
+| Large round eyes with thick eyelashes
+| [[Bonfyre Fest (2025)]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Small.png|80x60px|center]]
+| Small eyes
+| [[Bonfyre Fest (2025)]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Round Large Thick Lashes.png|80x60px|center]]
+| Large round eyes with eyelashes
+| [[Pizza Pass - Season 4]]
+| {{$|80|PPT4}}
+|-
+| [[File:BakedIn Avatar Eyes Droopy.png|80x60px|center]]
+| Droopy eyes
+| [[Pumpkin Harvest (2025)]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyes Light Blue with Lashes.png|80x60px|center]]
+| Light blue eyes with lashes
+| [[Bonfyre Fest (2026)]]
+| {{$|2|PG}}
+|}
+
+==== Eyebrows ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Eyebrows Thick.png|80x60px|center]]
+| Thick eyebrows
+|
+| Free
+|-
+| [[File:BakedIn Avatar Eyebrows Thin.png|80x60px|center]]
+| Thin eyebrows
+|
+| Free
+|-
+| [[File:BakedIn Avatar Eyebrows Thick Rectangular.png|80x60px|center]]
+| Thick rectangular eyebrows
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Full Long.png|80x60px|center]]
+| Long full eyebrows
+|
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Full Short.png|80x60px|center]]
+| Short full eyebrows
+|
+| Free
+|-
+| [[File:BakedIn Avatar Eyebrows Thin Long.png|80x60px|center]]
+| Long thin eyebrows
+|
+| Free
+|-
+| [[File:BakedIn Avatar Eyebrows Round Curved.png|80x60px|center]]
+| Curved round eyebrows
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Thin Curved.png|80x60px|center]]
+| Thin curved eyebrows
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Unibrow.png|80x60px|center]]
+| Unibrow
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Thick Round.png|80x60px|center]]
+| Thick round eyebrows
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Round Short.png|80x60px|center]]
+| Short round eyebrows
+| 2024 Summer Olympics
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Curved Short.png|80x60px|center]]
+| Short curved eyebrows
+| 2024 Summer Olympics
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Thin Long Straight.png|80x60px|center]]
+| Thin, long, straight eyebrows
+| [[Bonfyre Fest (2025)]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Bushy.png|80x60px|center]]
+| Bushy eyebrows
+| [[Bonfyre Fest (2025)]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Thin Short.png|80x60px|center]]
+| Thin, short eyebrows
+|
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Eyebrows Straight Thick.png|80x60px|center]]
+| Straight, thick eyebrows
+|
+| {{$|2|PG}}
+|}
+
+==== Noses ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Nose Round.png|80x60px|center]]
+| Round nose
+|
+| Free
+|-
+| [[File:BakedIn Avatar Nose Round Small.png|80x60px|center]]
+| Small round nose
+|
+| Free
+|-
+| [[File:BakedIn Avatar Nose Long.png|80x60px|center]]
+| Long nose
+|
+| Free
+|-
+| [[File:BakedIn Avatar Nose Upturned.png|80x60px|center]]
+| Upturned nose
+|
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Pointed Short.png|80x60px|center]]
+| Short pointed nose
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Round Wide.png|80x60px|center]]
+| Wide round nose
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Straight Long.png|80x60px|center]]
+| Long straight nose
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Triangular Wide.png|80x60px|center]]
+| Wide triangular nose
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Downturned.png|80x60px|center]]
+| Downturned nose
+|
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Round Large.png|80x60px|center]]
+| Large round nose
+|
+| Free
+|-
+| [[File:BakedIn Avatar Nose Straight Short.png|80x60px|center]]
+| Short straight nose
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Pointed Long.png|80x60px|center]]
+| Long pointed nose
+| [[10th Year Anniversary]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Bandaged.png|80x60px|center]]
+| Bandaged nose
+| 2024 Summer Olympics
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Small Diamond.png|80x60px|center]]
+| Small "diamond" nose
+| [[Bonfyre Fest (2025)]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose Small Oval.png|80x60px|center]]
+| Small oval nose
+| [[Bonfyre Fest (2025)]]
+| {{$|2|PG}}
+|-
+| [[File:BakedIn Avatar Nose None with Blush.png|80x60px|center]]
+| No nose with blush
+| [[Bonfyre Fest (2026)]]
+| {{$|2|PG}}
+|}
+
+==== Mouths ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Mouth Low.png|80x60px|center]]
+| Low mouth
+|
+| Free
+|-
+| [[File:BakedIn Avatar Mouth High.png|80x60px|center]]
+| High mouth
+|
+| Free
+|-
+| [[File:BakedIn Avatar Mouth Wide.png|80x60px|center]]
+| Wide mouth
+|
+| Free
+|}
+
+=== Body ===
+==== Body shapes ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Body Round Medium.png|80x60px|center]]
+| Medium round build
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Round Small.png|80x60px|center]]
+| Small round build
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Round Large.png|80x60px|center]]
+| Large round build
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Angular Medium.png|80x60px|center]]
+| Medium angular build
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Angular Small.png|80x60px|center]]
+| Small angular build
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Angular Large.png|80x60px|center]]
+| Large angular build
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Curvy Medium.png|80x60px|center]]
+| Medium curvy build
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Curvy Small.png|80x60px|center]]
+| Small curvy build
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Curvy Large.png|80x60px|center]]
+| Large curvy build
+|
+| Free
+|}
+
+==== Skin tones ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Body Tone 1.png|80x60px|center]]
+| Skin tone 1
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Tone 2.png|80x60px|center]]
+| Skin tone 2
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Tone 3.png|80x60px|center]]
+| Skin tone 3
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Tone 4.png|80x60px|center]]
+| Skin tone 4
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Tone 5.png|80x60px|center]]
+| Skin tone 5
+|
+| Free
+|-
+| [[File:BakedIn Avatar Body Tone 6.png|80x60px|center]]
+| Skin tone 6
+|
+| Free
+|}
+
+=== Voice ===
+{| class="article-table"
+! No.
+! Description
+! Available
+! Cost
+|-
+| 1
+| Feminine
+| Version 5.52.3
+| Free
+|-
+| 2
+| High-pitched, feminine
+| Version 5.52.3
+| Free
+|-
+| 3
+| Masculine
+| Version 5.52.3
+| Free
+|-
+| 4
+| Fast, masculine
+| Version 5.52.3
+| Free
+|}
+
+=== Hair ===
+==== Hairstyles ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Hair Wavy Bob.png|80x60px|center]]
+| Wavy bob
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Long Straight.png|80x60px|center]]
+| Long and straight
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Top Knot Bun.png|80x60px|center]]
+| Top knot bun
+| [[10th Year Anniversary]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Long Curly.png|80x60px|center]]
+| Long and curly
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Short Cub Cut.png|80x60px|center]]
+| Short cub cut
+| [[10th Year Anniversary]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Long Quiff.png|80x60px|center]]
+| Long quiff
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Cropped.png|80x60px|center]]
+| Cropped
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Feathered Bob.png|80x60px|center]]
+| Feathered bob
+| [[10th Year Anniversary]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Short Curly.png|80x60px|center]]
+| Short and curly
+| [[10th Year Anniversary]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Short Wavy R.png|80x60px|center]]
+| Short and wavy (right)
+|
+| Free
+|-
+| rowspan="3"| [[File:BakedIn Avatar Hair Lhort Wavy Bangs.png|80x60px|center]]
+| rowspan="3"| Long and wavy with bangs
+| rowspan="3"| [[Pizza Pass - Season 1]]
+| Free
+|-
+| {{$|200|PPT2}}
+|-
+| {{$|75|PPT3}}
+|-
+| [[File:BakedIn Avatar Hair Wavy Updo.png|80x60px|center]]
+| Wavy updo
+| [[Valentine's Day Event (2024)]]
+| {{$|3|PG}}
+|-
+| rowspan="2"| [[File:BakedIn Avatar Hair Braids Pigtails.png|80x60px|center]]
+| rowspan="2"| Braids with pigtails
+| rowspan="2"| [[Pizza Pass - Season 2]]
+| {{$|100|PPT2}}
+|-
+| {{$|100|PPT3}}
+|-
+| [[File:BakedIn Avatar Hair Short Flowers.png|80x60px|center]]
+| Short with flowers
+| [[Little Ovenists Event (2024)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Ponytail.png|80x60px|center]]
+| Ponytail
+| 2024 Summer Olympics
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Tied Back Headband.png|80x60px|center]]
+| Hair tied back with red headband
+| 2024 Summer Olympics
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Braided Pigtails Bows.png|80x60px|center]]
+| Braided pigtails with pink bows
+| [[Pizza Pass - Season 3]]
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Hair Long Wavy.png|80x60px|center]]
+| Long wavy hair
+| [[Little Ovenists Event (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Short Wavy L.png|80x60px|center]]
+| Short and wavy (left)
+| [[Little Ovenists Event (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Braided Buns Beads.png|80x60px|center]]
+| Braided with buns and beads
+| [[Bonfyre Fest (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Undercut.png|80x60px|center]]
+| Undercut
+| [[Bonfyre Fest (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Long Braided Pigtails Bows.png|80x60px|center|Long braided pigtails with bows]]
+| Long braided pigtails with bows
+| [[Pizza Pass - Season 4]]
+| {{$|80|PPT4}}
+|-
+| [[File:BakedIn Avatar Hair Messy Brush Up.png|80x60px|center]]
+| Messy brush up
+| [[Pumpkin Harvest (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Two Block Side Part.png|80x60px|center]]
+| Two block side part
+| [[Pumpkin Harvest (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Shaggy Cut.png|80x60px|center]]
+| Shaggy cut
+| [[Pumpkin Harvest (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Medium Shaggy Curls.png|80x60px|center]]
+| Medium shaggy curls
+| [[Pumpkin Harvest (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Short Quiff.png|80x60px|center]]
+| Short quiff
+| [[Pumpkin Harvest (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Short Bob Straight Bangs.png|80x60px|center]]
+| Short bob with straight bangs
+| [[Pizza City Festival (2026)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Flowing Wavy Hair.png|center|60x60px|Flowing Wavy Hair]]
+| Flowing wavy hair
+| [[Pizza Pass - Season 5]]
+| {{$|80|PPT5}}
+|-
+| [[File:BakedIn Avatar Hair Afro.png|80x60px|center]]
+| Afro
+| Basketball item drop 2026
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Long Straight Bangs.png|80x60px|center]]
+| Straight long hair with bangs
+| [[Bonfyre Fest (2026)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Trinket Braids.png|80x60px|center]]
+| Trinket braids
+| [[Oven and Orcs (2026)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Long Face Framing Bangs.png|80x60px|center]]
+| Long hair with face framing bangs
+| [[Pizza Party (2026)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Fluffy Bob.png|80x60px|center]]
+| Fluffy bob
+| [[Pizza Party (2026)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Messy mid-length Victorian with sidepart.png|80x60px|center|Messy Victorian with sidepart]]
+| Messy mid-length Victorian with sidepart
+| [[Monster Mash (2026)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Long Victorian Curls.png|80x60px|center|Long Victorian Curls]]
+| Long Victorian Curls
+| [[Monster Mash (2026)]]<br/>(Play Level 14)
+| Free
+|}
+
+==== Facial hair ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar None.png|80x60px|center]]
+| Bare
+|
+| Free
+|-
+| [[File:BakedIn Avatar Facial Hair Hollywoodian.png|80x60px|center]]
+| Hollywoodian beard
+| [[10th Year Anniversary]]
+| {{$|6|PG}}
+|-
+| [[File:BakedIn Avatar Facial Hair Chin Curtain.png|80x60px|center]]
+| Chin curtain
+| [[10th Year Anniversary]]
+| {{$|4|PG}}
+|-
+| [[File:BakedIn Avatar Facial Hair Chinstrap.png|80x60px|center]]
+| Chinstrap
+|
+| {{$|4|PG}}
+|-
+| [[File:BakedIn Avatar Facial Hair Chevron.png|80x60px|center]]
+| Chevron moustache
+|
+| {{$|4|PG}}
+|-
+| [[File:BakedIn Avatar Facial Hair Pyramid.png|80x60px|center]]
+| Pyramid moustache
+| [[10th Year Anniversary]]
+| {{$|4|PG}}
+|}
+
+==== Hair color ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Hair Platinum Blond.png|80x60px|center]]
+| Platinum blond
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Blond.png|80x60px|center]]
+| Blond
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Red Brown.png|80x60px|center]]
+| Reddish brown
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Red.png|80x60px|center]]
+| Red
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair White.png|80x60px|center]]
+| White
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Light Gray.png|80x60px|center]]
+| Light gray
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Gray.png|80x60px|center]]
+| Gray
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Dark Gray.png|80x60px|center]]
+| Dark gray
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Ash Brown.png|80x60px|center]]
+| Ash brown
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Brown.png|80x60px|center]]
+| Brown
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Dark Brown.png|80x60px|center]]
+| Dark brown
+|
+| Free
+|-
+| [[File:BakedIn Avatar Hair Black.png|80x60px|center]]
+| Black
+|
+| Free
+|}
+
+=== Clothes ===
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar Clothes Green Layered Open Shirt.png|80x60px|center]]
+| Green layered open shirt
+|
+| Free
+|-
+| [[File:BakedIn Avatar Clothes Brown Plaid Layered Open Shirt Purple Shirt.png|80x60px|center]]
+| Brown plaid layered open shirt with purple shirt
+| [[10th Year Anniversary]]
+| {{$|620}}
+|-
+| [[File:BakedIn Avatar Clothes Green Striped Long Sleeve Shirt.png|80x60px|center]]
+| Green striped long-sleeve shirt
+| [[10th Year Anniversary]]
+| {{$|500}}
+|-
+| [[File:BakedIn Avatar Clothes Orange Long Sleeve Shirt.png|80x60px|center]]
+| Orange long-sleeve shirt
+|
+| Free
+|-
+| [[File:BakedIn Avatar Clothes Black Hoodie Jacket Blue Shirt.png|80x60px|center]]
+| Black hoodie jacket with blue shirt
+|
+| Free
+|-
+| [[File:BakedIn Avatar Clothes Red Hoodie Jacket Yellow Shirt.png|80x60px|center]]
+| Red hoodie jacket with yellow shirt
+| [[10th Year Anniversary]]
+| {{$|750}}
+|-
+| [[File:BakedIn Avatar Clothes Green Polo.png|80x60px|center]]
+| Green polo
+|
+| Free
+|-
+| [[File:BakedIn Avatar Clothes Purple Polo.png|80x60px|center]]
+| Purple polo
+|
+| Free
+|-
+| [[File:BakedIn Avatar Clothes Gray Layered Shirt.png|80x60px|center]]
+| Gray layered shirt with blue collar
+|
+| Free
+|-
+| [[File:BakedIn Avatar Clothes Pink Layered Shirt.png|80x60px|center]]
+| Pink layered shirt with white collar
+|
+| Free
+|-
+| [[File:BakedIn Avatar Clothes Black Shirt.png|80x60px|center]]
+| Black shirt
+|
+| Free
+|-
+| [[File:BakedIn Avatar Clothes Light Blue Raglan Tee.png|80x60px|center]]
+| Light blue raglan tee
+| [[10th Year Anniversary]]
+| {{$|600}}
+|-
+| [[File:BakedIn Avatar Clothes Brown Bomber Jacket.png|80x60px|center]]
+| Brown bomber jacket
+| [[10th Year Anniversary]]
+| {{$|960}}
+|-
+| [[File:BakedIn Avatar Clothes Vampire Robe.png|80x60px|center]]
+| Vampire's robe
+| [[10th Year Anniversary]]
+| {{$|12|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Purple Cardigan.png|80x60px|center]]
+| Purple cardigan
+| [[10th Year Anniversary]]
+| {{$|580}}
+|-
+| [[File:BakedIn Avatar Clothes Ringmaster Outfit.png|80x60px|center]]
+| Ringmaster's outfit
+| [[10th Year Anniversary]]
+| {{$|12|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Cropped Purple Cardigan Olive Green Pants.png|80x60px|center]]
+| Cropped purple cardigan with olive green pants
+| [[10th Year Anniversary]]
+| {{$|720}}
+|-
+| [[File:BakedIn Avatar Clothes Firefighter Outfit.png|80x60px|center]]
+| Firefighter's outfit
+| [[10th Year Anniversary]]
+| {{$|8|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Pink Floral Blouse.png|80x60px|center]]
+| Pink floral blouse
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Brown Racer Jacket Mint Shirt.png|80x60px|center]]
+| Brown racer jacket with mint shirt
+| [[10th Year Anniversary]]
+| {{$|750}}
+|-
+| rowspan="3"| [[File:BakedIn Avatar Clothes Leather Jacket.png|80x60px|center]]
+| rowspan="3"| Leather Jacket
+| rowspan="3"| [[Pizza Pass - Season 1]]
+| Free
+|-
+|{{$|200|PPT2}}
+|-
+|{{$|75|PPT3}}
+|-
+| rowspan="3"| [[File:BakedIn Avatar Clothes Dark Gray Suit Vest and Tie.png|80x60px|center]]
+| rowspan="3"| Dark gray suit with gray vest and yellow tie
+| rowspan="3"| [[Pizza Pass - Season 1]]
+| Free
+|-
+|{{$|200|PPT2}}
+|-
+|{{$|75|PPT3}}
+|-
+| [[File:BakedIn Avatar Clothes Green Overalls.png|80x60px|center]]
+| Green overalls
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Dark Blue Coat.png|80x60px|center]]
+| Dark Blue coat
+| [[10th Year Anniversary]]
+| {{$|10|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Pirate Outfit.png|80x60px|center]]
+| Pirate's outfit
+| [[10th Year Anniversary]]
+| {{$|12|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Sailor Dress Red Ribbon.png|80x60px|center]]
+| Sailor dress with red ribbon
+| [[10th Year Anniversary]]
+| {{$|8|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Dark Brown Suit.png|80x60px|center]]
+| Dark brown suit
+| [[10th Year Anniversary]]
+| {{$|8|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Homeless Buddy Shirt.png|80x60px|center]]
+| Homeless Buddy shirt
+|
+| {{$|4|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Vintage GPGP Graphic Tee.png|80x60px|center]]
+| ''Good Pizza, Great Pizza'' vintage graphic tee
+| [[10th Year Anniversary]]
+| {{$|8|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Striped Tank Jeans.png|80x60px|center]]
+| Striped tank top with jeans
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Belted Yellow Wrap Coat.png|80x60px|center]]
+| Belted yellow wrap coat
+| [[10th Year Anniversary]]
+| {{$|10|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Black Suit.png|80x60px|center]]
+| Black suit
+| [[10th Year Anniversary]]
+| {{$|8|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Purple Waistcoat White Dress Shirt.png|80x60px|center]]
+| Purple waistcoat with white dress shirt
+| [[10th Year Anniversary]]
+| {{$|7|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Detective Suit.png|80x60px|center]]
+| Detective suit
+|
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Witch's Robes.png|80x60px|center]]
+| Witch's robes
+| [[Monster Mash (2023)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Beige Sweater Brown Vest.png|80x60px|center]]
+| Beige sweater with brown vest
+| [[Pumpkin Pizza Palooza]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Christmas Outfit.png|80x60px|center]]
+| Christmas outfit
+| [[Winter Festival (2023)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Wedding Dress.png|80x60px|center]]
+| Wedding dress
+| [[Valentine's Day Event (2024)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Wedding Suit.png|80x60px|center]]
+| Wedding suit
+| [[Valentine's Day Event (2024)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Green Suit.png|80x60px|center]]
+| Green suit
+| [[St. Patrick's Day Event (2024)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Pink Skirt Overalls Bowtie.png|80x60px|center]]
+| Pink suspender skirt with pink bowtie
+| [[Bunny Basket (2024)]]
+| {{$|5|PG}}
+|-
+| rowspan="2"| [[File:BakedIn Avatar Clothes Purple T-Shirt Overalls.png|80x60px|center]]
+| rowspan="2"| Purple T-shirt with yellow sleeve under half-undone overalls
+| rowspan="2"| [[Pizza Pass - Season 2]]
+| {{$|100|PPT2}}
+|-
+| {{$|100|PPT3}}
+|-
+| [[File:BakedIn Avatar Clothes Turquoise Vest Ribbon Stars.png|80x60px|center]]
+| Turquoise vest with ribbons and stars
+| [[Little Ovenists Event (2024)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Turquoise Dress Ribbon Stars.png|80x60px|center]]
+| Turquoise dress with ribbons and stars
+| [[Little Ovenists Event (2024)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Sports Jacket.png|80x60px|center]]
+| Sports jacket
+| 2024 Summer Olympics
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Sports Jersey.png|80x60px|center]]
+| Sports jersey
+| 2024 Summer Olympics
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Bear Onesie.png|80x60px|center]]
+| Bear onesie
+| [[Valentine's Day Event (2025)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Rabbit Onesie.png|80x60px|center]]
+| Rabbit onesie
+| [[Valentine's Day Event (2025)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Football Jersey.png|80x60px|center]]
+| Football jersey
+| [[Valentine's Day Event (2025)]]/Super Bowl LIX
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Pink Floral Jacket.png|80x60px|center]]
+| Pink floral jacket
+| [[Pizza Pass - Season 3]]
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Clothes Light Blue T-Shirt Pizza.png|80x60px|center]]
+| Light blue T-shirt featuring a pizza
+| [[Bonfyre Fest (2025)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Green Hawaiian Surfboard.png|80x60px|center]]
+| Green Hawaiian shirt with sunglasses and white surfboard
+| [[Bonfyre Fest (2025)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes White Skirted Tank Top Surfboard.png|80x60px|center]]
+| White skirted tank top with pink surfboard
+| [[Bonfyre Fest (2025)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Apple Frilly Dress.png|80x60px|center]]
+| Frilly apple dress
+| [[Pizza Pass - Season 4]]
+| {{$|80|PPT4}}
+|-
+| [[File:BakedIn Avatar Clothes Festival denim jacket with retro pizza graphic tee.png|80x60px|center]]
+| Festival denim jacket with retro pizza graphic tee
+| [[Pizza City Festival (2026)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Refreshing Camisole Top.png|80x60px|center|Refreshing Camisole Top]]
+| Refreshing Camisole Top
+| [[Pizza Pass - Season 5]]
+| {{$|70|PPT5}}
+|-
+| [[File:BakedIn Avatar Clothes Basketball Jersey.png|80x60px|center|Basketball Jersey]]
+| Basketball jersey
+| Bassketball item drop 2026
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Purple Flower Pelican Chain.png|80x60px|center]]
+| Purple floral shirt with pelican chain accessory
+| [[Bonfyre Fest (2026)]]
+| {{$|750}}
+|-
+| [[File:BakedIn Avatar Clothes Swashbuckler Outfit.png|80x60px|center]]
+| Swashbuckler's outfit
+| [[Oven and Orcs (2026)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Clothes Blue Mini T-Shirt Knot Hearts and Bear Charm.png|80x60px|center]]
+| Blue mini T-shirt with hearts graphic and knot and bear charm
+| [[Pizza Party (2026)]]
+| {{$|750}}
+|-
+| [[File:BakedIn Avatar Clothes Blue Long Sleeve Retro Fanny Pack.png|80x60px|center]]
+| Blue long sleeve with retro fanny pack
+| [[Pizza Party (2026)]]
+| {{$|750}}
+|-
+| [[File:BakedIn Avatar Clothes Gothic Victorian Dress.png|80x60px|center|Gothic Victorian Dress]]
+| Gothic Victorian Dress
+| [[Monster Mash (2026)]]
+| {{$|750}}
+|-
+| [[File:BakedIn Avatar Clothes Gothic Victorian Suit.png|80x60px|center|Gothic Victorian Suit]]
+| Gothic Victorian Suit
+| [[Monster Mash (2026)]]
+| {{$|750}}
+|}
+
+=== Accessories ===
+==== Headgear ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar None.png|80x60px|center]]
+| None
+|
+| Free
+|-
+| [[File:BakedIn Avatar Accessories Garden Hat.png|80x60px|center]]
+| Garden hat with red band
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Red Bow.png|80x60px|center]]
+| Red bow
+| [[10th Year Anniversary]]
+| {{$|800}}
+|-
+| [[File:BakedIn Avatar Accessories Chef Hat.png|80x60px|center]]
+| Chef's hat
+| [[10th Year Anniversary]]
+| {{$|650}}
+|-
+| [[File:BakedIn Avatar Accessories Carnival Jester Hat.png|80x60px|center]]
+| Carnival jester hat
+| Carnival decoration drop 2023
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Carnival Feather Headdress.png|80x60px|center]]
+| Carnival feather headdress
+| Carnival decoration drop 2023
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Detective Hat.png|80x60px|center]]
+| Detective hat
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Witch's Familiar Hat.png|80x60px|center]]
+| Witch's familiar hat
+| [[Monster Mash (2023)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Pumpkin Beret.png|80x60px|center]]
+| Pumpkin beret
+| [[Pumpkin Pizza Palooza]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Reindeer Headband.png|80x60px|center]]
+| Reindeer Headband
+| [[Winter Festival (2023)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories 2024 Headband.png|80x60px|center]]
+| 2024 headband
+| [[New Beginnings Mini Event]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Wedding Veil.png|80x60px|center]]
+| Wedding veil
+| [[Valentine's Day Event (2024)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Top Hat with Shamrock.png|80x60px|center]]
+| Black top hat with a shamrock
+| [[St. Patrick's Day Event (2024)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Rabbit Hat.png|80x60px|center]]
+| White rabbit hat (animated)
+| [[Bunny Basket (2024)]]
+| {{$|10|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Flower Crown.png|80x60px|center]]
+| Flower crown
+| [[Floral Appreciation (2024)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Brown Beret.png|80x60px|center]]
+| Brown beret
+| [[Little Ovenists Event (2024)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Leaf Wreath.png|80x60px|center]]
+| Leaf wreath
+| 2024 Summer Olympics
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Bird Nest Hat.png|80x60px|center]]
+| Bird nest hat
+| [[Pet Spectacular (2024)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Gray Cat Hat.png|80x60px|center]]
+| Gray cat hat
+| [[Pet Spectacular (2024)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Brown Dog Hat.png|80x60px|center]]
+| Brown dog hat
+| [[Pet Spectacular (2024)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Cream Hamster Hat.png|80x60px|center]]
+| Cream hamster hat
+| [[Pet Spectacular (2024)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories 2025 Headband.png|80x60px|center]]
+| 2025 headband
+| New Year's Day 2025
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Football Helmet.png|80x60px|center]]
+| Football helmet
+| [[Valentine's Day Event (2025)]]/Super Bowl LIX
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Peach Beret.png|80x60px|center]]
+| Peach beret
+| [[Pizza Pass - Season 3]]
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Pizza Headband.png|80x60px|center]]
+| Pink headband with pink bow and pizza slices
+| [[Little Ovenists Event (2025)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Red White Bonnet.png|80x60px|center]]
+| Red and white bonnet
+| [[Pizza Pass - Season 4]]
+| {{$|80|PPT4}}
+|-
+| [[File:BakedIn Avatar Accessories Boater Hat.png|80x60px|center]]
+| Boater Hat
+| [[Pizza City Festival (2026)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Rare Boater Hat.png|80x60px|center]]
+| Boater Hat
+| 2025 Rare deco drop
+| {{$|2000}}
+|-
+| [[File:BakedIn Avatar Accessories Pizza Slice Headband.png|80x60px|center|Pizza Slice Headband]]
+| Pizza Slice Headband
+| [[Pizza City Festival (2026)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Pearl Headband.png|80x60px|center|Pearl Headband]]
+| Pearl Headband
+| [[Pizza Pass - Season 5]]
+| {{$|70|PPT5}}
+|-
+| [[File:BakedIn Avatar Accessories Basketball Headband.png|80x60px|center|Basketball Headband]]
+| Basketball headband
+| Basketball item drop 2026
+| {{$|350}}
+|-
+| [[File:BakedIn Avatar Accessories Soccer Headband.png|80x60px|center|Soccer Headband]]
+| Soccer headband
+| 2024 World Cup
+| {{$|350}}
+|-
+| [[File:BakedIn Avatar Accessories Swimming Goggles.png|80x60px|center|Swimming Goggles]]
+| Swimming goggles
+| [[Bonfyre Fest (2026)]]
+| {{$|420}}
+|-
+| [[File:BakedIn Avatar Accessories Horns.png|80x60px|center|Horns]]
+| Horns
+| [[Oven and Orcs (2026)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Pink Rectangular Sunglasses.png|80x60px|center|Horns]]
+| Pink Rectangular Sunglasses
+| [[Pizza Party (2026)]]
+| {{$|420}}
+|-
+| [[File:BakedIn Avatar Accessories Gothic Victorian Veil.png|80x60px|center|Gothic Victorian Veil]]
+| Gothic Victorian Veil
+| [[Monster Mash (2026)]]
+| {{$|400}}
+|-
+|}
+
+==== Eyewear ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar None.png|80x60px|center]]
+| None
+|
+| Free
+|-
+| [[File:BakedIn Avatar Accessories Large Square Glasses.png|80x60px|center]]
+| Large square glasses
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Purple Cat Eye Sunglasses.png|80x60px|center]]
+| Purple cat eye sunglasses
+| [[10th Year Anniversary]]
+| {{$|6|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Round Sunglasses.png|80x60px|center]]
+| round sunglasses
+| [[10th Year Anniversary]]
+| {{$|6|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Carnival Butterfly Mask.png|80x60px|center]]
+| Carnival butterfly mask
+| Carnival deco drop 2023
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Carnival Feather Mask.png|80x60px|center]]
+| Carnival feather mask
+| Carnival deco drop 2023
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Detective Monocle.png|80x60px|center]]
+| Detective monocle
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Pumpkin Glasses.png|80x60px|center]]
+| Pumpkin glasses
+| [[Pumpkin Pizza Palooza]]
+| {{$|500}}
+|-
+| [[File:BakedIn Avatar Accessories Shamrock Glasses.png|80x60px|center]]
+| Shamrock glasses
+| [[St. Patrick's Day Event (2024)]]
+| {{$|500}}
+|-
+| [[File:BakedIn Avatar Accessories Sunflower Glasses.png|80x60px|center]]
+| Sunflower glasses
+| [[Floral Appreciation (2024)]]
+| {{$|500}}
+|-
+| rowspan="2"| [[File:BakedIn Avatar Accessories Red Sunglasses.png|80x60px|center]]
+| rowspan="2"| Red sunglasses
+| rowspan="2"| [[Pizza Pass - Season 2]]
+| {{$|100|PPT2}}
+|-
+| {{$|100|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories 2025 Glasses.png|80x60px|center]]
+| 2025 glasses
+| New Year's Day 2025
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Sleeping Mask.png|80x60px|center]]
+| Sleeping mask
+| [[Valentine's Day Event (2025)]]
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Pink Heart Sunglasses.png|80x60px|center]]
+| Pink heart sunglasses
+| [[Pizza Pass - Season 3]]
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Purple Curved Sunglasses.png|80x60px|center]]
+| Purple curved sunglasses
+| [[Bonfyre Fest (2025)]]
+| {{$|600}}
+|-
+| [[File:BakedIn Avatar Accessories Anti Petrification Glasses.png|80x60px|center]]
+| Anti-petrification glasses<ref>Equipping these on your avatar will prevent Medusa from (temporarily) petrifying you if you complete her orders wrong.</ref>
+| [[Monster Mash (2025)]]
+| {{$|10|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Metal Frame Glasses.png|80x60px|center]]
+| Metal-framed glasses
+|
+| {{$|500}}
+|}
+
+==== Earwear ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar None.png|80x60px|center]]
+| None
+|
+| Free
+|-
+| [[File:BakedIn Avatar Accessories Multi Silver Piercings.png|80x60px|center]]
+| Multiple silver piercings
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Gold Earrings.png|80x60px|center]]
+| Gold earrings
+| [[10th Year Anniversary]]
+| {{$|800}}
+|-
+| [[File:BakedIn Avatar Accessories Hearing Aid L.png|80x60px|center]]
+| Hearing aid (left)
+| [[10th Year Anniversary]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Hearing Aid R.png|80x60px|center]]
+| Hearing aid (right
+| [[10th Year Anniversary]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Pumpkin Earrings.png|80x60px|center]]
+| Pumpkin earrings
+| [[Pumpkin Pizza Palooza]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Christmas Tree Earrings.png|80x60px|center]]
+| Christmas tree earrings
+| [[Winter Festival (2023)]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Floral Pearl Earrings.png|80x60px|center]]
+| Floral pearl earrings
+| [[Valentine's Day Event (2024)]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Four-Leaf Clover Earrings.png|80x60px|center]]
+| Four-leaf clover earrings
+| [[St. Patrick's Day Event (2024)]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Carrot Earrings.png|80x60px|center]]
+| Carrot earrings
+| [[Bunny Basket (2024)]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Bellflower Earrings.png|80x60px|center]]
+| Bellflower earrings
+| [[Floral Appreciation (2024)]]
+| {{$|300}}
+|-
+| rowspan="2"| [[File:BakedIn Avatar Accessories Multi Green Piercings.png|80x60px|center]]
+| rowspan="2"| Multiple green piercings
+| rowspan="2"| [[Pizza Pass - Season 2]]
+| {{$|75|PPT2}}
+|-
+| {{$|75|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Olympic Earrings.png|80x60px|center]]
+| Olympic earrings
+| 2024 Summer Olympics
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Peach Earrings.png|80x60px|center]]
+| Peach earrings
+| [[Pizza Pass - Season 3]]
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Bouquet Earrings.png|80x60px|center]]
+| Bouquet earrings
+| [[Floral Appreciation (2025)]]
+| {{$|500}}
+|-
+| [[File:BakedIn Avatar Accessories Yellow Flower Earrings.png|80x60px|center]]
+| Yellow flower earrings
+| [[Bonfyre Fest (2025)]]
+| {{$|360}}
+|-
+| [[File:BakedIn Avatar Accessories Starry Earrings.png|80x60px|center]]
+| Starry earrings
+| [[Pizza City Festival (2026)]]
+| {{$|420}}
+|-
+| [[File:BakedIn Avatar Accessories Rare Starry Earrings.png|80x60px|center]]
+| Starry earrings
+| 2025 Rare deco drop
+| {{$|1,800}}
+|-
+| [[File:BakedIn Avatar Accessories Pizza slice earrings.png|80x60px|center]]
+| Pizza slice earrings
+| [[Pizza City Festival (2026)]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Head Fins Pearl Earrings.png|center|60x60px|Pearl Earrings]]
+| Head fins and pearl earrings
+| [[Pizza Pass - Season 5]]
+| {{$|70|PPT5}}
+|-
+| [[File:BakedIn Avatar Accessories Cherry Earrings.png|80x60px|center]]
+| Cherry earrings
+| [[Bonfyre Fest (2026)]]
+| {{$|420}}
+|-
+| [[File:BakedIn Avatar Accessories Goblin Ears with Earrings.png|80x60px|center|Goblin Ears with Earrings]]
+| Goblin ears with earrings
+| [[Oven and Orcs (2026)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Gothic Victorian Earrings.png|80x60px|center|Gothic Victorian Earrings]]
+| Gothic Victorian Earrings
+| [[Monster Mash (2026)]]
+| {{$|420}}
+|}
+
+==== Neckwear ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar None.png|80x60px|center]]
+| None
+|
+| Free
+|-
+| [[File:BakedIn Avatar Accessories Layered Chain Necklace.png|80x60px|center]]
+| Layered chain necklace
+| [[10th Year Anniversary]]
+| {{$|9|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Green Headphones.png|80x60px|center]]
+| Green headphones
+|
+| {{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Yellow Bandana.png|80x60px|center]]
+| Yellow bandana
+| [[10th Year Anniversary]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Witch's Brooch.png|80x60px|center]]
+| Witch's brooch
+| [[Monster Mash (2023)]]
+| {{$|4|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Orange Scarf.png|80x60px|center]]
+| Orange scarf
+| [[Pumpkin Pizza Palooza]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Black Choker with Bell.png|80x60px|center]]
+| Black choker with bell
+| [[Winter Festival (2023)]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Floral Necklace.png|80x60px|center]]
+| Floral necklace
+| [[Valentine's Day Event (2024)]]
+| {{$|300}}
+|-
+| rowspan="2"| [[File:BakedIn Avatar Accessories Green and Yellow Necklaces.png|80x60px|center]]
+| rowspan="2"| Green and yellow necklaces
+| rowspan="2"| [[Pizza Pass - Season 2]]
+| {{$|75|PPT2}}
+|-
+| {{$|75|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories First Place Medal.png|80x60px|center]]
+| First place medal
+| 2024 Summer Olympics
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Horn Ribbons.png|80x60px|center]]
+| Small horn with ribbons
+| 2024 Summer Olympics
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Tied Sweater.png|80x60px|center]]
+| Tied sweater
+| [[Bonfyre Fest (2025)]]
+| {{$|420}}
+|-
+| [[File:BakedIn Avatar Accessories Bead Necklace Shell.png|80x60px|center]]
+| Bead necklace with a pearl, tooth, and seashell
+| [[Bonfyre Fest (2025)]]
+| {{$|300}}
+|-
+| [[File:BakedIn Avatar Accessories Starry Necklace.png|80x60px|center]]
+| Starry Necklace
+| [[Pizza City Festival (2026)]]
+| {{$|450}}
+|-
+| [[File:BakedIn Avatar Accessories Rare Starry Necklace.png|80x60px|center]]
+| Starry Necklace
+| 2025 Rare deco drop
+| {{$|1,900}}
+|-
+| [[File:BakedIn_Avatar_Accessories_Pearl_Necklace.png|center|60x60px|Pearl Necklace]]
+| Pearl Necklace
+| [[Pizza Pass - Season 5]]
+| {{$|70|PPT5}}
+|-
+| [[File:BakedIn Avatar Accessories Purple Cowl.png|80x60px|center]]
+| Purple cowl
+| [[Oven and Orcs (2026)]]
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories White Purple Blue Headphones.png|80x60px|center]]
+| White, purple, and blue headphones
+| [[Pizza Party (2026)]]
+| {{$|400}}
+|}
+
+==== Facial features ====
+{| class="article-table"
+! Image
+! Description
+! Available
+! Cost
+|-
+| [[File:BakedIn Avatar None.png|80x60px|center]]
+| None
+|
+| Free
+|-
+| [[File:BakedIn Avatar Accessories Beauty Mark R.png|80x60px|center]]
+| Beauty mark (right cheek)
+|
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Freckles.png|80x60px|center]]
+| Freckles
+|
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Rosy Cheeks.png|80x60px|center]]
+| Rosy cheeks
+|
+| {{$|400}}
+|-
+| [[File:BakedIn Avatar Accessories Basketball Face Tattoo L.png|80x60px|center]]
+| Basketball face tattoo (left cheek)
+| Basketball item drop 2026
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Soccer Face Tattoo L.png|80x60px|center]]
+| Soccer ball face tattoo (left cheek)
+| 2026 World Cup
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Magenta War Paint.png|80x60px|center]]
+| Magenta war paint
+| [[Oven and Orcs (2026)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Accessories Star Face Tattoo L.png|80x60px|center]]
+| Star face tattoo (left cheek)
+| [[Pizza Party (2026)]]
+| {{$|5|PG}}
+|-
+| [[File:BakedIn Avatar Accessories X Face Tattoo L.png|80x60px|center]]
+| X face tattoo (left cheek)
+| [[Pizza Party (2026)]]
+| {{$|5|PG}}
+|}
+
+==Friends==
+You can add other players as friends by going to the Discover section. You can send and receive friend invitations and also block other players. Following the tutorial, you will have at least one friend: Alicante. While friends with another player, you can visit the other player's pizzeria and give them up to 5 stars daily.
+
+From version 5.52.3<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/s/jy6XZ8X8Md Version 5.52.3 feature update (Reddit)]</ref> and higher, you can give a "like" for a friend's pizzeria. Each "like" gives you a 50% chance of appearing as a customer in their shop. You can customize the voice of your avatar when ordering pizza.
+
+In the '''Local''' tab, you can visit random NPC pizzerias. 
+
+{| class="article-table"
+
+! Character
+! Pizzeria 
+! Exterior
+|-
+| [[File:BakedIn Tapblaze.png|80x80px|center|BakedIn Tapblaze]]<br><center>[[TapBlaze]]</center>
+| [[File:BakedIn Pizzeria Tapblaze.png|250x250px|center|BakedIn Pizzeria Tapblaze]]
+| [[File:BakedIn Pizzeria Exterior Tapblaze.png|250x250px|center|BakedIn Pizzeria Exterior Tapblaze]]
+|-
+| [[File:BakedIn Oats.png|80x80px|center|BakedIn Oats]]<br><center>[[Oats]]</center>
+| [[File:BakedIn Pizzeria Oats.png|250x250px|center|BakedIn Pizzeria Oats]]
+| None
+|-
+| [[File:BakedIn B(ear)FF.png|80x80px|center|BakedIn B(ear)FF]]<br><center>[[Buddy|B(ear)FF]]</center>
+| [[File:BakedIn Pizzeria Buddy.png|250x250px|center|BakedIn Pizzeria Buddy]]
+| [[File:BakedIn Pizzeria Exterior Buddy.png|250x250px|center|BakedIn Exterior Pizzeria Buddy]]
+|-
+| [[File:BakedIn Charlotte.png|80x80px|center|BakedIn Charlotte]]<br><center>[[Charlotte Pie|Charlotte]]</center>
+| [[File:BakedIn Pizzeria Charlotte.png|250x250px|center|BakedIn Pizzeria Charlotte]]
+| None
+|-
+| [[File:BakedIn Piespy007.png|80x80px|center|BakedIn Piespy007]]<br><center>Piespy007</center>
+| [[File:BakedIn Pizzeria Piespy007.png|250x250px|center|BakedIn Pizzeria Piespy007]]
+| [[File:BakedIn Pizzeria Exterior Piespy007.png|250x250px|center|BakedIn Pizzeria Exterior Piespy007]]
+|-
+| [[File:BakedIn ThePizzaModel.png|80x80px|center|BakedIn ThePizzaModel]]<br><center>ThePizzaModel</center>
+| [[File:BakedIn Pizzeria ThePizzaModel.png|250x250px|center|BakedIn Pizzeria ThePizzaModel]]
+| [[File:BakedIn Pizzeria Exterior ThePizzaModel.png|250x250px|center|BakedIn Pizzeria Exterior ThePizzaModel]]
+|-
+| [[File:BakedIn pineapple_enthusiast.png|80x80px|center|BakedIn pineapple_enthusiast]]<br><center>pineapple_enthusiast</center>
+| [[File:BakedIn Pizzeria pineapple_enthusiast.png|250x250px|center|BakedIn Pizzeria pineapple_enthusiast]]
+| [[File:BakedIn Pizzeria Exterior pineapple_enthusiast.png|250x250px|center|BakedIn Pizzeria Exterior pineapple_enthusiast]]
+|-
+| [[File:BakedIn 0V3NIST3000.png|80x80px|center|BakedIn 0V3NIST3000]]<br><center>0V3NIST3000</center>
+| [[File:BakedIn Pizzeria 0V3NIST3000.png|250x250px|center|BakedIn Pizzeria 0V3NIST3000]]
+| [[File:BakedIn Pizzeria Exterior 0V3NIST3000.png|250x250px|center|BakedIn Pizzeria Exterior 0V3NIST3000]]
+|-
+| [[File:BakedIn AlicanteFan1.png|80x80px|center|BakedIn AlicanteFan1]]<br><center>AlicanteFan1</center>
+| [[File:BakedIn Pizzeria AlicanteFan1.png|250x250px|center|BakedIn Pizzeria AlicanteFan1]]
+| [[File:BakedIn Pizzeria Exterior AlicanteFan1.png|250x250px|center|BakedIn Pizzeria Exterior AlicanteFan1]]
+|-
+| [[File:BakedIn _starving_ovenist32.png|80x80px|center|BakedIn _starving_ovenist32]]<br><center>_starving_ovenist32</center>
+| [[File:BakedIn Pizzeria _starving_ovenist32.png|250x250px|center|BakedIn Pizzeria _starving_ovenist32]]
+| [[File:BakedIn Pizzeria Exterior _starving_ovenist32.png|250x250px|center|BakedIn Pizzeria Exterior _starving_ovenist32]]
+|-
+| [[File:BakedIn MasterOvenist467.png|80x80px|center|BakedIn MasterOvenist467]]<br><center>MasterOvenist467</center>
+| [[File:BakedIn Pizzeria MasterOvenist467.png|250x250px|center|BakedIn Pizzeria MasterOvenist467]]
+| [[File:BakedIn Pizzeria Exterior MasterOvenist467.png|250x250px|center|BakedIn Pizzeria Exterior MasterOvenist467]]
+|-
+| [[File:BakedIn doughhh.slinger.png|80x80px|center|BakedIn doughhh.slinger]]<br><center>doughhh.slinger</center>
+| [[File:BakedIn Pizzeria doughhh.slinger.png|250x250px|center|BakedIn Pizzeria doughhh.slinger]]
+| [[File:BakedIn Pizzeria Exterior doughhh.slinger.png|250x250px|center|BakedIn Pizzeria Exterior doughhh.slinger]]
+|-
+| [[File:BakedIn pizza_nerd_0289.png|80x80px|center|BakedIn pizza_nerd_0289]]<br><center>pizza_nerd_0289</center>
+| [[File:BakedIn Pizzeria pizza_nerd_0289.png|250x250px|center|BakedIn Pizzeria pizza_nerd_0289]]
+| [[File:BakedIn Pizzeria Exterior pizza_nerd_0289.png|250x250px|center|BakedIn Pizzeria Exterior pizza_nerd_0289]]
+|-
+| [[File:BakedIn spicysausageforever.png|80x80px|center|BakedIn spicysausageforever]]<br><center>spicysausageforever</center>
+| [[File:BakedIn Pizzeria spicysausageforever.png|250x250px|center|BakedIn Pizzeria spicysausageforever]]
+| [[File:BakedIn Pizzeria Exterior spicysausageforever.png|250x250px|center|BakedIn Pizzeria Exterior spicysausageforever]]
+|-
+| [[File:BakedIn cutiepie_13.png|80x80px|center|BakedIn cutiepie_13]]<br><center>cutiepie_13</center>
+| [[File:BakedIn Pizzeria cutiepie_13.png|250x250px|center|BakedIn Pizzeria cutiepie_13]]
+| [[File:BakedIn Pizzeria Exterior cutiepie_13.png|250x250px|center|BakedIn Exterior Pizzeria cutiepie_13]]
+|-
+| [[File:BakedIn PizzaPR0.png|80x80px|center|BakedIn PizzaPR0]]<br><center>PizzaPR0</center>
+| [[File:BakedIn Pizzeria PizzaPR0.png|250x250px|center|BakedIn Pizzeria PizzaPR0]]
+| [[File:BakedIn Pizzeria Exterior PizzaPR0.png|250x250px|center|BakedIn Pizzeria Exterior PizzaPR0]]
+|-
+| [[File:BakedIn iscream4pizza.png|80x80px|center|BakedIn iscream4pizza]]<br><center>iscream4pizza</center>
+| [[File:BakedIn Pizzeria iscream4pizza.png|250x250px|center|BakedIn Pizzeria iscream4pizza]]
+| [[File:BakedIn Pizzeria Exterior iscream4pizza.png|250x250px|center|BakedIn Pizzeria Exterior iscream4pizza]]
+|-
+| [[File:BakedIn secret_sauce00.png|80x80px|center|BakedIn secret_sauce00]]<br><center>secret_sauce00</center>
+| [[File:BakedIn Pizzeria secret_sauce00.png|250x250px|center|BakedIn Pizzeria secret_sauce00]]
+| [[File:BakedIn Pizzeria Exterior secret_sauce00.png|250x250px|center|BakedIn Pizzeria Exterior secret_sauce00]]
+|-
+| [[File:BakedIn slice_of_life.png|80x80px|center|BakedIn slice_of_life]]<br><center>slice_of_life</center>
+| [[File:BakedIn Pizzeria slice_of_life.png|250x250px|center|BakedIn Pizzeria slice_of_life]]
+| [[File:BakedIn Pizzeria Exterior slice_of_life.png|250x250px|center|BakedIn Pizzeria Exterior slice_of_life]]
+|-
+| [[File:BakedIn _pizzapizzazz_.png|80x80px|center|BakedIn _pizzapizzazz_]]<br><center>_pizzapizzazz_</center>
+| [[File:BakedIn Pizzeria _pizzapizzazz_.png|250x250px|center|BakedIn Pizzeria _pizzapizzazz_]]
+| [[File:BakedIn Pizzeria Exterior _pizzapizzazz_.png|250x250px|center|BakedIn Pizzeria Exterior _pizzapizzazz_]]
+|-
+| [[File:BakedIn tastytoppings.583.png|80x80px|center|BakedIn tastytoppings.583]]<br><center>tastytoppings.583</center>
+| [[File:BakedIn Pizzeria tastytoppings.583.png|250x250px|center|BakedIn Pizzeria tastytoppings.583]]
+| [[File:BakedIn Pizzeria Exterior tastytoppings.583.png|250x250px|center|BakedIn Pizzeria Exterior tastytoppings.583]]
+|-
+| [[File:BakedIn PizzaPartyPlanner.png|80x80px|center|BakedIn PizzaPartyPlanner]]<br><center>PizzaPartyPlanner</center>
+| [[File:BakedIn Pizzeria PizzaPartyPlanner.png|250x250px|center|BakedIn Pizzeria PizzaPartyPlanner]]
+| [[File:BakedIn Pizzeria Exterior PizzaPartyPlanner.png|250x250px|center|BakedIn Pizzeria Exterior PizzaPartyPlanner]]
+|-
+| [[File:BakedIn welldone_wizard.png|80x80px|center|BakedIn welldone_wizard]]<br><center>welldone_wizard</center>
+| [[File:BakedIn Pizzeria welldone_wizard.png|250x250px|center|BakedIn Pizzeria welldone_wizard]]
+| [[File:BakedIn Pizzeria Exterior welldone_wizard.png|250x250px|center|BakedIn Pizzeria Exterior welldone_wizard]]
+|-
+| [[File:BakedIn cheesycreator21.png|80x80px|center|BakedIn cheesycreator21]]<br><center>cheesycreator21</center>
+| [[File:BakedIn Pizzeria cheesycreator21.png|250x250px|center|BakedIn Pizzeria cheesycreator21]]
+| [[File:BakedIn Pizzeria Exterior cheesycreator21.png|250x250px|center|BakedIn Pizzeria Exterior cheesycreator21]]
+|}
+
+==Related achievements==
+{{Related achievements}}
+
+==Gallery==
+<gallery spacing="small">
+BakedIn Home.png|The Home section, your ID is intentionally censored
+BakedIn Avatar Customization.png|The avatar customization section
+BakedIn Discover.png|The Discover section
+BakedIn Alicante's Pizzeria.png|Visiting [[Alicante]]'s pizzeria using the BakedIn app
+</gallery>
+
+==References and notes==
+<references />
+[[Category:Game mechanics]]

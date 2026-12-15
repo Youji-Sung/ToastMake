@@ -1,0 +1,166 @@
+TITLE: Valentine's Day Event (2021)
+TS: 2025-09-04T21:35:17Z
+{{Stub}}
+The '''2021 Valentine's Day Event''' was an [[event]] available from February 12–24, 2021.<ref>[https://twitter.com/goodpizzagame/status/1359231139932639232 Lunar New Year/Valentine's Day 2021 promotion (Twitter)]</ref> The event included two returning stories from [[Valentine's Day Event (2020)|2020]] for the [[Story app]]: "Secret Crush" and "I'm Your Biggest Fan."
+
+== Gameplay ==
+=== Secret Crush ===
+
+=== I'm Your Biggest Fan ===
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Door Hearts.png|80x60px|center|Door Hearts]]
+| Door Hearts
+| 
+| {{$|25|PC}}
+|-
+|[[File:Decorations Heart Wreath.png|80x60px|center|Heart Wreath]]
+| Heart Wreath
+| 
+| {{$|40}}
+|-
+|[[File:Decorations Heart Balloons.png|80x60px|center|Heart Balloons]]
+| Heart Balloons
+| 
+| {{$|50}}
+|-
+|[[File:Decorations Pizza Heart Sign.png|80x60px|center|Pizza Heart Sign]]
+| Pizza Heart Sign
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Choose Poster.png|80x60px|center|Choose Poster]]
+| Choose Poster
+| 
+| {{$|25}}
+|-
+|[[File:Decorations Table Roses.png|80x60px|center|Table Roses]]
+| Table Roses
+| 
+| {{$|30}}
+|-
+|[[File:Decorations Heart Topiary.png|80x60px|center|Heart Topiary]]
+| Heart Topiary
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Heart Wall.png|80x60px|center|Heart Wall]]
+| Heart Wall
+| 
+| {{$|50}}
+|-
+|[[File:Decorations Pink Wood.png|80x60px|center|Pink Wood]]
+| Pink Wood
+| 
+| {{$|25}}
+|-
+|[[File:Decorations Melting Heart Neon.png|80x60px|center|Melting Heart Neon]]
+| Melting Heart Neon
+| 
+| {{$|125}}
+|-
+|[[File:Decorations Blooming Neon.png|80x60px|center|Blooming Neon]]
+| Blooming Neon
+| 
+| {{$|125}}
+|-
+|[[File:Decorations Fresh Wildflowers.png|80x60px|center|Fresh Wildflowers]]
+| Fresh Wildflowers
+| 
+| {{$|25|PC}}
+|-
+|[[File:Decorations Rose Garland.png|80x60px|center|Rose Garland]]
+| Rose Garland
+| 
+| {{$|200}}
+|-
+|[[File:Decorations Mailbox Neon.png|80x60px|center|Mailbox Neon]]
+| Mailbox Neon
+| 
+| {{$|60|PC}}
+|-
+|[[File:Decorations Floral Tip Jar.png|80x60px|center|Floral Tip Jar]]
+| Floral Tip Jar
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Love Letter Sticker.png|80x60px|center|Love Letter Sticker]]
+| Love Letter Sticker
+| 
+| {{$|90}}
+|-
+|[[File:Decorations Valentines Bouquet.png|80x60px|center|Valentines Bouquet]]
+| Valentines Bouquet
+| 
+| {{$|120|PC}}
+|-
+|[[File:Decorations Twinkle Ceiling Drapes.png|80x60px|center|Twinkle Ceiling Drapes]]
+| Twinkle Ceiling Drapes
+| 
+| {{$|300}}
+|-
+|[[File:Decorations Love Birds.png|80x60px|center|Love Birds]]
+| Love Birds
+| 
+| {{$|648}}
+|-
+|[[File:Decorations Plum Heart.png|80x60px|center|Plum Heart]]
+| Plum Heart
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Sweetheart Box.png|80x60px|center|Sweetheart Box]]
+| Sweetheart Box
+| 
+| {{$|75}}
+|-
+|[[File:Decorations Valentine Table Set.png|80x60px|center|Valentine Table Set]]
+| Valentine Table Set
+| 
+| {{$|214}}
+|-
+|[[File:Decorations Pink Frame.png|80x60px|center|Pink Frame]]
+| Pink Frame
+| 
+| {{$|214}}
+|-
+|[[File:Decorations Cupid's Arrow.png|80x60px|center|Cupid's Arrow]]
+| Cupid's Arrow
+| Complete "Secret Crush"
+| Free
+|-
+|[[File:Decorations Vinyl Record.png|80x60px|center|Vinyl Record]]
+| Vinyl Record
+| Complete "I'm Your Biggest Fan"
+| Free
+|}
+</table-progress-tracking>
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Valentine's_Day_2021_introduction.jpg|Starting the event
+Valentine's_Day_2021_meeting_Flora.jpg|Meeting [[Flora]]
+Valentine's_Day_2021_meeting_Kevin.jpg|[[Kevin]] asking about [[Flora]]
+Valentine's_Day_2021_Kevin_and_Flora_date.jpg|[[Kevin]] and [[Flora]] after their first date
+Valentine's_Day_2021_meeting_Lulu.jpg|Meeting [[Lulu]]
+Valentine's_Day_2021_Nic's_bandmate_1.jpg|First hint about [[Nic]]
+Valentine's_Day_2021_Nic's_bandmate_2.jpg|Second hint about [[Nic]]
+Valentine's_Day_2021_meeting_Nic.jpg|Meeting [[Nic]]
+Valentine's_Day_2021_ending.jpg|After completing the event
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:Valentine's Day]]
+[[Category:2021 events]]

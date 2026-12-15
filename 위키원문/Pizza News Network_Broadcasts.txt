@@ -1,0 +1,994 @@
+TITLE: Pizza News Network/Broadcasts
+TS: 2026-12-01T20:56:29Z
+{{CustomTabs
+|tab1=Overview
+|tab2=Broadcasts
+}}
+
+{{DISPLAYTITLE:Pizza News Network broadcasts}}
+This page lists [[Pizza News Network]] broadcasts in the game.
+
+== Chapters ==
+=== Chapter 1 ===
+{{Further|Chapter 1}}
+{{PNNTH|
+{{PNNTR|Pizzeria Pizza etymology.png|Pizzeria doesn't have the word pizza in it. Why should you care and who is to blame? The answer may surprise you.|Day 2}}
+{{PNNTR|Four Topping Festivals.png|In other news: As the four topping festivals approach, patriotic patrons prepare their palates for unparalleled flavor.|Day 2}}
+{{PNNTR|Cow Cheese.png|Are You Gonna Eat That? Scientists discover that cheese contains a chemical commonly found in cow stomachs.|Day 3}}
+{{PNNTR|Alicante's Pizzeria.png|From our sponsor – Alicante's Pizzeria: Try one of our five-thousand pizza toppings – and tell us which ones are good. We couldn't decide.|Day 3}}
+{{PNNTR|Pizza Newscast Too Niche.png|Is a newscast dedicated to pizza too niche? Our viewers responses are remarkable.|Day 4}}
+{{PNNTR|Four Topping Festivals.png|In other news: Our topping festivals usher in a new golden age of pizzerias. All month we'll be celebrating the flavors of pizza.|Day 4}}
+{{PNNTR|Half and Half Pizza.png|Today is 1/2 Day! Expect all non-pizza businesses to be closed as town lines up for their favorite half and half combos.|Day 4}}
+{{PNNTR|Cheese or Sauce.png|Everyone knows that the dough came first, but what came second? Was it the cheese or the sauce?|Day 5}}
+{{PNNTR|Homelessness Rising.png|In other news: Homelessness on the rise as many sell their belongings and dedicate their life to pizza.|Day 5}}
+{{PNNTR|Claire's Chairs.png|From our sponsor – Claire's Chairs: Providing premium bun support since 2004.|Day 5}}
+{{PNNTR|Pizza Predates Written Language.png|Archaeologists discover that pizza may predate written language.|Day 6}}
+{{PNNTR|Pizza Line.png|In other news: Standing in line at the topping festivals is becoming the hot new exercise craze.|Day 6}}
+{{PNNTR|Jable's Tables.png|From our sponsor – Jable's Tables: People can't eat if they don't have a seat.|Day 6}}
+{{PNNTR|Pizza Expedition.png|Did Marco Polo navigate the globe in search of a better pizza? Many historians are beginning to think so.|Day 7}}
+{{PNNTR|Weather Rainy.png|Expect sun through tomorrow and showers for the rest of the week. In short: go buy pie before the skies cry.|Day 7}}
+{{PNNTR|Owen's Oven Repair.png|From our sponsors – Owen's Oven Repair: We didn't invent fire, but we've been keeping it in its place since 2008.|Day 7}}
+{{PNNTR|Pizza Question.png|Is pizza the perfect food? Studies say yes.|Day 8}}
+{{PNNTR|Alicante's Pizzeria.png|From our sponsor Alicante's Pizzeria: MSG free since 2003.|Day 8}}
+{{PNNTR|Pizza Magic Ratio.png|In other news: Pizza philosophers have long debated about the magic ratio. Does it exist, and if so, can there be toppings?|Day 9}}
+{{PNNTR|Default Screen.png|Our studio's [[Jack McIntyre|pizza critic]] visited the town's new pizzeria. This is what he has to say:
+* I cannot describe their pizza. Disastrous service. I wasn't even helped.
+* I will describe this pizza. Jarring. Smells of skunk and tastes of hedge clippings. Absolutely ghastly. I give it a 1/5.
+* I will describe this pizza. Unbalanced. The taste dies almost instantly. Lifeless. I give it a 2/5.
+* I will describe this pizza. Very mild in flavor. The aroma gives off a hint of sweat, and smoke. I give it a 3/5.
+* I will describe this pizza. Satisfying. Even ratio of cheese and sauce. Fresh. I give it a 4/5.
+* I will describe this pizza. Overwhelming aromatic note of spice. Slight smoky flavor is consistent, yet intense. I give it a 5/5.|Serve the [[Jack McIntyre|Food Critic]]|comment=The critic's review is based on how well the pizza they ordered was made.}}
+{{PNNTR|Luke's Locks.png|From our sponsor – Luke's Locks: Not having a lock is like giving your stuff away for free. Either way, give us a call at Luke's Locks!|Day 9}}
+{{PNNTR|Customer Review.png|The new pizza shop has been open for a few weeks. We have a local review:
+* Save yourself a trip and replicate the taste of the pizza at home by spreading ketchup on stale bread. 1/5.
+* My friend recommended this place to me. We're not friends anymore.. 2/5.
+* My pizza was definitely at the top of mediocre pizza. 3/5.
+* So I was having a bad day because of my alarm didn't go off and I missed my breakfast. Fortunately, I packed a lunch. 4/5.
+* Za so mmm. Zawesome. 5/5.|Day 10|comment=The customer's review is based on how well the pizza they ordered was made. Not all possible responses are listed below.}}
+{{PNNTR|Homelessness Rising.png|In other news: Pizza popularity among homeless booms when a mysterious hobo constructs a shelter out of pizza boxes and those little pizza tables.|Day 10}}
+{{PNNTR|Claire's Chairs.png|From our sponsor – Claire's Chairs: Try our seats and relax your feets.|Day 10}}
+{{PNNTR|BakedIn2.png|A new study has revealed that ovenists on BakedIn are considerably more successful than ovenists who aren't. We here at PNN News agree with the findings, so make sure to get the app if you want to grow your network!|Day 10}}
+{{PNNTR|Pizza Question.png|Is pizza the perfect food? Studies say yes.|Day 11}}
+{{PNNTR|Za Dictionary Word.png|Za is now in the dictionary, but one company's pizza catastrophe may redefine failure.|Day 11}}
+{{PNNTR|Banana Egg Cross.png|Are You Gonna Eat That? New study suggests that certain pizza topping combinations may provide potential health benefits.|Day 11}}
+{{PNNTR|Luke's Locks.png|From our sponsor – Luke's Locks: Are you tired of people walking into your place of business when you aren't there? Call for a free demo today.|Day 11}}
+{{PNNTR|Default Screen.png|Our studio's pizza critic returned to the new pizza shop. This is what he has to say:
+* I cannot describe their pizza. Dreadful service. I wasn't even helped.
+* I will describe this pizza. Gaudy. Smells of grandmother's soap and tastes of cardboard. Absolutely appalling. I give it a 1/5.
+* I will describe this pizza. Unstable. Sauce taste is masked completely. Insensible. I give it a 2/5.
+* I will describe this pizza. Very light in flavor. The aroma gives off a hint of musk, and soot. I give it a 3/5.
+* I will describe this pizza. Satisfactory. Stable ratio of cheese and sauce. Crisp. I give it a 4/5.
+* I will describe this pizza. Astounding aromatic note of pepper. Robust sauce flavor is consistent, yet intense. I give it a 5/5.|Day 14, serve the [[Jack McIntyre|Food Critic]] a second time|comment=The critic's review is based on how well the pizza they ordered was made.}}
+{{PNNTR|Mushroom Festival.png|Entire town turns out for last week's Sausage Festival, but many go home hungry. Learn how to claim your pie at the [[Mushroom Ceremony|Mushroom Festival]] today!|Day 14, day of the [[Mushroom Ceremony|Mushroom Festival]]}}
+{{PNNTR|Owen's Oven Repair.png|From our sponsor – Jeffy's Speedy Ovens: Want your pizza in a jiffy? Buy yourself a Jeffy!|Day 14}}
+{{PNNTR|Pizza Pi Hidden Recipe.png|Mathematicians' postulate that a pizza recipe may be hidden within the value of π.|Day 15}}
+{{PNNTR|Mushroom Stocks Up.png|Pizzeria runs of mushrooms during the Mushroom Festival. Mushroom stocks skyrocket; Pizza prices plummet.|Day 15, a day after the [[Mushroom Ceremony|Mushroom Festival]]}}
+{{PNNTR|Wild Mushroom Festival.png|Local man found covered in mushrooms after a wild Mushroom Festival.|Day 15}}
+{{PNNTR|Luke's Locks.png|From our sponsor Luke's Locks: Nine out of ten burglars agree – locks are bad for their business and good for yours. Call today.|Day 15}}
+{{PNNTR|Homeless Buddy Feeds Bear.png|Headline: Homeless man feeds pizza to bears. The zookeeper kicked the man out of the zoo, but did not confiscate the pizza. Transient delivers pizza to bear sanctuary. Zookeepers execute emergency rescue of the man but dare not take dinner from bears.|Day 16, helped Buddy}}
+{{PNNTR|Alicante's Pizzeria.png|From our sponsor – Alicante's Pizzeria: Now 100% Noid free.|Day 16}}
+{{PNNTR|Pillzza.png|Are You Gonna Eat That? New pill promises all the flavor of a pizza but in pill form.|Day 17}}
+{{PNNTR|Great Chicago Fire.png|In other news: Forensic scientists now believe that the Great Chicago Fire may have been started by faulty pizza ovens. How flammable is your pizzeria?|Day 17}}
+{{PNNTR|Alicante's Pizzeria.png|From our sponsor – Alicante's Pizzeria: We guarantee delivery in 30 minutes or your pizza isn't coming.|Day 17}}
+{{PNNTR|O Festival.png|Today's weather is warm and sunny – perfect for camping out for the "O" Festival.|Day 19, day of the [["O" Festival]]}}
+{{PNNTR|Missing Bears.png|This just in: Bears missing from local zoo. Nothing left but some half eaten pizza crust. Police are baffled.|Day 19, helped Buddy}}
+{{PNNTR|Weather Rainy.png|Get your pies during sunny skies. Expect showers later in the week!|Day 19}}
+{{PNNTR|Cheese Question.png|Is mozzarella the optimal choice for pizza cheeses? Some experts are not so sure.|Day 20}}
+{{PNNTR|Pizza Question.png|In other news: Can man live on pizza alone? Hear what nutritionists have to say after a word from our sponsors.|Day 20}}
+{{PNNTR|Crime Watch.png|Crime Watch: Local man uses fork to eat pizza.|Day 20}}
+{{PNNTR|Love and Pizza.png|Hot topic of the week? People who don't like pizza and those who love them anyway.|Day 21}}
+{{PNNTR|Bear's Choice.png|In other news: Chicago style or New York? Tonight, we let a bear decide.|Day 21}}
+{{PNNTR|Owen's Oven Repair.png|From our sponsor – Jeffy's Speedy Ovens: Now offering the Brick Blaster Mark VII. Pizza this fast used to only be fairy tales.|Day 21}}
+}}
+
+=== Chapter 2 ===
+{{Further|Chapter 2}}
+{{PNNTH|
+{{PNNTR|Alicante's Yard Sale.png|[[Alicante]]'s Yard Sale: Bargain prices on used ingredients, barely washed utensils, and as-is pies. Everything must go–so I can mow my lawn.|Day 22, pre-[[Chapter 2]]}}
+{{PNNTR|Pizzachusetts.png|In other news: Pizzachusetts Institute of Tasteology is rated the most delicious university in the nation!|Day 22, pre-[[Chapter 2]]}}
+{{PNNTR|Stewards.png|Finally, shadow societies are shaping the face of your pizza! Who are they and what are their orders?|Day 22, pre-[[Chapter 2]]}}
+{{PNNTR|Stewards2.png|Tonight on BRICKFIRE: The [[Stewards of Sacred Ingredients]]. Eccentric cult or savvy supply consortiom cornering the market?|Unlocked all Chapter 1 ingredients<br>Day 23, first meeting with the Stewards}}
+{{PNNTR|Deep Dish Gang.png|In other news: [[Deep Dish Gang]] has been threatening supplies, but the [[Stewards of Sacred Ingredients]] will not be intimidated. The sauce must flow!|Day 23}}
+{{PNNTR|Peppertiti Unearthed.png|Finally, archaeology students from Notre Dough unearth the tomb of Pizzian pharaoh, [[Peppertiti]].|Day 23}}
+{{PNNTR|PIT vs Notre Dough College Football.png|PIT narrowly defeats Notre Dough in a heated fourth quarter comeback—highlights at eleven!|Unlocked [[Anchovy]]<br>Day 25}}
+{{PNNTR|Are Anchovies Meat.png|Tonight on BRICKFIRE: Are anchovies meat, and should you expect them on a meat-lovers pie?|Day 25}}
+{{PNNTR|Billy's Bug Begone.png|From our sponsor - Billy's Bug Begone: We bug the bugs so the bugs don't bug you!|Day 25}}
+{{PNNTR|Anchovy Festival.png|Swim on over for the tiny fish with the big flavor at [[Anchovy Festival|Anchovy Fest]]!|Day 27}}
+{{PNNTR|Insulated Cheese.png|In other news: Breakthrough in cheesemaking could lead to new insulated cheese that won't burn the roof of your mouth.|Day 27}}
+{{PNNTR|Pie Chart.png|From our sponsor – [[Pie Chart app|Pie Chart]]: Plot, graph, and review your pizza experience!|Day 27}}
+{{PNNTR|Mushroom With Face.png|Tonight on BRICKFIRE: Mushrooms. Has decay ever tasted so savory?|Unlocked [[Basil]]<br>Day 28}}
+{{PNNTR|Pizza Fortune Teller.png|From our sponsor - Mystic Pizza Predictions: We decide your destiny in 30 minutes or your future is free!|Day 28}}
+{{PNNTR|Pizzapedia.png|Pizza-centered dictionary Pizzapedia, a highly anticipated app that launched with disappointing numbers, is shutting down before the end of this year. We were unable to reach the creator of the app for comment. According to the landlord of his last known address, he has not been heard from since being evicted.|Day 29}}
+{{PNNTR|Basil Festival.png|Pay hommage to the king of herbs and grace your taste buds with royal flavor at [[Basil Festival]].|Day 30}}
+{{PNNTR|No Pizza Depression.png|In other news: Scientists discover startling link between depression and insufficient pizza consumption.|Day 30}}
+{{PNNTR|Depressed Peppertiti.png|Finally, P.I.T. Professor posits that [[Peppertiti]]'s passing is possibly because of a lack of pizza.|Day 30}}
+{{PNNTR|Toxic Topping For Pets.png|New study reveals that this pizza topping could kill your pet!|Unlocked [[Bacon]] and [[Ham]]<br>Day 31}}
+{{PNNTR|Canadian Bacon and Ham.png|Tonight on BRICKFIRE: Canadian bacon, ham, and the difference that could change your life.|Day 31}}
+{{PNNTR|PIT Scholarship.png|In other news: Pizzachusetts Institute of Tasteology provides scholarships for our returning doughboys.|Day 31}}
+{{PNNTR|Peppertiti Missing.png|This just in: [[Peppertiti]] missing! Could it be an ancient curse foretold by the Saucesayers?|Day 32}}
+{{PNNTR|Pizzeria Map.png|In other news: Local pizzeria joins trendy pizzeria review site: Pie Chart!|Day 32}}
+{{PNNTR|Pizzeria Map.png|comment = The following will appear depending on your Pie Chart rating.|
+* 5 stars: Songs are sung and pies are flung. It's looking like we have a new number one.
+* 4 stars: The pizza place delivers on promise to deliver pizza promptly. This new shop may not be leading, but they are quickly succeeding.
+* 2 & 3 stars: The pizza place isn't too prosperous, but its patriotic pizzeria patrons pledge alliegence to their pie.
+* 1 star: The pizza place's unpalatable pies should probably be prohibited.|Day 32}}
+{{PNNTR|Pork Festival.png|Loosen your belts and prepare to pig out at [[Pork Festival|Pork Fest]]!|Day 33}}
+{{PNNTR|50 Percent Shower.png|In other news: There's a fifty percent chance of showers this weekend, and 50% off your second slice at participating pizzerias.|Day 33}}
+{{PNNTR|Scroll Mystery.png|Finally, archaeologists exploring the ancient kitchens of Toppingkhamun discover scrolls of the saucesayers.|Day 33}}
+{{PNNTR|Dough Up Cheese Down.png|Dough prices on the rise despite possibility of cheese slippage.|Unlocked [[Wheat Dough]]<br>Day 34}}
+{{PNNTR|Bell Pepper Spectrum.png|Tonight on BRICKFIRE: Bell peppers. One color in the pepper spectrum outshines the rest, but which is right for you?|Day 34}}
+{{PNNTR|Pizza From UN.png|In other news: United Nations vow to fight hunger by delivering pizza to impoverished nations.|Day 34}}
+{{PNNTR|Wheat Festival.png|The wait is over, [[Wheat Festival|Wheat Fest]] brings whole grain goodness to the gluten tolerant!|Day 36}}
+{{PNNTR|Bad Breath1.png|Tonight on BRICKFIRE: Onions. From bad breath to tears, the things we do for the onions we love.|Day 36}}
+{{PNNTR|Scroll Mystery.png|In other news: Experts struggle to decipher the recipredictions of the saucesayer scrolls.|Day 36}}
+{{PNNTR|Hearts Pizza.png|This one Pizza ingredient will lower your risk of heart disease, type 2 diabetes, obesity, and some forms of cancer.|Unlocked [[Pineapple]]<br>Day 37}}
+{{PNNTR|Pineapple Pizza Hate Love.png|Tonight on BRICKFIRE: Pineapples! Are they sogging up your pizza or are they a slice of a sweet sunshine in your mouth!?|Day 37}}
+{{PNNTR|Oven Love.png|From our sponsor - Give your oven some lovin' with a free upgrade estimate from Owen's Ovens.|Day 37}}
+{{PNNTR|Pineapple Pen.png|Pull your pens out of your pineapples and mark your calendars – [[Pineapple Festival|Pineapple Fest]] is here!|Day 39}}
+{{PNNTR|Olive Smile.png|Tonight on BRICKFIRE: Olives. From pizza toppings to fuel source, what else can olives do?|Day 39}}
+{{PNNTR|Hawaiian Festival.png|No longer a taboo order of priests and saucesayers, the heavenly combination of ham and pineapple is available for all at [[Hawaiian Festival]]!|Day 40}}
+{{PNNTR|Crust Comparison.png|Tonight on BRICKFIRE: Deep dish verses pan. Our experts weigh in on the debate of the century.|Day 40}}
+{{PNNTR|Pie Chart.png|From our sponsor – [[Pie Chart app|Pie Chart]]: Find out which pie is at the top of the charts!|Day 40}}
+{{PNNTR|Rufus Goldworthy.png|Be sure to stay tuned as we sit down with an interview with [[ZaZoom app|ZaZoom]] CEO [[Rufus Goldworthy]], who, after years of being homeless, is fresh off the heels of his new app's overnight success!|Day 42, invest in [[Rufus Goldworthy]]'s [[ZaZoom app]] idea}}
+{{PNNTR|Rufus Rags To Riches.png|From rags to riches: how does a man go from living on the streets to becoming the CEO of one of the fastest-growing companies in the country?|Day 42, did not help Rufus}}
+{{PNNTR|Rufus Goldworthy.png|Don't miss our inspiring interview with Rufus Goldworthy, as we discuss how ZaZoom is delivering pizza pies with both love and efficiency.|Day 42, did not help Rufus}}
+{{PNNTR|Happy Peppertiti.png|In conclusion: As strangely as she had vanished, Peppertiti returns spattered in sauce!|Day 44, passed [[Peppertiti]]'s trial}}
+{{PNNTR|Pizza Mystery.png|What other mysteries does the past hold for pizza, and for that matter, what does the future hold? I suppose we will find out soon.|Day 44}}
+}}
+
+=== Chapter 3 ===
+{{Further|Chapter 3}}
+{{PNNTH
+|{{PNNTR|Stewards3.png|With the return of the deity of deliciousness, the saucesayers have disappeared back into the shadows once again.|Day 45, pre-[[Chapter 3]]}}
+{{PNNTR|Building No Stewards.png|Coming up: from secret society HQ, to being the next site for the International Pizza Convention. How does one land lot have so much history?|Day 45, pre-[[Chapter 3]]}}
+{{PNNTR|PizzaCon.png|PizzaCon, the world's largest tradeshow centered around making and selling flatbread products, will be rolling into town this month!|Day 46}}
+{{PNNTR|PizzaCon Crowd.png|With an influx of patrons rushing into town to get tickets and hotels in advance for the event, locals pizzerias should expect business to boom!|Day 46}}
+{{PNNTR|PizzaCon Badge.png|Get your PizzaCon badge today!|Day 46}}
+{{PNNTR|ZaZoom Delivery.png|After a highly successful trial run in metropolitan areas across the country, [[ZaZoom app|ZaZoom]]  is finally arriving in our city! Select locations have already received the company's famous pizza warmers. Be sure to download the app on your [[MyPad]] today!|Day 47, a day after a [[ZaZoom app|ZaZoom]] employee gives you the [[Pizza Warmer]]}}
+{{PNNTR|Pie Chart Chapter 3.png|From our sponsor - [[Pie Chart app|Pie Chart]]: Helping you chart your course to the perfect pie.|Day 47}}
+{{PNNTR|PizzaCon.png|PizzaCon is just around the corner. If you're a highly rated pizzeria in town, expect to see an invitation to Pizzapalooza, the famous pizza-making competition!|Day 48, the day you enter PizzaCon}}
+{{PNNTR|Dr Keh 1st Place.png|Dr. Keh, the winner of Pizzapalooza for five straight years, will be participating yet again. Shall we expect to see a different result this year?|Day 48}}
+{{PNNTR|OrderUp Vote.png|If you plan to attend PizzaCon, don't forget to download Order Up to see where your favorite pizzeria stacks up against the rest!|Day 49}}
+{{PNNTR|Trophy.png|The five-star restaurant 'Ambrosia', owned by Dr. Michael Keh, currently sits at first and is favored to win this year's competition.|Day 49}}
+{{PNNTR|AI Prank Call.png|Tonight on BRICKFIRE: has humanity gone too far? We discuss the mischievous AI who has been prank-calling parlors across the nation.|Day 49}}
+{{PNNTR|Shrimp Skin Turn Pink.png|A recent study asks a burning question: does your skin turn pink when you eat too much shrimp? The results are inconclusive.|Day 50, one day before [[Shrimp]] becomes available}}
+{{PNNTR|Shrimp Sales Go Up.png|Sales for the rich-tasting sea nuggets have skyrocketed. But please refrain from eating too many to avoid tummy aches!|Day 50}}
+{{PNNTR|Shrimp on Pizza.png|Shrimp on pizza, popularized by Dr. Keh's "Summer Specials" menu, has become a hit at local pizzerias. As a result, we have seen parlors like <nowiki>[Player's Restaurant Name]</nowiki> gaining traction in the PizzaPalooza race. You're all krilling it out there!|Unlocked Shrimp<br>Day 51}}
+{{PNNTR|Corn and Chicken Pizza.png|We interviewed a nutritionist about the benefits of putting corn and chicken on pizza. He stated, "The results would be... poultry." Nonetheless, PNN understands the importance of and promotes a healthy lifestyle. Be sure to try healthier toppings on your pizza today!|Unlocked [[Corn]] and [[Chicken]]<br>Day 55}}
+{{PNNTR|Chicken Pizza.png|Local pizzerias have put a new twist on "giving you the bird." Chicken breasts have touched down, just in time for [[PizzaCon]]! Today's featured parlor, <nowiki>[Player's Restaurant Name]</nowiki>, is one of the first to have this tasty meat available as a topping. Be sure to check them out!|Day 57}}
+{{PNNTR|Protein Pizza.png|A healthy protein pizza made by local pizzeria is now trending on social media after being shared by a famous athlete. If you haven't tried it yet, you are missing out on its wonderful nutritional values!|Give the famous athlete his [[List of orders#Famous Athlete|order]]<br>Day 59}}
+{{PNNTR|Keh.png|PizzaCon is just days away, but locals have a chance to get an early glimpse at a potential PizzaPalooza matchup. Will [[Dr. Michael Keh]], who has been No. 1 on [[OrderUp]] for a record 24 weeks, finally fall to the up-and-coming <nowiki>[Player's Restaurant Name]</nowiki>? Tune in later today to find out!|Day 62, day of the cook-off}}
+{{PNNTR|Alan's Alarms.png|From our sponsor – Alan's Alarms: Makers of alarms so loud your neighbors will call the police for you.|Day 62}}
+{{PNNTR|Player's Pizzeria.png|<nowiki>[Player's Restaurant Name]</nowiki> has tied with [[Dr. Michael Keh|Dr. Keh]], a historic result last seen during the State Street Block Party Cook-Off of 1924! Neither Keh nor the scrappy pizzeria would comment on the decision, though the latter has jumped to No.2 on [[OrderUp]]!|Day 63, succeeded cook-off}}
+{{PNNTR|Player's Pizzeria.png|Ovens are firing up in the qualifiers for this year's PizzaCon International PizzaPalooza! But they seem to be losing heat at <nowiki>[Player's Restaurant Name]</nowiki>. Will the pizzeria, a rising favorite in this year's competition, be able to come back after suffering a cook-off defeat against Dr. Michael Keh?|Day 63, failed cook-off}}
+{{PNNTR|PizzaCon.png|The opening day of PizzaCon will feature a selection of celebrity panelists, such as [[ZaZoom]] CEO [[Rufus Goldworthy]] and internet star [[Kimmy Slice]].|Day 65}}
+{{PNNTR|OrderUp Vote.png|Don't forget to vote for your favorite restaurants on [[OrderUp]]! The top two finalists will face off in the PizzaPalooza competition!|Day 65}}
+{{PNNTR|SpacePie.png|Pizzerias across the world are bidding for SpacePie's mission to deliver the first pizza to Mars. However pizza purists are concerned about that lack of gravity will negatively affect taste.|Day 67}}
+{{PNNTR|Trophy.png|The finalists for the PizzaCon International PizzaPalooza have been confirmed! Dr. Keh's 'Ambrosia' sits comfortably in first place on OrderUp.|Day 68, day before PizzaPalooza}}
+{{PNNTR|Trophy.png|He will face <nowiki>[Player's Restaurant Name]</nowiki> in the world's tastiest showdown this weekend! Best of luck to you both!|Day 68, qualified for PizzaPalooza}}
+{{PNNTR|Trophy.png|PizzaPalooza is guaranteed to be a blast. But we can't help but think what this competition could have been if the scrappy new pizzeria was in it.|Day 68, did not qualify for PizzaPalooza}}
+{{PNNTR|Ambrosia Closed.png|"Ambrosia" has closed its doors. [[Dr. Michael Keh]] announced that he is dedicating the rest of his life to finding the "perfect flavor".|Day 70, win PizzaPalooza}}
+{{PNNTR|Player Pizzeria Crowd.png|In other news, pizza lovers are coming in droves to visit <nowiki>[Player's Restaurant Name]</nowiki>, which has reached No.1 on [[OrderUp]]. Is it a new and improved recipe, or do people just love a classic?|Day 70, win PizzaPalooza}}
+{{PNNTR|Keh Wanted.png|Dr. Michael Keh, the discredited entrepreneur who was known for creating the "perfect pizza", is currently missing and wanted for fraud.|Day 70, use dust to win PizzaPalooza}}
+{{PNNTR|Artificial Pizza.png|Tonight on BRICKFIRE: <nowiki>[Player's Restaurant Name]</nowiki>. Is their newfound success founded on artificial flavoring, or is it the genuine article? More at 11.|Day 70, use dust to win PizzaPalooza}}
+{{PNNTR|Keh Trophy.png|As PizzaCon comes to a close, world-renowned master chef Dr. Michael Keh has won the coveted Platinum Pie award. Other pizzerias made strong pushes towards the end of the convention, but Keh stands alone at the top spot on OrderUp.|Day 70, lose or did not qualify for PizzaPalooza}}
+}}
+
+=== Chapter 4 ===
+{{Further|Chapter 4}}
+{{PNNTH
+|{{PNNTR|Trophy.png|As the winner of the Platinum Pie award, <nowiki>[Player's Restaurant Name]</nowiki> becomes THE hottest pizzeria. Customers are waiting in long lines to taste [[PizzaCon]]'s best pizza.|Day 72, pre-[[Chapter 4]], won PizzaPalooza}}
+{{PNNTR|Player's Pizzeria Line.png|Although <nowiki>[Player's Restaurant Name]</nowiki> didn't win the Platinum Pie award, the shop has become a hotspot since PizzaCon ended due to its delicious pies. Customers are waiting in long lines to taste their pizzas.|Day 72, pre-[[Chapter 4]], lost PizzaPalooza}}
+{{PNNTR|Ch4 New Building Owner1.png|In other news, the City Council is eagerly looking for a new landowner for the plot that held PizzaCon. Who will be the one?|Day 72, pre-[[Chapter 4]]}}
+{{PNNTR|DrPrice Sponsor.png|Today's sponsor, [[Dr. Price]]: Get ready for a whole new world of possibilities with me, Dr. Price!|Day 73}}
+{{PNNTR|Ch4 New Building Owner2.png|The City Council just announced that the land across from <nowiki>[Player's Restaurant Name]</nowiki> has a new owner.|Day 74}}
+{{PNNTR|Construction.png|No information about the buyer has been disclosed as of yet, but we know that the construction began earlier this morning.|Day 74}}
+{{PNNTR|DrPrice Sponsor.png|Our special guest today is Dr. Price. Welcome!|Day 75}}
+{{PNNTR|DrPrice Sponsor.png|Howdy, y'all! It's me, Dr. Price, and do I have something special to show you today!|Day 75}}
+{{PNNTR|DrPrice Oven Glue.png|Does your oven keep breaking down at the worst times? Is it costing you loads of money on repairs? Well, no more! With my handy-dandy Max Strength Oven Repair Glue all you need is one little squirt and that crack, snap, or break will be fixed up permanently! It's only 5 Pizza Funds. Call today and get two tubes for the price of one! Now that's a Price you can't beat! Terms and conditions apply. Please keep away from children and pets. Actual effects may vary based on environmental factors. The final interpretation of the product belongs to Dr. Price.|Day 75}}
+{{PNNTR|Construction2.png|Although it has only been two days, the construction of the new building is almost DONE. Nobody knows how on earth this happened. Some people claim they saw robots on the site, which could be the reason for this miraculous construction speed.|Day 76}}
+{{PNNTR|Price Up.png|It's a bull market for pizza chains! After its recent listing on the Dough Jones, the new rising pizzeria [[Big Data Pizza]] has relocated its headquarters to our city.|Day 77}}
+{{PNNTR|BDP Logo.png|What is Big Data Pizza, and is it time to invest your money on it? Find out more, today at 12.|Day 77}}
+{{PNNTR|Béchamel.png|Meet the CEO of the rising BDP, [[Angelica Béchamel|Ms. Angelica Béchamel]]. An entrepreneur with master's degrees in Statistics and Pieology.|Day 77}}
+{{PNNTR|DrPrice Sponsor.png|Do you want your shop to be the cleanest around? We have the doctor right here!|Day 78}}
+{{PNNTR|DrPrice Cleaning Machine.png|You ever think about how much dirt and grime collects on your [[MyPad|MYPAD]]? Any normal cleaner won't be able to cut it if you want to pass inspection. But don't fear because I am here with my newest product: the Mean, Green, Cleaning Machine. An all-natural and super effective way to clean your MYPAD so well that it shines for days! It's only 5 Pizza Funds. Call now for an extra bottle to be added to your purchase! Now that's a Price you can't beat! Terms and conditions apply. Immediately wash hands after use. Actual effects may vary based on environmental factors. The final interpretation of the product belongs to Dr. Price.|Day 78}}
+{{PNNTR|Pizza Line.png|A concert? An amusement park ride? Believe it or not, these people have lined up for a slice of pizza!|Day 79}}
+{{PNNTR|BDP Building.png|Customers spilled into the street while waiting for the opening of [[Big Data Pizza]]'s new pizzeria, forcing the city to send traffic enforcers to the scene.|Day 79}}
+{{PNNTR|Béchamel.png|CEO of Big Data Pizza, successful businesswoman, sharp dresser! All these things, and more, describe the amazing [[Angelica Béchamel]], but how did she get to be where she is today? Tune in soon to hear about her awe-inspiring life!|Day 79}}
+{{PNNTR|BDP Logo.png|The meteoric rise of [[Big Data Pizza]] continues as the chain broke the record for pizza sales in one day.|Day 80, a day after BDP is open}}
+{{PNNTR|Béchamel.png|When asked for a comment, CEO [[Angelica Béchamel]] credited her recent success to "efficient food preparation" and "loyal customers." "We know what makes people happy: delicious, high-quality food cooked up quickly. And we love making our customers happy," Ms. Béchamel said.|Day 80}}
+{{PNNTR|DrPrice Sponsor.png|Now, a word from our sponsors: We've heard of Billy Ways and ShamWoah! but none of them can hold a candle to Dr. Price! The doctor is in with all the best deals, so don't miss the specials, only on PNN!|Day 80}}
+{{PNNTR|Garlic Pizza.png|People are gar-licking their chops as Big Data Pizza shops around the nation continue to add garlic to their menus!|Day 81}}
+{{PNNTR|Bad Breath2.png|In other news, a recent poll shows that 60% of our viewers experienced a bad first date within the last month.|Day 81}}
+{{PNNTR|DrPrice Sponsor.png|When your business is in a jam, you know he's your man: The Dr. Price Show! Only on PNN!|Day 82, the day [[Garlic]] becomes available}}
+{{PNNTR|Béchamel.png|More about the trending CEO Angelica Béchamel: The daughter of a pizza maker, she inherited her family's pizza shop while attending college and from there began her pizza making career. Her local shop was doing better and better until she met her first rival. Dr. Keh.|Day 83}}
+{{PNNTR|Keh Trophy.png|Soon after Dr. Keh opened his store across the street, Ms. Béchamel began losing customers and eventually had to shut down.|Day 83}}
+{{PNNTR|Béchamel.png|Tune in soon to hear all about her awe-inspiring life!|Day 83}}
+{{PNNTR|Player's Pizzeria2.png|Mmm... Something smells good near <nowiki>[Player's Restaurant Name]</nowiki>.|Day 84}}
+{{PNNTR|Garlic Pizza.png|That's right, it's garlic! And they've done more than just put it on the stove. They've put it on the pizza!|Day 84}}
+{{PNNTR|Pizzeria Closed.png|In local news, Giovanni's Pizzeria & Deli is shutting its doors. This marks the latest in a string of unusual restaurant closures this week. The pizzeria's owner, Mr. Giovanni DeLuca, was not available for any further comments on the matter.|Day 84, N's first appearance}}
+{{PNNTR|DrPrice Sponsor.png|In response to viewer feedback, we invited Dr. Price back again to our studio!|Day 85}}
+{{PNNTR|DrPrice Mountain Rain.png|Hi everyone, missed you all! Studies have shown that today's tap water is contaminated with all sorts of things! And [[Dr. Price]] is here with the answer! Mountain Rain! It's an all-natural mineral water that will keep your plants healthy and strong. Heck, I might even give it a sip myself! It's only 5 Pizza Funds. Buy a full case now and I'll throw in a watering can with my face on it! Now that's a Price you can't beat! Terms and conditions apply. Warning: Not for human consumption! The final interpretation of the product belongs to Dr. Price.|Day 85}}
+{{PNNTR|Pizzeria Closed.png|Pizza Bros has ceased all operations and closed their shop, bringing the number of pizzerias shut down in just over a week up to 6.|Day 86}}
+{{PNNTR|WPA Logo.png|The [[World Pizza Association]] announced that it will be looking into the wave of recent restaurant closures in our city.|Day 86}}
+{{PNNTR|BDP Logo.png|This morning's broadcast is brought to you by our new sponsor – [[Big Data Pizza]]: The Solution to Hunger! For more unique and delicious pizzas, visit our website at bigdatapizza.com!|Day 86}}
+{{PNNTR|Megabyte.png|Have you seen a metal man wandering around town? Chances are you ran into [[Megabyte|MegaByte]], [[Big Data Pizza]]'s fun-loving robot! MegaByte has gone viral after BDP announced a 50% discount off one pizza to fans who post selfies with the lovable automaton.|Day 87, after first encounter with [[Megabyte]]}}
+{{PNNTR|DrPrice Sponsor.png|Do you have a broken oven? Pest problem? Or simply want to just improve your overall business? Then don't miss our amazing "[[Dr. Price]] Specials," only on PNN!|Day 89}}
+{{PNNTR|MozzaCar.png|Pizza-powered cars: A wild fad destined to crash and burn, or an open road of possibilities?|Day 91, after first meeting with [[Elliot St. Claire]]}}
+{{PNNTR|Elliot St Claire New.png|Meet the man behind the wheel as we interview the CEO of Peel, [[Elliot St. Claire]]. Tonight at 10.|Day 91}}
+{{PNNTR|Béchamel.png|The story of [[Angelica Béchamel]] continues. Nobody knows what happened to Angelica after her shop closed. Years later, she returned to pizza industry with [[Big Data Pizza]]. Experts point out that Ms. Béchamel's new business strategy is a dramatic change from how she managed her first shop. This begs the question: what happened to her?|Day 93}}
+{{PNNTR|Tomato Pizza.png|This morning's broadcast is brought to you by our sponsor – [[Big Data Pizza]]: All new [[Sliced Tomato|sliced tomato]] pizza! Tomatoes: the main ingredient for pizza's most popular sauce... And soon, its most popular topping? A shocking result showed sliced tomatoes placed 2nd in our viewer poll for favorite toppings, just behind [[garlic]]. Way to go, tomato!|Day 94, 2 days after obtaining [[Sliced Tomato]]}}
+{{PNNTR|Player's Pizzeria2.png|You can never have enough tomatoes on your pizza! That's a rule that <nowiki>[Player's Restaurant Name]</nowiki> understands as they've just added even more with their new topping, sliced tomatoes! Come on down and eat tomatoes to your heart's content!|Day 94}}
+{{PNNTR|DrPrice Sponsor.png|Today we're joined by our old friend [[Dr. Price]]!|Day 95}}
+{{PNNTR|DrPrice Bug Spray.png|Do you have a creepy crawler problem? Is your exterminator just not doing the trick? No need to worry, [[Dr. Price]] has your back! With my Super Potent Bugs-Be-Gone Spray nothing will ever BUG you again! Just a few sprays and you'll never see anything crawling on you floor ever again! It's only 5 Pizza Funds. If you call right now, you can get three cans for the price of two! Now that's a Price you can't beat! Terms and conditions apply. Please contact experts for proper usage. Actual effects may vary based on environmental factors. The final interpretation of the product belongs to Dr. Price.|Day 95}}
+{{PNNTR|Elliot and Béchamel New.png|[[Big Data Pizza]] CEO, [[Angelica Béchamel]], congratulated [[Elliot St. Claire]] today on the "successful launch" of Peel's new line of Mozza cars.|Day 96}}
+{{PNNTR|Pie Chart App.png|Her comments come amid reports that BDP is looking to acquire Pie, the company behind the popular reviews site and mobile app "Pie Chart."|Day 96}}
+{{PNNTR|BDP Logo.png|Once again, [[Big Data Pizza]] is making headlines as the company purchased over 5000 farms across the country today!|Day 97, the day the [[Farmer]] offers you [[Jalapeno]]s}}
+{{PNNTR|Béchamel.png|"We're kicking off the "Eat Smart' campaign," CEO [[Angelica Béchamel]] said. "Our customers are gonna love our new, organic toppings!"|Day 97}}
+{{PNNTR|BDP Logo.png|This morning's broadcast is brought to you by the new organic Mapo Tofu pizza! Only at Big Data Pizza: Eat smart, be smart! For more unique and delicious pizzas, visit our website at bigdatapizza.com!|Day 97}}
+{{PNNTR|WPA Investigation.png|BREAKING NEWS: The World Pizza Association has launched a formal investigation into the CEO of [[Big Data Pizza]], [[Angelica Béchamel]], for improper use of data collection.|Completed Farmer's challenge<br>Day 98, investigated Angelica}}
+{{PNNTR|Béchamel.png|Big Data Pizza's current statement on the matter is "We are doing an internal investigation, but currently see no evidence to back up these heinous allegations."|Day 98, investigated Angelica}}
+{{PNNTR|WPA Investigation.png|BREAKING NEWS: The World Pizza Association has launched a formal investigation into Big Data Pizza's business operations.|Completed Farmer's challenge<br>Day 98, investigated BDP}}
+{{PNNTR|Béchamel.png|CEO Angelica Béchamel vehemently denied any allegations of wrongdoing. "We run a tight ship here. We've done our homework," she said.|Day 98, investigated BDP}}
+{{PNNTR|BDP Logo.png|This morning's broadcast is brought to you by Big Data Pizza. Try the Carbonator today, we know you'll love it! For more unique and delicious pizzas, visit our website at bigdatapizza.com!|Day 98}}
+{{PNNTR|DrPrice Sponsor.png|How did [[Dr. Price]] get his name? Well, it's because he's got the right treatment for your business struggles at a price that no one can beat! Don't miss his specials, only on PNN!|Day 99}}
+{{PNNTR|Player's Pizzeria2.png|Things are really heating up at <nowiki>[Player's Restaurant Name]</nowiki>! They've really spiced things up with their newest topping, Jalapenos! Come down if you think you can handle the heat!|Day 99, a day after obtaining [[Jalapeno]]}}
+{{PNNTR|Spiciest Pizza.png|Are you looking to add a little spice to your life? Then look no further than BDP! Jalapenos are flying off the shelves, so get them while they're hot! And trust us, they're always hot!|Day 100}}
+{{PNNTR|DrPrice Sponsor.png|Greetings, Dr. Price. What do you have for us today?|Day 101}}
+{{PNNTR|Alan's Alarms.png|Greetings! Recent reports show that robberies are up to almost 60%, but don't be scared because Dr. Price is here to save the day!|Day 101}}
+{{PNNTR|DrPrice Lock.png|With my Master Deadlock 3000 Security System, robbers will be too scared to even get near your doors! Guaranteed to keep you and your property safer than a bug in a rug! It's only 5 Pizza Funds. Call now for a free installation. Now that's a Price you can't beat! Terms and conditions apply. Multiple purchases necessary for full set. Actual effects may vary based on door style. The final interpretation of the product belongs to Dr. Price.|Day 101}}
+{{PNNTR|Elliot St Claire New.png|[[Elliot St. Claire]] has done it again with Mozza Car, the self-driving pizza delivery car. What could have easily burned out has become a flavorful success! When interviewed, he said he was inspired by the owner of <nowiki>[Player's Restaurant Name]</nowiki>. With Mozza Car being such a success St. Claire also announced that he will be moving on to the next project, but hasn't decided which one.|Day 102}}
+{{PNNTR|House Special Versus.png|Tonight on BRICKFIRE: Should your restaurant have one? Our nation's top pizza scientists debate on what makes a "House Special" so special.|Day 103, 2 days after unlocking the House Special}}
+{{PNNTR|Player's Pizzeria2.png|In other news, it looks like they are really mixing things up at <nowiki>[Player's Restaurant Name]</nowiki>! Come on down to try a never-before-seen pizza, only available here!|Day 103}}
+{{PNNTR|Rocket Blast Off.png|Local pizza shop owners are struggling to make ends meet as the prices of pizza toppings continue to skyrocket.|Day 106, a day before the price hikes}}
+{{PNNTR|WPA Logo.png|The WPA has filed a lawsuit against Big Data Pizza, alleging the company recently purchased farms to price gouge pizza ingredients.|Day 106}}
+{{PNNTR|Béchamel.png|"We can't force people to use our ingredients. Pizza tastes great with everything!" Angelica Béchamel responded. "It's impossible to monopolize it."|Day 106}}
+{{PNNTR|WPA Logo.png|The 11th Circuit Court of Appetite has ruled against the WPA this morning stating that Big Data Pizza has not illegally reduced competition.|Day 107}}
+{{PNNTR|BDP Logo.png|BDP was denounced by the WPA after today's ruling, which is expected to be taken to the Supreme Pizza Court.|Day 107}}
+{{PNNTR|Saving Dough Tips.png|We noticed that recently the ingredient costs are fluctuating abnormally so we produced a new segment, "Saving Dough Tips," to inform ovenists how to save on funds.|Day 107, first price hike}}
+{{PNNTR|Canadian Bacon and Ham.png|As for today, we noticed that the classic meat toppings are the ones being impacted the most, so save those meats for later use.|Day 107, first price hike}}
+{{PNNTR|Canadian Bacon and Ham.png|Today's "Saving Dough Tips": More meat is being affected. In fact, you should not use any meat, or you will regret it.|Day 108, second price hike}}
+{{PNNTR|Are Anchovies Meat.png|For clarification, seafood is also considered meat.|Day 108}}
+{{PNNTR|Canadian Bacon and Ham.png|Today's "Saving Dough Tips": We are happy to inform our viewers, meat prices have returned to normal again. However, all other toppings prices are out of control. Please be aware.|Day 109, third price hike}}
+{{PNNTR|Price Up.png|Today's "Saving Dough Tips": This might be a coincidence, but the price of every single green ingredient skyrocketed today, just like the stock market. Experts suggest using something red to "hedge" against the risk if you understand what that means.|Day 110, fourth price hike}}
+{{PNNTR|Price Up.png|Today's "Saving Dough Tips": We regret to inform all ovenists that prices have increased for ALL ingredients today. Any alternative means to get ingredients are strongly recommended.|Day 111, fifth price hike}}
+{{PNNTR|Béchamel.png|Sadly, our segment detailing the life of restaurateur Angelica Béchamel has been canceled. Instead, we will be going back to our regularly scheduled news.|Day 112}}
+{{PNNTR|Price Down.png|For all those concerned ovenists out there, today is looking like a good day for sales as the prices for ingredients seem to be back to normal.|Day 112}}
+{{PNNTR|BDP Logo.png|This sudden shift comes along with rumors that something odd is happening with Big Data Pizza's productions.|Day 112}}
+{{PNNTR|Béchamel.png|Worried for Big Data Pizza? Don't be! CEO, Angelica Béchamel, made a statement today to calm all fears of their slowed production. "Everything is under control," Ms. Béchamel said, "we are just making changes within our staff, and have slowed production so that we may focus on this important decision."|Day 113}}
+{{PNNTR|BDP Logo.png|This morning's broadcast is brought to you by the new organic Mapo Tofu pizza! Only at Big Data Pizza: Eat smart, be smart!|Day 113}}
+{{PNNTR|Béchamel Leaving.png|BREAKING NEWS: A WPA spy has gotten Ms. Béchamel, CEO of BDP, fired for corrupt trade strategies. A BDP's data leak revealed that she stole pizzeria's recipes to run them out of business.|Day 114, choose to investigate and expose Angelica}}
+{{PNNTR|Whistleblower Computer.png|The whistleblower has asked to remain anonymous, but was quoted as saying they were "happy to serve" the general public.|Day 114, choose to investigate and expose Angelica}}
+{{PNNTR|Béchamel Leaving.png|"I lost sight of what was important," the former CEO said during a press conference. "But I promise to work towards doing right by those I hurt."|Day 114, choose to investigate and expose Angelica}}
+{{PNNTR|WPA Logo.png|The Supreme Pizza Court has ruled that Big Data Pizza must also turn over all data collected through Ms. Béchamel's data mining strategies, marking the end of a landmark case.|Day 114, choose to investigate and expose Angelica}}
+{{PNNTR|BDP Logo.png|This morning's broadcast is brought to you by Big Da–I mean, we'll be right back after this commercial break!|Day 114, choose to investigate and expose Angelica}}
+{{PNNTR|Data Cloud.png|BREAKING NEWS: A whistleblower gave proof to WPA, via a verified BDP data leak, that shows Big Data Pizza is stealing recipes from other pizzerias and running them out of business!|Day 114, choose to investigate and expose BDP}}
+{{PNNTR|Whistleblower Computer.png|The whistleblower has asked to remain anonymous, but was quoted as saying they were "happy to serve" the general public.|Day 114, choose to investigate and expose BDP}}
+{{PNNTR|BDP Building.png|The Supreme Pizza Court has fined Big Data Pizza for it's anticompetitive practices. Expert says in order to pay for this landslide fine, Big Data Pizza had to divest the farms it bought last week.|Day 114, choose to investigate and expose BDP}}
+{{PNNTR|WPA Logo.png|This is a huge victory for the WPA, who accused the company of using "anticompetitive practices" against small businesses.|Day 114, choose to investigate and expose BDP}}
+{{PNNTR|BDP Logo.png|This morning's broadcast is brought to you by Big Da–I mean, we'll be right back after this commercial break!|Day 114, choose to investigate and expose BDP}}
+{{PNNTR|BDP Building.png|BDP has rapidly begun divesting all the farms they previously bought. The company spokesperson announced they will be closing multiple factories and shops for what they are calling a "shift in business strategy". However, many experts are saying this sudden change is related to the WPA's recent investigation into BDP's business practices. Yet, as the BDP Data Scandal continues to grow, the company has remained silent about what its next steps will be. This morning's broadcast is brought to you by Big Da–I mean, we'll be right back after this commercial break!|Day 114, choose not to expose Angelica}}
+{{PNNTR|Price Down.png|The Dough Jones was sent into a tizzy this morning as Big Data Pizza shares continue to plummet! Stockholders have been panic-selling after news broke out that Montanara Holdings will pull its investments out of the controversial restaurant group.|Day 115, a day after last encounter with Angelica Béchamel}}
+{{PNNTR|Rocket Explosion.png|Peel's first attempt into space has gone up in flames. The shuttle, dubbed "Cornicione I", exploded only minutes after take-off. Although the disastrous launch was widely viewed online, the rocket was thankfully unmanned, and no one was hurt.|Day 118, invest in the rocket}}
+{{PNNTR|To The Moon.png|Peel CEO Elliot St. Claire made a splash on his latest social media post featuring a PizzaToken flying into space and the words "TO THE MOON!!!"|Day 118, invest in PizzaTokens}}
+{{PNNTR|Elliot Post.png|The volatile cryptocurrency has surged up to 0.47 Pizza Funds this morning, a 66% increase since St. Claire made his post!|Day 118, invest in PizzaTokens}}
+{{PNNTR|Elliot St Claire New.png|In an interesting turn of events, Elliot St. Claire has just become the next CEO of Big Data Pizza. When asked for a comment St. Claire said that he "wasn't worried about the current allegations that BDP had been under as he planned to turn the place around!"|Day 119, investigated and exposed Angelica, told Elliot to invest in BDP}}
+}}
+
+=== Chapter 5 ===
+{{Further|Chapter 5}}
+{{PNNTH
+|{{PNNTR|BDP Destroyed.png|It's official, folks: [[Big Data Pizza]] is leaving town, and Ovenists are scrambling to fill in the gap left by the once popular pizza chain. Who will lead the pizza industry now?|Day 121, pre-[[Chapter 5]]}}
+{{PNNTR|Strange Glow.png|There have been reports about a strange glow inside the old [[Big Data Pizza]] building. If you have any information regarding this anomaly, please call in at 1-800-PNN-HOT|Day 122}}
+{{PNNTR|Alicante Flyer.png|In other news, [[Alicante]] is passionately promoting his pizza booth to prove he's worthy of the Master Ovenist title. Will he keep up with the rising shops or burn under pressure amid the saucy mess of the pizza industry?|Day 122}}
+{{PNNTR|Alicante Pizza Stand2.png|Our PNN pizza critic informs us Master Ovenist [[Alicante]] has exceeded all expectations with his pizza booth. A strong addition to the already competitive pizza field.|Day 123}}
+{{PNNTR|Strange Glow2.png|No update on the mysterious light inside the [[Big Data Pizza]] building, but the network would like to clarify the PNN hotline is NOT an emergency number to order pizzas. Thank you.|Day 123}}
+{{PNNTR|ZArena.png|Breaking news! In a single night, the offices formerly belonging to Big Data Pizza have been transformed into a magnificent new building! It is called the "[[ZArena]]."|Day 124}}
+{{PNNTR|ZArena Doors.png|The [[ZArena]] has officially opened its doors! PNN can confirm the building will serve as an arena where the city's leading Ovenists will compete for a grand prize!|Day 125}}
+{{PNNTR|ZArena Ovenists.png|Today is the day, folks! [[Alicante]], [[Dr. Michael Keh|Dr. Keh]], [[Cicero Burrata|Cicero]], and the Ovenist from <nowiki>[Player's Restaurant Name]</nowiki> are set to enter the [[ZArena]]! We will keep you updated on the biggest pizza story in decades!|Day 126}}
+{{PNNTR|Fig Pizza.png|The [[ZArena]] competition has finally begun! It looks like our competitors have gained a new ingredient: [[Fig]]s! Visit your favorite pizzeria today to enjoy this yummy new topping!|Day 127, first day of Fig challenge}}
+{{PNNTR|Cicero Burrata.png|All eyes seemed to be focused on [[Cicero Burrata|Cicero]] for the competition. Let's wait and see how the daughter of a disgraced Ovenist family and renowned pizza archaeologist fares in the competition.|Day 127}}
+{{PNNTR|ZArena Fig Pizza.png|For the very first [[ZArena]] challenge, the Ovenists have to make 75 [[fig]] pizzas! Whoever reaches the goal first wins the first round and will receive an advantage for the next challenge.<br/>Keep track of the Ovenists on the ZArena Leaderboard, and tune in to PNN for more updates on the competition!|Day 127}}
+{{PNNTR|Keh New Restaurant.png|It looks like [[Dr. Michael Keh|Dr. Keh]] has settled into his new shop! With the [[ZArena]] competition and old Ovenists back in town, things are looking up for the pizza industry!|Second day of Fig challenge, won or lost PizzaPalooza}}
+{{PNNTR|Keh Interview.png|Dr. Keh has opened up a new pizzeria in town after serving 200 hours of community service. He now claims he's a changed Ovenist, dedicated to a life of pizza goodness.|Second day of Fig challenge, used dust in PizzaPalooza}}
+{{PNNTR|ZArena Fig Pizza.png|[[Fig]] Challenge Update: Customers are raving about the fig pizzas at <nowiki>[Player's Restaurant Name]</nowiki>! They are starting the competition off strong as they take the lead over [[Alicante]], [[Dr. Michael Keh|Dr. Keh]], and [[Cicero Burrata|Cicero]].|Second day of Fig challenge}}
+{{PNNTR|Juggling Bear.png|In other news, the local circus group Cirque de Sauce is gearing up for their next show! Our inside source says it will feature a special pizza tossing performance from [[Homeless Buddy|Buddy]]'s Bears!|Second day of Fig challenge}}
+{{PNNTR|Alicante Leaderboard.png|[[Fig]] Challenge Update: [[Alicante]]'s pizza booth is overflowing with customers as they demand fig pizzas! But there seems to be something wrong. He is coming in last on the [[ZArena]] Leaderboard with a score of 0.<br/>Is this a gardening problem or a strategy to throw his competitors off their game? We'll keep track of his progress as the challenge continues.|Third day of Fig challenge}}
+{{PNNTR|ZArena Fig Pizza.png|Fig Challenge Update: While locals tend to avoid [[Cicero Burrata|Cicero]]'s family-owned pizzeria, figs have boosted their popularity! No doubt her impressive archaeologist reputation has also attracted customers to the shop.|Fourth day of Fig challenge}}
+{{PNNTR|ZArena Fig Pizza.png|Fig Challenge Update: Today, we have our PNN reporters on the street to hear what some local customers are saying about the ZArena challenge. Let's turn it over to them.|Fifth day of Fig challenge}}
+{{PNNTR|Player's Pizzeria Figs.png|"I've been to each ZArena contestant's shop and the fig pizza from <nowiki>[Player's Restaurant Name]</nowiki> is the best!" You've heard it here, folks! If you want the best fig pizza in the city, stop by <nowiki>[Player's Restaurant Name]</nowiki> who is currently on the top of the ZArena Leaderboard!|Fifth day of Fig challenge}}
+{{PNNTR|Fig Flag.png|The [[ZArena]] competition is in full swing! All four Ovenists have been working hard to complete the fig pizza challenge. Who will rise to the top? Only time will tell.|Sixth day of Fig challenge}}
+{{PNNTR|ZArena Fig Pizza.png|With the new fig ingredient on the rise, we thought we'd bring in an expert to talk about this deliciously sweet fruit!|Sixth day of Fig challenge}}
+{{PNNTR|Figs.png|"Thanks for having me! Figs come in a variety of colors and flavors. Some figs are light green and taste like honey, while others are dark purple and taste like berries!"|Sixth day of Fig challenge}}
+{{PNNTR|ZArena Fig Pizza.png|Wow, that's amazing! Thank you for sharing your fig knowledge. Tune in next time for more information on the fig pizza challenge!|Sixth day of Fig challenge}}
+{{PNNTR|Alicante Leaderboard.png|Fig Challenge Update: The pizza scores are heating up, except for Alicante. We still don't know why his fig pizza count is stuck at 0, but the first ZArena challenge is still going strong!|Seventh day of Fig challenge}}
+{{PNNTR|Fig Pizza Pairings.png|Not sure what to pair with figs for your next order? We took a survey of people's favorite fig-topping combinations! The top results were bacon to balance the sweetness, pineapple for an extra fruity taste, or jalapeno for a spicy kick!|Seventh day of Fig challenge}}
+{{PNNTR|ZArena Fig Pizza.png|Fig Challenge Update: Fig pizzas are trending on social media and people are visiting the city from around the world to try this special ZArena topping! Our competitors are tirelessly making fig pizzas and on behalf of all customers, we'd like to say thank you, Ovenists!|Eighth day of Fig challenge}}
+{{PNNTR|ZArena Police Line.png|This just in: The [[ZArena]] has been robbed! The [[World Pizza Association|WPA]] has stepped in to investigate, but if you have any information on what happened, call in at 1-800-PNN-HOTLINE.|A day after [[Julius Cheeser]]'s Dough is stolen}}
+{{PNNTR|Player's Pizzeria Investigation.png|[[Julius Cheeser]]'s Dough is still missing with no current leads in the investigation. After clearing their name, the WPA have brought in the Ovenist from <nowiki>[Player's Restaurant Name]</nowiki> to help solve the crime!|Work together with [[Nasir]]}}
+{{PNNTR|Dough Case Broken.png|The WPA continues their investigation into the [[ZArena]] robbery. Sources say they have a lead on who stole [[Julius Cheeser]]'s Ancient Dough. Stay tuned for updates!|}}
+{{PNNTR|DDG Custody.png|Urgent update on the [[ZArena]] robbery: a [[Deep Dish Gang]] member has been taken into custody. No charges have been made yet, but PNN will keep you informed as the case unfolds.|Discover and show Lockpick evidence to [[Nasir]]}}
+{{PNNTR|Investigation Footsteps.png|So, it looks like the [[World Pizza Association|WPA]] will continue their investigation. Is this case too much for the local Ovenist detective to solve? That remains to be seen.|Prove [[Flash]]'s innocence}}
+{{PNNTR|Keh Mugshot.png|With [[Dr. Michael Keh|Dr. Keh]]'s shady past, the WPA has classified him as a suspect for the [[ZArena]] robbery. Could the former Ambrosia owner be the culprit?|}}
+{{PNNTR|Alicante Booth Police.png|Customers have spotted authorities at [[Alicante]]'s pizza booth. There is no word yet on whether they have found anything at this local favorite shop.|Get [[Flash]] to investigate [[Alicante]]}}
+{{PNNTR|Eating Methods.png|Also, don't forget to tune in tonight for our special: "What Your Pizza-Eating Method Says About You," where we explore techniques like folding a slice in half and using a fork and knife to eat your 'za.|}}
+{{PNNTR|Cicero Mugshot.png|Ovenist and archaeologist [[Cicero Burrata|Cicero]] is one of [[World Pizza Association|WPA]]'s prime suspects in the [[ZArena]] investigation. Reports state the local detective is looking into her now.|Get [[Flash]] to investigate [[Cicero Burrata|Cicero]]}}
+{{PNNTR|Investigation Photos.png|The [[World Pizza Association|WPA]] is at a standstill in the [[ZArena]] investigation having looked into numerous leads without a breakthrough. Will the thief get away with this awful crime?|}}
+{{PNNTR|Investigation Cicero.png|The [[World Pizza Association|WPA]] is moving on with the [[ZArena]] investigation after focusing on [[Cicero Burrata|Cicero]] as a suspect. It seems they have not found any physical evidence linking her to the crime.|}}
+{{PNNTR|Artichoke Pizza.png|But word on the street is you can now find [[Artichoke]]s on the menu of local pizzerias! Get a taste of this delectable topping whenever you have the chance!|Unlock [[Artichoke]]}}
+{{PNNTR|Investigation Keh.png|Rumor has it, the [[World Pizza Association|WPA]] is no longer looking into [[Dr. Michael Keh|Dr. Keh]] as the [[ZArena]] thief. Although sources say they have not ruled him out completely.|}}
+{{PNNTR|Ovenists Got Talent.png|Meanwhile, another season of "Ovenists Got Talent" premieres next week! Stay tuned for our rundown on this popular competition where Ovenists show off their greatest topping art and dough skills!|}}
+{{PNNTR|Cicero Arrest.png|Breaking news! [[World Pizza Association|WPA]] authorities have officially arrested [[Cicero Burrata|Cicero]] for the ZArena robbery, but the Dough is still missing. Stay tuned to PNN for the latest updates.|Show the photo inside [[Octavia Bell|Octavia]]'s diary to [[Nasir]]}}
+{{PNNTR|Cicero Released.png|The WPA has released [[Cicero Burrata|Cicero]] from custody in light of new evidence! Due to the prints found inside the building, detectives have concluded wild bears stole the Dough!|Defeat [[Julius Cheeser]] by turning Cicero in}}
+{{PNNTR|Keh Interview.png|The pizza industry is saved! Dr. Keh claims he rescued the city from impending doom. We do not have any reference to what he's talking about, but we are thankful nonetheless!|Defeat [[Julius Cheeser]] by confronting Cicero}}
+{{PNNTR|Bear Investigation.png|The WPA has finally released new information regarding the ZArena robbery! Due to the prints found inside the building, detectives have concluded wild bears stole the Dough!|Defeat [[Julius Cheeser]] by confronting Cicero}}
+{{PNNTR|Bear Tracking.png|The local [[Homeless Buddy|bear trainer]] is tracking down the group now, but experts say they have likely already eaten the precious Romano artifact.|Defeat [[Julius Cheeser]]}}
+{{PNNTR|Ch4 New Building Owner1.png|With the ZArena officially gone, what will come next to this pizza-loving city?|Finish [[Chapter 5]]}}
+}}
+
+== Events ==
+
+=== Pizza Pass ===
+==== Season 1 (Truffle) ====
+{{Further|Pizza Pass - Season 1}}
+{{PNNTH
+|{{PNNTR|Chef Golden Equipment.png|A local pizzeria reaps big success this truffle season! Pizzerias across the world are seen in a fungi frenzy as they wonder what is to come in the next Pizza Pass season.|[[Pizza Pass - Season 1|Event]] ends}}
+}}
+
+==== Season 2 (Duck) ====
+{{Further|Pizza Pass - Season 2}}
+{{PNNTH
+|{{PNNTR|Pizzarama.png|Fire up your ovens, Ovenists! It's time for Pizzarama! In this popular competition, shops and pizza mascots team up to prove they're the best in the city. All participating pizzerias will receive the special new topping... [[Duck|DUCK]]! Savory, tender, and delicious. This meat topping is sure to dazzle any pizza fan. Order it at your local shop today!|[[Pizza Pass - Season 2|Event]] begins}}
+{{PNNTR|Costume Designer.png|Tonight on PNN: Ever wonder who makes pizza mascot costumes? We interview the latest designers in the industry to find out their trade secrets!|2nd in-game day of the event (Week 1)}}
+{{PNNTR|Parker McDough.png|Many talented teams will compete in this year's Pizzarama, but only a few will make it to the grand finale. Among them are local favorites [[Parker McDough]] and <nowiki>[Player's Restaurant Name]</nowiki>. These dedicated pizza celebrities are already making a name for themselves in Round 1!|3rd in-game day of the event (Week 1)}}
+{{PNNTR|Dancing.png|Round 2 of Pizzarama has begun! Good luck to all the pizzerias and mascots still competing. You can do it!|1st in-game day of Week 2}}
+{{PNNTR|Duck Combos.png|Have you tried duck pizza yet? This unique topping is delicious paired with pepperoni, onion, eggplant, and more! Send in your favorite pizza combos today and your creation might be featured on PNN!|2nd in-game day of Week 2}}
+{{PNNTR|Duck Pizza with Everything.png|Many of our viewers sent in their favorite duck pizza combos. One notable submission was a duck pizza with EVERYTHING! There's no doubt Master Ovenists like the one at <nowiki>[Player's Restaurant Name]</nowiki> can handle such intricate orders.|3rd in-game day of Week 2}}
+{{PNNTR|Parker McDough.png|Tonight, we have a special interview with Pizzarama's favorite mascot, Parker McDough! He'll talk about how he comes up with his dance routines and what it's like being partners with <nowiki>[Player's Restaurant Name]</nowiki>!|4th in-game day of Week 2}}
+{{PNNTR|Costume Designer.png|Today, a famous costume designer ranks the best and worst mascot costumes in the Pizzarama competition. Stay tuned!|5th in-game day of Week 2}}
+{{PNNTR|Parker vs Claire1.png|Here we are in Round 3, folks! There are only a handful of Pizzarama teams left. Parker McDough and <nowiki>[Player's Restaurant Name]</nowiki> are going strong, but [[Claire Cadenza]]'s team is also getting popular. It's still anyone's game!|1st in-game day of Week 3}}
+{{PNNTR|Mascots Dancing.png|This just in: The Little Ovenist Toy Shop has a limited edition disco ball for Pizzarama! Add fun lighting to your shop before they're all gone!|2nd in-game day of Week 3}}
+{{PNNTR|Kimmy Dancing Class.png|Has Pizzarama inspired you to dance? Check out Flatbread Ballet! They have a range of classes available for beginner to advanced students. Social media influencer [[Kimmy Slice]] was recently seen entering their facilities. Follow along her dancing journey on Pizzagram!|3rd in-game day of Week 3}}
+{{PNNTR|Ovenist Comments.png|Things are heating up in this Pizzarama competition! Ovenists around the city are rolling up their sleeves, ready to serve the tastiest duck pizzas!|4th in-game day of Week 3}}
+{{PNNTR|Parker vs Claire2.png|The city is divided! People are choosing sides on which pizza mascot they like the best: Parker McDough vs. Claire Cadenza! Which side are you on? At least one thing everyone seems to agree on is that <nowiki>[Player's Restaurant Name]</nowiki> is the best shop competing in Pizzarama!|5th in-game day of Week 3}}
+{{PNNTR|Player's Pizzeria3.png|Everyone is gathered around <nowiki>[Player's Restaurant Name]</nowiki> to cheer Parker on as he shows off his latest dance routine! No doubt they'll be hungry for pizza afterward, too. Stay tuned for more Pizzarama updates as the competition continues!|6th in-game day of Week 3}}
+{{PNNTR|Parker vs Claire2.png|Pizzarama judges have narrowed it down to two teams: Parker McDough and <nowiki>[Player's Restaurant Name]</nowiki> vs. Claire Cadenza and her shop. PNN will keep you updated as the competition nears its end this week. Good pizza, great pizza!|1st in-game day of Week 4}}
+{{PNNTR|Weather Rainy.png|One of the best things about pizza mascots? They'll dance in front of shops no matter the weather! Rain or shine! Now that's the ultimate dedication to pizza!|2nd in-game day of Week 4}}
+{{PNNTR|Mascots Dancing.png|This just in: A group of pizza mascots are having a dance-off in Havarti Park! Check out their special moves now!|3rd in-game day of Week 4}}
+{{PNNTR|Clyde McDough.png|[[Clyde McDough]], pizza mascot pioneer and grandfather of Parker McDough, was recently seen at <nowiki>[Player's Restaurant Name]</nowiki>. He was best known for his signature dance move, The Rolling Slice! Where he'd cartwheel back and forth in front of his old pizzeria. What a legend!
+|4th in-game day of Week 4}}
+{{PNNTR|One in Eight.png|Researchers have found that 1 out of 8 people in the city now want to become a pizza mascot after seeing mascots dance during the Pizzarama competition.|5th in-game day of Week 4}}
+{{PNNTR|Parker Wins.png|Judges have chosen the winner of this year's Pizzarama! Congratulations to our pizza champions, Parker McDough and <nowiki>[Player's Restaurant Name]</nowiki>! And with that, the competition is over. We hope you had a wonderful time, folks. Now get out there and eat more delicious pizza!|6th in-game day of Week 4}}
+}}
+
+==== Season 3 (Peach) ====
+{{Further|Pizza Pass - Season 3}}
+{{PNNTH
+|{{PNNTR|Oats in Peach Orchard.png|There's nothing like spring in Pizza City! Flowers are blooming, pizzas are baking, and animals are enjoying the beautiful weather! Apparently, a bunny has been seen hopping around! How cute!|[[Pizza Pass - Season 3|Event]] begins}}
+{{PNNTR|Peach Pizza.png|New Topping Alert! <nowiki>[Player's Restaurant Name]</nowiki> now has [[peach]]es! Visit their shop today for a pizza as sweet as the Ovenist making it!|Unlock [[Peach]]}}
+{{PNNTR|Singing Praises.png|Who is loving this peach topping? ME! And I'm not the only one. The city is practically singing praises for the sweet touch of fruit on the pizzas from <nowiki>[Player's Restaurant Name]</nowiki>! Good pizza, great pizza!|Week 2 of event}}
+{{PNNTR|Trail of Peaches.png|Have you seen a bunny hopping around the city? Locals have been reporting peaches falling from her basket! A few locals followed the trail of peaches only to find it led right to [Player's Restaurant Name]! I guess that explains where the Ovenist gets their peaches! Haha!|Week 3 of event}}
+{{PNNTR|Oats House Update.png|More news on the adorable local bunny! Her house was overtaken by peaches! But reports say it's been better thanks to the Ovenist from [Player's Restaurant Name] using the peaches for their pizza! Yay!|Week 4 of event}}
+{{PNNTR|Basket of Peaches.png|The peach craze has come and gone, and so has that adorable bunny! Hopefully, we'll see her sometime soon. In the meantime, enjoy the spring season, Ovenists! Good pizza, great pizza!|Event ends}}
+}}
+
+==== Season 4 (Apple) ====
+{{Further|Pizza Pass - Season 4}}
+{{PNNTH
+|{{PNNTR|Charlotte in Apple Orchard.png|[[Apple]] season is officially here! Locals are flocking to Apple Acres for the juiciest apples in town! Visit the fruitful orchard to get a complimentary basket of apples from the owner, [[Charlotte Pie]]!|[[Pizza Pass - Season 4|Event]] begins}}
+{{PNNTR|Apple Fever.png|Apple fever is sweeping through Pizza City! From apple jam stands to apple toss games downtown, locals are biting into the fad one apple slice at a time!|Second in-game day of the event}}
+{{PNNTR|Falling Apples.png|Apples keep falling at Apple Acres! Charlotte is asking for volunteers to help gather them all for the Ovenist at [Player's Restaurant Name]!|Third in-game day of the event}}
+{{PNNTR|Apples falling.png|Visit Apple Acres for some apple pie! And this time, I mean the dessert. While roaming the beautiful orchard, watch your heads! Apples are falling fast!|Week 2 of the event}}
+{{PNNTR|Apple Prize.png|The Apple Bob-Off is scheduled for this weekend at Havarti Park. First prize is a year's supply of cider and an apple pizza!|}}
+{{PNNTR|Apple Hayride.png|Pizza City Transit warns of delays near Cedarwood Avenue as apple-themed hayrides take over the streets!|}}
+{{PNNTR|Apple Appreciation Week.png|The City Council declares next week Apple Appreciation Week! Expect free apples, cider tastings, and maybe a surprise orchard-themed concert!|}}
+{{PNNTR|Apple Parade.png|The Apple Parade rolls through downtown this weekend, featuring fruit-shaped floats and Pizza City's first marching marinara band!|}}
+{{PNNTR|How Do You Like Them Apples.png|Reports confirm: Apple pizza sales are through the roof! Could fruity slices be the new standard? Tune in tonight for the "How Do You Like Them Apples?" comedy special, David Apple from the Big Apple!|Week 4 of the event}}
+{{PNNTR|Apple Season End.png|Apples don't fall far from their trees, but we sure are glad they found their way onto pizza! We hope you all had a sweet ol' time during this apple season! Special thanks to Charlotte Pie for taking care of the trees at Apple Acres. Until next season!|Event ends}}
+}}
+
+==== Season 5 (Scallop) ====
+{{Further|Pizza Pass - Season 5}}
+{{PNNTH|{{PNNTR|Scallop Season.png|[[Scallop]] season has officially begun at The Wedge! Locals are already lining up at the shoreline, though it's unclear if they're collecting scallops or just enjoying the view.|[[Pizza Pass - Season 5|Event]] begins}}
+{{PNNTR|Scallop Topping.png|New Topping Alert! A visiting [[Pebble|sea otter]] gifted scallops to [Player Restaurant]! If you haven't tried scallop on pizza yet, what are you even doing with your life?|Event day 2}}
+{{PNNTR|Sea Otter.png|A sea otter has been spotted exploring Pizza City! Witnesses say he tripped over a fire hydrant, dusted himself off, and continued walking like nothing happened.|Event day 3}}
+{{PNNTR|Scallop Pizza.png|Scallop pizza sales are booming across Pizza City! Experts predict that scallops could become the topping of the year. We at PNN are not surprised. We've  been eating them all week.|Event day 4}}
+{{PNNTR|Sea Otter and Bunny.png|In other news, a sea otter and a [[Oats|bunny]] were seen walking through Havarti Park together. Scientists confirm this is not normal animal behaviour. We confirm it is adorable.|Event day 5}}
+{{PNNTR|Otter Small Rock.png|The [[Pebble|otter]] visiting Pizza City has reportedly been carrying a small rock everywhere he goes. Local restaurant owners are puzzled, but says he always tips well.|Event day 6}}
+{{PNNTR|Missing Rock.png|Lost and Found: One small, smooth rock. Last seen near [Player's Restaurant Name]. High sentimental value. If found, please return to a very sad otter. He misses it a lot.|Event day 7}}
+{{PNNTR|Oats Searching.png|A local bunny has been seen searching every street, park bench, and storm drain in the city. When asked what she was looking for, she simply said it was for a friend.|Event day 8}}
+{{PNNTR|Oats Walking.png|Heartwarming report: A bunny was spotted traveling all the way to The Wedge and back in a single day. Locals say she returned carrying something very carefully in both paws.|Event day 9}}
+{{PNNTR|Pebble and Oats2.png|As scallop season winds down at The Wedge, we say goodbye to our favorite visiting otter. He arrived following a smell and left with two rocks and a best friend. Safe travels, little guy!|Event ends}}
+}}
+
+=== Lunar New Year Event (2022) ===
+{{Further|Lunar New Year Event (2022)}}
+{{PNNTH
+|{{PNNTR|Lunar NY 2022 Chinese NY Family.png|In Chinese culture, it's traditional to have a big family meal on Lunar New Year's Eve.|Second real-life day of the [[Lunar New Year Event (2022)|event]]}}
+{{PNNTR|Lunar NY 2022 Seollal.png|Have you heard of Seollal? It is a Korean Lunar New Year celebration when families gather to share luck for the new year.|Second real-life day of the [[Lunar New Year Event (2022)|event]]}}
+{{PNNTR|Lunar NY 2022 Kid Red Envelopes.png|Children love Lunar New Year for two main reasons: no school and red envelopes. More time to play and more money to spend!|Third real-life day of the [[Lunar New Year Event (2022)|event]]}}
+{{PNNTR|Lunar NY 2022 Children Hanbok.png|Children often dress in colorful traditional Hanbok to bow to the family elders and wish them a happy new year.|Third real-life day of the [[Lunar New Year Event (2022)|event]], play an in-game day}}
+{{PNNTR|Lunar NY 2022 Dumpling.png|People eat dumplings during Lunar New Year because of their gold-ingot shape. They believe eating them will bring good fortune!|Fourth real-life day of the [[Lunar New Year Event (2022)|event]], play an in-game day}}
+{{PNNTR|Lunar NY 2022 Yut Nori.png|After eating a big New Year's meal, traditional board games like "yut-nori" are played to strengthen the family bond.|Fourth real-life day of the [[Lunar New Year Event (2022)|event]], play another in-game day}}
+{{PNNTR|Lunar NY 2022 Dumpling.png|One of the newest Chinese "traditions" is watching CCTV's Lunar New Year Gala!|Fifth real-life day of the [[Lunar New Year Event (2022)|event]], play an in-game day}}
+{{PNNTR|Lunar NY 2022 Children Hanbok.png|We wish everyone a happy Lunar New Year! Or in Korean, "sahae bok mani badeuseyo!"|Fifth real-life day of the [[Lunar New Year Event (2022)|event]], play another in-game day}}
+}}
+
+=== Valentine's Day Event ===
+{{Further|Valentine's Day Event (2024)|Valentine's Day Event (2025)}}
+
+==== 2024–2025 ====
+{{PNNTH
+|{{PNNTR|Love in City.png|Happy Valentine's Day, pizza lovers! The city is gearing up for the most romantic time of year. Restaurant reservations are filling up fast as people plan dinners and parties with loved ones.|[[Valentine's Day Event (2024)|Event]] begins}}
+{{PNNTR|Love in Pizzeria.png|Love is in the air and so is the smell of freshly made pizza! Visit <nowiki>[Player's Restaurant Name]</nowiki> today and share a delicious Valentine's Day dinner with your sweetheart!|Third real-life day of the event}}
+{{PNNTR|Kevin's Best Buds.png|Want to send a beautiful bouquet of flowers to your Valentine? Order one from our favorite florist shop, [[Kevin]]'s Best Buds!|Fourth real-life day of the event}}
+{{PNNTR|Pizza-Perfect Match.png|Also, don't forget to tune in to "Pizza-Perfect Match" tonight, where three couples find out if they're a perfect match based on their pizza preferences!|Fourth real-life day of the event}}
+{{PNNTR|Slices for Singles.png|If you're a single Ovenist ready to mingle, check out [[Kimmy Slice]]'s "Slices for Singles" dating event tomorrow night. Perhaps you'll meet that special someone over a slice of pie!|Fifth real-life day of the event}}
+{{PNNTR|Alicante Cooking Class.png|Do you and your partner need something to do for Valentine's Day? Well, [[Alicante]] is now offering a one-night-only cooking class for couples!|Sixth real-life day of the event}}
+{{PNNTR|Alicante Cooking Class.png|Learn how to make pizza from one of the most popular Ovenists in town and share a romantic evening with your beloved companion!|Sixth real-life day of the event}}
+{{PNNTR|Pizza Love.png|All the holiday celebrations have come and gone. We here at PNN hope your days continue to be full of love and your bellies full of pizza! Happy Valentine's Day, everyone!|Seventh real-life day of the event}}
+}}
+
+==== 2026 ====
+{{PNNTH
+|{{PNNTR|Kimmy's party.png|Happy Valentine's Day, Pizza City! The city is buzzing with anticipation as the party-planning extraordinaire [[Kimmy Slice|Kimmy]] announces the biggest new Valentine's celebration at The Venue. Get ready for a romantic pizza day!|[[Valentine's Day Event (2026)|Event]] begins}}
+{{PNNTR|Rose Pizza.png|Sources report an increase of nervous first dates, unexpected reunions, newly kindled friendships and couples sharing a warm slice these past few days.|Third real-life day}}
+{{PNNTR|Kevin's Best Buds.png|Want to send a beautiful bouquet of flowers to your Valentine? Order one from our favorite florist shop, [[Kevin]]'s Best Buds!|Fourth real-life day}}
+{{PNNTR|Rose Pizza Party.png|Yes, you heard that right. Rose Petals on pizza have officially entered the hearts and bellies of party-goers at The Venue! The delectable treat only comes once a year in Pizza City, brought to you by <nowiki>[Player's Restaurant Name]</nowiki>.|Fifth real-life day}}
+{{PNNTR|Pizza Love Photo.png|PNN photographers are spotted around town capturing every moment! The overwhelming amount of mouth-watering pizza shots are proof that a delicious slice is the ultimate love language here.|Sixth real-life day}}
+{{PNNTR|Default Screen.png|Will romance bloom? Or will everyone fall in love with pizza all over again? Time will tell.|Seventh real-life day}}
+}}
+
+=== Women's Day Mini Event ===
+==== 2024 ====
+{{Further|Women's Day Mini Event (2024)|}}
+{{PNNTH
+|{{PNNTR|Maggie Ham.png|Happy International Women's Day, Ovenists! To celebrate, we want to pay tribute to women who have made important contributions to our community. Tonight, we'll talk to Maggie Ham about her brilliant career in computer science. She led the team that developed the flight software for Apollo 11's moon landing!|[[Women's Day Mini Event (2024)|Event]] begins}}
+{{PNNTR|Women Eating Pizza.png|Don't forget to celebrate the women and girls in your life with a delicious pizza from <nowiki>[Player's Restaurant Name]</nowiki>!|}}
+{{PNNTR|Female Ovenists.png|To end our Women's Day celebrations, we'd like to thank all the female Ovenists who have made it in the pizza industry, working tirelessly to provide us with delicious pies!|[[Women's Day Mini Event (2024)|Event]] ends}}
+}}
+
+==== 2025-2026 ====
+{{Further|Women's Day Mini Event (2025)|Women's Day Mini Event (2026)}}{{PNNTH|{{PNNTR|Maggie Ham.png|Happy International Women's Day, Ovenists! To celebrate, we want to pay tribute to women who have made important contributions to our community. Tonight, we'll talk to Maggie Ham about her brilliant career in computer science. She led the team that developed the flight software for Mozzerello 11's moon landing!|Event begins}}
+{{PNNTR|Pizzaiolo II Landing.png|After 6 months on the AstroCheese Space Station, the Pizzaiolo II crew has landed back on Earth! If I were an astronaut, my first meal back would definitely be pizza.|Event Day 2}}
+{{PNNTR|Christina Starfield Highlight.png|Today, we are highlighting the career of Christina Starfield! With 3 space flights, 5 spacewalks, and 365 days in space, she is an inspiration to everyone who dreams of reaching for the stars! Meanwhile, the National Institute of Toppings will host a special women-led pizza event to celebrate students in STEM!|Event Day 3}}
+{{PNNTR|Christina Starfield Wheatfield Elementary.png|Christina Starfield is scheduled to give a talk about her latest space mission Wheatfield Elementary! The kids are already preparing their questions for the astronaut's arrival! In other news, a recent post has been going viral on Pizzagram. Apparently, <nowiki>[Player's Restaurant Name]</nowiki> is taking fun space-themed pizza orders!|Event Day 4}}
+{{PNNTR|Christina Starfield Latest Mission.png|Reporter: Christina Starfield is here to discuss her latest space mission and what it's like being back on Earth. Tell me, Christina, have you had your first pizza since you landed yet?<br>'''Christina''': Not yet! But I have seen some fun pictures of cosmic orders from <nowiki>[Player's Restaurant Name]</nowiki>. Maybe I'll go there for my first slice!<br>'''Reporter''': That's a great idea! Time for a commercial break, but when we come back, Christina will describe what Earth looked like from space. My guess is it looks like a pizza!|Event Day 5}}
+{{PNNTR|Christina Starfield First Pizza.png|This just in: Christina Starfield is about to get her first pizza since she landed back on Earth! We here at PNN wish her a delicious first slice from <nowiki>[Player's Restaurant Name]</nowiki>!|Event Day 6}}
+{{PNNTR|Cosmic Crust Space Program.png|Are you interested in pursuing a space-focused career? Apply for the Cosmic Crust Space Program today! You'll build model rockets, solve puzzles, and learn about all the different career paths that can lead to working in space! Pizza will be provided for all participants!|Event Day 7}}
+{{PNNTR|Women Eating Pizza.png|Don't forget to celebrate the women and girls in your life with a delicious pizza from <nowiki>[Player's Restaurant Name]</nowiki>!|Event Day 8}}
+{{PNNTR|Female Ovenists.png|To end our Women's Day celebrations, we'd like to thank all the female Ovenists who have made it in the pizza industry, working tirelessly to provide us with delicious pies!| Event ends}}}}
+
+=== Bunny Basket (2024) ===
+{{Further|Bunny Basket (2024)}}
+{{PNNTH
+|{{PNNTR|Springtime.png|It's springtime, Ovenists! Flowers are blossoming, pizzas are baking, and bunnies are hopping everywhere you go!|[[Bunny Basket (2024)|Event]] begins}}
+{{PNNTR|Springtime.png|But there have been increasing reports of special eggs appearing around the city. Keep an eye out for these hidden treats!|[[Bunny Basket (2024)|Event]] begins}}
+{{PNNTR|Oats Surprised.png|Locals have spotted a [[Oats|bunny]] visiting <nowiki>[Player's Restaurant Name]</nowiki>. Who is this adorable little fur ball? Tune in later to find out.|Second in-game day of the [[Bunny Basket (2024)|event]]}}
+{{PNNTR|Bicycle in Havarti Park.png|Havarti Park is bustling with people as they enjoy the spring season. Why not head outside and take advantage of this beautiful weather?|Third real-life day of the [[Bunny Basket (2024)|event]]}}
+{{PNNTR|Bicycle in Havarti Park.png|Fly a kite, ride your bike, or have a pizza picnic! Have fun out there, Ovenists!|Third real-life day of the [[Bunny Basket (2024)|event]]}}
+{{PNNTR|Springtime.png|Looks like many of the hidden eggs have been found. We hope everyone had fun with this springtime activity! Good pizza, great pizza!|One week after the [[Bunny Basket (2024)|event]] begins}}
+}}
+
+=== Earth Day Event (2024) ===
+{{Further|Earth Day Event (2024)}}
+{{PNNTH
+|{{PNNTR|Painting Green.png|Get ready to celebrate Earth Day! Many Ovenists are redecorating their shops with eco-friendly items to promote sustainable living.|[[Earth Day Event (2024)|Event]] begins}}
+{{PNNTR|Recycle Pizza Box.png|Incoming PSA! Pizza boxes are NOT recyclable if they have any food residue on them. But don't fret! If the top of the box is grease-free, you can rip it in half and throw it in the recycling bin! We hope this pizza service announcement was helpful. Good pizza, great pizza!|2nd real-life day of the event}}
+{{PNNTR|Plant Lady in Havarti Park.png|A local [[Plant Lady|plant lady]] is organizing a city clean-up for Earth Day! If you're interested in volunteering, head to Havarti Park tomorrow morning to help pick up trash. And if you want to reduce your carbon footprint on the way there, you can walk, bike, or carpool with some friends.|3rd real-life day of the event}}
+{{PNNTR|Walk in Nature.png|Don't know what to do for Earth Day? Go on a walk or visit a national park to admire nature's beauty!|4th real-life day of the event}}
+{{PNNTR|Hands Around Earth.png|Even though Earth Day is over, you can always find a way to keep our home clean. Pick up trash, plant a tree, or do whatever you can to protect this wonderful planet. Happy Earth Day!|[[Earth Day Event (2024)|Event]] ends}}
+}}
+
+=== Mother's Day ===
+==== Mother's Day (2020) ====
+{{Further|Mother's Day Event (2020)}}
+{{PNNTH|
+{{PNNTR|Mother's Day Event Alicante.png|Local pizzeria owner [[Allesandro Alicante]] has not spoken to his mother in years. But today, he's hoping things will change. If you're this man's "momma", we ask that you please contact us here at the station immediately and help us reunite you two for a special Mother's Day!|Purchase [[Pizza News Network|PNN]] segment for [[Alicante]]}}
+}}
+
+==== Floral Appreciation (2024-2025) ====
+{{Further|Floral Appreciation (2024)|Floral Appreciation (2025)}}
+{{PNNTH
+|{{PNNTR|Mother's Day.png|Shoutout to all the moms out there! It's almost time to celebrate the wonderful and nurturing people who have helped us become who we are. Woohoo!|[[Floral Appreciation (2024)|Event]] begins}}
+{{PNNTR|Kevin Flora Honeymoon.png|Pizza Alert! [[Kevin]]'s Best Buds is closed for Mother's Day. The local florist is on a special honeymoon with his wife, [[Flora]]! Congrats to the two lovebirds! If you need alternative gift ideas, I know anyone would LOVE a pizza from <nowiki>[Player's Restaurant Name]</nowiki>!|2nd in-game day of the event}}
+{{PNNTR|Call With Mom.png|Today we have a special PNN guest on call: my mom! Hi, mom!<br>HELLO, SWEETIE! CAN YOU HEAR ME?<br>Uh, yes we can! I wanted to thank you for everything you've done for me. I love you, mom!<br>WHAT WAS THAT? OH! THANK YOU, SWEETIE. LOVE YOU TOO!<br>Don't forget to tell your mom you love her, Ovenists! Good pizza, great pizza!|5th real-life day of the event}}
+{{PNNTR|Pizza and Bouquet.png|Thank you for celebrating Mother's Day with us. We hope you had an enjoyable time with the people you love! And a very happy Mother's Day from everyone here at PNN! Good pizza, great pizza!|[[Floral Appreciation (2024)|Event]] ends}}
+}}
+
+==== Made with Love (2026) ====
+{{Further|Made with Love (2026)}}
+{{PNNTH|
+{{PNNTR|Mother's Day2.png|Mother's Day is approaching! PNN reminds all citizens to call your mom, hug your mom, AND make your mom a pizza. The perfect trio!|[[Mother's Day Event (2026)|Event]] begins}}
+{{PNNTR|Top-secret Mother's Day plans.png|Tonight at eleven: local kids reveal their top-secret Mother's Day plans. Sources say there may be spray painting involved. We cannot confirm.| Event day 2}}
+{{PNNTR|Gratitude and Long Hugs.png|This just in: weather forecasters expect a warm front of gratitude will sweep the region this weekend, with a high chance of long hugs.|Event day 3}}
+{{PNNTR|Family Cookbook.png|Studies show the best family recipes are the ones nobody can quite figure out. Researchers describe this as on purpose.|Event day 4}}
+{{PNNTR|Mom Hugging Baby.png|Happy Mother's Day from PNN! To the moms that stay up late, who keep trying, and who peeps on us one more time before bed. Good pizza, great pizza.|Event day 5}}
+}}
+
+=== Little Ovenists Event ===
+{{Further|Little Ovenists Event (2024)|Little Ovenists Event (2025)}}
+
+==== 2024 ====
+{{PNNTH|
+{{PNNTR|Children's Day.png|Cheers to all the little Ovenists! It is your time to shine as we celebrate imagination, childlike wonder, and pizza!|[[Little Ovenists Event (2024)]] begins}}
+{{PNNTR|Children's Day2.png|We hope all the little Ovenists had fun during our playful celebration! You all have a bright future ahead of you. Good pizza, great pizza!|[[Little Ovenists Event (2024)|Event]] ends}}}}
+
+==== 2025-2026 ====
+{{PNNTH
+|{{PNNTR|Children's Day1 2025.png|It's that special time of year to celebrate imagination, childlike wonder, and pizza! Feel like a little Ovenist again and visit Doughland Park for thrilling rides, fairytale magic, and pizza-themed fun!|[[Little Ovenists Event (2025)]] and [[Little Ovenists Event (2026)]] begins}}
+{{PNNTR|Children's Day 1 2025.png|Doughland Park has a special deal for all the little Ovenists out there! Find candy in Mozza Kingdom to earn fun prizes! And if you're a little Ovenist at heart, you can join in on the fun, too! Good pizza, great pizza!|Event Day 1}}
+{{PNNTR|Children's Day 2 2025.png|Wheatfield Elementary students are on a field trip to Doughland Park! Some of them are even dressed in fairytale costumes. How cute! Don't forget to visit Mozza Kingdom to find candy hidden around the enchanting area! Good pizza, great pizza!|Event Day 2}}
+{{PNNTR|Children's Day 3 2025.png|Planning a trip to Doughland Park? Bring pizza from [Player's Restaurant Name] to snack on while you enjoy the magical amusement park!|Event Day 3}}
+{{PNNTR|Children's Day 4 2025.PNG|Lets get through this PNN quick so I can go to Doughland Park! I want to collect a lot of candy today. Yada-yada-yada! Good pizza, great pizza!|Event Day 4}}
+{{PNNTR|Children's Day 2025 End.png|We hope all the little Ovenists had fun during our playful celebration! You all have a bright future ahead of you. Good pizza, great pizza!|[[Little Ovenists Event (2025)|Event]] ends}}
+}}
+
+=== Father's Day (2025-2026) ===
+{{PNNTH|
+{{PNNTR|Father's Day 2025.png|We here at PNN want to wish a Happy Father's Day to all of the supportive, dependable, and loving Ovenist dads out there! Celebrate the father figure in your life with delicious pizza from [Player's Restaurant Name]! Good pizza, great pizza!|"Event" begins}}}}
+
+=== Summer ===
+==== Summer Event (2020) ====
+{{Further|Summer Event (2020)}}
+{{PNNTH|
+{{PNNTR|Summer Event 2020 Heatwave.png|Phew! Break out the umbrellas and the iced tea: a scorching heat wave will bake the city like a pizza in the oven, bringing temperatures into the high 90s! But brave gardeners who can stand the heat are expected to see vegetables like cucumber and eggplant popping up this week, eager to catch some sun!|}}
+{{PNNTR|Summer Event 2020 Basil.png|Having trouble with basil? Don't stop be-leaf-ing! Tune in this week to our gardening series, "Herb Your Enthusiasm", as we cover how to get more green out of your herbs!|}}
+{{PNNTR|Summer Event 2020 Pomodoro Festival.png|In stalk market news: turnip prices faced a cold front, but tomatoes are RED HOT! As chefs around the world prepare for the week-long Pomodoro Festival, a sudden demand for pizza sauce has people paying up to 25% more for the savory fruits!|}}
+{{PNNTR|Summer Event 2020 Boost Plant Growth.png|On "Herb Your Enthusiam", we give two green thumbs up to our special guest, Dr. Lillian Rose! Don't miss this week's most anticipated segment, as the doctor nips rumors in the bud and talks about her secret method of getting plants to grow faster!|}}
+}}
+
+==== Bonfyre Fest (2022-2025) ====
+{{Further|Bonfyre Fest (2022)|Bonfyre Fest (2023)|Bonfyre Fest (2024)|Bonfyre Fest (2025)}}
+Some broadcasts may be the same as previous runs of the event but in a different order.
+{{PNNTH
+|{{PNNTR|Surfing.png|Beach bums from all over the globe will be converging to The Wedge this Saturday for Bonfyre Fest. Grab your board, catch a wave, and have a slice!|[[Bonfyre Fest (2022)|2022 Event]] start}}
+{{PNNTR|Surfing.png|From our sponsor – Are you awfully appalled at all the age-old toppings on your antiquated pizza? This June, Alice's Avocados has you covered. Preorders start today!|[[Bonfyre Fest (2022)|2022 Event]] start}}
+{{PNNTR|Surf with Sharks.png|BREAKING: Bonfyre Fest off to a grisly start after ‘Surfing with the Sharks' promotion goes horribly wrong.|}}
+{{PNNTR|Avocado Pizza.png|Tonight on BRICKFIRE: a local ovenist is causing a stir at Bonfyre Fest after adding avocados on pizza. How you, too, can get it on the hottest craze of the season.|}}
+{{PNNTR|Swimsuit Pizza.png|The best part about wearing a swimsuit while eating pizza? Having a stretchy waist! Bonfire Fest continues this evening.|}}
+{{PNNTR|Brodie Utah.png|Brodie Utah: Menace! Why the World Pizza Association is telling the public to stay far away from surfing's dark prince of pizza.|Encounter Brodie Utah on the 1st day of the [[Bonfyre Fest (2022)|2022 Event]]}}
+{{PNNTR|Stephanie Cheesemore.png|How did a surfing celeb from the Gold Coast fall in love with the waves from our coast? All it took was a local ovenist. More on Stephanie Cheesemore tonight.|Encounter Stephanie Cheesemore on the 1st day of the [[Bonfyre Fest (2022)|Event]]}}
+{{PNNTR|Jeff Pestoli.png|New study reveals Jeff Pestoli's enjoyment of pizza directly correlated to how much of his favorite green plant he ingests. More about basil at eleven.|Encounter Jeff Pestoli on the 2nd day of the [[Bonfyre Fest (2022)|Event]]}}
+{{PNNTR|Bonfire.png|And just like that, another Bonfyre Fest has come and gone. It's always hard to say goodbye. Seasons change and time marches on, but pizza is forever. That's us here at PNN News reminding you to save your tears and go grab a slice.|[[Bonfyre Fest (2022)|2022 Event]] ends}}
+{{PNNTR|Surfing.png|Beach bums from all over the globe will be converging to The Wedge this Saturday for Bonfyre Fest. Grab your board, catch a wave, and have a slice!|[[Bonfyre Fest (2024)|2024 Event]] starts}}
+{{PNNTR|Surf with Sharks.png|BREAKING: Bonfyre Fest off to a grisly start after ‘Surfing with the Sharks' promotion goes horribly wrong.|2nd in-game day of the event}}
+{{PNNTR|Stephanie Cheesemore.png|How did a surfing celeb from the Gold Coast fall in love with the waves from our coast? All it took was a local Ovenist. More on [[Stephanie Cheesemore]] tonight.|Encounter [[Stephanie Cheesemore]] on Bonfyre Fest}}
+{{PNNTR|Brodie Utah.png|[[Brodie Utah]]: Menace! Why the [[World Pizza Association]] is telling the public to stay far away from surfing's dark prince of pizza.|Encounter [[Brodie Utah]] on Bonfyre Fest}}
+{{PNNTR|Avocado Pizza.png|Tonight on BRICKFIRE: a local ovenist is causing a stir at Bonfyre Fest after adding [[avocado]]s on pizza. How you, too, can get it on the hottest craze of the season.|}}
+{{PNNTR|Jeff Pestoli.png|New study reveals [[Jeff Pestoli]]'s enjoyment of pizza directly correlated to how much of his favorite green plant he ingests. More about [[basil]] at eleven.|Encounter [[Jeff Pestoli]] on Bonfyre Fest}}
+{{PNNTR|Swimsuit Pizza.png|The best part about wearing a swimsuit while eating pizza? Having a stretchy waist! Bonfire Fest continues this evening.|}}
+{{PNNTR|Bonfire.png|And just like that, another Bonfyre Fest has come and gone. It's always hard to say goodbye. Seasons change and time marches on, but pizza is forever. That's us here at PNN News reminding you to save your tears and go grab a slice.|[[Bonfyre Fest (2024)|2024 Event]] ends}}
+{{PNNTR|Bonfyre Fest 2025 D1.png|Today, on PNN: The sun's out, and so's the 'za! It's that time of year again as people flock to the beach for the annual Bonfyre Festival, hosted this year by [[Che Monterey|Mayor Che Monterey]]. Can folks keep the controversial figurehead out of their minds as they try to have a good time? Listen to what festival goers are saying when we come back! |[[Bonfyre Fest (2025)|2025 Event]] starts}}
+{{PNNTR|Bonfyre Fest 2025 end.png|Tonight's top story: Once a fish out of water, Mayor Monterey is currently riding high on the waves of popularity, with #GreatMondo trending at No. 1 on Pizzagram! This, of course, was largely due to the massive success of this year's Bonfyre Festival. But as folks return to business as usual, one question reamins: what's next for the mayor and his city?|[[Bonfyre Fest (2025)|2025 Event]] Ends}}
+}}
+
+==== Bonfyre Fest (2026) ====
+{{Further|Bonfyre Fest (2026)}}
+{{PNNTH
+|{{PNNTR|Reporter at the Beach.png|Good evening, Pizza City. Bonfyre Fest preparations are underway and local volunteers report everything is going exactly as planned. Nothing seems out of the ordinary, folks!|[[Bonfyre Fest (2026)|Event]] start}}
+{{PNNTR|Shark out of Fountain.png|Breaking news! A shark was reportedly spotted at the Harvarti Park fountain this morning. One witness describes it as a super-power shark with astonishing jump skills, however, authorities have not been called.|Finish Side Story 1}}
+{{PNNTR|Impromptu Concert.png|This just in: three blocks in the Dough District lost power for approximately thirty minutes. Local celebrities turned it into a special impromptu concert. More at eleven.|Finish Side Story 2}}
+{{PNNTR|Avocado Shipment Tripled.png|Tonight's top story: avocado shipments to the area have tripled this summer. Analysts credit one particular festival and it's very enthusiastic organizers.|Finish Side Story 3}}
+{{PNNTR|Pelicans at the Beach.png|Local pelican activity near the Wedge is at an all-time high. Experts recommend securing your fish and your accessories.|Finish Side Story 4}}
+{{PNNTR|Traffic Jam.png|PNN traffic report: expect delays near the Wedge tonight due to a bonfire, a luau, a surf competition, a concert, and pelicans. All of us here will be attending as well. Join the party, folks!|Finish Side Story 6}}
+}}
+
+=== Pet Spectacular (2024-2026) ===
+{{Further|Pet Spectacular (2024)|Pet Spectacular (2025)|Pet Spectacular (2026)}}
+{{PNNTH
+|{{PNNTR|Pets and Pizza.png|This just in: Ovenists welcome pets into their shops for the Pet Spectacular celebration! Enjoy pizza with your furry family today!|[[Pet Spectacular (2024)|Event]] starts}}
+{{PNNTR|Health Inspectors Break.png|Health inspectors take the week off to spend time with their pets and eat homemade pizza.|[[Pet Spectacular (2024)|Event]] start}}
+{{PNNTR|Kimmy Slice Catwalk Trophy.png|[[Kimmy Slice]] is hosting a Meowvelous Catwalk where she'll reward trophies to felines with the best strut!|2nd real-life day of the event}}
+{{PNNTR|No Dogs Allowed.png|In hopes of avoiding a CATastrophe, no dogs are allowed on the premises.|2nd real-life day of the event}}
+{{PNNTR|Second Chance Shelter.png|Are you looking to adopt a pet? Visit Second Chance Shelter, where many adorable rescues need lots of love. Find your pet soulmate today!|3rd real-life day of the event}}
+{{PNNTR|Hannibal Escaped.png|Breaking news! Hannibal escaped and is on the loose! If you see this sneaky snake, please call in at 555-PNN1.|4th real-life day of the event}}
+{{PNNTR|Pet Talent Show Nora.png|Today, Havarti Park is hosting a pet talent show with a finale performance from miniature Schnauzer Nora, where she will pop as many bubbles as possible!|5th real-life day of the event}}
+{{PNNTR|Pet Talent Show Bubbles.png|Bubbles the fish will also perform her unique trick: jumping through a hoop! Woohoo!|5th real-life day of the event}}
+{{PNNTR|Mini Pet Pizza.png|[[Alicante]] is running a special! Buy one pizza, get a mini-pet pizza free! Hurry to get this animal-friendly deal today.|6th real-life day of the event}}
+{{PNNTR|Petting Zoo.png|The city will be hosting a pop-up petting zoo in Pizza Plaza! Stop by to get a chance to meet some new furry, scalie, and feathery friends!|7th real-life day of the 2026 event}}
+{{PNNTR|Belle and Chili.png|It's time for the Exotic Pet Showcase! Stay tuned to learn more about city darlings like Chili the Chameleon and Belle the parakeet!|8th real-life day of the 2026 event}}
+{{PNNTR|Human and Bird.png|Reports have shown a 67% increase in bird adoptions as part of human-bird friendship efforts! New bird owners be wary of sharing pizza with your avian friends! Studies reveal the dough base is a harmful addition to their diets.|9th real-life day of the 2026 event}}
+{{PNNTR|Pets and Pizza2.png|A pizza slice-salute to arguably the cutest celebration yet! Pets are more than friends. They're family. Until the next Pet Spectacular!|[[Pet Spectacular (2024)|Event]] ends}}
+}}
+
+=== Oven and Orcs (2026) ===
+{{Further|Oven and Orcs (2026)}}
+{{PNNTH|
+{{PNNTR|Fortune Wheel.png|Trend alert: tabletop sensation 'Oven and Orcs' is sweeping Pizza City! Local pizzerias report customers spinning the pizza like a fortune wheel.|[[Oven and Orcs (2026)|Event]] starts}}
+{{PNNTR|Pizza Sales Up.png|Scientists finally prove pizza sales go up 30 percent on game nights thanks to the popular tavern game.|2nd in-game day of the event}}
+{{PNNTR|Pizzeria Guild.png|The hottest table in the city is the Ovenist's guild, on a brand-new campaign! Rumor has it dungeon-themed pizza shops are popping up all over the world!|3rd in-game day of the event}}
+{{PNNTR|O&O Grandma.png|A local grandma joined an Oven and Orcs table 'to see what the fuss is about.' She is now the party's most feared warlock.|4th in-game day of the event}}
+{{PNNTR|Grandma Wheel Spin.png|A video of her legendary pizza wheel spin is going viral on Pizzagram.|4th in-game day of the event}}
+{{PNNTR|O&O Costume Shops.png|Oven and Orcs fever peaks: costume shops are out of horns, capes are on backorder, and one man legally changed his name to 'Warchef Deep Dish of the Ovenist Clans.'|Reached Guild Level 4}}
+{{PNNTR|Pineapple Debate.png|Debate rages: is pineapple... sorry, 'Dawn Nuggets', a legal topping in Oven and Orcs? Neither side is ready to fold.|Reached Guild Level 5}}
+{{PNNTR|O&O Dragon Defeated.png|This just in: the dragon has been defeated! ...In a beloved taletop game at a pizzeria. The city cheers anyway for the Guild Master and the fearless party!|Completed main questline}}
+}}
+
+=== Pizza Party (2026) ===
+{{Further|Pizza Party (2026)}}
+{{PNNTH|
+{{PNNTR|Pizza Party D1.png|Here in Pizza City, we know our ovenists are always hard at work making us delicious, delicious pizzas! But what do they do in their down time?|[[Pizza Party (2026)|Event]] day 1}}
+{{PNNTR|Baking Pizzas.png|Recently, ovenists have been spending their free time... baking pizzas together! For ovenists, making pizza is not just their job, but a lifestyle.|Event day 1}}
+{{PNNTR|Pizza Art Form.png|To our local ovenists, pizza is an art form where they can express themselves. With the dough as their canvas, they paint with toppings|Event day 2}}
+{{PNNTR|Pizza as Art.png|A local art museum has even purchased and framed a few pizzas for their new "Pizza as Art exhibit!|Event day 2}}
+{{PNNTR|Pizza Party Ovenists.png|In the past week, we've seen an uptick in ovenists casually spending time with one another.|Event day 3}}
+{{PNNTR|Engaging with community.png|While many of us wish we could have a taste of those special, ovenist-only pizzas, we at PNN encourage ovenists to keep engaging with their community.|Event day 3}}
+}}
+
+=== 10th Year Anniversary ===
+{{Further|10th Year Anniversary}}
+{{PNNTH
+|{{PNNTR|10th Year Fireworks.png|Dear esteemed citizens, we are proud to announce this month marks the 10th anniversary since Pizza City became the pizza capital of the world! There will be a grand celebration to commemorate this incredible milestone! We'll reveal the details once we get our invitations. Good pizza, great pizza!|[[10th Year Anniversary|Event]] starts}}
+{{PNNTR|Plant Lady Blowing Balloons.png|Have you heard about the Greenfield Gala yet? Our [[Eleanor Greenfield|eggplant-loving resident]] is hosting the biggest party of the year for Pizza City's anniversary! WOO!|Second in-game day of Event}}
+{{PNNTR|Kimmy in Dough District.png|This just-in: <nowiki>[Player's Restaurant Name]</nowiki> is on the go! This beloved pizzeria has been spotted in the Dough District serving pizza slices with [[Kimmy Slice]]!|Play level 1 of the Food Truck mode}}
+{{PNNTR|Kevin Flora at Pizza Plaza.png|Breaking news! [[Kevin]] and [[Flora]] are passing out flowers with <nowiki>[Player's Restaurant Name]</nowiki>! Visit their pizza truck at the Pizza Plaza for a floral feast!|Play level 5 of the Food Truck mode}}
+{{PNNTR|Parker at Havarti Park.png|Pizza Mascot [[Parker McDough|Parker]] needs volunteers for a special project! Sign up at <nowiki>[Player's Restaurant Name]</nowiki> in Havarti Park today!|Play level 9 of the Food Truck mode}}
+{{PNNTR|Greenfield Gala.png|It's the moment we've all been waiting for. The Greenfield Gala is ready to begin! Visit the venue for the ultimate good time with music, dancing, and pizza!|Play level 13 of the Food Truck mode}}
+{{PNNTR|Hearts People.png|And with the Greenfield Gala over, so goes Pizza City's anniversary. We want to thank everyone who has been with us all these years, enjoying the pizza life. We appreciate each and every one of you. Here's to many more years to come!|[[10th Year Anniversary|Event]] ends}}
+}}
+
+=== Sign Language Week ===
+These broadcasts were introduced in update 5.35.0, playing from September 23 to September 28, 2025.<ref>[https://x.com/goodpizzagame/status/1970142314807902354 Happy World Sign Language Day announcement (x, formerly Twitter)]</ref>
+{{PNNTH
+|{{PNNTR|Sign Language Day.png|Today, we're celebrating the International Day of Sign Languages! Knowing even a little sign language can go a long way in making everyone feel included, whether you're chatting with friends or ordering a pizza!|First real-life day}}
+{{PNNTR|Iris Class.png|Iris is leading a class to raise awareness! Anyone can sign up and learn how to order their pizza using sign language! Good pizza, great pizza!|First real-life day}}
+}}
+
+=== Pizza City Festival ===
+{{Further|Pizza City Festival (2026)}}
+{{PNNTH
+|{{PNNTR|Who Will Be Best.png|Today marks the start of Pizza City Fest! WPA has launched a citywide search for the one local who best represents the town's spirit to the rest of the world.|[[Pizza City Festival (2026)|Event]] begins}}
+{{PNNTR|Pizza City Festival.png|In other news: The first round of Pizza City Fest voting is now open. Historians note this is the most excitement Pizza Town has seen since the Great Cheese Shortage of last spring.|Group A voting begins}}
+{{PNNTR|Who Will Be Best2.png|A new wave of fan favorites enters the Pizza City Fest spotlight today. Local pizzerias report record foot traffic as supporters gather. Whether this is town spirit or an excuse to eat more pizza remains unclear.|Group B voting begins}}
+{{PNNTR|Pizza Sun.png|In other news: The third group of Pizza City Fest hopefuls has arrived, and the town is watching. Each candidate has been spotted around the city this week, winning hearts and apparently free slices.|Group C voting begins}}
+{{PNNTR|Who Will Be Best3.png|Breaking news: The Pizza City Fest Finals are here. Pizza Town reminds fans that only one can win, but everyone can claim they knew them first.|Final group voting begins}}
+{{PNNTR|Buddy Winner.png|Pizza City has spoken. [[Buddy]] rises as the Golden One! Known for his warmth and endless enthusiasm, Buddy has captured the hearts of Pizza City. Sources say he is already thanking everyone personally.|Winner announcement}}
+}}
+
+=== Basketball deco drop ===
+{{PNNTH|
+{{PNNTR|Basketballer Pizza Order.png|Pizza City is abuzz as basketball fans descend on the city this week. Officials confirm that the only thing taller than the players is the stack of pizza boxes being delivered to their hotel rooms.|Deco drop begins}}
+{{PNNTR|Basketballers Debate Toppings.png|In other news: Players were spotted debating toppings in the locker room postgame. Coaches confirm this is not part of any known strategy, but they are not discouraging it.|Second real-life day of deco drop}}
+}}
+
+=== Monster Mash ===
+==== 2020 ====
+{{Further|Monster Mash (2020)|Monster Mash (2024)|Monster Mash (2025)|Monster Mash (2026)}}
+{{PNNTH|
+{{PNNTR|Halloween Event 2020 Wraith Wranglers.png|If your pizzeria is being haunted, call the Wraith Wranglers. They're ready to tackle any spooky problem, no matter how out of this world it may be!|}}
+{{PNNTR|Halloween Event 2020 Ghost Romance.png|What started as a séance, blossomed into a romance between a psychic and the ghost of the man who invented Margherita pizza. More on the story at 11!|}}
+{{PNNTR|Halloween Event 2020 Hawaiian Pizza.png|Tonight, on a special Halloween BRICKFIRE: Is Hawaiian pizza considered a dirty "trick", or a tasty "treat"?|}}
+{{PNNTR|Halloween Event 2020 Caleb's Cobweb Cleaners.png|This broadcast is sponsored by Caleb's Cobweb Cleaners: Kicking out the creepy-crawlies since 1969!|}}
+}}
+
+==== 2024 ====
+{{PNNTH|
+{{PNNTR|Halloween Dracula Castle.png|Double, double toil and trouble! Girls and ghouls have started to arrive at Dracula's Castle for his annual Monster Mash party! Folks who get easily scared are warned to avoid the festivities, but monster lovers are welcome to party all night long!|First real-life day}}
+{{PNNTR|Halloween Alicante.png|Which houses will hand out the best candy this year? I heard Alicante is handing out hot slices of pizza! Trick or treat!}}
+{{PNNTR|Halloween Spooky Toppings.png|Ovenists are getting creative this season with spooky-shaped pizza toppings! Visit your favorite shop today to get a wicked-looking pizza!}}
+{{PNNTR|Halloween Costume Contest.png|Kimmy is hosting a costume contest! Everyone is encouraged to dress up in their cutest or scariest costumes. The winner will receive a gift card to their favorite pizzeria!}}
+{{PNNTR|Halloween Farm Maze.png|Are you brave enough to go through the Haunted Maze at Jack O'Lantern's farm? Grab your friends and gear up for a scary good time!}}
+{{PNNTR|Halloween Park Scary Movie.png|It's time for a movie marathon at Havarti Park! Watch your favorite spooky movies with free drinks and candy available. Here is the movie lineup: Hocus Pizza, The Anchovies Family, The Haunted Pizzeria, and Doughbusters!}}
+{{PNNTR|Halloween Bonfire Scary Story.png|A local author is having a scary stories event at the Wedge tonight! Gather around the bonfire tonight to hear the spooky tales...if you dare!}}
+}}
+
+==== 2025 ====
+{{PNNTH|
+{{PNNTR|Halloween Dracula Castle.png|Double, double toil and trouble! Girls and ghouls have started to arrive at Dracula's Castle for his annual Monster Mash party!<br>"Folks who get easily scared are warned to avoid the festivities, but monster lovers are welcome to party all night long!|First real-life day}}
+{{PNNTR|Halloween 2025 Medusa.png|Attention all Ovenists! A snake-haired woman is going around the city, turning anyone who bakes a bad pizza into stone! Watch out for this slithery customer before you end up a statue!|Second real-life day}}
+{{PNNTR|Halloween 2025 Glasses Dungeon.png|Some say there's a way to resist the stony gaze of this scaly menace. A pair of ancient, enchanted glasses. If they exist, they're well hidden. Waiting for someone brave enough to find them.|Second real-life day}}
+{{PNNTR|Halloween 2025 Pizza Treat.png|We're thrilled to have [[Dr. Miguel McPizza]] in the station today to dish out some health tips for the spooky season! Take it away, Doctor!"<br>"Yes, hello! Just a quick reminder, folks! While treats are tempting this time of year, too much sugar can be a fright to your health. So mix it up with something savory...like pizza!"<br>"*sigh* You're so hot–I mean, pizza! Pizza is hot. Right. Uh...thank you, Dr. McPizza! You're welcome back any time. Seriously. Any time."<br>"My pleasure! Good pizza, great pizza!|Third real-life day}}
+{{PNNTR|Halloween Alicante.png|Which houses will hand out the best candy this year? I heard Alicante is handing out hot slices of pizza! Trick or treat!|Fourth real-life day}}
+{{PNNTR|Halloween Spooky Toppings.png|Ovenists are getting creative this season with spooky-shaped pizza toppings! Visit your favorite shop today to get a wicked-looking pizza!|Fifth real-life day}}
+{{PNNTR|Halloween Costume Contest.png|Kimmy is hosting a costume contest! Everyone is encouraged to dress up in their cutest or scariest costumes. The winner will receive a gift card to their favorite pizzeria!|Sixth real-life day}}
+{{PNNTR|Halloween Farm Maze.png|Are you brave enough to go through the Haunted Maze at Jack O'Lantern's farm? Grab your friends and gear up for a scary good time!|Seventh real-life day}}
+{{PNNTR|Halloween Park Scary Movie.png|It's time for a movie marathon at Havarti Park! Watch your favorite spooky movies with free drinks and candy available. Here is the movie lineup: Hocus Pizza, The Anchovies Family, The Haunted Pizzeria, and Doughbusters!|Eighth real-life day}}
+{{PNNTR|Halloween Bonfire Scary Story.png|A local author is having a scary stories event at the Wedge tonight! Gather around the bonfire tonight to hear the spooky tales...if you dare!|Ninth real-life day}}
+{{PNNTR|Halloween Event End.png|Say boo-bye to spooky season! Monster Mash is wrapping up at Castle Dracula. Until the next fang-tastic celebration!|Event ends}}
+}}
+
+==== 2026 ====
+{{PNNTH|
+{{PNNTR|Halloween Dracula Castle.png|Double, double toil and trouble! Girls and ghouls have started to arrive at Dracula's Castle for his annual Monster Mash party!<br>Folks who get easily scared are warned to avoid the festivities, but monster lovers are welcome to party all night long!|First real-life day}}
+{{PNNTR|Halloween 2025 Medusa.png|Attention all Ovenists! A [[Medusa|snake-haired woman]] is going around the city, turning anyone who bakes a bad pizza into stone! Watch out for this slithery customer before you end up a statue!|Second real-life day}}
+{{PNNTR|Halloween 2025 Glasses Dungeon.png|Some say there's a way to resist the stony gaze of this scaly menace. A pair of ancient, enchanted glasses. If they exist, they're well hidden. Waiting for someone brave enough to find them.|Second real-life day}}
+{{PNNTR|Sweeney Todd.png|Renowned barber [[Sweeney Todd]] is making an appearance at this year's Monster Mash!|Third real-life day}}
+{{PNNTR|Sweeney Todd Haircut.png|He's said to be giving out free haircuts to all interested attendees! It's a promotion you just can't pass up!|Third real-life day}}
+{{PNNTR|La Llorona.png|The weeping woman, [[María|La Llorona]], has been reported to be stalking the halls of Dracula's Castle! Parents, be sure to keep a close eye on your children tonight!|Fourth real-life day}}
+{{PNNTR|Halloween 2025 Pizza Treat.png|We're thrilled to have [[Dr. Miguel McPizza]] in the station today to dish out some health tips for the spooky season! Take it away, Doctor!"<br>"Yes, hello! Just a quick reminder, folks! While treats are tempting this time of year, too much sugar can be a fright to your health. So mix it up with something savory...like pizza!"<br>"*sigh* You're so hot–I mean, pizza! Pizza is hot. Right. Uh...thank you, Dr. McPizza! You're welcome back any time. Seriously. Any time."<br>"My pleasure! Good pizza, great pizza!|Fifth real-life day}}
+{{PNNTR|Halloween Alicante.png|Which houses will hand out the best candy this year? I heard Alicante is handing out hot slices of pizza! Trick or treat!|Sixth real-life day}}
+{{PNNTR|Halloween Spooky Toppings.png|Ovenists are getting creative this season with spooky-shaped pizza toppings! Visit your favorite shop today to get a wicked-looking pizza!|Seventh real-life day}}
+{{PNNTR|Halloween Costume Contest.png|Kimmy is hosting a costume contest! Everyone is encouraged to dress up in their cutest or scariest costumes. The winner will receive a gift card to their favorite pizzeria!|Eight real-life day}}
+{{PNNTR|Halloween Farm Maze.png|Are you brave enough to go through the Haunted Maze at [[Jack O'Lanter|Jack O'Lantern]]'s (''sic'') farm? Grab your friends and gear up for a scary good time!|Ninth real-life day}}
+{{PNNTR|Halloween Park Scary Movie.png|It's time for a movie marathon at Havarti Park! Watch your favorite spooky movies with free drinks and candy available. Here is the movie lineup: Hocus Pizza, The Anchovies Family, The Haunted Pizzeria, and Doughbusters!|Tenth real-life day}}
+{{PNNTR|Halloween Bonfire Scary Story.png|A local author is having a scary stories event at the Wedge tonight! Gather around the bonfire tonight to hear the spooky tales...if you dare!|Eleventh real-life day}}
+{{PNNTR|Halloween Event End.png|Say boo-bye to spooky season! Monster Mash is wrapping up at Castle Dracula. Until the next fang-tastic celebration!|Event ends}}
+}}
+
+=== Autumn ===
+==== Thankful Hearts (2021–2022) ====
+{{Further|Thankful Hearts (2021)|Thankful Hearts (2022)}}
+{{PNNTH
+|{{PNNTR|Autumn Event 2021.png|The autumn event has just begun which means it's time to show thankfulness to others. Prepare some gifts for your parents, loved ones, friends, or anyone you want to thank. I don't know about you but I will definitely go with pizza.|[[Thankful Hearts (2021)|Event]] start}}
+{{PNNTR|Autumn Event 2021 2.png|Autumn hasn't passed yet, but the event has come to an end. I hope everyone in the town has expressed thankfulness and receieved some as well.|[[Thankful Hearts (2021)|Event]] end}}
+}}
+
+==== Autumn Event (2023–2025) ====
+{{Further|Pumpkin Pizza Palooza|Pumpkin Harvest (2024)|Pumpkin Harvest (2025)}}
+If you have played [[Pumpkin Pizza Palooza]], these broadcasts will not appear, save for the beginning and ending ones.
+{{PNNTH
+|{{PNNTR|Pumpkins.png|Cozy up with some delicious pizza this Autumn season! With the rising popularity of pumpkins, will we see the ingredient on pizzas soon? We certainly hope so!|[[Pumpkin Pizza Palooza|Event]] begins}}
+{{PNNTR|Kimmy Slice.png|'It's [[Kimmy Slice|Kimmy]]'s Slice of Life time! The other day, I went to <nowiki>[Player's Restaurant Name]</nowiki> in search of a [[pumpkin]] pizza, but they didn't have any.... Luckily, their [[pepperoni]] pizza was the next best thing! Visit their shop for some delicious pies, and remember: I'm always cheesing, 'cause it's pleasing! ^_^|Second in-game day}}
+{{PNNTR|Doughland Park.png|It's the season of giving, and PNN is giving YOU the opportunity to win a trip to Doughland Park for you and your family! All you have to do is call in at 555-PNN1. Be the lucky 100th caller and win a trip to the thrilling and flavor-packed amusement park! Good pizza, great pizza!|Third in-game day}}
+{{PNNTR|Pumpkin Pizza1.png|This just in: <nowiki>[Player's Restaurant Name]</nowiki> is now serving [[pumpkin]] pizzas! Make sure to stop by the shop to try the new autumn topping!|Fourth in-game day}}
+{{PNNTR|Jack O'Lanter Pizzeria1.png|Word on the street is <nowiki>[Player's Restaurant Name]</nowiki> is getting ready for a special collaboration with [[Jack O'Lanter|Jack]]'s Pumpkin Patch! We'll keep you updated as more details release.|Fifth in-game day}}
+{{PNNTR|Pumpkin Pizza PSL.png|In other news, [[pumpkin]] pizzas have surpassed pumpkin spice lattes on the autumn food ranking! Good pizza, great pizza!|Fifth in-game day}}
+{{PNNTR|Pumpkin Pizza2.png|<nowiki>[Player's Restaurant Name]</nowiki> is offering limited-time pumpkin specials as a result of their collaboration with [[Jack O'Lanter]]! Try the new combos before they're gone!|Seventh in-game day}}
+{{PNNTR|Jack's Pumpkin Patch.png|Also, make sure to visit [[Jack O'Lanter|Jack]]'s Pumpkin Patch this autumn! Go on a hayride, carve pumpkins, and more at this cozy farm!|Seventh in-game day}}
+{{PNNTR|Pumpkin Specials.png|Everyone is raving about the pumpkin specials at <nowiki>[Player's Restaurant Name]</nowiki>! Which is your favorite: [[Jack O'Lanter|Jack]]'s Special, Pumpkin Pep, or Fruity Fall? We love all of them here at PNN!|Eighth in-game day}}
+{{PNNTR|Pizzagram Top Ten.png|Special news alert! <nowiki>[Player's Restaurant Name]</nowiki> and [[Jack O'Lanter|Jack]]'s Pumpkin Patch have just entered the Top Ten on Pizzagram's trending page! Good pizza, great pizza!|Reach the top ten on Pizzagram}}
+{{PNNTR|Jack O'Lanter Pizzeria2.png|Jack O'Lanter from Jack's Pumpkin Patch is with us today to talk about his collaboration with <nowiki>[Player's Restaurant Name]</nowiki>!|Second day after reaching top ten on Pizzagram}}
+{{PNNTR|Jack O'Lanter Pizzeria3.png|Hello! Thanks for having me. I am so grateful to everyone visiting my pumpkin patch this season! But I couldn't have done it without <nowiki>[Player's Restaurant Name]</nowiki>. The Ovenist not only makes the best pizza in town, but they're also the kindest friend anyone could ever have! Everyone go check out their pizzeria!|Second day after reaching top ten on Pizzagram}}
+{{PNNTR|Jack O'Lanter Pizzeria2.png|You've heard it here folks! Visit <nowiki>[Player's Restaurant Name]</nowiki> today if you need pizza and an extra slice of kindness to brighten your day! Good pizza, great pizza!|Second day after reaching top ten on Pizzagram}}
+{{PNNTR|Turkeys.png|Breaking news: A flock of turkeys is loose on the city streets! But experts say they're not a safety threat. In fact, they look as happy as ever this season!|Third day after reaching top ten on Pizzagram}}
+{{PNNTR|Trending.png|In other pizza news, <nowiki>[Player's Restaurant Name]</nowiki> and [[Jack O'Lanter|Jack]]'s Pumpkin Patch continue to trend on Pizzagram! They're the stars of the season!|Third day after reaching top ten on Pizzagram}}
+{{PNNTR|Pizzagram Top Three.png|Special news alert! <nowiki>[Player's Restaurant Name]</nowiki> and Jack's Pumpkin Patch are officially in Pizzagram's Top Three trending topics! A huge congratulations to them from their fans here at PNN!|Reach the top three on Pizzagram}}
+{{PNNTR|Pizzagram Top One.png|Special news alert! Pumpkin Pizza Palooza is now the No. 1 trending topic on Pizzagram! A huge congratulations to them from their fans here at PNN. GO PUMPKINS!|Reach the top on Pizzagram}}
+{{PNNTR|Pizzeria Autumn.png|The autumn season is coming to a close, and with that, the pumpkin trend. We want to thank <nowiki>[Player's Restaurant Name]</nowiki> and [[Jack O'Lanter|Jack]]'s Pumpkin Patch for spreading the autumn joy! We can't wait to see what they have in store for us next year! Good pizza, great pizza!|[[Pumpkin Pizza Palooza|Event]] ends}}
+}}
+
+==== Feast of Friendship (2026) ====
+{{Further|Feast of Friendship (2026)}}
+{{PNNTH
+|{{PNNTR|FoF Fall sweaters.png|And now for the weather: Break out those fall sweaters and knit scarves because it's starting to get chilly!|[[Feast of Friendship (2026)|Event]] begins}}
+{{PNNTR|FoF Gourd Vibes.png|Make sure you carve out some time to visit the traveling Gourd Vibes petting zoo before it gets too cold!|[[Feast of Friendship (2026)|Event]] begins}}
+{{PNNTR|FoF Fruit or Vegetable.png|Are pumpkins a fruit or a vegetable? Find out what our pannel of experts say at 11! The answer may surprise you.|Third in-game day}}
+{{PNNTR|FoF Pumpkin Pizza.png|Tonight on PNN: Does pumpkin really belong on pizza? Professor Pineapple's recent paper in the Scholarly Dough may change your mind.|Fourth in-game day}}
+{{PNNTR|FoF Loose Animal.png|Breaking news! The traveling Gourd Vibes petting zoo lost one of their fowl-bulous critters!|Sixth in-game day}}
+{{PNNTR|FoF Telephone and Feather.png|They're packing up in a week, so if you see any stray feathers, contact Gourd Vibes immediately!|Sixth in-game day}}
+{{PNNTR|FoF Kabocha and Feather.png|In other news, we have more information about the Great Pumpkin Heist.|Sixth in-game day}}
+{{PNNTR|FoF Eaten Kabocha.png|The thief only gobbles up Kabocha pumpkins. In one "fowl" swoop, they've devastated the local pumpkin population.|Sixth in-game day}}
+{{PNNTR|FoF Escaped Turkeys No Connection.png|This just in: The flock of escaped turkeys from last year is not related to the critter that escaped from the Gourd Vibes petting zoo.|Eighth in-game day}}
+{{PNNTR|FoF Ignoring Turkeys.png|Gourd Vibes asks citizens to ignore any turkey-related sounds.|Eighth in-game day}}
+{{PNNTR|FoF Unhappy Doctor.png|In other news: A new study shows that a pumpkin pizza a day keeps the doctor away, and doctors are not happy about it!|Ninth in-game day}}
+{{PNNTR|FoF Kabo.png|And now for an update on a previous story: The Gourd Vibes petting zoo has confirmed the runaway critter is a turkey named [[Kabo]]!|Twelfth in-game day}}
+{{PNNTR|FoF Kabo Sees Pizza.png|Sources say Kabo is likely hunting for savory treats after refusing his usual fare of dried corn. If you spot him, don't hesitate to contact Gourd Vibes!|Twelfth in-game day}}
+}}
+
+=== Winter Festival ===
+{{Further|Winter Festival (2023)|Winter Festival (2024)|Winter Festival (2025)|Winter Festival (2026)}}
+==== 2023 ====
+{{PNNTH
+|{{PNNTR|North Pole Express.png|Happy winter, everyone! The North Pole Express is in town with some special visitors. I hear they're already spreading holiday cheer all around town!|[[Winter Festival (2023)|Event]] begins}}
+{{PNNTR|Animals Eating Pizza.png|Word on the street is they're hungry for pizza, so if you're an Ovenist, get ready to meet some new winter friends|[[Winter Festival (2023)|Event]] begins}}
+{{PNNTR|Snowy Christmas.png|This just in: [[Jingles]] the Elf now offers locals a ride on the North Pole Express, where they can enjoy the holiday lights with their favorite winter animals!|Third real-life day of the event}}
+{{PNNTR|Cozy Pizza Oven.png|The weather forecasts a heavy snowfall tonight. Get cozy around your fire ovens and munch on a warm pizza to stave off the winter chill!|Fourth real-life day of the event}}
+{{PNNTR|Christmas Pizza.png|Several local shops have been snowed in due to the storm last night. Luckily, Ovenists and customers turned the unfortunate situation into a festive pizza party!|Fifth real-life day of the event}}
+{{PNNTR|Game Shop Winter.png|Have you finished your holiday shopping yet? Treat yourself to a winter wonderland of decorations available in the shop now!|Sixth real-life day of the event}}
+{{PNNTR|Animals Hangout1.png|Today, we have live footage of the animals hanging out in Havarti Park. Just look at how much fun they're having sledding down the hill!|Seventh real-life day of the event}}
+{{PNNTR|Animals Hangout2.png|A few of them are even building an Ovenist snowman! Tune in to PNN for more coverage of their activities in Pizza City.|Seventh real-life day of the event}}
+{{PNNTR|Animals Eating Pizza2.png|Don't know what to bring to this year's holiday parties? Get some pizza from <nowiki>[Player’s Restaurant Name]</nowiki>! All the winter animals are ordering from this local shop.|Eighth real-life day of the event}}
+{{PNNTR|Jingles Snowball Fight.png|There have been reports of [[Jingles]] starting snowball fights around the city, so keep an eye out for this mischievous kitty.|Ninth real-life day of the event}}
+{{PNNTR|Albert Caroling.png|And don't forget to check out [[Albert]] the Seal's special caroling show tonight at the Pizza City Music Hall!|Ninth real-life day of the event}}
+{{PNNTR|Winter Activity.png|In tonight's special, we discuss the coziest winter activities: drinking hot cocoa, baking cookies, making gingerbread houses, and eating pizza!|Tenth real-life day of the event}}
+{{PNNTR|Animals Ice Skating1.png|In today's winter footage, [[Jingles]] is teaching his friends how to ice skate. It looks like [[Holly]] the Snowy Owl is a natural figure skater!|Eleventh real-life day of the event}}
+{{PNNTR|Animals Ice Skating2.png|The other animals are struggling, but at least [[Pippin]] the Penguin is having fun sliding around the ice on her belly!|Eleventh real-life day of the event}}
+{{PNNTR|Jingles Presents.png|Do you have trouble wrapping presents? Tune in tonight as [[Jingles]] reveals his tips on how to wrap gifts of all shapes and sizes!|Twelvth real-life day of the event}}
+{{PNNTR|Animals Eating Pizza3.png|We're sad to report our winter friends are heading back to the North Pole today, but they are taking pizzas with them to share with their loved ones back home!|[[Winter Festival (2023)|Event]] ends}}
+{{PNNTR|Santa Pizza.png|As the season ends, we here at PNN want to wish everyone happy holidays and a wonderful new year! Good pizza, great pizza!|[[Winter Festival (2023)|Event]] ends}}
+}}
+
+==== 2024 ====
+{{PNNTH
+|{{PNNTR|North Pole Express.png|Happy winter, everyone! The North Pole Express is in town with some special visitors. I hear they're already spreading holiday cheer all around town!|[[Winter Festival (2024)|Event]] begins}}
+{{PNNTR|Animals Eating Pizza.png|Word on the street is they're hungry for pizza, so if you're an Ovenist, get ready to meet some new winter friends|[[Winter Festival (2024)|Event]] begins}}
+{{PNNTR|Snowy Christmas.png|This just in: [[Jingles]] the Elf now offers locals a ride on the North Pole Express, where they can enjoy the holiday lights with their favorite winter animals!|Third real-life day of the event}}
+{{PNNTR|Cozy Pizza Oven.png|The weather forecasts a heavy snowfall tonight. Get cozy around your fire ovens and munch on a warm pizza to stave off the winter chill!|Fourth real-life day of the event}}
+{{PNNTR|Christmas Pizza.png|Several local shops have been snowed in due to the storm last night. Luckily, Ovenists and customers turned the unfortunate situation into a festive pizza party!|Fifth real-life day of the event}}
+{{PNNTR|Game Shop Winter.png|Have you finished your holiday shopping yet? Treat yourself to a winter wonderland of decorations available in the shop now!|Sixth real-life day of the event}}
+{{PNNTR|Animals Hangout1.png|Today, we have live footage of the animals hanging out in Havarti Park. Just look at how much fun they're having sledding down the hill!|Seventh real-life day of the event}}
+{{PNNTR|Animals Hangout2.png|A few of them are even building an Ovenist snowman! Tune in to PNN for more coverage of their activities in Pizza City.|Seventh real-life day of the event}}
+{{PNNTR|Animals Eating Pizza2.png|Don't know what to bring to this year's holiday parties? Get some pizza from <nowiki>[Player’s Restaurant Name]</nowiki>! All the winter animals are ordering from this local shop.|Eighth real-life day of the event}}
+{{PNNTR|Jingles Snowball Fight.png|There have been reports of [[Jingles]] starting snowball fights around the city, so keep an eye out for this mischievous kitty.|Ninth real-life day of the event}}
+{{PNNTR|Albert Caroling.png|And don't forget to check out [[Albert]] the Seal's special caroling show tonight at the Pizza City Music Hall!|Ninth real-life day of the event}}
+{{PNNTR|Winter Activity.png|In tonight's special, we discuss the coziest winter activities: drinking hot cocoa, baking cookies, making gingerbread houses, and eating pizza!|Tenth real-life day of the event}}
+{{PNNTR|Animals Ice Skating1.png|In today's winter footage, [[Jingles]] is teaching his friends how to ice skate. It looks like [[Holly]] the Snowy Owl is a natural figure skater!|Eleventh real-life day of the event}}
+{{PNNTR|Animals Ice Skating2.png|The other animals are struggling, but at least [[Pippin]] the Penguin is having fun sliding around the ice on her belly!|Eleventh real-life day of the event}}
+{{PNNTR|Jingles Presents.png|Do you have trouble wrapping presents? Tune in tonight as [[Jingles]] reveals his tips on how to wrap gifts of all shapes and sizes!|Twelfth real-life day of the event}}
+{{PNNTR|Chester Pesto Road.png|Road Closure Warning! [[Chester]] the grizzly bear fell asleep in the middle of Pesto Road.|Thirteenth real-life day of the event}}
+{{PNNTR|Chester Detour.png|Detour signs are up, but [[Buddy]] is asking locals to please bring extra pillows to help our furry friend enjoy his nap!|Thirteenth real-life day of the event}}
+{{PNNTR|Alicante's Winter Storytime.png|[[Alicante]]'s winter storytime at Wheatfield Elementary last night was a success among kids and winter animals alike. Chester the grizzly bear fell asleep to the sound of Alicante's reading. What a heartwarming winter moment.|Fourteenth real-life day of the event}}
+}}
+
+==== 2025 ====
+{{PNNTH
+|{{PNNTR|North Pole Express.png|Happy winter, everyone! The North Pole Express is in town with some special visitors. I hear they're already spreading holiday cheer all around town!|[[Winter Festival (2025)|Event]] begins}}
+{{PNNTR|Animals Eating Pizza.png|Word on the street is they're hungry for pizza, so if you're an Ovenist, get ready to meet some new winter friends|[[Winter Festival (2025)|Event]] begins}}
+{{PNNTR|Snowy Christmas.png|This just in: [[Jingles]] the Elf now offers locals a ride on the North Pole Express, where they can enjoy the holiday lights with their favorite winter animals!|Third real-life day of the event}}
+{{PNNTR|Cozy Pizza Oven.png|The weather forecasts a heavy snowfall tonight. Get cozy around your fire ovens and munch on a warm pizza to stave off the winter chill!|Third real-life day of the event, second in-game day}}
+{{PNNTR|Christmas Pizza.png|Several local shops have been snowed in due to the storm last night. Luckily, Ovenists and customers turned the unfortunate situation into a festive pizza party!|Fourth real-life day of the event}}
+{{PNNTR|Game Shop Winter.png|Have you finished your holiday shopping yet? Treat yourself to a winter wonderland of decorations available in the shop now!|Fifth real-life day of the event}}
+{{PNNTR|Animals Hangout1.png|Today, we have live footage of the animals hanging out in Havarti Park. Just look at how much fun they're having sledding down the hill!|Sixth real-life day of the event}}
+{{PNNTR|Animals Hangout2.png|A few of them are even building an Ovenist snowman! Tune in to PNN for more coverage of their activities in Pizza City.|Sixth real-life day of the event}}
+{{PNNTR|Animals Eating Pizza2.png|Don't know what to bring to this year's holiday parties? Get some pizza from <nowiki>[Player’s Restaurant Name]</nowiki>! All the winter animals are ordering from this local shop.|Seventh real-life day of the event}}
+{{PNNTR|Jingles Snowball Fight.png|There have been reports of [[Jingles]] starting snowball fights around the city, so keep an eye out for this mischievous kitty.|Eighth real-life day of the event}}
+{{PNNTR|Albert Caroling.png|And don't forget to check out [[Albert]] the Seal's special caroling show tonight at the Pizza City Music Hall!|Eighth real-life day of the event}}
+{{PNNTR|Winter Activity.png|In tonight's special, we discuss the coziest winter activities: drinking hot cocoa, baking cookies, making gingerbread houses, and eating pizza!|Ninth real-life day of the event}}
+{{PNNTR|Animals Ice Skating1.png|In today's winter footage, [[Jingles]] is teaching his friends how to ice skate. It looks like [[Holly]] the Snowy Owl is a natural figure skater!|Tenth real-life day of the event}}
+{{PNNTR|Animals Ice Skating2.png|The other animals are struggling, but at least [[Pippin]] the Penguin is having fun sliding around the ice on her belly!|Tenth real-life day of the event}}
+{{PNNTR|Jingles Presents.png|Do you have trouble wrapping presents? Tune in tonight as [[Jingles]] reveals his tips on how to wrap gifts of all shapes and sizes!|Eleventh real-life day of the event}}
+{{PNNTR|Chester Pesto Road.png|Road Closure Warning! [[Chester]] the grizzly bear fell asleep in the middle of Pesto Road.|Twelfth real-life day of the event}}
+{{PNNTR|Chester Detour.png|Detour signs are up, but [[Buddy]] is asking locals to please bring extra pillows to help our furry friend enjoy his nap!|Twelfth real-life day of the event}}
+{{PNNTR|Alicante's Winter Storytime.png|[[Alicante]]'s winter storytime at Wheatfield Elementary last night was a success among kids and winter animals alike! Chester the grizzly bear fell asleep to the sound of Alicante's reading. What a heartwarming winter moment!|Thirteenth real-life day of the event}}
+{{PNNTR|Jingles Mira Beach.png|Locals were delighted the other day when Jingles was spotted taking Mira the Snow Leopard down to the Wedge for her very first beach day!|Fourteenth real-life day of the event}}
+{{PNNTR|Mira.png|Far different from the icy mountain peaks she calls home, Mira seemed captivated by the open ocean, all while enjoying a warm slice of pizza. Good pizza, great pizza!|Fourteenth real-life day of the event}}
+{{PNNTR|Animals Eating Pizza3.png|We're sad to report our winter friends are heading back to the North Pole today, but they are taking pizzas with them to share with their loved ones back home!|[[Winter Festival (2025)|Event]] ends}}
+{{PNNTR|Santa Pizza.png|As the season ends, we here at PNN want to wish everyone happy holidays and a wonderful new year! Good pizza, great pizza!|[[Winter Festival (2025)|Event]] ends}}
+}}
+
+==== 2026 ====
+{{PNNTH
+|{{PNNTR|??|??|[[Winter Festival (2026)|Event]] begins}}
+}}
+
+== Login streak ==
+As of update 4.23.0, PNN will announce how many days in a row player has logged in to the game.
+{{PNNTH|{{PNNTR|Calendar.png|We've just received a local report of a new pizzeria in town! Welcome to the world of pizza! We look forward to grabbing a slice after work.|1st real-life day logged into the game}}
+{{PNNTR|Calendar.png|The earlier reported pizzeria has reopened after a short snack break! Looks like we've got an enthusiastic baker on our hands.|1st real-life day logged into the game after losing login streak}}
+{{PNNTR|Calendar.png|It's just the second day, but <nowiki>[Player's Restaurant Name]</nowiki> shows unwavering determination. The owner's will to become a Master Ovenist has left many locals inspired.|2nd real-life day logged into the game}}
+{{PNNTR|Calendar.png|Here's someone with ultimate pizza power! Keeping its third day streak, <nowiki>[Player's Restaurant Name]</nowiki> shows tremendous growth!|3rd real-life day logged into the game}}
+{{PNNTR|Calendar.png|Our team at PNN would like to give a shoutout to <nowiki>[Player's Restaurant Name]</nowiki>. Here's to a successful 4th day in a row! Maybe it's true that talent and hard work go a long way.|4th real-life day logged into the game}}
+{{PNNTR|Calendar.png|You guessed it. We're back with another segment about <nowiki>[Player's Restaurant Name]</nowiki>. The Ovenist is now 5 days strong, never missing an opportunity for success!|5th real-life day logged into the game}}
+{{PNNTR|Calendar.png|Hey, it's almost been a full week of non-stop cooking for <nowiki>[Player's Restaurant Name]</nowiki>! We've just confirmed they now have the hottest oven in town. Go grab a slice!|6th real-life day logged into the game}}
+{{PNNTR|Calendar.png|It's been quite the journey for this Ovenist. <nowiki>[Player's Restaurant Name]</nowiki> has officially been open for a week straight! Congratulations!|7th real-life day logged into the game}}
+{{PNNTR|Calendar.png|Tens across the board for the 10th continuous day of <nowiki>[Player's Restaurant Name]</nowiki>! Our whole staff is a fan of this great Ovenist.|10th real-life day logged into the game}}
+{{PNNTR|Calendar.png|Can you believe it? It's been 15 whole days and <nowiki>[Player's Restaurant Name]</nowiki> has been open daily. That's half a month of pure pizza passion and hard work!|15th real-life day logged into the game}}
+{{PNNTR|Calendar.png|We have hit another milestone with <nowiki>[Player's Restaurant Name]</nowiki>. It has officially been open for 30 continuous days, and it's only getting better!|30th real-life day logged into the game}}
+{{PNNTR|Calendar.png|We're back live from the scene at <nowiki>[Player's Restaurant Name]</nowiki>. Its 60 day open streak is an extraordinary milestone. The pizza is still hot and delicious!|60th real-life day logged into the game}}
+{{PNNTR|Calendar.png|We would like to take a moment to congratulate <nowiki>[Player's Restaurant Name]</nowiki> for a continuous 90 day run! The Ovenist may be short on sleep, but not short on pizza!|90th real-life day logged into the game}}
+{{PNNTR|Calendar.png|Did you know it has been 120 days since <nowiki>[Player's Restaurant Name]</nowiki> has been open daily? Our team is doing a deep dive on the Ovenist behind the counter.|120th real-life day logged into the game}}
+{{PNNTR|Calendar.png|150 days of non-stop cooking. Just wow. Our team is left speechless for the amount of perseverance shown by <nowiki>[Player's Restaurant Name]</nowiki>.|150th real-life day logged into the game}}
+{{PNNTR|Calendar.png|<nowiki>[Player's Restaurant Name]</nowiki>, we at PNN hereby announce you as an official pizza workaholic. A 180 day streak is simply astounding. Well done.|180th real-life day logged into the game}}
+{{PNNTR|Calendar.png|At an amazing 365 continuous days, <nowiki>[Player's Restaurant Name]</nowiki> has now been crowned the No.1 dedicated pizzeria in the nation by the WPA. Congratulations!|365th real-life day logged into the game}}
+{{PNNTR|Calendar.png|
+* Congratulations to <nowiki>[Player's Restaurant Name]</nowiki> for a record baking streak of <nowiki>[Number]</nowiki> days! May your pizzas always be piping hot!
+* <nowiki>[Player's Restaurant Name]</nowiki> has been running for <nowiki>[Number]</nowiki> days straight! Let's give the shop a big round of applause!
+* Reporting from <nowiki>[Player's Restaurant Name]</nowiki>. The owner has kept their pizzeria open for <nowiki>[Number]</nowiki> days, rain or shine! Talk about a hard worker!
+* We're back with news from our new favorite pizzeria, <nowiki>[Player's Restaurant Name]</nowiki>. They've been open for <nowiki>[Number]</nowiki> days in a row! Keep it up, Ovenist!
+* It seems you are raising the standard again, <nowiki>[Player's Restaurant Name]</nowiki>. Our reporters have recorded a continuous streak of <nowiki>[Number]</nowiki> open days! Wow!
+|General new day log-in announcement}}
+}}
+
+== ZA Facts ==
+As of update 4.23.0, PNN has a new segment called ''ZA Facts'', where [[Ollie Gaden]] presents facts about pizzas. The broadcasts appear once per real-life day.
+
+=== Intros and outro ===
+{{PNNTH
+|{{PNNTR|ZA Facts.png|It is my pleasure to introduce Oliver, whose dream is to share his pizza knowledge with the world. We are featuring him in PNN's newest segment, ZA Facts!|First ZA Fact broadcast}}
+{{PNNTR|ZA Facts.png|Today's PNN ends with ZA Facts with Oliver. Let's hear it for our young pizza prodigy!|}}
+{{PNNTR|ZA Facts.png|We are back with our regularly scheduled ZA Facts! Over to you, Oliver.|}}
+{{PNNTR|ZA Facts.png|Next up, ZA Facts! What have you got for us today, Oliver?|}}
+{{PNNTR|ZA Facts.png|Hey, ZA Buddies! My name is Oliver, and I've got some ZA Facts just for you! Let's go!|Ollie's intro for every ZA Fact}}
+{{PNNTR|ZA Facts.png|Tune in next time for more ZA Facts. Short and sweet, just like me! Until then, keep cooking!|Ollie's outro for every ZA Fact}}
+}}
+
+=== Stories ===
+{{PNNTH
+|{{PNNTR|ZA Facts.png|Hmm...Croc on pizza? I'd take a bite out of that! Australia is known for their Crocodile Pizza, a pie with crocodile meat marinated in coconut cream and served with Thai herbs!|}}
+{{PNNTR|ZA Facts.png|Would you get a degree in pizza? One university in the U.K. is famous for its pizza-making courses. With a degree like that, I can be the next Master Ovenist!|}}
+{{PNNTR|ZA Facts.png|Talk about wanting to eat the pizza box! A store in New York once created a pizza delivery box made of pizzas! Delicious and eco-friendly!|}}
+{{PNNTR|ZA Facts.png|What day of the year is pizza most popular? Apparently, it's scary and sweet Halloween! Many families eat a slice before heading out to Trick-or-Treat!|}}
+{{PNNTR|ZA Facts.png|In 2001, a space agency spent a whopping $1 million dollars to deliver a pizza to the International Space Station. I bet the astronauts must have really been craving pizza!|}}
+{{PNNTR|ZA Facts.png|What do you call that weird gooey layer between the dough and topping? It's called a Gum Line and is a pizzaiolo's worst nightmare! Eugh!|}}
+{{PNNTR|ZA Facts.png|In an Italian research study, they found eating pizza once a week can lower the risk of developing gullet cancer by 59%! Well, looks like I'm off to get another slice!|}}
+{{PNNTR|ZA Facts.png|Did you know pizza was originally square? Now called the Grandma-style Pizza, it is most commonly topped with Romano cheese instead of Mozzarella! As for me, I like my pies in all shapes and sizes!|}}
+{{PNNTR|ZA Facts.png|Pizza can be anything! Companies around the world have created fun pizza-flavored products: ice cream, air fresheners, ice cream, gum, you name it!|}}
+{{PNNTR|ZA Facts.png|Do you like sweet pizzas? If so, then Brazil would be the perfect place for you! They serve pizzas topped with chocolate, ice cream, coconuts and sweets! Best dessert ever!|}}
+{{PNNTR|ZA Facts.png|More fish on pizza! Germany is known to put tuna as a topping, along with other healthy meats and vegetables. I want to try a slice!|}}
+{{PNNTR|ZA Facts.png|About 3 billion pizzas and 251.7 million pounds of pepperoni are consumed each year in the United States. That adds up to about $38 billion dollars worth of pizza! Wow!|}}
+{{PNNTR|ZA Facts.png|Do you know pizzaiolo slang? A dough ready to be topped is called a "skin," mushrooms are called "screamers," and pepperonis are called "flyers."|}}
+{{PNNTR|ZA Facts.png|Would you eat pizza every day? A man in Maryland, USA has eaten pizza for every meal for 25 years! He is my idol.|}}
+{{PNNTR|ZA Facts.png|How about a slice of math in pizza? The Pizza Theorem is an equation used to cut pizzas in perfectly equal slices! Maybe I'll learn more about it in school.|}}
+{{PNNTR|ZA Facts.png|What if you could smell pizza from your T.V.? In 2013, a popular pizza chain invented a DVD that smelled just like pizza! Mmm.. I bet everyone ordered a slice after watching it.|}}
+{{PNNTR|ZA Facts.png|Many animals reach celebrity status because of pizza! Just search Pizza Rat from New York - his determination to keep that slice of pep inspires me!|}}
+{{PNNTR|ZA Facts.png|See that little plastic table on top of your pizza? It's called a Pizza Saver! It was created in the 1970s to help keep the pizza box from touching the top of the pizza. No mess, no fuss!|}}
+{{PNNTR|ZA Facts.png|Who's your favorite superhero? Mine is Pizza Man! He got his superpower by eating a genetically modified tomato, and now works as a delivery guy!|}}
+{{PNNTR|ZA Facts.png|The No.1 pizza consumer in the world is Norway! Each person eats about 11 pounds of pizza each year. I bet I can beat that number!|}}
+{{PNNTR|ZA Facts.png|Did you know pizza made internet history? One of the very first things ordered on the internet was none other than a delicious pizza. I wonder what toppings they got!|}}
+{{PNNTR|ZA Facts.png|Did you know pizza making is a sport? Every year, many show off their dough spinning talents in a world-wide competition! There are three events: the acrobatic dough toss, fastest dough stretch, and largest dough stretch!|}}
+{{PNNTR|ZA Facts.png|Can you imagine eating curry and bananas on pizza? In Sweden, this combination is a very popular pizza flavor! If you ever try it, please let me know how it tastes!|}}
+{{PNNTR|ZA Facts.png|If you have time, try visiting Philadelphia! They have a whole museum dedicated to pizza! I hope they give out a free pizza at the end.|}}
+{{PNNTR|ZA Facts.png|Bon appetit! Pizzas in France are often topped with fresh cream, potatoes, bacon and onions. Almost sounds like a version of Flammkuchen!|}}
+{{PNNTR|ZA Facts.png|Hey, did you know pizza was invented in the 1500s? It all began with a simple dough topped with sliced tomatoes and cheese in Naples, Italy!|}}
+{{PNNTR|ZA Facts.png|It may be a crime to eat a New York slice with a fork and knife, but pizza in Italy is often served with an uncut soft dough. Make sure to pack utensils when you visit!|}}
+{{PNNTR|ZA Facts.png|How often do you eat pizza? Well, in the United States, 93% of people eat pizza at least once a month. I bet the other 7% eat even more in that amount of time. I know I do!|}}
+{{PNNTR|ZA Facts.png|Did you know the ancient Egyptians enjoyed a dish that resembled pizza? It's called Staititai, a flatbread with olives, herbs and spices! Just ask [[Peppertiti]]!|}}
+{{PNNTR|ZA Facts.png|The current world record holder can make 3 pizzas in under 47.56 seconds! That's about 16 seconds per pizza. Whew! How fast can you make a pizza?|}}
+{{PNNTR|ZA Facts.png|Did you know Italy serves the most expensive pizza in the world? It costs $12,000 dollars and is worth an average of 750 pepperoni pizzas! Amazing!|}}
+{{PNNTR|ZA Facts.png|Uh-oh, did you think Hawaiian Pizza came from Hawaii? I certainly did. Turns out, it was actually invented in Canada in 1962! Fascinating, right?|}}
+{{PNNTR|ZA Facts.png|Crazy for coconuts! Costa Rica is known to top their pizzas with none other than yummy coconuts! What a great meal to enjoy on their tropical beaches!|}}
+{{PNNTR|ZA Facts.png|Would you try bulgogi and sweet potatoes on pizza? In South Korea, these foods are commonly paired. Mmm... a crust filled with mozzarella and sweet potato puree. Yum!|}}
+{{PNNTR|ZA Facts.png|Can pizza be art? Of course it can! An artist in Scotland creates portraits using only pizza. I would love to eat a pizza with my face on it!|}}
+{{PNNTR|ZA Facts.png|About 3 billion pizzas and 251.7 milion pounds of pepperoni are consumed each year in the United States. That adds up to about $38 billion dollars worth of pizza! Wow!|}}
+{{PNNTR|ZA Facts.png|What if your pizza arrived by plane? Well, a pizzeria in Alaska, USA does just that! I would love to deliver pizzas from the sky!|}}
+{{PNNTR|ZA Facts.png|More than 50% of people around the world believe pizza is a dinner food, but you can enjoy it at any time! I know I do!|}}
+{{PNNTR|ZA Facts.png|One of my all time favorite fruits is durian. I'm so glad to see China feature this sweet, custardy fruit on their very own Durian Pizza!|}}
+{{PNNTR|ZA Facts.png|The world's largest pizza ever recorded was a 14,000 square foot pepperoni pizza. That stretches across nearly 3 basketball courts! Wow! What's the biggest pizza you've ever seen?|}}
+{{PNNTR|ZA Facts.png|Your local kebab shop may have Pide, or the Turkish Pizza. It is a flatbread with cheese, sausage, spinach, egg and marinated meat. Best eaten when hot!|}}
+{{PNNTR|ZA Facts.png|Would you try a quattro formaggi with mackerel on it? Russians created a pizza topped with sardines, roe, tuna, salmon, onions and mackerel. Full of delicious protein!|}}
+{{PNNTR|ZA Facts.png|How much do you tip your pizza delivery guy? The largest tip someone has ever made delivering a pizza is $1,268 dollars! Must have been exceptional service!|}}
+{{PNNTR|ZA Facts.png|What do you think about mayo on pizza? One of Japan's most popular pizzas is the Mayo Jaga, topped with potato, bacon and mayo! Sounds delicious to me!|}}
+{{PNNTR|ZA Facts.png|Did you know the Margherita pizza was named after Queen Margherita of Italy? She topped her signature pizza with basil, cheese, and tomato sauce! So cool!|}}
+{{PNNTR|ZA Facts.png|A company in Ohio, USA is famous for mini pizzas for pets! They use flour, parmesan cheese, carrots and celery. I'm gonna order one for my dog, too!|}}
+{{PNNTR|ZA Facts.png|How many slices can you eat? Well, a man in New York took the world record by eating 45 slices in 10 minutes! Goodness!|}}
+{{PNNTR|ZA Facts.png|Did you know the United States has a whole month dedicated to pizza? October is the best time of the year to get the best pizza deals!|}}
+{{PNNTR|ZA Facts.png|If you want to smell like pizza, this product is for you! A company in Canada created a perfume with a pizza aroma! Now I can smell great every day!|}}
+{{PNNTR|ZA Facts.png|Did you know astronauts can now make pizza in space? A company created a 3D pizza printer for astronauts, so they can enjoy the tasty dish even on Mars! How cool!|}}
+{{PNNTR|ZA Facts.png|Have you ever heard of a "Pizza Crunch"? You can find this specialty in Scotland, where they dip pizza in batter, fry it, and serve it with a side of chips. Sounds heartachingly delicious!|}}
+}}
+
+== Miscellaneous ==
+These broadcasts appear randomly in the game.
+{{PNNTH
+|{{PNNTR|Breakout.png|This just in: Young chef fights food monsters using a gumball and several brick-like crates.|}}
+{{PNNTR|Pizza Pacman Question.png|Pac-Man. Were those dots he was eating actually cheesy discs of goodness? Did his design take significant influence from the classic cheese pizza or was it mere coincidence? More at 11! Cherry, strawberry, orange, apple, and mango. The long arm of the fruit industry and the chilling reason none of the Pac-Man power-ups are vegetables.|}}
+{{PNNTR|One in Eight.png|Fun fact! In the United States, 1 in 8 Americans eats pizza on any given day, with about 350 slices being eaten every second!|}}
+{{PNNTR|Pizza Bug.png|Yesterday in science, entomologist Timothy Oregano discovered a new species of ladybug with a yellow shell and red spots, like pepperonis on cheese. Additionally, the ladybug emits a self-defense secretion that smells like a freshly baked pizza. Many scientists believe that this strategy has, ironically, made the bug more prone to predation and have labeled it as endangered.|}}
+{{PNNTR|Protein Pizza.png|Fun fact! There is no health disadvantage to a diet composed entirely of meat, carbs, and cheese.|}}
+{{PNNTR|Spiciest Pizza.png|A local pizza lover vows to eat the world's spiciest pizza! How will she do it? Will her taste buds survive? And most importantly of all, will just a glass of milk save her?|Unlock [[Chapter 4]]}}
+{{PNNTR|MozzaCar Map.png|The hills are alive with the smell of pizza! The Mozza Cars are now able to go over all different kinds of terrain through the power of pizza! Which is great news for mountain climbers who want some pizza!|Unlock [[Chapter 4]]}}
+{{PNNTR|Winter Greenhouse.png|A botanist who specializes in growing fruits and veggies that taste good on pizza just figured out the key to growing pineapples year-round! With her hand-made heated greenhouse, she's able to grow those sweet fruits during any season!|}}
+{{PNNTR|Alicante Pizza Stand.png|In a special "Where Are They Now" segment, Master Ovenist Alicante will show us around his all-new pizzeria! We even get to taste, what some people are calling, his life-changing house special!|}}
+{{PNNTR|Pizzeria Mascot Trophy.png|Local pizzeria employee takes home the trophy in the annual dance competition. All while still wearing their pizza costume!|}}
+{{PNNTR|Orbits.png|Space Pizza! Will it be the next big thing? That's what Elliot St. Claire wants to find out by sending different pizzas into orbit then bringing them back to see if it changes their taste!|}}
+{{PNNTR|Sliced vs Cubed Tomato.png|On today's news, the debate continues over sliced tomatoes. Should they be cubed or thin? Which side are you on?|}}
+{{PNNTR|Toxic Topping For Pets.png|Bark bark ruff bow wow ruff. Ruff ruff bark woof bark bark bark. Ruff woof woof bark grrrr. Rudd rizza, reat rizza!|No festivals, broadcasts, stories, other character appearances, or other special content for the day (see [[Dog]]).}}
+{{PNNTR|Giant Purple Pizza Eater1.png|There was another sighting today of the elusive Giant Purple Pizza Eater! Does it really exist? And if so, is it a giant purple creature that eats pizza or a creature that specifically eats giant, purple pizzas?|}}
+{{PNNTR|Gardening Lowers Stress.png|Studies show that gardening is not only a great way to get cheap organic produce, but it also helps lower stress! If you have a garden or the ability to start one, we highly recommend going out and getting your hands dirty!|Unlock [[Chapter 4]]}}
+{{PNNTR|Miniature Pizzas Sales Up.png|With school starting back up the sale of miniature pizzas is spiking! Just look at those cute little things! Perfect for school lunches and for making us say "Awwww!"|}}
+{{PNNTR|Pizzeria Burglary.png|comment = These are the possible variants for the first half of the broadcast
+|
+* This just in: Burglars pilfer pepperonis from unprotected pizzeria. Police are investigating.
+* This just in: Pizzeria swindled a second time. Burglars steal sausages from shop. Police reply with, "Seriously?"
+|Let store get robbed/don't buy Locks Repair}}
+{{PNNTR|Luke's Locks.png|comment = This is a possible second half of the broadcast.|From our sponsor Luke's Locks: Do you have belongings worth more than the price of a lock? If so, the choice is clear. Call Luke's Locks today!|Let store get robbed/don't buy Locks Repair}}
+{{PNNTR|Lock Alarm.png|comment = This is a possible second half of the broadcast.|From our sponsor Alan's Alarms: Would you like the police to know when someone is taking your stuff, or would you rather tell them yourself when it's too late?|Let store get robbed/don't buy Locks Repair}}
+{{PNNTR|Infestation.png|comment = These are the possible variants for the first half of the broadcast
+|
+* This just in: Pests infest pizzerias across the city. Is your local eatery afflicted? This and more after a word from our sponsers.
+* Poll Position: Pests plaguing local pizza places prefer pepperoni.
+|Let the pizzeria be infested/don't buy Bug Spray}} 
+{{PNNTR|Pest Control.png|comment = These are the possible variants for the second half
+|
+* Pietz Pizza Pest Prevention: We promise to protect your pizzeria so that your pizza is free--from pests!
+* Safety 1st Pest Control: We keep your food safe from pests so you don't have to.|Let the pizzeria be infested/don't buy Bug Spray}}
+{{PNNTR|Pizza Heart Rate.png|In other news: Is cooked dough, melted cheese, tomato sauce and pepperoni a healthy choice? The answer may surprise you.|}}
+{{PNNTR|Miracle Bloom.png|Tonight on the EGGPLANT ANGLE: Is Miracle Bloom a performance enhancing drug? Some say it's the only way to grow rare flowers, others think it should disqualify Ovenists from the hall of fame.|}}
+{{PNNTR|Pizza Graph.png|This just in: Based on a recent study, scientists say 99% of the population enjoys pizza. The other 1% are liars.|}}
+}}
+
+== No news ==
+{{PNNTH|{{PNNTR|Default Screen.png|While our team is gathering the latest on all things pizza in the world, let's get a word from our sponsors!|}}
+{{PNNTR|Default Screen.png|BREAKING NEWS: There is no news! Instead, let's get a word from our sponsors!|}}
+{{PNNTR|Default Screen.png|We will return to you regularly scheduled programming. But first, a word from our sponsors!|}}
+{{PNNTR|Default Screen.png|Our 24/7 broadcast of pizza news around the world is made possible by viewers like you, as well as our sponsors!|}}
+{{PNNTR|Default Screen.png|This is a pizza news flash: There is no news today!|}}
+{{PNNTR|Default Screen.png|We regret to inform you that there's no news in the world of pizza today. But please, take the time to hear from our sponsors!|}}}}
+
+== Removed ==
+{{PNNTH|
+{{PNNTR|Player's Pizzeria Now Open.png|Finally, food fans flock to flourishing pizzeria promising a perfect pie for any person's palate. Will they beat the top shop, Alicante's? We will have to wait and see.|Day 2}}
+{{PNNTR|Sausage Festival.png|Today is the Sausage Festival! Call in sick and stake your claim in line for those sausage pizzas.|Day 9, day of the [[Sausage Festival]]}}
+{{PNNTR|Pizzapedia.png|The best app you've never asked for, or a waste of your phone's memory? Today on PNN, we talk about this week's hot new app: Pizzapedia.|Day 37}}
+{{PNNTR|Za Wars.png|In other news: "Za Wars Episode V: The Employees Slice Back" beats all box office records.|Day 39}}
+{{PNNTR|BakedIn1.png|BREAKING: ZaZoom CEO Rufus Goldworthy just annouced the launch of BakedIn, a revolutionary social network to connect pizza professionals. Will it be as helpful as advertised? PNN News will keep you updated as the story develops.|Finish [[Chapter 4]]}}
+{{PNNTR|WPA Spokesperson ZArena Flash.png|We have an incoming statement from a WPA spokesperson regarding the ZArena robbery and recent Deep Dish Gang member arrest.|Prove Flash's innocence}}
+{{PNNTR|Flash Released.png|"Upon questioning the suspect, we have concluded he was not involved in the robbery and have since released him from custody. Thank you."|Prove Flash's innocence}}
+{{PNNTR|Pizzamon.png|In other news, popular video game franchise Pizza Monsters has sold over a million units of its newest installment in its first week of release! The game follows protagonist Cash Ketchup and his sidekick, Pizzachu, as they travel the globe training pizza-themed monsters to battle the mischievous Team Ricotta.|Generic news segment}}}}
+
+[[id:Pizza News Network/Siaran]]
+
+==References==
+<references/>
+[[Category:Game mechanics]]

@@ -1,0 +1,31 @@
+TITLE: Basil Festival
+TS: 2026-07-25T21:18:04Z
+{{Stub}}
+{{Needs image}}
+{{Chapter event
+| image = Chapter 2 Events Basil Festival.png
+| occurs = [[Chapter 2]], Days 28-30
+| requires = [[Basil]]
+| prev = [[Anchovy Festival]]
+| next = [[Pork Festival]]
+}}
+The '''Basil Festival''' is a [[:Category:Chapter events|chapter event]] in [[Chapter 2]]. The event happens after the player has purchased the [[Basil]] topping.
+
+In this event, customers will order any pizzas with [[Basil]] on it. Also, you must complete the [[Stewards of Sacred Ingredients|Basil Steward]]'s [[List of orders#Basil Steward|trial]].
+
+==Theme==
+[[File:Chapter 2 Events Basil Festival decor.jpg|right|200px]]
+Dark and light green streamers are hung on the ceiling. Also, a poster depicting a basil with a dewdrop, which has a pizza in it, is taped on the storefront window.
+
+==Trivia==
+* The thumbnail (shown in [[Pizza News Network/Broadcasts]]) consists of a king that is wearing [[Basil]] leaves holding a pizza on top of a basil leaf.
+* Since [[Pesto Sauce]] is made of [[Basil]] in real life, many customers will order their pizzas with pesto sauce instead of regular sauce.
+
+==See also==
+* [[Anchovy Festival]]
+* [[Pork Festival]]
+* [[Wheat Festival]]
+* [[Pineapple Festival]]
+* [[Hawaiian Festival]]
+
+[[Category:Chapter events]]

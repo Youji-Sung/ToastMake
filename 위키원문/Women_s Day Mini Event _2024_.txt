@@ -1,0 +1,111 @@
+TITLE: Women's Day Mini Event (2024)
+TS: 2026-05-14T02:49:59Z
+'''Women's Day Mini Event''' was a mini-[[event]] available from March 5 (12:00 AM, local time) until March 11, 2024 (11:59 PM, local time). It was released in version 5.6.0.<ref name=":0">https://twitter.com/goodpizzagame/status/1764820656653312451</ref>
+
+== Event activities ==
+There were three activities available during the span of the event: serve 15 happy customers, play 4 in-game days, and use 5 Oven Boosts.
+{| class="article-table"
+!Level
+!Serve 15 Happy Costumers
+!Play 4 In-Game Days
+!Use 5 Oven Boosts
+|-
+|1
+|{{$|20}}
+|{{$|20}}
+|{{$|20}}
+|-
+|2
+|{{$|3|OT}}
+|{{$|3|OT}}
+|{{$|3|OT}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|5
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|6
+|{{Icon|Decorations Pizza Binary Poster.png}} '''Pizza Binary Poster'''
+|{{Icon|Decorations Friendship Box.png}} '''Friendship Box'''
+|{{$|10|PG}}
+|}
+
+== Decorations ==
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Table Notes.png|80x60px|center|Table Notes]]
+|Table Notes
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Blast Off! Sticker.png|80x60px|center|Blast Off! Sticker]]
+|Blast Off! Sticker
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Book Tower.png|80x60px|center|Book Tower]]
+|Book Tower
+|
+|{{$|240}}
+|-
+|[[File:Decorations Collaboration Table Set.png|80x60px|center|Collaboration Table Set]]
+|Collaboration Table Set
+|
+|{{$|320}}
+|-
+|[[File:Decorations Lavender Circuit Wall.png|80x60px|center|Lavender Circuit Wall]]
+|Lavender Circuit Wall
+|
+|{{$|300}}
+|-
+|[[File:Decorations ZA-01 Robot.png|80x60px|center|ZA-01 Robot]]
+|ZA-01 Robot
+|
+|US$2.99
+|-
+|[[File:Decorations A Star Among Stars.png|80x60px|center|A Star Among Stars]]
+|A Star Among Stars
+|
+|US$1.99
+|-
+|[[File:Decorations Pizza Binary Poster.png|80x60px|center|Pizza Binary Poster]]
+|Pizza Binary Poster
+|Serve 90 happy customers
+| Free
+|-
+|[[File:Decorations Friendship Box.png|80x60px|center|Friendship Box]]
+|Friendship Box
+|Play 24 in-game days
+| Free
+|}
+
+== Gallery ==
+<gallery spacing="small">
+Women's Day 2024 Simone introduction.png|[[Simone]] introducing herself
+Women's Day 2024 intro.png|The event's intro
+Women's Day 2024 deco promo.png|Promo for Women's Day event decorations
+Women's Day 2024 event ui uncompleted.png|The event's activity list (uncompleted)
+Women's Day 2024 ending.png|The event's ending
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:2024 events]]
+[[Category:Women's Day]]

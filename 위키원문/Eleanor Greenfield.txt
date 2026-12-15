@@ -1,0 +1,117 @@
+TITLE: Eleanor Greenfield
+TS: 2026-11-20T13:41:00Z
+{{Outdated}}
+
+{{Character
+| image = <gallery>
+Character Profile Eleanor Greenfield.png|Default
+Character Profile Plant Lady-Halloween.png|Halloween
+Character Profile Plant Lady-Autumn.png|Autumn
+Character Profile Eleanor Summer.png|Summer
+Character Profile Eleanor Greenfield Winter.png|Winter
+</gallery>
+| species = Human
+| gender = Female
+| relationships = * [[Alicante]] (friend)
+* [[Jack O'Lanter]] (friend)
+* [[Kimmy Slice]] (friend)
+* [[Buddy]] (friend)
+* [[Dr. Keh]] (enemy)
+| occupation = Botanist
+| appearances = * [[Chapter 1]]
+* [[Chapter 3]]
+* [[Summer Event (2020)]]
+* [[Chapter 4]]
+* Bonfyre Fest ([[Bonfyre Fest (2022)|2022]], [[Bonfyre Fest (2023)|2023]],  [[Bonfyre Fest (2026)|2026]])
+* [[Pizza Pass - Season 1]]
+* [[Chapter 5]]
+* Monster Mash ([[Monster Mash (2020)|2020]], [[Monster Mash (2021)|2021]], [[Monster Mash (2022)|2022]], [[Monster Mash (2023)|2023]], [[Monster Mash (2024)|2024]], [[Monster Mash (2025)|2025]]) (as a customer)
+* [[Pumpkin Pizza Palooza]]
+* Pumpkin Harvest ([[Pumpkin Harvest (2024)|2024]], [[Pumpkin Harvest (2025)|2025]])
+* [[Feast of Friendship (2026)]]
+* [[10th Year Anniversary]]
+* [[Pizza City Festival (2026)]]
+* [[w:c:good-coffee-great-coffee|Good Coffee, Great Coffee]]
+| birthday = March 14<ref>[https://x.com/goodpizzagame/status/1900564907600363775 Eleanor Greenfield's birthday announcement (Twitter)]</ref>
+| height = 160&nbsp;cm{{Ref|Artbook|42}}
+|nicknames=* Plant Lady
+* Botanist|likes=* [[Eggplant]]}}
+{{Quote|Look at those eggplants, aren't they adorable?}}
+'''Eleanor Greenfield''', known colloquially as '''Plant Lady''', is a [[:Category:Supporting characters|supporting character]] who first appears in [[Chapter 1]]. She makes a return appearance in [[Chapter 3]] to aid you against [[Dr. Michael Keh]]. In [[Chapter 4]] and [[Chapter 5]], she helps you by providing seeds to plant in the [[Garden]]. She appeared briefly in the [[Summer Event (2020)|Seeds and Sauces Event]] and in [[Summer Event (2022)|Bonfyre Fest]].
+
+== Appearance ==
+Eleanor has short, wavy pink hair with a sprout at the top of her head. She wears a pearl necklace with a matching purple blouse and skirt.
+
+On the 2023 run of Monster Mash, she was seen ordering pizza like a regular customer. She wore her default outfit, along with a tall, purple witch's hat, which has a yellow strap.
+
+On Pumpkin Pizza Palooza, she wore a yellow sweater, featuring an orange pumpkin, and a short brown skirt. She also wore black socks, with each having a light pink stripe on top, and brown shoes.<ref>[https://twitter.com/goodpizzagame/status/1727140646153232517 GPGP Steam Autumn Sale promo (Twitter)]</ref>
+
+== Personality ==
+Eleanor is a friendly person and is shown to be very helpful, often chosen as the character to explain new features in the game. She also aids you in the competition against Keh by finding out information about him in Chapter 3, and again in Chapter 4 and Chapter 5 by providing you with some seeds to keep up with the competition.
+
+== Plot ==
+=== Chapter 1 ===
+On Day 4, Eleanor offers you a special gift in exchange for a pizza on the house. You can make her any pizza, with any or no toppings at all. In return, she gives you a potted plant that will sit atop the front counter. You will be tasked with watering the plant daily until it fully grows. This will eventually unlock a new topping, [[Eggplant]].
+
+On Day 8, she will visit once more to check on the plant she gave you, recalling a dream where she had an eggplant pizza for lunch. After watering the potted plant one more time, she will announce the fruits are ready to pick and request a fresh eggplant pizza.
+
+=== Chapter 3 ===
+[[File:IMG 4017.PNG|thumb|220x220px|You decide to take the flavor enhancer or not]]
+In Chapter 3, shortly after hearing about Keh's rivalry with you, Eleanor suspects something and offers to investigate Keh for you. Sometime later, she discovers he has been cheating by using an illegal flavor enhancer in his food. After stealing it, she offers it up as a chance to take revenge against him in the showdown the following day.
+
+=== 2020 Summer Event ===
+At the start of the event, Eleanor brought you to the community garden she had created in an abandoned lot, which allowed you to grow your own [[Basil]], Eggplant and [[Tomato Sauce|Tomato]].
+
+=== Chapter 4 ===
+In Chapter 4, after discovering that [[Big Data Pizza|Big Data Pizza (BDP)]] sells [[Garlic]] pizza, Eleanor helps you by giving Garlic seeds from an [[Alicante|unknown ally]].
+
+After helping the Garden get started, she will pop by periodically and comment on your garden. If the Garden has been tended to regularly, she will commend your efforts. Otherwise, she will mention that she hopes you will find time to get back to gardening soon.
+
+When [[Angelica Béchamel]] mentions BDP will be coming out with an exclusive ingredient, [[Sliced Tomato]], Eleanor manages to find some Tomato seeds for growing Sliced Tomatoes. She is confident that BDP will be nothing to worry about. This exchange also unlocks the second plant bed in the Garden.
+
+Following BDP and Béchamel's defeat, Eleanor will stop by once more to talk about gardening. This unlocks the ability to decorate the Garden, along with the previously locked decorations in the Garden shop.
+
+=== Bonfyre Fest 2022-2023 ===
+In need of some [[Avocado]] to claim a spot at [[Bonfyre Fest]], you asked Eleanor if she had any. She said that they take a while to grow, but she'd been engineering some avocado pits that bloom at a much faster rate. She offered to give you some in exchange for a veggie pizza on the house. The next day, she stopped by with 10 Avocado seeds and said if you needed more, they could be bought from the store.
+
+=== Bonfyre Fest 2026 ===
+During the Hype Challenge, she can come an order a pizza.
+
+=== Pizza Pass Season 1 ===
+After telling her you need [[Truffle]]s, Eleanor returns the next day, bringing a batch with her.
+
+=== Chapter 5 ===
+Eleanor visits your shop, expresses her faith in you winning the competition, and gives you 250 pieces of [[Fig]]. Once some Figs are harvested, she visits the shop again and says that her favorite way to eat figs is with eggplants and asks for a pizza with Figs and Eggplants.<ref group="note" name="plantch5-fig">Sauce + Cheese + Eggplant + Fig</ref> Once you get [[Zucchini]] seeds, Eleanor exclaims that you should plant some seeds to relax. Once the seeds are harvested, she says that her grandma's specialty was a Zucchini and [[Onion]] pizza,<ref group="note" name="plantch5-zucchini">Sauce + Cheese + Onion + Zucchini</ref> asking you to make it for her. Once [[Artichoke]]s are harvested, Eleanor requests an Artichoke pizza without cheese.<ref group="note" name="plantch5-artichoke">Sauce + Artichoke</ref>
+
+=== Pumpkin Pizza Palooza/Pumpkin Harvest (2023-2025) ===
+After telling her that you need some [[pumpkin]]s for your pizzas, Eleanor told [[Jack O'Lanter]] to give you some pumpkins. Later, she helped make a Pumpkin Special named Fruity Fall.<ref group="note" name="ppp-fruityfall">Sauce + Cheese + Olive + Eggplant + Pumpkin</ref> At the end of the event, she is one of the guests invited for the Thanksgiving dinner.
+
+One of the trending hashtags on Pizzagram regarding her is #PlantLadysName in 2023, and in 2024 is #EleanorWho.
+
+== Gallery ==
+<gallery spacing="small">
+Characters PlantLady-001.jpg|First meeting in Chapter 1
+Characters PlantLady-002.jpg|Eleanor visits on Day 11
+Characters PlantLady-003.jpg|Eleanor orders an eggplant pizza
+Eleanor and Jack sitting in pizzeria.png|Eleanor and [[Jack O'Lanter]] sitting in your pizzeria
+</gallery>
+
+== Trivia ==
+* Although Eleanor and Alicante are never shown interacting in Chapter 1, in Chapter 4 they are mentioned as being old friends.
+* If you used Keh's flavor enhancer against him in Chapter 3, she will ask for some of it to help in an experiment she is doing in Chapter 4 in exchange for some seeds.
+* While speculation abounded about her name, it was not officially confirmed until the [[10th Year Anniversary]] event that it was '''Eleanor Greenfield'''.
+
+== List of orders ==
+<references group="note"/>
+
+== References ==
+<references/>
+
+[[Category:Supporting characters]]
+[[Category:Event characters]]
+[[Category:Chapter 1 characters]]
+[[Category:Chapter 3 characters]]
+[[Category:Chapter 4 characters]]
+[[Category:Allies]]
+[[Category:Chapter 5 characters]]
+[[pt-br: Garota da Planta]]

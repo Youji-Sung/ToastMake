@@ -1,0 +1,57 @@
+TITLE: Chapter 5
+TS: 2026-07-25T21:54:19Z
+{{About|the fifth chapter in ''Good Pizza, Great Pizza''|a walkthrough of this chapter|Walkthrough:Chapter 5}}
+{{Chapter
+| title = Chapter 5
+| image = Chapter 5.png
+| start = Day 121+ (varies)
+| end = Day 153+ (varies)
+| previous = [[Chapter 4]]
+| next = [[Chapter 6]]
+}}
+'''Chapter 5: The ZArena Mystery''' introduces the new [[ZArena]], overseen by keeper [[Octavia Bell]], where Master Ovenists will compete against each other to win the prized Ancient Dough.
+
+== Prerequisites ==
+Chapter 5 is triggered several in-game days following the events of [[Chapter 4]].
+
+== Appearances ==
+=== Characters ===
+* [[Octavia Bell]]
+* [[Cicero Burrata]]
+* [[Alicante]]
+* [[Dr. Michael Keh]]
+* [[Nasir]]
+* [[Flash]]
+* [[Peppertiti]]
+* [[Plant Lady|Eleanor Greenfield]]
+* [[Buddy]]
+* [[Julius Cheeser]]
+* [[Angelica Béchamel|Angelica Bechámel]] (mentioned)
+* [[Jingles]] (mentioned)
+* [[Nic]] (mentioned)
+
+=== Groups and organizations ===
+* [[World Pizza Association|WPA]]
+
+== List of unlocks ==
+=== [[Ingredients]] ===
+* [[Fig]] (along with the license, seeds, and refined seeds [[Upgrades|upgrade]])
+* [[Zucchini]] (along with the license, seeds, and refined seeds upgrade)
+* [[Artichoke]] (along with the license, seeds, and refined seeds upgrade)
+
+=== [[MyPad]] apps ===
+* [[Collection app]]
+
+=== Areas ===
+These areas are unlocked temporarily in the duration of the chapter. You can no longer visit them once the chapter is completed.
+*[[ZArena]]
+*Alicante's pizza booth
+*Keh-Lifornia Pizza Kitchen
+*Burrata's Pizzeria
+
+== See also ==
+* [[Walkthrough:Chapter 5]]
+[[Category:Chapters]]
+[[Category:Chapter 5]]
+[[pl:Rozdział 5]]
+[[pt-br:Capítulo 5]]

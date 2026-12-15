@@ -1,0 +1,24 @@
+TITLE: Fig Challenge
+TS: 2023-10-23T12:15:20Z
+{{Stub}}
+{{Chapter event
+| image = PNN Broadcasts ZArena Fig Pizza.png
+| occurs = [[Chapter 5]]
+| prev = [[PizzaCon]]
+| next = None
+}}
+The '''Fig Challenge''' is a [[:Category:Chapter events|chapter event]] that occurs in [[Chapter 5]]. It is the very first challenge in the [[ZArena]] competition, held by [[Octavia Bell]]. Similar to [[PizzaCon]], this event takes place for a few in-game days.
+
+== Acquisition ==
+This event is introduced immediately after the introduction of the [[Collection app]]. The player is given a tutorial prompt on how to access the ZArena through the app, after which Octavia introduces the challenge to the player.
+
+== Gameplay ==
+In this event, the player must compete with other ZArena competitors ([[Alicante]], [[Cicero Burrata|Cicero]], and [[Dr. Michael Keh|Dr. Keh]]) on who can make 75 pizzas with [[Fig]]s the fastest.
+
+== Theme ==
+[[File:Chapter 5 Events Fig Challenge decor.png|right|200px]]
+No special decoration is installed on the player's pizzeria. Massive red banners are hung between the pillars, over the windows, on the ZArena's exterior. The banner depicts a section of a fig at the top and has a white chevron at the bottom. A smaller version of the same banner is hung on a flag stand on the sidewalk.
+
+== Trivia ==
+*Unlike previous chapter events, the pizzeria does not have any special decorations and the ZArena is instead decorated.
+[[Category:Chapter 5]]

@@ -1,0 +1,635 @@
+TITLE: Valentine's Day Event (2026)
+TS: 2026-02-18T22:12:24Z
+The '''Baked with Love Event''' is the Valentine's Day [[Events|event]] for 2026. It is available from February 3 (12:00 AM) to February 16, 2026 (11:59 PM) local time. This event is available in version 5.45.0, past in-game day 8. 
+
+This event features the temporary topping [[Rose Petal]].
+
+== Plot ==
+
+=== Synopsis ===
+Help [[Jasmine]], [[Kimmy Slice|Kimmy]], [[Miles]] and your favorite regulars find their happily ever after with heartwarming quests, romantic décor and sweet [[Rose Petal]] pizzas!
+
+=== Story ===
+Kimmy plans a Valentine's Day party while [[Flora]] helps Jasmine find a partner. Miles admits to having a crush on Kimmy and asks her out on a date to the skatepark and finishing it off with shopping. At the end of the event, Jasmine was able to find someone she liked, although it was not revealed who it was. 
+
+== Gameplay ==
+
+=== Overview ===
+Visit Kimmy's Valentine's Day party by clicking the bouquet on the top, right-hand-side corner of the screen. Each level costs various numbers of Invitations ({{$||WI}}) and has various numbers of customers and toppings available. Each level has 3 missions. Complete each mission to earn stars {{{Icon|star.png}}).
+
+You can earn {{$|1|WI}} every 30 minutes until you reach 50 or more. You can also earn {{$|5|WI}} by watching and ad or paying {{$|5|PG}} to earn {{$|25|WI}}. If you quit a level, you will lose the Invitations.
+
+=== Heart Points ===
+Heart Points ({{$|2=HP}}) are earned through serving pizzas. Perfect pizzas (placing the correct toppings in the correct positions)  and serving correct pizzas with 70% or higher happiness ({{Icon|Upgrades HappyFolks.png}}) gain extra {{$|2=HP}}.
+
+{{$|2=HP}} decrease as customers wait for their pizza. If {{$|2=HP}} reaches zero, the level will end. 
+
+{| class="article-table"
+!Level # 
+!Release Date 
+!Cost
+!Mission
+!Challenge
+|-
+|1
+|February 3, 2026
+|{{$|15|WI}}
+|
+* Finish level with {{$|500|WI}}
+* Do not throw away any pizzas
+* Do not ask "what?"
+|
+|-
+|2
+|February 3, 2026
+|{{$|15|WI}}
+|
+* Finish level with {{$|600|WI}}
+* Do not throw away any pizzas
+* Serve 3 perfect pizza orders
+|
+|-
+|3
+|February 3, 2026
+|{{$|18|WI}}
+|
+* Finish level with {{$|900|WI}}
+* Do not ask "what?"
+* Keep 3 orders above 70 percent happiness
+|
+|-
+|4
+|February 3, 2026
+|{{$|18|WI}}
+|
+* Finish level with {{$|950|WI}}
+* Finish under 05:00
+* Serve 4 perfect pizza orders
+|
+|-
+|5
+|February 4, 2026
+|{{$|18|WI}}
+|
+* Finish level with {{$|1000|WI}}
+* Do not ask "what?"
+* Keep 4 orders above 70 percent happiness
+|
+|-
+|6
+|February 4, 2026
+|{{$|18|WI}}
+|
+* Finish level with {{$|1050|WI}}
+* Finish under 05:30
+* Serve 4 perfect pizza orders
+|
+|-
+|7
+|February 4, 2026
+|{{$|21|WI}}
+|
+* Finish level with {{$|1250|WI}}
+* Serve 5 perfect pizza orders
+* Keep 5 orders above 70 percent happiness
+|
+|-
+|8
+|February 4, 2026
+|{{$|21|WI}}
+|
+* Finish level with {{$|1300|WI}}
+* Finish under 06:00
+* Do not ask "what?"
+|Autobuddies are disabled
+|-
+|9
+|February 5, 2026
+|{{$|21|WI}}
+|
+* Finish level with {{$|1350|WI}}
+* Do not ask "what?"
+* Keep 5 orders above 70 percent happiness
+|
+|-
+|10
+|February 5, 2026
+|{{$|21|WI}}
+|
+* Finish level with {{$|1550|WI}}
+* Finish under 06:30
+* Keep 6 orders above 70 percent happiness
+|
+|-
+|11
+|February 5, 2026
+|{{$|24|WI}}
+|
+* Finish level with {{$|1600|WI}}
+* Do not ask "what?"
+* Keep 6 orders above 70 percent happiness
+|Autobuddies are disabled
+|-
+|12
+|February 5, 2026
+|{{$|21|WI}}
+|
+* Finish level with {{$|1650|WI}}
+* Do not ask "what?"
+* Serve 6 perfect pizza orders
+|
+|-
+|13
+|February 5, 2026
+|{{$|24|WI}}
+|
+* Finish level with {{$|2000|WI}}
+* Serve 7 perfect pizza orders
+* Do not ask "what?"
+|
+|-
+|14
+|February 5, 2026
+|{{$|24|WI}}
+|
+* Finish level with {{$|2100|WI}}
+* Finish under 07:00
+* Do not ask "what?"
+|Autobuddies are disabled
+|}
+
+=== Boosters ===
+You can use boosters to help you in a level. There are four different boosters: Bouquets, Candles, Oven Accelerator, and Autubuddy Helper.  
+
+Each ability can be earned by either watching an ad or pay {{Currency icon|5|PG}} to get three boosters except for the Autobuddy Helper in which you will need to pay {{Currency icon||PG}}. Boosters will expire after the event ends. 
+{| class="article-table"
+!Image 
+!Name 
+!Ability
+|-
+|[[File:Booster Bouquets.png|center|60x60px|Booster Bouquets]]
+|Bouquets
+|Gain an additional {{$|2=HP|50}} per order
+|-
+|[[File:Booster Candles.png|center|60x60px|Booster Candles]]
+|Candles
+|Increase {{Icon|Upgrades HappyFolks.png}} by 25%
+|-
+|[[File:Booster Oven Accelerator.png|center|60x60px|Booster Oven Accelerator]]
+|Oven Accelerator
+|Grants faster oven speed for the level
+|-
+|[[File:Booster Autobuddy Helper.png|center|60x60px|Booster Autobuddy Helper]]
+|Autobuddy Helper
+|Provides all autobuddies needed for the level 
+|}
+
+=== Star Rewards ===
+Earn rewards by collecting as many stars ({{Icon|star.png}}) as possible. Each level has 3 missions. Complete each mission  to earn {{Icon|star.png}}. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+{|class="article-table"
+! scope="col" |Stars Earned
+! scope="col" class="unsortable" |Reward
+|-
+|3
+|{{$|150}}
+|-
+|6
+|{{$|5|AT}}
+|-
+|9
+|{{$|5|PG}}
+|-
+|12
+|{{Icon|Decorations Floral Wall Curtain.png}} '''Floral Wall Curtain'''
+|-
+|15
+|{{$|5|PT}}
+|-
+|18
+|{{$|200}}
+|-
+|21
+|{{$|5|AT}}
+|-
+|24
+|{{$|10|PG}}
+|-
+|27
+|{{$|250}}
+|-
+|30
+|{{$|5|AT}}
+|-
+|33
+|{{$|15|PG}}
+|-
+|36
+|{{$|5|PT}}
+|-
+|39
+|{{$|300}}
+|-
+|42
+|{{Icon|Decorations Romantic MyPad.png}} '''Romantic MyPad'''
+|}
+
+=== Heart Rewards Challenge ===
+The challenge unlocks once you complete levels 1–14. Earn rewards by collecting as much {{$|2=HP}} as possible. You can view and claim the rewards by tapping the icon on the bottom, right hand corner of the screen. 
+{| class="article-table"
+! scope="col" |Heart Points Earned
+! scope="col" class="unsortable" |Reward
+|-
+|1000
+|{{$|150}}
+|-
+|1100
+|{{$|5|AT}}
+|-
+|1200
+|{{$|150}}
+|-
+|1300
+|{{$|5|PT}}
+|-
+|1400
+|{{$|10|PG}}
+|-
+|1500
+|{{$|150}}
+|-
+|1600
+|{{$|5|AT}}
+|-
+|1700
+|{{$|150}}
+|-
+|1800
+|{{$|5|PT}}
+|-
+|1900
+|{{$|10|PG}}
+|-
+|2000
+|{{Icon|Decorations Love Letter Box.png}} '''Decorations Love Letter Box'''
+|-
+|2300
+|{{$|75}}
+|-
+|2600
+|{{$|75}}
+|-
+|2900
+|{{$|75}}
+|-
+|3200
+|{{$|75}}
+|-
+|3500
+|{{$|5|PG}}
+|-
+|3800
+|{{$|75}}
+|-
+|4100
+|{{$|75}}
+|-
+|4400
+|{{$|75}}
+|-
+|4700
+|{{$|75}}
+|-
+|5000
+|{{$|3|PG}}
+|-
+|5200
+|{{$|50}}
+|-
+|5400
+|{{$|50}}
+|-
+|5600
+|{{$|50}}
+|-
+|5800
+|{{$|50}}
+|-
+|6000
+|{{$|3|PG}}
+|-
+|6200
+|{{$|50}}
+|-
+|6400
+|{{$|50}}
+|-
+|6600
+|{{$|50}}
+|-
+|6800
+|{{$|50}}
+|-
+|7000
+|{{$|2|PG}}
+|-
+|7200
+|{{$|50}}
+|-
+|7400
+|{{$|50}}
+|-
+|7600
+|{{$|50}}
+|-
+|7800
+|{{$|50}}
+|-
+|8000
+|{{$|2|PG}}
+|}
+
+== List of orders ==
+{{Main|List_of_orders#Valentine's_Day_2026}}
+
+== Decorations ==
+{{Main|Decorations}}
+
+=== Kitchen items ===
+These items were available one week prior to the main event from January 27–February 16, 2026 in version 5.44.0.
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Romantic_Board.png|center|60x60px|Romantic Pizza Board]]
+|Romantic Pizza Board
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Romantic_Prep_Table.png|center|60x60px|Romantic Prep Table]]
+|Romantic Prep Table
+|
+|{{$|1000}}
+|-
+|[[File:Decorations_Romantic_Cutting_Table.png|center|60x60px|Romantic Cutting Table]]
+|Romantic Cutting Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Romantic_Boxing_Table.png|center|60x60px|Romantic Boxing Table]]
+|Romantic Boxing Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Romantic_Dough Bin.png|center|60x60px|Romantic Dough Bin]]
+|Romantic Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Romantic_Topping Bin.png|center|60x60px|Romantic Topping Bin]]
+|Romantic Topping Bin
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Romantic_Ladle.png|center|60x60px|Romantic Ladle]]
+|Romantic Ladle
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Romantic_Pizza Cutter.png|center|60x60px|Romantic Pizza Cutter]]
+|Romantic Pizza Cutter
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Romantic_Oven.png|center|60x60px|Romantic Oven]]
+|Romantic Oven
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations_Romantic_Warmer.png|center|60x60px|Romantic Warmer]]
+|Romantic Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|45|PG}}
+|-
+|[[File:Decorations_Romantic_Garbage_Can.png|center|60x60px|Romantic Garbage Can]]
+|Romantic Garbage Can
+|
+|{{$|1000}}
+|-
+|[[File:Decorations_Flowery_Love Set.png|center|60x60px|Romantic Kitchen Set]]
+|Flowery Love Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Made With Love set.png|center|60x60px|Romantic Set]]
+|Made With Love Set
+|In-app purchase
+|US$9.99
+|}
+=== New items ===
+
+==== Interior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Swan Lovers Vase.png|center|60x60px|Swan Lovers Vase]]
+|Swan Lovers Vase
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Butterfly Counter.png|center|60x60px|Butterfly Counter]]
+|Butterfly Counter
+|
+|{{$|1300}}
+|-
+|[[File:Decorations Petal Blossom Panel.png|center|60x60px|Petal Blossom Panel]]
+|Petal Blossom Panel
+|
+|{{$|18|PG}}
+|-
+|[[File:Decorations Blooming Love Plant.png|center|60x60px|Blooming Love Plant]]
+|Blooming Love Plant
+|
+|{{$|450}}
+|-
+|[[File:Decorations Romantic Wall.png|center|60x60px|Romantic Wall]]
+|Romantic Wall
+|
+|{{$|650}}
+|-
+|[[File:Decorations Grassy Tile Floor.png|center|60x60px|Grassy Tile Floor]]
+|Grassy Tile Floor
+|
+|{{$|860}}
+|-
+|[[File:Decorations Elegant Charm Frame.png|center|60x60px|Elegant Charm Frame]]
+|Elegant Charm Frame
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Romantic Chandelier.png|center|60x60px|Romantic Chandelier]]
+|Romantic Chandelier
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Sheer Floral Drapes.png|center|60x60px|Sheer Floral Drapes]]
+|Sheer Floral Drapes
+|
+|{{$|420}}
+|-
+|[[File:Decorations Enchanting Table Set.png|center|60x60px|Enchanting Table Set]]
+|Enchanting Table Set
+|
+|{{$|900}}
+|-
+|[[File:Decorations Table Pink Bouquet.png|center|60x60px|Table Pink Bouquet]]
+|Table Pink Bouquet
+|
+|{{$|10|PG}}
+|-
+|[[File:Decorations Floral Wall Curtain.png|center|60x60px|Floral Wall Curtain]]
+|Floral Wall Curtain
+|Earn 12{{Icon|star.png}} 
+|Free
+|-
+|[[File:Decorations Romantic MyPad.png|center|60x60px|Romantic MyPad]]
+|Romantic MyPad
+|Earn 42{{Icon|star.png}} 
+|Free
+|-
+|[[File:Decorations Love Letter Box.png|center|60x60px|Love Letter Box]]
+|Love Letter Box
+|Earn {{$|2=HP|2000}}
+|Free
+|-
+|[[File:Decorations Love Bubbles.png|center|60x60px|Love Bubbles]]
+|Love Bubbles
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Sweetheart Register.png|center|60x60px|Sweetheart Register]]
+|Sweetheart Register
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Cupid's Helpers Set.png|center|60x60px|Cupid's Helpers Set]]
+|Cupid's Helpers Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Cupid's Topping Skins.png|center|61x61px|Cupid's Topping Skins]]
+|Cupid's Topping Skins
+|In-app purchase
+|US$3.99
+|}
+
+==== Exterior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Sweetheart Frame.png|center|60x60px|Sweetheart Frame]]
+|Sweetheart Frame
+|
+|{{$|3500}}
+|-
+|[[File:Decorations Gifts of Love.png|center|60x60px|Gifts of Love]]
+|Gifts of Love
+|
+|{{$|700}}
+|-
+|[[File:Decorations Table Love Bouquets.png|center|60x60px|Table Love Bouquets]]
+|Table Love Bouquets
+|
+|{{$|6|PG}}
+|}
+
+==== Garden ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Loveseat Sofa.png|center|60x60px|Loveseat Sofa]]
+|Loveseat Sofa
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Butterfly Curtains.png|center|60x60px|Butterfly Curtains]]
+|Butterfly Curtains
+|
+|{{$|400}}
+|-
+|[[File:Decorations Shrubbery Trees.png|center|60x60px|Shrubbery Trees]]
+|Shrubbery Trees
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Pastel Rose Bushes.png|center|60x60px|Pastel Rose Bushes]]
+|Pastel Rose Bushes
+|
+|{{$|610}}
+|-
+|[[File:Decorations Romantic Fence.png|center|60x60px|Romantic Fence]]
+|Romantic Fence
+|
+|{{$|1100}}
+|-
+|[[File:Decorations Floral Edging.png|center|60x60px|Floral Edging]]
+|Floral Edging
+|
+|{{$|450}}
+|-
+|[[File:Decorations Heart Pathway.png|center|60x60px|Hearth Pathway]]
+|Heart Pathway
+|
+|{{$|550}}
+|-
+|[[File:Decorations Sweet Floral Deck.png|center|60x60px|Sweet Floral Deck]]
+|Sweet Floral Deck
+|
+|{{$|600}}
+|-
+|[[File:Decorations Orchid Bouquet.png|center|60x60px|Orchid Bouquet]]
+|Orchid Bouquet
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Love Petals.png|center|60x60px|Love Petals]]
+|Love Petals
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Grand Love Fountain.png|center|60x60px|Grand Love Fountain]]
+|Grand Love Fountain
+|In-app purchase
+|US$1.99
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+File:Valentine's day event 2026 kitchen set announcement.png|Event kitchen set announcement
+File:Valentine's Day event 2026 promo.png|Event promo
+File:Valentine's Day Event 2026 intro.png|Event intro
+File:Valentine's Day Event 2026 deco promo.png|Deco promo
+File:Valentine's Day Event 2026 ending.png|Event ending
+File:Valentine's Day Event 2026 game start screen.png|The game's start screen during the event
+File:Valentine's Day event 2026 UI.png|Event UI 1
+File:Valentine's Day Event 2026 UI 2.png|Event UI 2
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2026 events]]
+[[Category:Valentine's Day]]

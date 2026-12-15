@@ -1,0 +1,71 @@
+TITLE: Jalapeno
+TS: 2026-12-11T19:00:31Z
+{{Ingredient
+| title = Jalapeno
+| image = <gallery>
+Ingredients Jalapeno.png|Single
+Ingredients Skins UFO Jalapeno.png|Skin 1
+Ingredients Skins Charm Jalapeno.png|Skin 2
+Ingredients Skins Blooming Jalapeno.png|Skin 3
+Ingredients Skins Frog Jalapeno.png|Skin 4
+Ingredients Jalapeno-Box.png|Box
+Recipe Jalapeno.png|Recipe
+</gallery>
+| name = Jalapeno
+| type = Fruit
+| type2 = Spicy
+| type3 = Green
+| unlocked = [[Chapter 4]]
+| cost_to_unlock = Free, then {{$|200}}
+| value = {{$|4.00}}/pizza
+| cost = Free (via [[garden]]ing)<br>{{$|3.60}}/pizza
+| previous = [[Sliced Tomato]]
+| next = [[Avocado]]
+}}
+'''Jalapeno''', sometimes spelled as '''jalapeño''' in the game, is a [[:Category:Fruits|fruit]] [[Ingredients|ingredient]] unlocked in [[Chapter 4]]. It is the eighteenth topping available in the game.
+
+== Acquisition ==
+Jalapeno is unlocked after you complete the [[Jack O'Lanter|Farmer]]'s task of harvesting 12 plants in the [[Garden]], obtaining some Jalapeno and its seeds in return. Jalapeno is initially available for free in Chapter 4 by planting Jalapeno Seeds in the Garden for 8 real-life hours.
+
+After finishing Chapter 4, it will be available to purchase from the store for {{$|200}}, which gives access to Jalapeno even if its topping gauge is depleted. This will also make the '''Jalapeno Buddy''' [[upgrade]] available in the store.
+
+== Upgrade ==
+The '''Jalapeno Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins UFO Jalapeno.png|80x60px|center|UFO Jalapeno]] || UFO Jalapeno || [[Women's Day Mini Event (2025)]] - '''Space Topping Skins''' || [[Eggplant]], [[Anchovy]]
+|-
+| [[File:Ingredients Skins Charm Jalapeno.png|80x60px|center|UFO Jalapeno]] || Charm Jalapeno || Rare Item Drop - '''Enchanting Topping Skins'''|| [[Artichoke]], [[Ham]]
+|-
+| [[File:Ingredients Skins Blooming Jalapeno.png|80x60px|center|Blooming Jalapeno]]
+|Blooming Jalapeno
+|[[Made with Love (2026)]] - '''Full Bloom Topping Skins'''
+|[[Artichoke]], [[Corn]]
+|-
+|[[File:Ingredients Skins Frog Jalapeno.png|80x60px|center|Frog Jalapeno]]
+|Frog Jalapeno
+|[[Pet Spectacular (2026)]] - '''Pet Topping Skins'''
+|[[Artichoke]], [[Mushroom]]
+|-
+|[[File:Ingredients Skins Jolly Jalapeno.png|80x60px|center|Jolly Jalapeno]]
+|Jolly Jalapeno
+|[[Winter Festival (2026)]] - '''Jolly Topping Skins'''
+|[[Onion]], [[Garlic]]
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Green ingredients]]
+[[Category:Spicy ingredients]]
+[[Category:Chapter 4 ingredients]]
+[[fr:Jalapeño]]
+[[id:Jalapeno]]

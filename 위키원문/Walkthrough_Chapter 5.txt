@@ -1,0 +1,115 @@
+TITLE: Walkthrough:Chapter 5
+TS: 2025-09-17T14:15:39Z
+<!--
+Note: Walkthroughs are not meant to go into detail about the story. Do not include story details unless mentioning them leads to a reward, achievement, or specific ending. Story details can instead be included in the appropriate sections of character pages.
+-->
+{{WNAV|Walkthrough:Chapter 4}}
+
+This is a walkthrough for [[Chapter 5]] in ''[[Good Pizza, Great Pizza]]''.
+
+In this chapter, the [[ZArena]] is built across the street under the instruction of its keeper, [[Octavia Bell]]. Returning characters include [[Alicante]], [[Plant Lady]], [[Flash]] and [[Buddy]] from [[Chapter 1]]; [[Peppertiti]] from [[Chapter 2]]; [[Dr. Michael Keh]] from [[Chapter 3]]; and [[Nasir]] from [[Chapter 4]]. [[Cicero Burrata]], and [[Julius Cheeser]] are the new characters you meet alongside Octavia.
+
+New [[ingredients]] in this chapter are [[Fig]], [[Zucchini]], and [[Artichoke]]. These ingredients can only be obtained by [[garden]]ing.
+
+A new [[MyPad]] app is introduced in this chapter, the [[Collection app]], which allows you to visit Alicante's, Dr. Keh's, and Cicero's pizzerias, the ZArena, and call Nasir and Flash for assistance.
+
+== Events ==
+The first challenge of the ZArena competition is the Fig Challenge, where you have to compete against Alicante, Cicero, and Keh in being the first to make 75 pizzas with Figs. However, this competition is ultimately cancelled because of a theft.
+
+== Starting the investigation ==
+After the Ancient Dough is stolen, the first piece of evidence given by Nasir is the '''Security Photo'''. After showing the evidence to each suspect, you must search the '''ZArena'''. The tutorial will ask you "What's behind the curtain?". Investigate the '''Lockpick''' at the bottom of the curtains in the Main Room to collect it as evidence, then show it to Alicante, then call Nasir and show it to him. 
+
+*Asking for a hint will give you the '''Phone a Friend''' achievement for {{$|1|PG}}.
+
+You get to question [[Flash|the owner of the Lockpick]] the next day. If you let him explain himself, he will give you the '''Cheesella Photo''' to prove his innocence. Show the evidence to Nasir.
+
+== Asking Flash for assistance ==
+To obtain each suspect's photo, show the '''Pizza Cutter''' evidence to Nasir, then all the suspects, and finally to Nasir again, who will give you the photos.
+
+Submit a suspect's photo to Flash to have him investigate them. When Flash investigates a suspect, he will be unavailable for a few in-game days, then he will report back to you with the results.
+*Investigating Alicante gives the information that Alicante likes '''Classic Meat''' pizza.
+*Investigating Cicero gives the '''School Newspaper''' evidence.
+*Investigating Alicante five times will get you the '''A Curious Ovenist''' achievement for {{$|1|PG}}.
+*Investigating Cicero five times will get you the '''Dig Around for Information''' achievement for {{$|1|PG}}.
+*Investigating Keh five times will get you the '''Knowledge is Power''' achievement for {{$|1|PG}}.
+
+== Investigating the suspects' pizzerias ==
+=== Alicante's Pizza Booth ===
+To investigate Alicante's Pizza Booth, he will tell you to first harvest 300 pieces of Figs and come back. He then will ask you to call him to your shop and make his favorite pizza for him ('''Classic Meat'''<ref name="alicante">Sauce + Cheese + Pepperoni + Sausage</ref>). Investigating Alicante's booth gives the '''Zucchini Seed Bag''' evidence. Submit this to Alicante, who will visit you the next day and ask for another of his favorite pizza. Afterwards, he will give you 10 '''Zucchini Seeds''' and unlock '''Zucchini''' in the Garden.
+
+* Finding all items in Alicante's shop will get you the '''Snoop Bear''' achievement for {{$|1|PG}}.
+
+=== Cicero's Pizzeria ===
+Submit the '''School Newspaper''' to Cicero. She will visit your restaurant the next day in need of 300 pieces of Zucchini. After harvesting the fruit, you will be able to investigate her restaurant and find the '''Magazine Article''' evidence. Submit it to Cicero and she will ask you to leave. The next day, she will give you 10 '''Artichoke Seeds''' and unlock '''Artichoke''', which will be needed to investigate Keh's Pizzeria.
+
+* Finding all items in Cicero's shop will get you the '''Pizza Parlor Expedition''' achievement for {{$|1|PG}}.
+
+=== Keh's Pizzeria ===
+To investigate Keh's Pizzeria, you will need to use his picture to ask the other contestants and Octavia about their opinions on him. Afterwards, showing his picture to Keh himself will make him ask you to harvest 300 pieces of Artichokes, which are unlocked after investigating Cicero's Pizzeria (see the [[#Cicero's Pizzeria|previous section]]). Once you harvest the Artichokes, Keh gives you access to his restaurant, where you will find the '''Pizza Chain Mockup''' (showing the mockup to Nasir does not impact the story and the evidence becomes useless).
+
+* Finding all items in Keh's shop will get you the '''Scientific Discoveries''' achievement for {{$|1|PG}}.
+
+== Octavia's Diary ==
+After you run out of leads, visit the ZArena and you will find '''Octavia's Diary''' on her desk. Unlock the diary by counting the number of Zucchinis, Figs, and Artichokes in the Main Room: '''5''', '''6''', '''4'''.
+
+Unlocking the diary gives the '''Pomperonii Photo''' evidence, which you can either:
+* Confront Cicero with the photo. She will give you the last piece of the stone tablet in return.
+* Submit the photo to either Nasir or Octavia, which will produce the same result.
+
+== Completing the Stone Tablet ==
+[[File:Tablet piece location Artifact Room.png|thumb|The locations of the tablet pieces (circled in red)]]
+The first piece of the '''Stone Tablet''' evidence is given to you by Peppertiti. The other 6 pieces are found in the following locations:
+*Get 1 piece by submitting the Tablet evidence to Alicante.
+*Get 2 pieces by investigating the Artifact Room in the ZArena. The first is found by investigating the cracked part of the wall over the art exhibit. The second is hidden in the side of the pedestal where the helmet is displayed at the center of the room.
+*Get 2 pieces by harvesting Chapter 5 toppings from the Garden. You will find them randomly buried in the dirt. Use the shovel to dig out the pieces.
+*Get 1 piece from Cicero once she tells the truth about the Dough.
+
+== Defeating Julius Cheeser ==
+=== Recovering the Ancient Dough ===
+==== Confront Cicero ====
+If you choose to confront Cicero with the '''Pomperonii Photo''' evidence, you will need to show her the '''Pizza Cutter''' evidence afterward and she will give you a piece of the '''Stone Tablet''' (see [[#Completing the Stone Tablet|this section]] for other tablet piece locations). Once you complete the Stone Tablet, show it to Cicero for instructions on how to get the '''Ancient Dough''' treasure.
+
+==== Turn Cicero in ====
+If you submit the '''Pomperonii Photo''' evidence to Nasir or Octavia, you must visit Cicero's Pizzeria and '''read the note''' on defeating Julius Cheeser. You will get the '''Ancient Dough''' treasure and a piece of the '''Stone Tablet''' (see [[#Completing the Stone Tablet|this section]] for other tablet piece locations).
+
+=== Powering Keh's freezer ===
+Show the completed '''Stone Tablet''' to Keh, who agrees to let you use his freezer if you can find a way to upgrade it. You must also show the Stone Tablet to Flash, who will tell you to find someone who can help power the freezer. The next day, Buddy will visit.
+*Go to Buddy's [[BakedIn app|BakedIn]] profile and add the panda wearing a '''pink hat and a pink dotted scarf'''.
+*The next day, go to the panda's BakedIn profile and add the brown bear wearing '''a light brown gardening hat''' that has the '''most linear looking description'''.
+*The next day, go to the brown bear's BakedIn profile and add the polar bear wearing a '''green checkered scarf''' who has a reindeer toy on their counter.
+
+After adding the correct polar bear, make them a cheese pizza with anchovy and corn on wheat dough.<ref name="polarbear">Wheat Dough + Sauce + Cheese + Anchovy + Corn</ref> Give the bear their pizza and they will give you the '''Ice Crystal Medallion''' evidence. Submit the evidence to Keh.
+
+=== Sealing the Dough ===
+[[File:Stone Tablet complete.png|thumb|The completed Stone Tablet]]
+Defeating Julius Cheeser requires three steps which are inscribed on the tablet itself and must be done on separate game days. Failing to do any of the steps correctly will require you to restart the game day.
+*'''Step 1''': Cover half of the Dough with '''Tomato Sauce''' and the other half with '''Cheese'''. Freeze the Dough and put it in the box. Using Pesto Sauce will result in failure.
+*'''Step 2''': Add '''Fig''', '''Zucchini''', and '''Artichoke''' to the Dough. Freeze the Dough and put it in the box.
+*'''Step 3''': Freeze the Dough '''3 times''', then cut it into '''8 slices'''. Put the Dough in the box to complete the story. If the pizza was cut 8 times in a previous step, do '''not''' cut it again in step 3.
+
+== Related achievements ==
+*A Curious Ovenist - {{$|1|PG}}
+*Diary Decoder - {{$|1|PG}}
+*Dig Around for Information - {{$|1|PG}}
+*Elementary, My Dear Ovenist! - {{$|1|PG}}
+*Expert Puzzle Solver - {{$|1|PG}}
+*History Buff - {{$|1|PG}}
+*Knowledge is Power - {{$|1|PG}}
+*Phone a Friend - {{$|1|PG}}
+*Pizza Parlor Expedition - {{$|1|PG}}
+*Scientific Discoveries - {{$|1|PG}}
+*Snoop Bear - {{$|1|PG}}
+*Toppings for Days VI - {{$|5|PG}}
+*Wanna Be Pizza Pals? - {{$|1|PG}}
+
+== List of orders ==
+<references/>
+
+== See also ==
+{{Guide list}}
+
+{{WNAV|Walkthrough:Chapter 4}}
+
+[[Category:Walkthroughs]]
+[[Category:Chapter 5]]
+[[pt-br: Tutorial:Capítulo 5]]

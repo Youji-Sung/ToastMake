@@ -1,0 +1,40 @@
+TITLE: Lucky
+TS: 2025-06-13T17:36:07Z
+{{Character
+| title = Lucky
+| image = Character Profile Dog.png
+| caption =
+| nicknames =
+| species = Dog
+| age =
+| gender =
+| relationships =
+| likes =
+| dislikes =
+| affiliation =
+| occupation =
+| allies =
+| enemies =
+| appearances = Any chapter (random)
+}}
+{{Quote|Rudd rizza, reat rizza!}}
+'''Lucky''',{{Ref|Artbook|67}} also known as the '''Dog''', is a [[:Category:Characters|character]] that appears randomly in the game under certain conditions, with a very low chance of spawning.
+
+== Conditions ==
+* Any day after Day 9, [[Chapter 1]].
+* There must be no festivals, broadcasts, stories, other character appearances, or other special content for the day.
+
+== Appearance ==
+The dog resembles a red Shiba Inu, with white markings and a curled tail.
+
+== Related achievement ==
+{{Related achievements}}
+''Note: The dog must visit the pizzeria to unlock this achievement. Seeing the dog on [[Pizza News Network|Pizza News Network (PNN)]] does not count.''
+
+== Gallery ==
+<gallery spacing="small">
+Character Dog broadcast.jpg|The dog as a broadcaster on [[Pizza News Network]]
+</gallery>
+
+==References==
+<references/>

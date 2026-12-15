@@ -1,0 +1,21 @@
+TITLE: Corvin
+TS: 2026-09-02T00:28:45Z
+{{Stub}}
+{{Character
+|title=Corvin
+|image=Character Profile Corvin.png|Oven & Orcs
+|species=human
+|gender=male
+|appearances=
+* [[Oven and Orcs (2026)]]
+}}
+
+'''Corvin''' is a special character who first appears as a guild member in the Oven & Orcs event. 
+
+== Appearance ==
+Corvin has dark hair with one side covering his right eye, a swirl tattoo on his left cheek, and blue horns on his head. He wears a white shirt under a brown vest with a short black cape tied around his neck adorned with a blue jewel.
+
+== Plot ==
+=== [[Oven and Orcs (2026)]] ===
+Brynn joins you as a guild member posing as a Warloc to complete quests.
+[[Category:Event characters]]

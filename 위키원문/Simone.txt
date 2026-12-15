@@ -1,0 +1,51 @@
+TITLE: Simone
+TS: 2026-02-25T01:04:21Z
+{{stub}}
+{{Character
+| title = Simone
+| image = Character Profile Simone.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Female
+| relationships = 
+| likes = Maggie Ham
+| dislikes =
+| affiliation = 
+| occupation = Student
+| allies =
+| enemies = 
+| appearances = *Women's  Day Mini Event ([[Women's Day Mini Event (2025)|2025]], [[Women's Day Mini Event (2026)|2026]])
+| height = }}
+'''Simone''' is a character introduced in the [[Women's Day Mini Event (2025)|Women's Day Mini Event]]. She is a student who aspires to be a software engineer.<ref name="womensday24-1">[https://twitter.com/goodpizzagame/status/1760344929031573756 Women's Day Mini Event 2024 announcement 1 (Twitter)]</ref> After the end of the mini-event, she becomes a regular customer.<ref name="womensday24-end"/>
+
+== Appearance ==
+Simone is a student of average height with fair skin. She has large eyes, brown eyebrows, a small nose, and a small mouth. She also has long, brown hair extending to her back. Over her eyes, she wears a pair or large eyeglasses with black, semicircular frames. She wears a light green shirt with a pink jacket outside it. She also wears light blue trousers and a pair of white shoes.<ref name="womensday24-2">[https://twitter.com/goodpizzagame/status/1764820656653312451 Women's Day Mini Event 2024 announcement 2 (Twitter)]</ref> Every time she visits your pizzeria, she is always seen carrying a tall stack of books.
+
+== Plot ==
+
+=== Women's Day Mini Event (2025-2026) ===
+Simone introduces herself to you with her best friend [[Luna]]. After ordering a pizza, they go to the Garlich Observatory for a star-gazing sleepover. 
+
+She joins Luna occasionally to order pizza and help her post on Pizzagram hoping to catch [[Christina Starfield]]'s attention. 
+
+After the third post on Pizzagram, Starfield makes a surprise visit to your pizzeria and surprises Simone. Simone tells her that Luna is a big fan and hopes she can meet her. 
+
+Simone and Luna visit one more time before saying goodbye. 
+
+== Orders ==
+{{main|List of orders/Archive#Simone}}
+In the mini-event, she has three orders in relation to the mini-event's story. However, as a regular customer, she does not have any special orders.
+
+== Gallery ==
+<gallery spacing="small">
+Women's Day 2024 Simone introduction.png|Simone introducing herself
+Simone regular customer.png|Simone as a regular customer, with regular orders
+</gallery>
+
+== References ==
+<references/>
+[[Category:Event characters]]
+[[Category:Women's Day]]
+[[Category:Regular characters]]

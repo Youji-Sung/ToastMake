@@ -1,0 +1,82 @@
+TITLE: Pepperoni
+TS: 2026-02-23T18:38:03Z
+{{Ingredient
+| title = Pepperoni
+| image = <gallery>
+Ingredients Pepperoni.png|Default
+Ingredients Skins Pepperoni Heart.png|Skin 1
+Ingredients Skins Mitten Peps.png|Skin 2
+Ingredients Skins Floral Peps.png|Skin 3
+Ingredients Skins Pepperoni Moons.png|Halloween
+Ingredients Pepperoni-Box.png|Box
+Recipe Pepperoni.png|Recipe
+</gallery>
+| name = Pepperoni
+| other_names = *-eroni
+*Pee
+*Pep
+*Provoloni
+*Salami
+| type = Meat
+| type2 = Spicy
+| type3 = Red
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = Free
+| value = {{$|3.00}}/pizza
+| cost = {{$|2.88}}/pizza
+| previous = [[Cheese]]
+| next = [[Sausage]]
+}}
+'''Pepperoni''' is a [[:Category:Meats|Meat]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]]. It is the first topping available in the game.
+
+== Acquisition ==
+Pepperoni can be unlocked for free on Night 1 in the '''Toppings''' section of the shop.
+
+== Pricing ==
+* Costs {{$|2.88}} per pizza ({{$|0.16}} a piece).
+* Sells for {{$|3}} per pizza.
+
+== Upgrade ==
+The '''Pepperoni Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Pepperoni Heart.png|80x60px|center|Pepperoni Heart]] || Pepperoni Heart || [[Valentine's Day Event (2023)]] - '''Romantic Topping Skins''' || [[Shrimp]], [[Corn]]
+|-
+| [[File:Ingredients Skins Mitten Peps.png|80x60px|center|Mitten Peps]] || Mitten Peps || [[Winter Festival (2023)]] - '''Frosty Topping Skins''' || [[Anchovy]], [[Basil]]
+|-
+| [[File:Ingredients Skins Floral Peps.png|80x60px|center|Floral Peps]] || Floral Peps || [[Floral Appreciation (2024)]] - '''Botanical Topping Skins''' || [[Onion]], [[Eggplant]]
+|-
+|[[File:Ingredients Skins Pepperoni Moons.png|80x60px|center|Pepperoni Moons]] || Pepperoni Moons || [[Monster Mash (2025)]] - '''Haunting Topping Skins'''
+|[[Olive]], [[Eggplant]]
+|}
+
+== Related events ==
+* [[Half Day]]
+* [[Pork Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Ingredients Pepperoni-001.jpg|Unlocking Pepperoni in Chapter 1
+</gallery>
+
+== Trivia ==
+* Pepperoni was originally unlocked on Chapter 1, Day 2. It was also once part of the tutorial on Day 1, then was later changed to unlock on Night 1.
+* In the Switch version, Pepperoni is unlocked on Chapter 1, Day 2.
+* During Valentine's Day events, Pepperoni will be heart-shaped instead of circular.
+
+{{Navbox ingredients}}
+
+[[Category:Meats]]
+[[Category:Red ingredients]]
+[[Category:Spicy ingredients]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Pepperoni]]
+[[pt-br:Pepperoni]]

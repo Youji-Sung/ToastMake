@@ -1,0 +1,693 @@
+TITLE: Bonfyre Fest (2026)
+TS: 2026-11-21T00:48:55Z
+'''Bonfyre Fest Event''' is the name of the 2026 Summer [[event]], available from July 22 (12:00 AM) to August 4, 2026, (11:59 PM) local time. It is available in version 5.54.0 or higher.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/s/ZlgXUtw8ZZ Event announcement (Reddit)]</ref> This event features a limited time ingredient: [[Avocado]]. 
+
+== Plot ==
+
+=== Synopsis ===
+The whole town is getting ready for the celebration of the summer with a story you won't see coming.
+
+=== Plot Summary ===
+
+== List of orders ==
+{{Main|List of orders#Bonfyre Fest (2026)|List of orders#Avocado}}
+
+== Gameplay ==
+Visit the Bonfyre Fest by tapping or clicking on the bonfire icon on the top-right-hand corner. There are 14 levels in total and four levels are unlocked on the first and second day and six levels are unlocked on the third day. To visit a level, you need to pay with some Ice Cream ({{$|2=IC}}), where you can get 1  every hour until you reach 50 or more. You can also get {{$|5|IC}} by watching an advertisement or {{$|25|IC}} by paying {{Currency icon|5|PG}}. Losing or quitting a level means losing the ice cream. Unlike in the previous runs of Bonfyre Fest, you can play the levels at any time during a level.
+
+Each Fest level has three missions, where completing a mission earns you a star ({{Currency icon|2=ST}}). You do not need to complete all three to win a level. Each level is replayable again and again, regardless of whether you have won all three stars for that level. Make an order incorrectly and you can either pay with {{Currency icon||PG}} or start the level over. Restarting the level will require you to pay again with {{$|2=IC}}. Collect {{Currency icon|2=ST}} to claim rewards from the Star Reward Pop up.
+
+In each level you can earn Hype ({{$|2=HY}}). Earn Hype by serving pizzas. Perfect pizzas—pizzas where the toppings are correctly positioned—earn more Hype. You can also get {{$|2=HY|20}}  by tapping or clicking on Bonus Icons in your kitchen. Serving a perfect pizza to a customer with at least 70% happiness will let you have a Hype multiplier for the next customer {{$|2=HY}}.  decrease as customers wait for their pizza. If you have {{$|0|HY}}, you lose the level.
+{| class="article-table"
+!Level #
+!Release date
+!Cost
+!Mission
+!Challenge
+|-
+|1
+|July 22, 2026
+|{{$|12|IC}}
+|
+# Finish level with {{$|600|HY}}.
+# Do not throw away any pizza.
+# Do not ask 'what?"
+|
+|-
+|2
+|July 22, 2026
+|{{$|12|IC}}
+|
+# Finish level with {{$|700|HY}}.
+# Do not throw away any pizza.
+# Collect 3 Bonus Icons. 
+|
+|-
+|Side Story 1
+|July 22, 2026
+|{{$|5|IC}}
+
+* Serve 3 perfect pizzas in level 1
+|Finish the level 
+|
+|-
+|3
+|July 22, 2026
+|{{$|15|IC}}
+|
+# Finish level with {{$|750|HY}}.
+# Do not ask "what?"
+# Keep 3 orders above 70% happiness
+|
+|-
+|4
+|July 22, 2026
+|{{$|15|IC}}
+|
+# Finish level with {{$|1200|HY}}.
+# Finish under 03:00.
+# Serve 4 perfect pizza orders.
+|
+|-
+|Challenge 1
+|July 22, 2026
+|{{$|10|IC}}
+|
+# Finish level with {{$|1600|HY}}.
+# Finish under 06:00.
+# Serve 6 perfect pizza orders.
+|Autobuddies are DISABLED for this level.
+|-
+|5
+|July 22, 2026
+|{{$|15|IC}}
+|
+# Finish level with {{$|1000|HY}}.
+# Collect 6 Bonus Icons. 
+# Serve 4 perfect pizza orders. 
+|
+|-
+|Side Story 2
+|July 22, 2026
+|{{$|5|IC}}Collect {{$|12|ST}}.
+|
+|
+|-
+|6
+|July 23, 2026
+|{{$|15|IC}}
+|
+# Finish level with {{$|1300|HY}}.
+# Collect 56 Bonus Icons
+# Do not ask "what?"
+|
+|-
+|7
+|July 23, 2026
+|{{$|18|IC}}
+|
+# Finish level with {{$|1350|HY}}.
+# Do not ask "what?"
+# Serve 5 perfect pizza orders. 
+|
+|-
+|8
+|July 23, 2026
+|{{$|18|IC}}
+|
+# Finish level with {{$|1350|HY}}.
+# Finish under 04:30.
+# Do not ask "what?"
+|
+|-
+|Side Story 3
+|July 23, 2026
+|{{$|5|IC}}
+|
+* Serve 4 perfect pizzas in level 7
+
+* Finish the level
+|
+|-
+|Challenge 2
+|July 23, 2026
+|{{$|10|IC}}
+|
+# Finish level with {{$|1600|HY}}.
+# Finish under 08:00.
+# Do not ask "what?"
+|Autobuddies are DISABLED for this level.
+|-
+|9
+|July 24, 2026
+|{{$|18|IC}}
+|
+# Finish level with {{$|1350|HY}}.
+# Do not ask "what?"
+# Serve 5 perfect pizza orders.
+|
+|-
+|Side Story 4
+|July 24, 2026
+|{{$|5|IC}}
+|
+* Collect {{Currency icon|24|ST}}
+* Finish the level
+|
+|-
+|10
+|July 24, 2026
+|{{$|21|IC}}
+|
+# Finish level with {{$|1400|HY}}.
+# Keep 5 orders above 70 percent happiness.
+# Collect 8 Bonus Icons. 
+|
+|-
+|Side Story 5
+|July 24, 2026
+|{{$|5|IC}}
+|
+* Serve 5 perfect pizza in level 9
+* Finish the level.
+|
+|-
+|Challenge 3
+|July 24, 2026
+|{{$|10|IC}}
+|
+# Finish level with {{$|2200|HY}}.
+# Finish under 10:30.
+# Serve 8 perfect pizza orders.
+|Autobuddies are DISABLED for this level.
+|-
+|11
+|July 24, 2026
+|{{$|21|IC}}
+|
+# Finish level with {{$|1600|HY}}.
+# Finish under 06:00
+# Serve 5 perfect pizza orders.
+|
+|-
+|Side Story 6
+|July 24, 2026
+|{{$|5|IC}}
+|
+* Collect {{$|32|ST}}.
+* Finish the level.
+|
+|-
+|12
+|July 24, 2026
+|{{$|21|IC}}
+|
+# Finish level with {{$|1650|HY}}.
+# Do not ask "what?"
+# Keep 6 orders above 70 percent happiness. 
+|
+|-
+|13
+|July 24, 2026
+|{{$|21|IC}}
+|
+# Finish level with {{$|2200|HY}}.
+# Finish under 05:00.
+# Serve 6 perfect pizza orders.
+|
+|-
+|Side Story 7
+|July 24, 2026
+|{{$|5|IC}}
+|
+* Clear all previous Side Stories
+* Finish the level.
+|
+|}
+
+=== Boosters ===
+You can use boosters to help you in a level. There are four different boosters:  Icon Collector, Mind Reader, Shaved Ice, and Autobuddy Helper. You can get one booster by watching an advertisement or pay {{$|5|PG}} to get three boosters.
+{| class="article-table"
+!Image
+!Name
+!Ability
+|-
+|[[File:Bonfyre_Fest_2025_Booster_Icon_Collector.png|center|73x73px]]
+|Icon Collector
+|Collects all Bonus Icons automatically for the level.
+|-
+|[[File:Bonfyre_Fest_2025_Booster_Mind_Reader.png|center|61x61px]]
+|Mind Reader
+|Ask "What?" without consequences for the level.
+|-
+|[[File:Bonfyre_Fest_2025_Booster_Shaved_Ice.png|center|60x60px]]
+|Shaved Ice
+|Increases[[File:Upgrades_HappyFolks.png|25x25px]]by 25%.
+|-
+|[[File:Bonfyre_Fest_2025_Booster_Autobuddy_Helper.png|center|66x66px]]
+|Autobuddy Helper
+|Provides all autobuddies needed for the level.
+|}
+
+=== Star Rewards ===
+Earn rewards by collecting as many stars as possible. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+{| class="article-table"
+!Stars Earned
+!Reward
+|-
+|3
+|{{$|50}}
+|-
+|6
+|{{$|5|AT}}
+|-
+|9
+|{{$|5|PG}}
+|-
+|12
+|{{Icon|Decorations Summer Refreshments.png}} '''Summer Refreshments'''
+|-
+|15
+|{{$|5|PT}}
+|-
+|18
+|{{$|80}}
+|-
+|21
+|{{$|5|AT}}
+|-
+|24
+|{{$|8|PG}}
+|-
+|27
+|{{$|120}}
+|-
+|30
+|{{$|5|AT}}
+|-
+|33
+|{{$|10|PG}}
+|-
+|36
+|{{$|5|PT}}
+|-
+|39
+|{{$|150}}
+|-
+|42
+|{{$|5|AT}}
+|-
+|45
+|{{$|10|PG}}
+|-
+|48
+|{{$|5|PT}}
+|-
+|51
+|{{$|200}}
+|-
+|54
+|{{Icon|Decorations Pink Juice Case.png}} '''Pink Juice Case'''
+|}
+
+=== Hype Challenge ===
+After completing level 14, you can play the Challenge level, which requires {{$|10|IC}} to enter. In this level, you earn as much {{$|2=HY}} as possible within the time limit given. Completing an order gives you an extra 20 seconds to the timer. Once you reach 4000 points the extra time given reduces to 15 seconds and by 8000 points it is an extra 10 seconds given.
+
+When the timer runs out, the level ends and you collect your Hype.
+
+=== Hype Rewards ===
+Earn rewards by collecting as much {{$|2=HY}} as possible. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+{| class="article-table"
+!Hype Earned
+!Reward
+|-
+|1000
+|{{$|150}}
+|-
+|1,100
+|{{$|5|AT}}
+|-
+|1200
+|{{$|150}}
+|-
+|1300
+|{{$|5|PT}}
+|-
+|1400
+|{{$|10|PG}}
+|-
+|1500
+|{{$|150}}
+|-
+|1600
+|{{$|5|AT}}
+|-
+|1700
+|{{$|150}}
+|-
+|1800
+|{{$|5|PT}}
+|-
+|1,900
+|{{$|10|PG}}
+|-
+|2000
+|{{Icon|Decorations Bubbly Starfish Rug.png}} '''Bubbly Starfish Rug'''
+|-
+|2300
+|{{$|75}}
+|-
+|2600
+|{{$|75}}
+|-
+|2900
+|{{$|75}}
+|-
+|3200
+|{{$|75}}
+|-
+|3500
+|{{$|5|PG}}
+|-
+|3800
+|{{$|75}}
+|-
+|4100
+|{{$|75}}
+|-
+|4400
+|{{$|75}}
+|-
+|4700
+|{{$|75}}
+|-
+|5000
+|{{$|3|PG}}
+|-
+|5200
+|{{$|50}}
+|-
+|5600
+|{{$|50}}
+|-
+|5800
+|{{$|50}}
+|-
+|6000
+|{{$|3|PG}}
+|-
+|6200
+|{{$|50}}
+|-
+|6400
+|{{$|50}}
+|-
+|6600
+|{{$|50}}
+|-
+|6800
+|{{$|50}}
+|-
+|7000
+|{{$|2|PG}}
+|-
+|7200
+|{{$|50}}
+|-
+|7400
+|{{$|50}}
+|-
+|7600
+|{{$|50}}
+|-
+|7800
+|{{$|50}}
+|-
+|8000
+|{{$|2|PG}}
+|}
+
+== Decorations ==
+{{Main|Decorations}}
+Only new items are shown here. For the entire event set, see the link above. 
+
+=== Interior ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! scope="col" |Cost
+|-
+|[[File:Decorations_Pink_Juice_Case.png|center|80x80px|Pink Juice Case]]
+|Pink Juice Case
+|Collect {{$|54|ST}} in Bonfyre Fest 2026
+|Free
+|-
+|[[File:Decorations_Croaky_Mermaid.png|center|68x68px|Croaky Mermaid]]
+|Croaky Mermaid
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations_Glass_Fruit_Pot.png|center|60x60px|Glass Fruit Pot]]
+|Glass Fruit Pot
+|
+|{{$|18|PG}}
+|-
+|[[File:Decorations_Glassy_Seagull_Register.png|center|60x60px|Glassy Seagull Register]]
+|Glassy Seagull Register
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations_Octo_Tip_Jar.png|center|80x80px|Octo Tip Jar]]
+|Octo Tip Jar
+|Finish the story.
+|Free
+|-
+|[[File:Decorations_Sea_Breeze_Counter.png|center|62x62px|Sea Breeze Counter]]
+|Sea Breeze Counter
+|
+|{{Currency icon|1150}}
+|-
+|[[File:Decorations_Summer_Refreshments.png|center|80x80px|Summer Refreshments]]
+|Summer Refreshments
+|Collect {{$|12|ST}} in Bonfyre Fest 2026
+|Free
+|-
+|[[File:Decorations_Pearlescent_Chair.png|center|60x60px|Pearlescent Chair]]
+|Pearlescent Chair
+|
+|{{$|18|PG}}
+|-
+|[[File:Decorations_Summer_Palm_Plant.png|center|76x76px|Summer Palm Plant]]
+|Summer Palm Plant
+|
+|{{Currency icon|500}}
+|-
+|[[File:Decorations_Bubbly_Kelp_Aquarium.png|center|60x60px|Bubbly Kelp Aquarium]]
+|Bubbly Kelp Aquarium
+|
+|{{Currency icon|680}}
+|-
+|[[File:Decorations_Blue_On_Blue.png|center|80x80px|Blue on Blue]]
+|Blue on Blue
+|
+|{{Currency icon|660}}
+|-
+|[[File:Decorations_Sea_Glass_Frame.png|center|80x80px|Sea Glass Frame]]
+|Sea Glass Frame
+|
+|{{Currency icon|1500}}
+|-
+|[[File:Decorations_Sheer_Summer_Curtains.png|center|76x76px|Sheer Summer Curtains]]
+|Sheer Summer Curtains
+|
+|{{$|12|PG}}
+|-
+|[[File:Decorations_Bubble_Butterfly_Light.png|center|60x60px|Bubble Butterfly Light]]
+|Bubble Butterfly Light
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations_Dewy_Table_Set.png|center|80x80px|Dewy Table Set]]
+|Dewy Table Set
+|
+|{{Currency icon|880}}
+|-
+|[[File:Decorations_Table_Jelly_Vase.png|center|67x67px|Table Jelly Vase]]
+|Table Jelly Vase
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations_Beach_Day_Skins.png|center|63x63px|Beach Day Skins]]
+|Beach Day Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations_Wave_Rider_Set.png|center|66x66px|Wave Rider Set]]
+|Wave Rider Set
+|In-app purchase
+|US$6.99
+|}
+
+=== Exterior ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+!Cost
+|-
+|[[File:Decorations Whimsical Sea Frame.png|80x60px|center|Whimsical Sea Frame]]
+|Whimsical Sea Frame
+|
+|{{Currency icon|3400}}
+|-
+|[[File:Decorations Summer Jelly Awning.png|80x60px|center|Summer Jelly Awning]]
+|Summer Jelly Awning
+|
+|{{Currency icon|3000}}
+|-
+|[[File:Decorations Seashell Shoreline.png|80x60px|center|Seashell Shoreline]]
+|Seashell Shoreline
+|
+|{{Currency icon|4500}}
+|-
+|[[File:Decorations Bubble Lover Hermit.png|80x60px|center|Bubble Lover Hermit]]
+|Bubble Lover Hermit
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Pool Stretcher Set.png|80x60px|center|Pool Stretcher Set]]
+|Pool Stretcher Set
+|
+|{{Currency icon|3000}}
+|-
+|[[File:Decorations Beach Bag.png|80x60px|center|Beach Bag]]
+|Beach Bag
+|
+|{{Currency icon|6|PG}}
+|-
+|[[File:Decorations Tropical Round Rug.png|80x60px|center|Tropical Round Rug]]
+|Tropical Round Rug
+|
+|{{Currency icon|12|PG}}
+|-
+|[[File:Decorations Ocean Tube Stack.png|80x60px|center|Ocean Tube Stack]]
+|Ocean Tube Stack
+|
+|{{Currency icon|4200}}
+|-
+|[[File:Decorations Sand Castle Playground.png|80x60px|center|Sand Castle Playground]]
+|Sand Castle Playground
+|
+|{{Currency icon|4300}}
+|-
+|[[File:Decorations Resting Tree Hammocks.png|80x60px|center|Resting Tree Hammocks]]
+|Resting Tree Hammocks
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Dotted Fence.png|80x60px|center|Dotted Fence]]
+|Dotted Fence
+|
+|{{Currency icon|35|PG}}
+|}
+
+=== Garden ===
+Unlock the [[Garden]] to access the decorations below
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+!Cost
+|-
+|[[File:Decorations Ocean Blue Garden Bed.png|80x60px|center|Ocean Blue Garden Bed]]
+|Ocean Blue Garden Bed
+|Unlock the [[Garden]]
+|{{Currency icon|900}}
+|-
+|[[File:Decorations Whale Floaty.png|80x60px|center|Whale Floaty]]
+|Whale Floaty
+|Unlock the [[Garden]]
+|{{Currency icon|30|PG}}
+|-
+|[[File:Decorations Submerged Surprise.png|80x60px|center|Submerged Surprise]]
+|Submerged Surprise
+|
+* In-app purchase
+* Unlock the [[garden]]
+|US$1.99
+|-
+|[[File:Decorations Shark Warning Post.png|80x60px|center|Shark Warning Post]]
+|Shark Warning Post
+|Unlock the [[Garden]]
+|{{Currency icon|30|PG}}
+|-
+|[[File:Decorations Big Beach Parasols.png|80x60px|center|Big Beach Parasols]]
+|Big Beach Parasols
+|Unlock the [[Garden]]
+|{{Currency icon|35|PG}}
+|-
+|[[File:Decorations Sunsoaked Pool.png|80x60px|center|Sunsoaked Pool]]
+|Sunsoaked Pool
+|Unlock the [[Garden]]
+|{{Currency icon|500}}
+|-
+|[[File:Decorations Under The Sea Fence.png|80x60px|center|Under The Sea Fence]]
+|Under The Sea Fence
+|
+* In-app purchase
+* Unlock the [[garden]]
+|US$0.99
+|-
+|[[File:Decorations Stepping Blocks.png|80x60px|center|Stepping Blocks]]
+|Stepping Blocks
+|Unlock the [[Garden]]
+|{{Currency icon|800}}
+|-
+|[[File:Decorations Wavelike Edging.png|80x60px|center|Wavelike Edging]]
+|Wavelike Edging
+|Unlock the [[Garden]]
+|{{Currency icon|600}}
+|-
+|[[File:Decorations Pastel Chrome Deck.png|80x60px|center|Pastel Chrome Deck]]
+|Pastel Chrome Deck
+|Unlock the [[Garden]]
+|{{Currency icon|700}}
+|-
+|[[File:Decorations Bubbly Starfish Rug.png|80x60px|center|Bubbly Starfish Rug]]
+|Bubbly Starfish Rug
+|
+* Unlock the [[Garden]]
+* Reach 2000 hype points
+|Free
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+File:Bonfyre Fest 2026 Steve in Pizzeria.png|[[Steve]] asking your help for this year's Bonfyre Fest
+File:Bonfyre Fest 2026 Mayor Che in Pizza Plaza.png|Mayor [[Che Monterey]] at Pizza Plaza checking on your wiring
+File:Victoria faceplanting Bonfyre 2026.png|[[Victoria]] faceplanting in a shark costume
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+File:Bonfyre Fest 2026 promo.png|Event promo
+File:Bonfyre Fest 2026 intro.png|Event intro
+File:Bonfyre Fest 2026 Deco Promo.PNG|Decorations promo
+File:Bonfyre Fest Retiring items notice.png|Notice for retiring items
+File:Bonfyre Fest 2026 ending.png|Event ending
+File:Bonfyre Fest 2026 UI.png|Event UI
+</gallery>
+
+=== Miscellaneous ===
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:2026 events]]
+[[Category:Summer]]

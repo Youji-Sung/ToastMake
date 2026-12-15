@@ -1,0 +1,33 @@
+TITLE: Bodii
+TS: 2025-03-09T02:59:40Z
+{{Stub}}
+{{Character
+| image = Character Profile Bodii.png
+| title = Bodii
+| species = Gnome
+| gender = Male
+| relationships = [[Kevin]] (former owner)
+| occupation = 
+| appearances = [[Summer Event (2021)]]
+}}
+{{Quote|Love the attitude, but I will need some pizza first.}}
+'''Bodii''' is a [[:Category:Characters|character]] who first appeared in the [[Summer Event (2021)|Summer Event]]. He is a garden gnome who teaches you about gardening in exchange for free pizzas.
+
+== Appearance ==
+Bodii is a short, stocky garden gnome. Apart from his large nose, thick white mustache, and long beard that droops past his feet, the rest of his features are hidden beneath his hat. On his head, he wears a soft conical cap of yellow and orange-striped fabric decorated with pieces of [[Pepperoni]], [[Onion]], [[Bell Pepper]], and [[Basil]], and a fuzzy white pompom adorning the end. His sweater is a vivid blue color and appears to be handknit, and his pants are olive green. He also wears a pair of simple black shoes.
+
+== Personality ==
+
+== History ==
+Bodii claims to be a one-of-a-kind gnome as most of his kind do not eat. According to him, nearly all good pizzerias often have their own gardens, so his spirit travels between them in search of pizza, which gives him the power to come alive.
+
+== Plot ==
+In the Summer Event, the garden gnome was gifted by [[Kevin]] for starting the [[Garden]], claiming that the new decoration might bring some good fortune. The following day, the gnome came alive and urgently begged you for a pizza. He introduced himself as Bodii and made a deal to teach you how to garden in exchange for pizzas to keep him animated.
+
+== Gallery ==
+
+== Trivia ==
+* He is one of the smallest characters in the game and is shown standing on the counter rather than behind it.
+* He has a strong feeling that if he eats something else besides pizza, he will turn back into a decoration.
+
+[[Category:Event characters]]

@@ -1,0 +1,470 @@
+TITLE: Pumpkin Pizza Palooza
+TS: 2024-11-05T07:30:56Z
+'''Pumpkin Pizza Palooza''' was the name of the Autumn event for 2023. It was available from November 14, 2023 (12:00 AM, local time) to November 27, 2023 (11:59 PM, local time) in version 5.2.0.<ref>[https://twitter.com/goodpizzagame/status/1722645223073817069 Pumpkin Pizza Palooza announcement (Twitter)]</ref>
+
+== Plot ==
+[[Kimmy Slice]] showed up and asked if you'd heard about the new food trend, [[Pumpkin]]. She was bummed out when you told her that you didn't have the topping, but she settled for a [[Pepperoni]] pizza instead.
+
+The following day, [[Plant Lady]] mentioned she had a friend who owned a pumpkin patch and let him know you were in need of some. She asked for a [[Cheese]] pizza before she left. That same night, Plant Lady's friend, [[Jack O'Lanter]], stopped by and said he had a lot of leftover Pumpkins from Halloween since his pumpkin patch didn't get too many visitors that year. Though he was disheartened about the lack of public interest in his pumpkin patch, he hoped your customers liked them.
+
+Despite having the new topping on your menu, you didn't get any Pumpkin orders the next day. Jack stopped by and asked how your Pumpkin sales were going and you had to give him the bad news. He thought it was because the Pumpkin trend was all about drinks, donuts, and cookies so people might have been hesitant to try it on pizza. His pumpkin patch wasn't doing well either and it might close down for good. But Jack saved the day and came up with an idea to help both of your businesses - sell limited-time Pumpkin specials! Jack had always dreamed of having a pizza special named after him and said he has been into eating Pumpkin cheesy [[Dough|flatbread]]. He ordered one [[#List of orders|Jack's Special]] and said he'd ask some of his friends for ideas on other specials you could add. He also suggested redecorating the pizzeria to get more people to post about the promotion on [[#Pizzagram|Pizzagram]].
+
+Kimmy Slice showed up the next day and let you know your Pumpkin pizzas were trending on Pizzagram. She said if you wanted the promotion to go well you would need to stay on Pizzagram's trending page. She gave you some expert tips on how to get Star Slices, which would determine the top trends on the social media site. She came by again the following day, saying she forgot to order a Pumpkin pizza. Jack had told her about the special promotion and asked if you could make a Pumpkin-Pepperoni special too, calling it "[[#List of orders|Pumpkin Pep]]."
+
+Plant Lady stopped by next and had a Pumpkin special of her own featuring her favorite fruits, a cheese pizza with Pumpkin, [[Eggplant]], and [[Olive]], which she called "[[#List of orders|Fruity Fall]]." She returned again the next day with Jack, who said everything looked set for the promotion and mentioned he told the [[Pizza News Network|news station]] about your collaboration. Plant Lady also made a special pizza box to help and gave you the '''Singing Pumpkin Box'''.
+
+== Pizzagram ==
+In order to promote Jack's pumpkins, your Pumpkin pizzas must trend on Pizzagram. You must collect a determined number of Star Slices per in-game day. Failure to meet the number means that you lose the in-game day. However, you can use gems or watch an ad to extend the day. You can also change the difficulty to earn less (or more) Star Slices to pass the day: {{$|80|SS}} on easy mode, {{$|120|SS}} on medium, and {{$|160|SS}} on hard. Changing the difficulty of the challenge the first time per in-game day is free but changing it again on the same day will cost Pizza Gems.
+
+After reaching top ten, you will have to do another task or fulfill another requirement asked on Pizzagram. Such tasks or requirements include:
+*Earning a set amount of Pizza Funds
+*Serving a set number of perfect pizzas
+*Serving a set number of customers
+*No refunds
+*Not throwing away any pizzas
+*Customers' happiness levels dropping quicker
+
+== List of orders ==
+{{main|List of orders#Pumpkin|List of orders#Pumpkin Pizza Palooza}}
+The event has new Pumpkin orders from regular customers, as well as special orders from the characters starring in the event. There are also Pumpkin Specials made in collaboration with [[Jack O'Lanter]], [[Kimmy Slice]], and the [[Plant Lady]]. You must choose the correct special that the customer is describing before making their order.
+{| class="article-table sortable" style="width: 100%;"
+|-
+! class="unsortable" |Image
+! Recipe Name
+! class="unsortable" |Ingredients
+|-
+| [[File:Recipe Jack's Special.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Jack's Special'''
+| Cheese + Pumpkin
+|-
+| [[File:Recipe Pumpkin Pep.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Pumpkin Pep'''
+| Sauce + Cheese + Pepperoni + Pumpkin
+|-
+| [[File:Recipe Fruity Fall.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Fruity Fall'''
+| Sauce + Cheese + Olive + Eggplant + Pumpkin
+|}
+
+== Decorations ==
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Table Dried Wheat.png|80x60px|center|Table Dried Wheat]]
+|Table Dried Wheat
+|
+|{{$|50}}
+|-
+|[[File:Decorations Dry Flower Tip Jar.png|80x60px|center|Dry Flower Tip Jar]]
+|Dry Flower Tip Jar 
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Autumn Wreath.png|80x60px|center|Autumn Wreath]]
+|Autumn Wreath
+|
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Leaf Open.png|80x60px|center|Autumn Leaf Open]]
+|Autumn Leaf Open
+|
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Cornucopia.png|80x60px|center|Autumn Cornucopia]]
+|Autumn Cornucopia
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Ancient Plant Pot.png|80x60px|center|Autumn Ancient Plant Pot]]
+|Ancient Plant Pot
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Pumpkin String Lights.png|80x60px|center|Pumpkin String Lights]]
+|Pumpkin String Lights
+|
+|{{$|200}}
+|-
+|[[File:Decorations Cozy Table Set.png|80x60px|center|Cozy Table Set]]
+|Cozy Table Set
+|
+|{{$|200}}
+|-
+|[[File:Decorations Edging Pumpkins.png|80x60px|center|Edging Pumpkins]]
+|Edging Pumpkins
+|Unlock the [[Garden]]
+|{{$|50}}
+|-
+|[[File:Decorations Icelandic Rug.png|80x60px|center|Icelandic Rug]]
+|Icelandic Rug
+|Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Patio Deck.png|80x60px|center|Autumn Patio Deck]]
+|Autumn Patio Deck
+|Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Cheeky Scarecrow.png|80x60px|center|Cheeky Scarecrow]]
+|Cheeky Scarecrow
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Garden Haystack.png|80x60px|center|Garden Haystack]]
+|Garden Haystack
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Purple Flower Barrel.png|80x60px|center|Purple Flower Barrel]]
+|Purple Flower Barrel
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Autumn Stepping Stones.png|80x60px|center|Autumn Stepping Stones]]
+|Autumn Stepping Stones
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Tickseed Flower Bushes.png|80x60px|center|Tickseed Flower Bushes]]
+|Tickseed Flower Bushes
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Golden Maple Trees.png|80x60px|center|Golden Maple Trees]]
+|Golden Maple Trees
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Wooden Ranch Fence.png|80x60px|center|Wooden Ranch Fence]]
+|Wooden Ranch Fence
+|Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Autumn Box.png|80x60px|center|Autumn Box]] 
+|Autumn Box
+|
+|{{$|8|PG}}
+|-
+|[[File:Decorations Victorian Grey.png|80x60px|center|Victorian Grey]]
+|Victorian Grey
+|
+|{{$|10|PG}}
+|-
+| [[File:Decorations Cozy Autumn Wall.png|80x60px|center|Cozy Autumn Wall]]
+|Cozy Autumn Wall 
+|
+|{{$|8|PG}}
+|-
+|[[File:Decorations Table Persimmon Vase.png|80x60px|center|Table Persimmon Vase]]
+|Table Persimmon Vase
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Maple Tip Jar.png|80x60px|center|Maple Tip Jar]]
+|Maple Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Marble Pot.png|80x60px|center|Marble Pot]]
+|Marble Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Woody Case.png|80x60px|center|Woody Case]] 
+|Woody Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Marquee Table Set.png|80x60px|center|Marquee Table Set]]
+|Marquee Table Set
+|
+|{{$|180}}
+|-
+|[[File:Decorations Rustic Hive Lights.png|80x60px|center|Rustic Hive Lights]]
+|Rustic Hive Lights
+|
+|{{$|300}}
+|-
+|[[File:Decorations Caramel Patterned Floor.png|80x60px|center|Caramel Patterned Floor]]
+|Caramel Patterned Floor
+|
+|{{$|260}}
+|-
+|[[File:Decorations Marquee Striped Wall.png|80x60px|center|Marquee Striped Wall]]
+|Marquee Striped Wall
+|
+|{{$|280}}
+|-
+|[[File:Decorations Accent Wall Plates.png|80x60px|center|Accent Wall Plates]]
+|Accent Wall Plates
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Cottage Bird House.png|80x60px|center|Cottage Bird House]]
+|Cottage Bird House
+|In-app purchase
+| US$0.99
+|-
+|[[File:Decorations Hedgehog Harvest Baskets.png|80x60px|center|Hedgehog Harvest Baskets]]
+|Hedgehog Harvest Baskets 
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Harvest Hearth.png|80x60px|center|Harvest Hearth]]
+|Harvest Hearth
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Cheeky Turkey.png|80x60px|center|Cheeky Turkey]]
+|Cheeky Turkey
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Scavenger Squirrel.png|80x60px|center|Scavenger Squirrel]]
+|Scavenger Squirrel
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Table Utensils.png|80x60px|center|Table Utensils]]
+|Table Utensils
+|
+|{{$|200}}
+|-
+|[[File:Decorations Acorn Ceiling Light.png|80x60px|center|Acorn Ceiling Light]]
+|Acorn Ceiling Light
+|
+|{{$|320}}
+|-
+|[[File:Decorations Sage Door Frame.png|80x60px|center|Sage Door Frame]]
+|Sage Door Frame
+|
+|{{$|500}}
+|-
+|[[File:Decorations Forest Table Set.png|80x60px|center|Forest Table Set]]
+|Forest Table Set
+|
+|{{$|500}}
+|-
+|[[File:Decorations Pumpkin Patch Library.png|80x60px|center|Pumpkin Patch Library]]
+|Pumpkin Patch Library
+|
+|{{$|600}}
+|-
+|[[File:Decorations Corner Tree Swing.png|80x60px|center|Corner Tree Swing]]
+|Corner Tree Swing
+|
+|{{$|600}}
+|-
+|[[File:Decorations Autumn's Harvest.png|80x60px|center|Autumn's Harvest]]
+|Autumn's Harvest
+|
+|{{$|700}}
+|-
+|[[File:Decorations Sunflowery Wall.png|80x60px|center|Sunflowery Wall]]
+|Sunflowery Wall
+|
+|{{$|280}}
+|-
+|[[File:Decorations Wavy Wooden Floor.png|80x60px|center|Wavy Wooden Floor]]
+|Wavy Wooden Floor
+|
+|{{$|260}}
+|-
+|[[File:Decorations Singing Pumpkin Box.png|80x60px|center|Singing Pumpkin Box]]
+|Singing Pumpkin Box
+|Gifted by [[Plant Lady]], day 6 of the event
+|Free
+|-
+|[[File:Decorations Rustic Wreath.png|80x60px|center|Rustic Wreath]]
+|Rustic Wreath
+|Reach top ten on Pizzagram
+|Free
+|-
+|[[File:Decorations Happy Scarecrow.png|80x60px|center|Happy Scarecrow]]
+|Happy Scarecrow
+|Reach the top on Pizzagram
+|Free
+|-
+|[[File:Decorations Cozy Feast Photo.png|80x60px|center|Cozy Feast Photo]]
+|Cozy Feast Photo
+|Finish the "Pumpkin Pizza Palooza" story
+|Free
+|-
+|[[File:Decorations Pumpkin Mascot.png|80x60px|center|Pumpkin Mascot]]
+|Pumpkin Mascot
+|Purchase '''Hire Mascot''' [[upgrade]]
+|US$2.99
+|-
+|[[File:Decorations Pumpkin Picasso Pal.png|80x60px|center|Pumpkin Picasso Pal]]
+|Pumpkin Picasso Pal
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Windy Pumpkin Retreat.png|80x60px|center|Windy Pumpkin Retreat]]
+|Windy Pumpkin Retreat
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Cozy Tea Party.png|80x60px|center|Cozy Tea Party]]
+|Cozy Tea Party
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Pumpkin Delight Set.png|80x60px|center|Pumpkin Delight Set]]
+|Pumpkin Delight Set
+|In-app purchase
+| US$5.99
+|-
+|[[File:Decorations Rustic Retreat Set.png|80x60px|center|Rustic Retreat Set]]
+|Rustic Retreat Set
+|In-app purchase
+| US$4.99
+|-
+|[[File:Decorations Countryside Charm Set.png|80x60px|center|Countryside Charm Set]]
+|Countryside Charm Set
+|In-app purchase
+| US$4.99
+|-
+|[[File:Decorations Golden Season Savings.png|80x60px|center|Golden Season Savings]]
+|Golden Season Savings!
+|In-app purchase
+| US$7.99
+|-
+|[[File:Decorations Golden Harvest Set.png|80x60px|center|Golden Harvest Set]]
+|Golden Harvest Set
+|In-app purchase
+| US$2.99
+|-
+|[[File:Decorations Maple Magic Set.png|80x60px|center|Maple Magic Set]]
+|Maple Magic Set
+|In-app purchase
+| US$6.99
+|-
+|[[File:Decorations Cozy Corner Set.png|80x60px|center|Cozy Corner Set]]
+|Cozy Corner Set
+|In-app purchase
+| US$7.99
+|-
+|[[File:Decorations Fairy Garden Mushrooms.png|80x60px|center|Fairy Garden Mushrooms]]
+|Fairy Garden Mushrooms
+|Unlock the [[Garden]]
+|{{$|100}} 
+|-
+|[[File:Decorations Autumn Wheelbarrow.png|80x60px|center|Autumn Wheelbarrow]]
+|Autumn Wheelbarrow
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Fall Forest Rug.png|80x60px|center|Fall Forest Rug]]
+|Fall Forest Rug
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Red Wood Floor.png|80x60px|center|Red Wood Floor]]
+|Red Wood Floor
+|Unlock the [[Garden]]
+|{{$|180}}
+|-
+|[[File:Decorations Poinsettia Bushes.png|80x60px|center|Poinsettia Bushes]]
+|Poinsettia Bushes
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Mushroom Log Path.png|80x60px|center|Mushroom Log Path]]
+|Mushroom Log Path
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations White Picket Fence.png|80x60px|center|White Picket Fence]]
+|White Picket Fence 
+|Unlock the [[Garden]]
+|{{$|300}}
+|-
+|[[File:Decorations Fruitful Apple Trees.png|80x60px|center|Fruitful Apple Trees]]
+|Fruitful Apple Trees
+| Unlock the [[Garden]]
+|{{$|320}}
+|-
+|[[File:Decorations Rustling Pathway.png|80x60px|center|Rustling Pathway]]
+|Rustling Pathway
+| Unlock the [[Garden]]
+|{{$|240}}
+|-
+|[[File:Decorations Edging Rustic Lanterns.png|80x60px|center|Edging Rustic Lanterns]]
+|Edging Rustic Lanterns
+| Unlock the [[Garden]]
+|{{$|240}}
+|-
+|[[File:Decorations Eucalyptus Bushes.png|80x60px|center|Eucalyptus Bushes]]
+|Eucalyptus Bushes
+| Unlock the [[Garden]]
+|{{$|270}}
+|-
+|[[File:Decorations Warm Autumn Curtains.png|80x60px|center|Warm Autumn Curtains]]
+|Warm Autumn Curtains
+|Unlock the [[Garden]]
+|{{$|300}}
+|-
+|[[File:Decorations Autumn Birch Trees.png|80x60px|center|Autumn Birch Trees]]
+|Autumn Birch Trees
+| Unlock the [[Garden]]
+|{{$|360}}
+|-
+|[[File:Decorations Rustic Wooden Fence.png|80x60px|center|Rustic Wooden Fence]]
+|Rustic Wooden Fence
+| Unlock the [[Garden]]
+|{{$|420}}
+|-
+|[[File:Decorations Porcelain Tile Deck.png|80x60px|center|Porcelain Tile Deck]]
+|Porcelain Tile Deck
+| Unlock the [[Garden]]
+|{{$|420}}
+|-
+|[[File:Decorations Cozy Reading Nook.png|80x60px|center|Cozy Reading Nook]]
+|Cozy Reading Nook
+|Unlock the [[Garden]]
+|{{$|500}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Pumpkin Pizza Palooza 2023 Kimmy Slice in pizzeria.png|[[Kimmy Slice]] in your pizzeria
+Pumpkin Pizza Palooza 2023 Plant Lady in pizzeria.png|[[Plant Lady]] in your pizzeria
+Pumpkin Pizza Palooza 2023 Jack O'Lanter in pizzeria.png|[[Jack O'Lanter]] in your pizzeria
+Pumpkin Pizza Palooza 2023 Mascot in pizzeria.png|Your pizzeria's mascot, without his costume, complimenting you and Jack
+Pumpkin Pizza Palooza 2023 Buddy in pizzeria.png|[[Buddy]] and one of his bears in your pizzeria
+Pumpkin Pizza Palooza 2023 Jack O'Lanter goodbye.png|[[Jack O'Lanter]] about to say goodbye
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Pumpkin Pizza Palooza 2023 promo.png|The in-game announcement for the event
+Pumpkin Pizza Palooza 2023 intro.png|The event's introduction
+Pumpkin Pizza Palooza 2023 game start screen.png|The game's start screen during the event
+Pumpkin Pizza Palooza 2023 deco promo.png|Promotion for Autumn decoration
+Pumpkin Pizza Palooza 2023 Story1.png|The event in the [[Story app]]
+Pumpkin Pizza Palooza 2023 Story2.png
+Pumpkin Pizza Palooza 2023 Pizzagram.png|The interface for Pizzagram
+Pumpkin Pizza Palooza 2023 Pizzagram Top Ten.png|The interface for Pizzagram when you are in the top ten
+Pumpkin Pizza Palooza 2023 ending.png|The event's ending
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Pumpkin Pizza Palooza 2023 PieChart.png|Two customers' reviews regarding pizzas with [[Pumpkin]]s
+Pumpkin Pizza Palooza 2023 customer special order.png|A customer asking you for a Pumpkin Special
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2023 events]]
+[[Category:Autumn]]

@@ -1,0 +1,140 @@
+TITLE: Little Ovenists Event (2023)
+TS: 2026-05-14T02:57:52Z
+The '''Little Ovenists Event''' was an [[event]] available from May 30 (12:00 AM, local time) until June 5, 2023 (11:59 PM, local time) and was the first event of its kind. It was available in version 4.25.0 for iOS/Android and 1.25.0 on Steam.<ref name="littleovenist2023">[https://twitter.com/goodpizzagame/status/1663721022829510657 Little Ovenist 2023 Event promo (Twitter)]</ref>
+
+== Event activities ==
+There were three activities available during the span of the event: serve 15 happy customers, play 4 in-game days, and use 5 Oven Boosts.
+{| class="article-table"
+! Level
+! Serve 15 Happy Customers
+! Play 4 In-Game Days
+! Use 5 Oven Boosts
+|-
+| 1 || {{$|20}} || {{$|20}} || {{$|20}}
+|-
+| 2 || {{$|3|OT}} || {{$|3|OT}} || {{$|3|OT}}
+|-
+| 3 || {{$|4|PG}} || {{$|4|PG}} || {{$|4|PG}}
+|-
+| 4 || {{$|2|RT}} || {{$|2|RT}} || {{$|2|RT}}
+|-
+| 5 || {{$|6|PG}} || {{$|6|PG}} || {{$|6|PG}}
+|-
+| 6 || {{Icon|Decorations Traveler's Teepee.png}} '''Traveler's Teepee''' || {{$|6|RT}} || {{$|12|PG}}
+|}
+
+== Decorations ==
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item 
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Table Color Pencils.png|80x60px|center|Table Color Pencils]]
+|Table Color Pencils
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Adventurer's Map.png|80x60px|center|Adventurer's Map]]
+|Adventurer's Map
+|
+|{{$|100}}
+|-
+|[[File:Decorations Astro Express.png|80x60px|center|Astro Express]]
+|Astro Express
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Starship Windows.png|80x60px|center|Starship Windows]]
+|Starship Windows
+|
+|{{$|150}}
+|-
+|[[File:Decorations Spectrum Garland.png|80x60px|center|Spectrum Garland]]
+|Spectrum Garland
+|
+|{{$|240}}
+|-
+|[[File:Decorations Planetarium Table Set.png|80x60px|center|Planetarium Table Set]]
+|Planetarium Table Set
+|
+|{{$|260}}
+|-
+|[[File:Decorations Star Struck Wall.png|80x60px|center|Star Struck Wall]]
+|Star Struck Wall
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Puzzle Floor.png|80x60px|center|Puzzle Floor]]
+|Puzzle Floor
+|
+|{{$|160}}
+|-
+|[[File:Decorations Traveler's Teepee.png|80x60px|center|Traveler's Teepee]]
+|Traveler's Teepee
+|Serve 90 happy customers
+|Free
+|-
+|[[File:Decorations Cosmo Cruiser.png|80x60px|center|Cosmo Cruiser]]
+|Cosmo Cruiser
+|In-app purchase 
+|US$0.99
+|-
+|[[File:Decorations Space Traveler's Plane.png|80x60px|center|Space Traveler's Plane]]
+|Space Traveler's Plane
+|In-app purchase 
+|US$0.99
+|-
+|[[File:Decorations Shuttle Light.png|80x60px|center|Shuttle Light]]
+|Shuttle Light
+|In-app purchase 
+|US$0.99
+|-
+|[[File:Decorations Space Race Set.png|80x60px|center|Space Race Set]]
+|Space Race Set
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Basket Bash.png|80x60px|center|Basket Bash]]
+|Basket Bash
+|Unlock the [[garden]]
+|{{$|20|PG}}
+|-
+|[[File:Decorations Kiddie Scooter.png|80x60px|center|Kiddie Scooter]]
+|Kiddie Scooter
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Flower Fantasy Way.png|80x60px|center|Flower Fantasy Way]]
+|Flower Fantasy Way
+|Unlock the [[garden]]
+|{{$|180}}
+|-
+|[[File:Decorations Trees of Imagination.png|80x60px|center|Trees of Imagination]]
+|Trees of Imagination
+|Unlock the [[garden]]
+|{{$|300}}
+|}
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Little Ovenist 2023 teaser.png|The event's announcement
+Little Ovenist 2023 intro.png|The event's introduction
+Little Ovenist 2023 Deco promo.png|Promo for premium decorations
+Little Ovenist 2023 event uncompleted.png|Event activity map (uncompleted)
+Little Ovenist 2023 Kid with Pinwheel.png|A child customer holding a pinwheel
+Little Ovenist 2023 ending.png|The event's ending
+</gallery>
+
+== Trivia ==
+*Despite the developer's headquarters being in the United States, Children's Day in 2023 is celebrated in the USA on June 11, six days after the event. In Communist and Post-Communist countries, however, it is observed annually on June 1, which coincides with the event time.<ref name="childrensdaywikipedia">[[Wikipedia:Children's Day|Children's Day]] at Wikipedia</ref>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2023 events]]
+[[Category:Children's Day]]

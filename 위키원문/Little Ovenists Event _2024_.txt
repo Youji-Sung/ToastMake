@@ -1,0 +1,301 @@
+TITLE: Little Ovenists Event (2024)
+TS: 2026-05-14T02:57:41Z
+The '''Little Ovenists Event''' is an [[event]] available from May 29 (12:00 AM, local time) until June 11, 2024 (11:59 PM, local time). It is available in version 5.12.0.<ref>[https://twitter.com/goodpizzagame/status/1795518933371322551 Little Ovenists Event 2024 announcement (Twitter)]</ref>
+
+== Event activities ==
+There are three activities available during the event: serve 30 happy customers, complete 4 quests, and use 4 Oven Boosts.
+<table-progress-tracking table-id="1" unique-column-index="1">
+{| class="article-table"
+! Level
+! Serve 30 Happy Customers
+! Use 4 Oven Boosts
+! Finish 4 Quests
+|-
+|1
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|2
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|3
+|{{$|12|PG}}
+|{{$|12|PG}}
+|{{$|12|PG}}
+|-
+|4
+|{{$|70}}
+|{{$|70}}
+|{{$|70}}
+|-
+|5
+|colspan=3; style="text-align:center"|{{Icon|Decorations Giraffe Ruler.png}} '''Giraffe Ruler'''
+|-
+|6
+|{{$|5|OT}}
+|{{$|5|OT}}
+|{{$|5|OT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|90}}
+|{{$|90}}
+|{{$|90}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+|colspan=3; style="text-align:center"|{{Icon|Decorations Playful Ceiling Light.png}} '''Playful Ceiling Light'''
+|}
+</table-progress-tracking>
+== Decorations ==
+<table-progress-tracking table-id="2" unique-column-index="2">
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Table Color Pencils.png|80x60px|center|Table Color Pencils]]
+|Table Color Pencils
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Adventurer's Map.png|80x60px|center|Adventurer's Map]]
+|Adventurer's Map
+|
+|{{$|100}}
+|-
+|[[File:Decorations Astro Express.png|80x60px|center|Astro Express]]
+|Astro Express
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Starship Windows.png|80x60px|center|Starship Windows]]
+|Starship Windows
+|
+|{{$|150}}
+|-
+|[[File:Decorations Spectrum Garland.png|80x60px|center|Spectrum Garland]]
+|Spectrum Garland
+|
+|{{$|240}}
+|-
+|[[File:Decorations Planetarium Table Set.png|80x60px|center|Planetarium Table Set]]
+|Planetarium Table Set
+|
+|{{$|260}}
+|-
+|[[File:Decorations Star Struck Wall.png|80x60px|center|Star Struck Wall]]
+|Star Struck Wall
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Puzzle Floor.png|80x60px|center|Puzzle Floor]]
+|Puzzle Floor
+|
+|{{$|160}}
+|-
+|[[File:Decorations Traveler's Teepee.png|80x60px|center|Traveler's Teepee]]
+|Traveler's Teepee
+|
+|{{$|300}}
+|-
+|[[File:Decorations Table Color Blocks.png|80x60px|center|Table Color Blocks]]
+|Table Color Blocks
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Hot Air Balloon.png|80x60px|center|Hot Air Balloon]]
+|Hot Air Balloon
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Toy Register.png|80x60px|center|Toy Register]]
+|Toy Register
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Climbing Panel.png|80x60px|center|Climbing Panel]]
+|Climbing Panel
+|
+|{{$|220}}
+|-
+|[[File:Decorations Neon Colored Pencil.png|80x60px|center|Neon Colored Pencil]]
+|Neon Colored Pencil
+|
+|{{$|290}}
+|-
+|[[File:Decorations Ball Pit Slide.png|80x60px|center|Ball Pit Slide]]
+|Ball Pit Slide
+|
+|{{$|480}}
+|-
+|[[File:Decorations Ovenist Hideout.png|80x60px|center|Ovenist Hideout]]
+|Ovenist Hideout
+|
+|{{$|500}}
+|-
+|[[File:Decorations Playtime Table Set.png|80x60px|center|Playtime Table Set]]
+|Playtime Table Set
+|
+|{{$|500}}
+|-
+|[[File:Decorations Toy Blocks Frame.png|80x60px|center|Toy Blocks Frame]]
+|Toy Blocks Frame
+|
+|{{$|750}}
+|-
+|[[File:Decorations Cloud Wall.png|80x60px|center|Cloud Wall]]
+|Cloud Wall
+|
+|{{$|420}}
+|-
+|[[File:Decorations School Floor.png|80x60px|center|School Floor]]
+|School Floor
+|
+|{{$|320}}
+|-
+|[[File:Decorations Bear's Starry Teepee.png|80x60px|center|Bear's Starry Teepee]]
+|Bear's Starry Teepee ''(Rare)''
+|
+|{{$|3,500}}
+|-
+|[[File:Decorations Giraffe Ruler.png|80x60px|center|Giraffe Ruler]]
+|Giraffe Ruler
+|Reach level 5 in all event activities
+|Free
+|-
+|[[File:Decorations Playful Ceiling Light.png|80x60px|center|Playful Ceiling Light]]
+|Playful Ceiling Light
+|Reach level 10 in all event activities
+|Free
+|-
+|[[File:Decorations Cosmo Cruiser.png|80x60px|center|Cosmo Cruiser]]
+|Cosmo Cruiser
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Space Traveler's Plane.png|80x60px|center|Space Traveler's Plane]]
+|Space Traveler's Plane
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Shuttle Light.png|80x60px|center|Shuttle Light]]
+|Shuttle Light
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Young Warrior.png|80x60px|center|Young Warrior]]
+|Young Warrior
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Doodle Pad.png|80x60px|center|Doodle Pad]]
+|Doodle Pad
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Baby Bear Collection.png|80x60px|center|Baby Bear Collection]]
+|Baby Bear Collection
+|In-app purchase, unlock the [[garden]]
+|US$1.99
+|-
+|[[File:Decorations Whack-A-Mole.png|80x60px|center|Whack-A-Mole]]
+|Whack-A-Mole
+|In-app purchase, unlock the [[garden]]
+|US$3.99
+|-
+|[[File:Decorations Space Race Set.png|80x60px|center|Space Race Set]]
+|Space Race Set
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Playful Imagination Set.png|80x60px|center|Playful Imagination Set]]
+|Playful Imagination Set
+|In-app purchase
+|US$6.99
+|-
+|[[File:Decorations Basket Bash.png|80x60px|center|Basket Bash]]
+|Basket Bash
+|Unlock the [[garden]]
+|{{$|20|PG}}
+|-
+|[[File:Decorations Kiddie Scooter.png|80x60px|center|Kiddie Scooter]]
+|Kiddie Scooter
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Flower Fantasy Way.png|80x60px|center|Flower Fantasy Way]]
+|Flower Fantasy Way
+|Unlock the [[garden]]
+|{{$|180}}
+|-
+|[[File:Decorations Trees of Imagination.png|80x60px|center|Trees of Imagination]]
+|Trees of Imagination
+|Unlock the [[garden]]
+|{{$|300}}
+|-
+|[[File:Decorations Hopscotch Rug.png|80x60px|center|Hopscotch Rug]]
+|Hopscotch Rug
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Edging Letter Blocks.png|80x60px|center|Edging Letter Blocks]]
+|Edging Letter Blocks
+|Unlock the [[garden]]
+|{{$|290}}
+|-
+|[[File:Decorations Rainbow Brick Edging.png|80x60px|center|Rainbow Brick Edging]]
+|Rainbow Brick Edging
+|Unlock the [[garden]]
+|{{$|340}}
+|-
+|[[File:Decorations Pastel Balloons.png|80x60px|center|Pastel Balloons]]
+|Pastel Balloons
+|Unlock the [[garden]]
+|{{$|420}}
+|-
+|[[File:Decorations Colorful Puzzle Deck.png|80x60px|center|Colorful Puzzle Deck]]
+|Colorful Puzzle Deck
+|Unlock the [[garden]]
+|{{$|560}}
+|-
+|[[File:Decorations Playground Fence.png|80x60px|center|Playground Fence]]
+|Playground Fence
+|Unlock the [[garden]]
+|{{$|1,000}}
+|}
+</table-progress-tracking>
+== Related achievement ==
+{{ACHTH|
+{{ACHTR|name=Child At Heart|description=Collect all rewards from the Little Ovenists Event|reward=1}}
+}}
+
+== Gallery ==
+<gallery spacing="small">
+Little Ovenist 2024 announcement.png|The event's announcement
+Little Ovenist 2024 game start screen.png|The game's start screen during the event
+Little Ovenist 2024 event uncompleted.png|Event activity map (uncompleted)
+Little Ovenist 2024 intro.png|The event's introduction
+Little Ovenist 2024 shop announcement.png|The event's announcement of shop items
+Little Ovenist 2024 outro.png|The event's conclusion
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:2024 events]]
+[[Category:Children's Day]]

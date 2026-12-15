@@ -1,0 +1,170 @@
+TITLE: Grand Pi
+TS: 2024-11-21T16:02:38Z
+{{stub}}
+'''Grand Pi''' was a tournament released in version 4.9.0. It was available in iOS and Android from August 10 (12:00 AM, GMT) to August 23, 2022 (11:59 PM, GMT).<ref>[https://twitter.com/goodpizzagame/status/1557444348257521664?s=20&t=BLfV9aQUyvcwCyI8nl8lyg Grand Pi Promotion for iOS and Android devices (Twitter)]</ref> Its Steam version is available from August 17 (12:00 AM, GMT) to August 30, 2022 (11:59 PM, GMT).<ref>[https://twitter.com/goodpizzagame/status/1559703279461773313?s=20&t=BLfV9aQUyvcwCyI8nl8lyg Grand Pi Promotion for PC/Steam (Twitter)]</ref>
+
+== Gameplay ==
+In a session, you served a set amount of customers as fast and accurately as possible without the use of autobuddies, allowing you to earn up to 200 points per order. You could earn a bronze, silver, or gold medal per session if you earned enough points for a medal. There were four sessions in the tournament, with one available every 24 hours. You were allowed two free plays every 24 hours and you could get more by watching an ad or paying {{$|3|PG}}. Up to five free plays could accumulate if you did not use them. Your score would only be recorded once per session and would only change if it had improved.
+
+== Event Tasks ==
+Besides the main tournament, you could also complete event tasks. Completing tasks gave you points, which allowed you to level up and earn more rewards.
+
+=== Event Tasks and Points ===
+{| class="article-table"
+!Task
+!Number
+!Reward
+|-
+|rowspan="11"|Make pizzas
+|25
+|rowspan="11"|{{$|15|GPP}}
+|-
+|50
+|-
+|75
+|-
+|100
+|-
+|125
+|-
+|150
+|-
+|175
+|-
+|200
+|-
+|225
+|-
+|250
+|-
+|275
+|-
+|rowspan="4"|Login to the game
+|3
+|rowspan="4"|{{$|20|GPP}}
+|-
+|5
+|-
+|7
+|-
+|10
+|-
+|rowspan="7"|Finish sessions
+|2
+|rowspan="7"|{{$|20|GPP}}
+|-
+|4
+|-
+|6
+|-
+|8
+|-
+|10
+|-
+|12
+|-
+|14
+|-
+|rowspan="4"|Get session gold medals
+|1
+|rowspan="4"|{{$|30|GPP}}
+|-
+|2
+|-
+|3
+|-
+|4
+|-
+|rowspan="6"|Watch ads
+|5
+|rowspan="6"|{{$|25|GPP}}
+|-
+|10
+|-
+|15
+|-
+|20
+|-
+|25
+|-
+|30
+|-
+|rowspan="5"|Play in-game days
+|3
+|rowspan="5"|{{$|10|GPP}}
+|-
+|6
+|-
+|9
+|-
+|12
+|-
+|15
+|}
+
+=== Event Task Rewards ===
+{| class="article-table"
+!Level
+!Reward
+|-
+|1
+|{{$|1|OT}}
+|-
+|2
+|{{$|30}}
+|-
+|3
+|{{$|5|PG}}
+|-
+|4
+|{{$|50}}
+|-
+|5
+|{{Icon|Decorations Pizza Boy.png}} Pizza Boy
+|-
+|6
+|{{$|1|OT}}
+|-
+|7
+|{{$|50}}
+|-
+|8
+|{{$|5|PG}}
+|-
+|9
+|{{$|75}}
+|-
+|10
+|{{$|10|PG}}
+|-
+|11
+|{{$|13|OT}}
+|-
+|12
+|{{$|75}}
+|-
+|13
+|{{$|15|PG}}
+|-
+|14
+|{{$|100}}
+|-
+|15
+|{{Icon|Decorations ?.png}} ?
+|}
+
+=== List of orders ===
+{{Main|List of orders#Grand Pi}}
+
+== Decorations ==
+== Gallery ==
+<gallery spacing="small">
+Grand Pi introduction.png|Starting the tournament
+Grand Pi ui.png|The tournament's UI, including the event tasks, start and leaderboard buttons
+Grand Pi leaderboard Ses1.png|The leaderboard for Session 1. Player IDs are intentionally censored
+</gallery>
+
+== References ==
+<references />
+[[Category:Events]]
+[[Category:2022 events]]

@@ -1,0 +1,12 @@
+TITLE: Bankruptcy
+TS: 2025-02-25T20:08:39Z
+'''Bankruptcy''' occurs when the pizzeria's funds fall to or below {{$|0}}. To continue playing, you will have to restart and complete the day again until your funds are in the green (this includes rent fees which are taken out of the shop's profits daily).
+
+== Tips for saving funds ==
+* '''Use less toppings''': Try to use less sauce, cheese, and toppings. The customer won't notice the perfect amount of toppings is 18, so you can try a lower number (depending on how much you're willing to spend).
+* '''Make use of upgrades''': Certain [[upgrades]], such as the Daylight Savings and Happy Folks upgrades, will help increase your pizzeria's daily profits. Consider also buying the Speedy Oven, which greatly speeds up cooking time, and investing in autobuddies.
+* '''No preference, no problem''': Make plain pizzas for the homeless people (when they're homeless) and for special characters that have no requirements for their order. A plain pizza consists of just flatbread with no sauce, cheese or toppings.
+* '''Look up difficult orders''': A [[List of orders|list of customer orders]] is available to help with recipes, from the most mundane request to more complex orders.
+* '''Follow a walkthrough''': [[:Category:Walkthroughs|Guides]] are available for Chapters 1–4 in the game and can help you prepare for [[:Category:Chapter events|chapter events]] and visits from special characters.
+* '''Watch in-game ads''': An ad is available to watch at both the start and end of a game day, rewarding Pizza Gems and Pizza Funds, respectively.
+[[Category:Game mechanics]]

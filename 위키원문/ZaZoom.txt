@@ -1,0 +1,19 @@
+TITLE: ZaZoom
+TS: 2025-03-09T03:08:05Z
+{{About|the startup company ZaZoom in Good Pizza, Great Pizza|the ZaZoom app of said company|ZaZoom app}}
+{{Quote|People are going to love this delivery app, I can feel it.|[[Rufus Goldworthy]] (founder and CEO)}}{{Group|title=ZaZoom|type=Delivery Company|known_members=[[Rufus Goldworthy]] (founder and CEO)|appearances=* [[Walkthrough:Chapter 2#First investment|Chapter 2]] (launch)
+* [[Walkthrough:Chapter 3|Chapter 3]]|image=PNN_Broadcasts_Rufus_Goldworthy.png}}
+'''ZaZoom''' is a company that works with various pizzerias in the city to deliver freshly-baked pizzas to customers. Founded by [[Rufus Goldworthy]] during the events of [[Chapter 2]], this new delivery service introduces the [[ZaZoom app]], one of six available apps for the [[MyPad]].
+
+===Introduction===
+After his first app - pizza-centered dictionary Pizzapedia - has to shut down due to disappointing numbers, founder [[Rufus Goldworthy]] approaches Players for another investment in his new (and improved) idea during his story arc in [[Walkthrough:Chapter 2|Chapter 2]]. Regardless of whether Players decide to invest in this new app or not, the trial run ends up becoming an "overnight success", and the delivery service expands into the pizzeria's city.
+
+At the start of [[Chapter 3]], a representative from ZaZoom will visit the pizzeria and gift Players a [[Pizza Warmer]] in as a thank you from Rufus. Afterwards, another representative unlocks the [[ZaZoom app]] in the [[MyPad]] and introduces Players to its main functions.
+
+==[[Pizza News Network/Broadcasts|PNN broadcast]] mentions==
+{{PNNTH|
+{{PNNTR|Rufus Goldworthy.png|Be sure to stay tuned as we sit down with an interview with [[ZaZoom app|ZaZoom]] CEO [[Rufus Goldworthy]], who, after years of being homeless, is fresh off the heels of his new app's overnight success!|Late in [[Chapter 2]], invest in [[Rufus Goldworthy]]'s [[ZaZoom app]] idea}}
+{{PNNTR|ZaZoom Delivery.png|After a highly successful trial run in metropolitan areas across the country, [[ZaZoom app|ZaZoom]]  is finally arriving in our city! Select locations have already received the company's famous pizza warmers. Be sure to download the app on your [[MyPad]] today!|Early in [[Chapter 3]], a day after a [[ZaZoom app|ZaZoom]] employee gives you the [[Pizza Warmer]]}}
+{{PNNTR|PizzaCon.png|The opening day of PizzaCon will feature a selection of celebrity panelists, such as ZaZoom CEO [[Rufus Goldworthy]] and internet star [[Kimmy Slice]].|Late in [[Chapter 3]], a day before [[PizzaCon]]}}
+{{PNNTR|BakedIn1.png|BREAKING: [[ZaZoom app|ZaZoom]] CEO [[Rufus Goldworthy]] just annouced the launch of [[BakedIn app|BakedIn]], a revolutionary social network to connect pizza professionals. Will it be as helpful as advertised? PNN News will keep you updated as the story develops.|After finishing [[Chapter 4]]}}
+}}

@@ -1,0 +1,669 @@
+TITLE: Pizza Pass - Season 5
+TS: 2026-05-08T18:40:17Z
+The '''Fifth Season''' of the '''Pizza Pass Event''' was a month-long [[event]] available from April 1 (12:00 AM) to May 1, 2026 (11:59 PM) local time. This event featured a new topping: [[Scallop]]. It was available in version 5.48.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1ryb24o/pizza_pass_season_5_scallops_4151/ Event announcement (Reddit)]</ref>
+
+== Story ==
+
+=== Synopsis ===
+Starring the sea otter, [[Pebble]], and his bunny friend, [[Oats]].
+
+=== Plot summary ===
+Pebble introduces himself as a sea otter from [[Colby Cove]] and is visiting for scallop season at [[The Wedge]] after following the scent of pizza from your pizzeria. He brings scallops and shows you his lucky rock which he found while visiting The Wedge and keeps it in his pocket. 
+
+Later, Pebble meets Oats for the first time. After revealing he is new to the city, Oats overs to give him a tour. They talk about their adventures and Pebble shows his lucky rock to Oats and leave for a bakery.
+
+At some point, Pebble loses his lucky rock and Oats felt responsible for losing it, as she was the last to touch it when they both visited your pizzeria. Pebble reassures her that it is not her fault. The next few nights, Oats continues to look for the rock. In an attempt to cheery him up, she gives Pebble small smooth bottle cap and smooth stones hoping it would be an acceptable replacement, but unfortunately he declines. 
+
+Oats tries one last time and gives a handmade carved rock to Pebble. She lies and says it is his rock when asked. Pebble is grateful and starts to put it in his bucket when he realizes his lucky rock was in his bucket the whole time. Oats apologizes for lying and Pebbles forgives her. He revealed that he knew it was fake, but appreciated that he now has two favorite rocks: one from when he was small and one from his best friend. 
+
+== List of orders ==
+{{Main|List of orders#Pizza Pass - Season 5|List of orders#Scallop}}
+
+== Gameplay ==
+
+=== Pizza Pass ===
+In this event, you must gain as many Pass Points ({{$||PPP5}}) as possible by completing quests (Daily, Weekly, and Pass Quests) to increase your Pizza Pass level and get rewards, such as Pass Tokens ({{$|2=PPT5}}) to use in the Pass Shop. You can jump to higher levels using gems, which cost {{$|20|PG}} per level. 
+
+On mobile, the Chef Pass and Master Pass are purchasable with real money. They boost your progress and unlock milestones with exclusive rewards. On Steam, you are automatically in "Chef Pass" with all the rewards from both Standard and Chef Passes, excluding Ad Tickets (which are replaces by Oven Tokens). Furthermore, decorations available exclusively in Chef Pass are still sold as a separate DLC which costs real-life currency.
+{| class="fandom-table article-table"
+!rowspan=2|Level
+!rowspan=2|Points
+!colspan=2|Rewards (Mobile)
+!rowspan=2|Rewards (Steam)
+|-
+!Standard Pass
+!Chef Pass
+|-
+|0
+|{{$|0|PPP5}}
+|Scallop topping unlocked (temporary)
+|Scallop topping unlocked (permanent)
+|Scallop topping unlocked (temporary)
+|-
+|1
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|2
+|{{$|100|PPP5}}
+|{{$|60}}
+|{{$|180}}
+|{{$|240}}
+|-
+|3
+|{{$|100|PPP5}}
+|{{$|3|AT}}
+|{{$|6|AT}}
+|{{$|9|OT}}
+|-
+|4
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|5
+|{{$|100|PPP5}}
+|{{$|10|PG}}
+|
+* {{$|20|PG}}
+* {{Icon|Ingredients Skins Coral Scallops.png}} '''Coral Scallops''' topping skin
+|{{$|30|PG}}
+|-
+|6
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|7
+|{{$|100|PPP5}}
+|{{$|75}}
+|{{$|225}}
+|{{$|300}}
+|-
+|8
+|{{$|100|PPP5}}
+|{{$|5|PT}}
+|{{$|10|PT}}
+|{{$|15|PT}}
+|-
+|9
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|10
+|{{$|100|PPP5}}
+|{{Icon|Decorations Sea Shell Chandelier.png}} '''Sea Shell Chandelier'''
+|
+* {{Icon|Decorations Otter Mascot.png}} '''Otter Mascot'''
+* {{$|200|PPT5}}
+|
+* {{Icon|Decorations Sea Shell Chandelier.png}} '''Sea Shell Chandelier'''
+* {{$|200|PPT5}}
+|-
+|11
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|12
+|{{$|100|PPP5}}
+|{{$|90}}
+|{{$|270}}
+|{{$|360}}
+|-
+|13
+|{{$|100|PPP5}}
+|{{$|4|AT}}
+|{{$|8|AT}}
+|{{$|12|OT}}
+|-
+|14
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|15
+|{{$|100|PPP5}}
+|{{$|10|PG}}
+|
+* {{$|20|PG}}
+* {{Icon|Decorations Aquatic Aquarium Register.png}} '''Aquatic Aquarium Register'''
+|{{$|30|PG}}
+|-
+|16
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|17
+|{{$|100|PPP5}}
+|{{$|120}}
+|{{$|360}}
+|{{$|480}}
+|-
+|18
+|{{$|100|PPP5}}
+|{{$|7|PT}}
+|{{$|14|PT}}
+|{{$|21|PT}}
+|-
+|19
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|20
+|{{$|100|PPP5}}
+|{{Icon|Decorations Beach Breeze Case.png}} '''Beach Breeze Case'''
+|
+* {{$|200|PPT5}}
+* {{Icon|Decorations Ocean Dive Wall.png}} '''Ocean Dive Wall'''
+|
+* {{$|200|PPT5}}
+* {{Icon|Decorations Beach Breeze Case.png}} '''Beach Breeze Case'''
+|-
+|21
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|22
+|{{$|100|PPP5}}
+|{{$|180}}
+|{{$|540}}
+|{{$|720}}
+|-
+|23
+|{{$|100|PPP5}}
+|{{$|5|AT}}
+|{{$|10|AT}}
+|{{$|15|OT}}
+|-
+|24
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|25
+|{{$|100|PPP5}}
+|{{$|10|PG}}
+|
+* {{$|20|PG}}
+* {{Icon|Decorations Otter Companion.png}} '''Otter Companion'''
+|{{$|30|PG}}
+|-
+|26
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|27
+|{{$|100|PPP5}}
+|{{$|240}}
+|{{$|720}}
+|{{$|960}}
+|-
+|28
+|{{$|100|PPP5}}
+|{{$|10|PT}}
+|{{$|20|PT}}
+|{{$|30|PT}}
+|-
+|29
+|{{$|100|PPP5}}
+|{{$|100|PPT5}}
+|{{$|150|PPT5}}
+|{{$|250|PPT5}}
+|-
+|30
+|{{$|100|PPP5}}
+|Scallop topping unlocked (permanent)
+|
+* {{$|200|PPT5}}
+* {{Icon|Decorations Playful Otter.png}} '''Playful Otter'''
+|
+* {{$|200|PPT5}}
+* Scallop topping unlocked (permanent)
+|-
+|31
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|32
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|33
+|{{$|100|PPP5}}
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|{{$|50|PPT5}}
+|-
+|34
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|35
+|{{$|100|PPP5}}
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|{{$|50|PPT5}}
+|-
+|36
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|37
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|38
+|{{$|100|PPP5}}
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|{{$|50|PPT5}}
+|-
+|39
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|40
+|{{$|100|PPP5}}
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|{{$|50|PPT5}}
+|-
+|41
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|42
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|43
+|{{$|100|PPP5}}
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|{{$|50|PPT5}}
+|-
+|44
+|{{$|100|PPP5}}
+| -
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|-
+|45
+|{{$|100|PPP5}}
+|{{$|25|PPT5}}
+|{{$|25|PPT5}}
+|{{$|50|PPT5}}
+|}
+
+=== Daily Quests ===
+{{Main|Quest app}}
+In Pizza Pass events, [[Quest app|Daily Quests]] allow you to earn {{$||PPP4}}. Like in previous seasons, watching ads will no longer double {{$||PPP4}} rewards (i.e. only Pizza Gems or Pizza Funds can get doubled).
+
+=== Weekly Quests ===
+You can also win even more {{$||PPP5}} by completing quests that refresh weekly. Examples are in the table below.
+{| class="article-table"
+!Image
+!Description
+!Reward
+|-
+|[[File:Recipe Scallop.png|81x81px]]
+|Serve 40 perfect scallop pizzas.
+|{{$|100|PPP5}}
+|-
+|[[File:Quest Meet an otter named Pebble.png|99x99px]]
+|Quest Meet an otter named Pebble
+|{{$|75|PPP5}}
+|-
+|[[File:Quest_Play_Days.png|80x80px]]
+|Play 15 in-game days
+|{{$|75|PPP5}}
+|-
+|[[File:Quest_Send_Stars.png|80x80px]]
+|Send 20 stars to friends in BakedIn
+|{{$|75|PPP5}}
+|-
+|[[File:Quest_Finish_Quests.png|80x80px]]
+|Finish 20 daily quests.
+|{{$|125|PPP5}}
+|}
+
+=== Pass Quests ===
+Pass quests last the entire event and are the same for every player.
+{| class="article-table"
+!Image
+!Description
+!Reward
+|-
+|[[File:Recipe Scallop.png|81x81px]]
+|Serve 100 perfect scallop pizzas.
+|{{$|150|PPP5}}
+|-
+|[[File:Quest_Use_Oven_Booster.png|80x80px]]
+|Use oven booster 50 times
+|{{$|100|PPP5}}
+|-
+|[[File:Quest_Make_Profits_in_A_Row.png|84x84px]]
+|Make a {{$|100}} profit for 10 game days in a row
+|{{$|100|PPP5}}
+|-
+|[[File:Quest_Make_Profit.png|80x80px]]
+|Make a {{$|2500}} profit
+|{{$|100|PPP5}}
+|-
+|[[File:Quest_No_Refunds_in_A_Row.png|84x84px]]
+|Do not give refunds for 30 orders in a row
+|{{$|125|PPP5}}
+|-
+|[[File:Quest_Serve_Customers_in_A_Row.png|80x80px]]
+|Serve 20 happy customers in a row
+|{{$|125|PPP5}}
+|}
+
+== Pass shop ==
+
+=== Decorations ===
+{{Main|Decorations}}
+
+==== Interior ====
+{| class="sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Beach Breeze Case.png|80x60px|center|Beach Breeze MyPad]]
+|Beach Breeze Case
+|Reach Level 20
+|Free
+|-
+|[[File:Decorations Otter Companion.png|80x60px|center|Otter Companion]]
+|Otter Companion
+|Reach Level 25 - Pass exclusive
+|Free
+|-
+|[[File:Decorations Striped Sea Vase.png|80x60px|center|Striped Sea Vase]]
+|Striped Sea Vase
+|
+|{{$|125|PPT5}}
+|-
+|[[File:Decorations Aquatic Aquarium Register.png|80x60px|center|Aquatic Aquarium Register]]
+|Aquatic Aquarium Register
+|Reach Level 15 - Pass exclusive
+|Free
+|-
+|[[File:Decorations Shell Tip Jar.png|80x60px|center|Shell Tip Jar]]
+|Shell Tip Jar
+|
+|{{$|90|PPT5}}
+|-
+|[[File:Decorations Sea Glass Counter.png|80x60px|center|Sea Glass Counter]]
+|Sea Glass Counter
+|
+|{{$|210|PPT5}}
+|-
+|[[File:Decorations Nautical Fishing Crates.png|80x60px|center|Nautical Fishing Crates]]
+|Nautical Fishing Crates
+|
+|{{$|110|PPT5}}
+|-
+|[[File:Decorations Sea Shell Ornaments.png|80x60px|center|Sea Shell Ornaments]]
+|Sea Shell Ornaments
+|
+|{{$|100|PPT5}}
+|-
+|[[File:Decorations Tranquil Seagull.png|80x60px|center|Tranquil Seagull]]
+|Tranquil Seagull
+|
+|{{$|80|PPT5}}
+|-
+|[[File:Decorations Hanging Lifebuoy.png|80x60px|center|Hanging Lifebuoy]]
+|Hanging Lifebuoy
+|
+|{{$|90|PPT5}}
+|-
+|[[File:Decorations Ocean Dive Wall.png|80x60px|center|Ocean Dive Wall]]
+|Ocean Dive Wall
+|Reach Level 20 - Pass exclusive
+|Free
+|-
+|[[File:Decorations Vintage Sand Floor.png|80x60px|center|Vintage Sand Floor]]
+|Vintage Sand Floor
+|
+|{{$|120|PPT5}}
+|-
+|[[File:Decorations Bleached Stone Windows.png|80x60px|center|Bleached Stone Windows]]
+|Bleached Stone Windows
+|
+|{{$|210|PPT5}}
+|-
+|[[File:Decorations Seafloor Lights.png|80x60px|center|Seafloor Lights]]
+|Seafloor Lights
+|
+|{{$|140|PPT5}}
+|-
+|[[File:Decorations Sea Shell Chandelier.png|80x60px|center|Sea Shell Chandelier]]
+|Sea Shell Chandelier
+|Reach Level 10
+|Free
+|-
+|[[File:Decorations Jellyfish Table Set.png|80x60px|center|Jellyfish Table Set]]
+|Jellyfish Table Set
+|
+|{{$|170|PPT5}}
+|-
+|[[File:Decorations Oceanic Trinkets.png|80x60px|center|Oceanic Trinkets]]
+|Oceanic Trinkets
+|
+|{{$|75|PPT5}}
+|-
+|[[File:Decorations Otter Box.png|80x60px|center|Otter Box]]
+|Otter Box
+|Unlocked with Master pass purchase
+|$9.99
+|-
+|[[File:Decorations Otter Mascot.png|80x60px|center|Otter Mascot]]
+|Otter Mascot
+|Reach Level 10 - Pass exclusive
+|Free
+|}
+
+==== Exterior ====
+{| class="sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Bleached Stone Frame.png|80x60px|center|Bleached Stone Frame]]
+|Bleached Stone Frame
+|
+|{{$|240|PPT5}}
+|-
+|[[File:Decorations Seafloor Awning.png|80x60px|center|Seafloor Awning]]
+|Seafloor Awning
+|
+|{{$|125|PPT5}}
+|-
+|[[File:Decorations Hanging Sea Trinkets.png|80x60px|center|Hanging Sea Trinkets]]
+|Hanging Sea Trinkets
+|
+|{{$|130|PPT5}}
+|-
+|[[File:Decorations Playful Otter.png|80x60px|center|Playful Otter]]
+|Playful Otter
+|Reach level 30 - pass exclusive
+|Free
+|-
+|[[File:Decorations Wooden Beach Table Set.png|80x60px|center|Wooden Beach Table Set]]
+|Wooden Beach Table Set
+|
+|{{$|160|PPT5}}
+|-
+|[[File:Decorations Sand Bottles.png|80x60px|center|Sand Bottles]]
+|Sand Bottles
+|
+|{{$|50|PPT5}}
+|-
+|[[File:Decorations Seashell Doormat.png|80x60px|center|Seashell Doormat]]
+|Seashell Doormat
+|
+|{{$|75|PPT5}}
+|-
+|[[File:Decorations Shell Collection Bucket.png|80x60px|center|Shell Collection Bucket]]
+|Shell Collection Bucket
+|
+|{{$|10|PPT5}}
+|-
+|[[File:Decorations Coral Swing Chair.png|80x60px|center|Coral Swing Chair]]
+|Coral Swing Chair
+|
+|{{$|90|PPT5}}
+|-
+|[[File:Decorations Giant Conch Shell.png|80x60px|center|Giant Conch Shell]]
+|Giant Conch Shell
+|
+|{{$|90|PPT5}}
+|-
+|[[File:Decorations Lighthouse Posts.png|80x60px|center|Lighthouse Posts]]
+|Lighthouse Posts
+|
+|{{$|100|PPT5}}
+|-
+|[[File:Decorations Beach White Fence.png|80x60px|center|Beach White Fence]]
+|Beach White Fence
+|
+|{{$|60|PPT5}}
+|}
+
+==== Toppings ====
+{| class="sortable article-table"
+! scope="col" |Image
+! scope="col" |Item
+! scope="col" |Cost
+|-
+|[[File:Ingredients Scallop.png|80x60px|center|Scallop]]
+|Hire Scallop Buddy
+|{{$|600|PPT5}}
+|-
+|[[File:Ingredients Skins Coral Scallops.png|center|80x80px|Coral Scallops]]
+|Coral Scallops Topping Skin
+|Reach level 5 - pass exclusive
+|}
+
+==== Avatar customization ====
+{{Main|BakedIn app#Avatar customization}}
+{| class="sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! scope="col" |Cost
+|-
+|[[File:BakedIn Avatar Accessories Pearl Headband.png|center|60x60px|Pearl Headband]]
+|Pearl Headband
+|{{$|70|PPT5}}
+|-
+|-
+|[[File:BakedIn Avatar Accessories Head Fins Pearl Earrings.png|center|60x60px|Pearl Earrings]]
+|Head Fins and Pearl Earrings
+|{{$|70|PPT5}}
+|-
+|[[File:BakedIn Avatar Accessories Pearl Necklace.png|center|60x60px|Pearl Necklace]]
+|Pearl Necklace
+|{{$|70|PPT5}}
+|-
+|[[File:BakedIn Avatar Clothes Refreshing Camisole Top.png|center|60x60px|Refreshing Camisole Top]]
+|Refreshing Camisole Top
+|{{$|70|PPT5}}
+|-
+|[[File:BakedIn Avatar Hair Flowing Wavy Hair.png|center|60x60px|Flowing Wavy Hair]]
+|Flowing Wavy Hair
+|{{$|80|PPT5}}
+|}
+
+==== Resources ====
+{| class="sortable article-table"
+! scope="col" |Item
+! class="unsortable" scope="col" |Limit
+! scope="col" |Cost
+|-
+|{{$|10}}
+| -
+|{{$|20|PPT5}}
+|-
+|{{$|25}}
+|5
+|{{$|30|PPT5}}
+|-
+|{{$|3|PG}}
+|3
+|{{$|30|PPT5}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+=== Story ===
+<gallery spacing="small">
+File:Pizza Pass S5 Pebble introduces himself.png|[[Pebble]] introducing himself
+File:Pizza Pass S5 Pebble goodbye.png|[[Pebble]] saying goodbye to you
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+File:Pizza Pass S5 announcement.png|Announcement for the event
+File:Pizza Pass S5 announcement 2.png|Event begins
+File:Pizza Pass S5 decorations announcement.png|Deco promo
+File:Pizza Pass S5 game start screen.png|The game's start screen during the event
+File:Pizza Pass S5 Pass.png|Pizza Pass (Unfinished)
+File:Pizza Pass S5 story.png|Event in story tab
+File:Pizza Pass S5 story 2.png|Event story
+File:Pizza Pass S5 Ending Reminder.png|Ending reminder for the event
+File:Pizza Pass S5 ending.png|Event ends
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+File:Pizza Pass S5 Ollie in Sailor's outfit.png|[[Oliver Gaden]] wearing a sailor's outfit
+File:Pizza Pass S5 Customer in shell shirt.png|A customer wearing a t-shirt featuring shells and a starfish
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2026 events]]
+[[Category:Pizza Pass]]

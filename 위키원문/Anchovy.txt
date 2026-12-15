@@ -1,0 +1,95 @@
+TITLE: Anchovy
+TS: 2026-10-14T18:50:07Z
+{{Ingredient
+| title = Anchovy
+| image = <gallery>
+Ingredients Anchovy.png|Single
+Ingredients Skins Hatchovies.png|Skin 1
+Ingredients Skins Skeletal Anchovy.png|Skin 2
+Ingredients Skins Rocket Anchovy.png|Skin 3
+Ingredients Skins Ribbon Anchovy.png|Skin 4
+Ingredients Skins Scissor Anchovy.png|Skin 5
+Ingredients Anchovy-Box.png|Box
+Recipe Anchovy.png|Recipe
+</gallery>
+| name = Anchovy
+| type = Meat
+| type2 = Seafood
+| type3 = Stinky
+| unlocked = [[Chapter 2]]
+| cost_to_unlock = {{$|125}}
+| value = {{$|3.20}}/pizza
+| cost = {{$|2.88}}/pizza
+| previous = [[Pineapple]]
+| next = [[Ham]]
+}}
+'''Anchovy''' is a [[:Category:Meats|Meat]] and [[:Category:Seafood|Seafood]] [[Ingredients|ingredient]] unlocked in [[Chapter 2]].
+
+== Acquisition ==
+Anchovy becomes available for {{$|125}} in the '''Toppings''' section of the shop on Night 28, one day after meeting the [[Stewards of Sacred Ingredients]].
+
+== Pricing ==
+* Costs {{$|2.88}} per pizza ({{$|0.16}} a piece).
+* Sells for {{$|3.20}} per pizza.
+
+== Upgrade ==
+The '''Anchovy Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image
+! Name
+! Initial release
+! Also included
+|-
+|[[File:Ingredients Skins Hatchovies.png|80x60px|center|Hatchovies]]
+|Hatchovies
+|[[Winter Festival (2023)]] - '''Frosty Topping Skins'''
+|[[Pepperoni]], [[Basil]]
+|-
+|[[File:Ingredients Skins Skeletal Anchovy.png|80x60px|center|Skeletal Anchovy]]
+|Skeletal Anchovy
+|[[Monster Mash (2024)]] - '''Spooky Topping Skins'''
+|[[Garlic]], [[Sliced Tomato]]
+|-
+|[[File:Ingredients Skins Rocket Anchovy.png|80x60px|center|Rocket Anchovy]]
+|Rocket Anchovy
+|[[Women's Day Mini Event (2025)]] - '''Space Topping Skins'''
+|[[Eggplant]], [[Jalapeno]]
+|-
+|[[File:Ingredients Skins RIbbon Anchovy.png|80x60px|center|Ribbon Anchovy]]
+|Ribbon Anchovy
+|[[Little Ovenists Event (2026)]] - '''Curioser Topping Skins'''
+|[[Garlic]], [[Ham]]
+|-
+|[[File:Ingredients Skins Scissor Anchovy.png|80x60px|center|Scissor Anchovy]]
+|Scissor Anchovy
+|[[Monster Mash (2026)]] - '''Scaredy Topping Skins'''
+|[[Basil]], [[Shrimp]]
+|}
+
+== Related events ==
+* [[Anchovy Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Trivia ==
+*One of the orders for this topping references a lyric to ''Under the Sea'', a song in the Disney movie ''[[Wikipedia:The Little Mermaid (1989 film)|The Little Mermaid]]''. When you ask "What?" in response to the order, the customer will reply that they have a little mermaid at home.
+*There are two orders that are references to the Nickelodeon animated TV show ''[[Wikipedia:SpongeBob SquarePants|SpongeBob SquarePants]]'':
+**One order is a reference to a quote said by Mr. Krabs in the very first episode (''Help Wanted''). Asking "What?" and the customer will reply with "ANCHOVIES!!!".<ref>[https://www.imdb.com/title/tt0707293/characters/nm0000317 Mr. Krabs' quotes in ''SpongeBob SquarePants''] at IMDb</ref>
+**Another order is a reference to the first lyric to the show's theme song.
+
+== References ==
+<references/>
+
+{{Navbox ingredients}}
+
+[[Category:Meats]]
+[[Category:Seafood]]
+[[Category:Stinky ingredients]]
+[[Category:Chapter 2 ingredients]]
+[[fr:Anchois]]
+[[id:Ikan Teri]]

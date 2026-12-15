@@ -1,0 +1,40 @@
+TITLE: Anne
+TS: 2026-08-03T18:55:17Z
+{{stub}}
+{{Character
+| title = Anne
+| image = Character Profile Anne.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Female
+| relationships = *[[Donny]] (husband)
+*[[Kevin]] (son)
+*[[Flora]] (daughter-in-law)
+*[[Bruce]] (Flora's father)
+*[[Jasmine]] (Flora's sister)
+| likes =
+| dislikes =
+| affiliation = 
+| occupation = 
+| allies =
+| enemies = 
+| appearances = [[Valentine's Day Event (2024)]]
+[[Valentine's Day Event (2025)]]
+| height = }}
+'''Anne''' is [[Kevin]]'s mother and [[Donny]]'s wife. She was introduced in the [[Valentine's Day Event (2024)|2024 Valentine's Day]] [[event]].
+
+== Appearance ==
+Anne is a woman of average height with fair skin tone. She has a round face, small eyes, thick, light-brown eyebrows, and rosy cheeks. She has medium-length, light brown hair, extending to her shoulders. She wears a purple dress and transparent, diamond-shaped earrings.
+
+== Plot ==
+=== [[Valentine's Day Event (2024)]] ===
+Anne first appeared in the second wedding level, right after her husband made his order.
+
+== Gallery ==
+<gallery spacing="small">
+Valentine's Day 2024 Anne in venue.png|Anne's first appearance in the 2024 Valentine's Day event
+</gallery>
+[[Category:Event characters]]
+[[Category:Valentine's Day]]

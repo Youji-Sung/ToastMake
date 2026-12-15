@@ -1,0 +1,26 @@
+TITLE: Anchovy Festival
+TS: 2026-07-25T21:16:44Z
+{{stub}}
+{{Chapter event
+| image = Chapter 2 Events Anchovy Festival.png
+| occurs = [[Chapter 2]], Days 25-27
+| requires = [[Anchovy]]
+| prev = [["O" Festival]]
+| next = [[Basil Festival]]
+}}
+The '''Anchovy Festival''' is a [[:Category:Chapter events|chapter event]] in [[Chapter 2]], the first of the chapter. It happens after the player has purchased the [[Anchovy]] topping.
+
+In this festival customers will order any pizzas with [[Anchovy]] on them. You must also complete the [[Stewards of Sacred Ingredients|Anchovy Steward]]'s [[List of orders#Anchovy Steward|trial]] at the beginning of the day.
+
+== Theme ==
+[[File:Chapter 2 Events Anchovy Festival decor.jpg|right|200px]]
+Blue and gray streamers are installed on the ceiling while a poster depicting anchovies is taped to the storefront window.
+
+== See also ==
+* [[Basil Festival]]
+* [[Wheat Festival]]
+* [[Pork Festival]]
+* [[Pineapple Festival]]
+* [[Hawaiian Festival]]
+
+[[Category:Chapter events]]

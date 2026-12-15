@@ -1,0 +1,172 @@
+TITLE: Walkthrough:Chapter 2
+TS: 2025-11-12T02:39:56Z
+<!--
+Note: Walkthroughs are not meant to go into detail about the story. Do not include story details unless mentioning them leads to a reward, achievement, or specific ending. Story details can instead be included in the appropriate sections of character pages.
+-->
+{{WNAV|Walkthrough:Chapter 1|Walkthrough:Chapter 3}}
+
+This is a walkthrough for [[Chapter 2]] in ''[[Good Pizza, Great Pizza]]''.
+
+In this chapter, the story follows the events of [[Chapter 1]]. You will meet the [[Stewards of Sacred Ingredients]], whose headquarters will replace [[Alicante]]'s across the street, [[Peppertiti]], with a return appearance by [[Rufus Goldworthy]].
+
+New [[ingredients]] in this chapter are [[Pesto Sauce]], [[Wheat Dough]], [[Bacon]], [[Pineapple]], [[Anchovy]], [[Ham]] and [[Basil]].
+
+The [[Landlord]] will acquaint you with a new app on the [[MyPad]], [[Pie Chart app|Pie Chart]], which will affect the amount paid for [[Profit|rent]].
+
+== Festivals ==
+There are six topping festivals scheduled in this chapter. Like the festivals from Chapter 1, during each festival there is a higher chance of customers ordering pizzas with certain toppings.
+
+* [[Anchovy Festival]]: [[Anchovy]] becomes available for {{$|125}} You will need it for the Anchovy Steward's trial.
+* [[Basil Festival]]: [[Basil]] becomes available for {{$|125}} . You will also need [[Mushroom]], [[Olive]], [[Onion]] and [[Bell Pepper]] from Chapter 1 for the Basil Steward's trial.
+* [[Pork Festival]]: [[Bacon]] and [[Ham]] become available for {{$|115}} and {{$|125}}, respectively. You will also need [[Pepperoni]] and [[Sausage]] from Chapter 1 for the Pork Steward's trial.
+* [[Wheat Festival]]: [[Wheat Dough]] becomes available for {{$|115}} . You will need it for the Wheat Steward's trial.
+* [[Pineapple Festival]]: [[Pineapple]] becomes available for {{$|115}}. You will also need [[Olive]], [[Bell Pepper]] and [[Eggplant]] from Chapter 1 for the Pineapple Steward's trial.
+* [[Hawaiian Festival]]: Use the previously unlocked [[Pineapple]] and [[Ham]] toppings, plus [[Wheat Dough]] and [[Mushroom]] for Peppertiti's trial.
+
+== Main story ==
+=== Steward trials and Peppertiti ===
+==== Introduction ====
+The first meeting with the Stewards, who order a pizza to test your skills, happens on Day 23:
+
+{{quote|The saucesayers have foreseen a transcendent za, so we intend to test you with trials of talent and taste. But for now, we want three pies. One plain. One vegetarian. One with meat.}}
+
+Make them three pizzas<ref name="steward-meeting-1">I. Sauce + Cheese<br>II. Sauce + Cheese + Pepperoni + Sausage<br>III. Sauce + Cheese + Mushroom + Olive + Onion + Bell Pepper + Eggplant</ref> with the ingredients you have unlocked. They want one cheese pizza; one cheese pizza with Pepperoni and Sausage; and one cheese pizza with Mushroom, Olive, Onion, Bell Pepper and Eggplant.
+
+The following day, the first steward will return alone:
+
+{{quote|I am a saucesayer. Make me a pizza that reveals your destiny.}}
+
+There are no ingredient requirements for this order, so you can make them any pizza you'd like.
+
+That night, '''Anchovy''' will become available for {{$|125}}. You will need to purchase it to continue the story.
+
+==== Anchovy Steward ====
+The Anchovy Steward will return during the Anchovy Festival (a few days after unlocking Anchovy):
+
+{{quote|Some believe that your pizza was foretold by the saucesayers. I think there's something fishy about you... and I want you to prove it.}}
+
+Make their order,<ref name="steward-4">(None) + (Sauce + Anchovy)</ref> half sauce + anchovy and half nothing else, to pass the trial and complete the '''Something Fishy''' achievement for {{$|1|PG}}.
+
+After passing the trial, '''Basil''' will become available for {{$|125}}. You will need to purchase it to continue the story.
+
+==== Basil Steward ====
+The Basil Steward will return during the Basil Festival (a few days after unlocking Basil):
+
+{{quote|Group ingredients that grow in the ground and that hang above the soil. And I hate pineapples.}}
+
+Make their order,<ref name="steward-1">Sauce + Cheese + (Mushroom + Onion) + (Olive + Bell Pepper + Basil + Eggplant)</ref> a cheese pizza with half Mushroom and Onion on one side, and half Olive, Bell Pepper, Basil, and Eggplant on the other side, to pass the trial and complete the '''Pizza of Peace''' [[List of achievements|achievement]] for {{$|1|PG}}.
+
+After passing the trial, '''Bacon''' and '''Ham''' will become available for {{$|115}} and {{$|125}}, respectively. You will need to purchase both to continue the story.
+
+==== Pork Steward ====
+The Pork Steward will return during the Pork Festival (a few days after unlocking Bacon and Ham):
+
+{{quote|Saddle up, buckaroo, I reckon you've slung your fair share of pies, but if'n you're tough tootin' enough for my trial, I'm gonna need to see a mighty meat pie.}}
+
+Make their order,<ref name="steward-5">Sauce + Cheese + Pepperoni + Sausage + Bacon + (Ham)</ref> a cheese pizza with Pepperoni, Sausage and Bacon on both sides and Ham on one side only, to pass the trial and complete the '''Saddle Up, Buckaroo''' achievement for {{$|1|PG}}.
+
+After passing the trial, '''Wheat Dough''' will become available for {{$|115}}. You will need to purchase it to continue the story.
+
+==== Wheat Steward ====
+The Wheat Steward will return during the Wheat Festival (a few days after unlocking Wheat Dough):
+
+{{quote|...}}
+
+Make their order,<ref name="steward-3">Wheat Dough + Sauce + Cheese</ref> a cheese pizza on Wheat Dough, to pass the trial and complete the '''...''' achievement for {{$|1|PG}}.
+
+After passing the trial, '''Pineapple''' will become available for {{$|115}}. You will need to purchase it to continue the story.
+
+==== Pineapple Steward ====
+The Pineapple Steward will return during the Pineapple Festival (a few days after unlocking Pineapple):
+
+{{quote|If your pizzas are truly elite, prepare me a pie that is totally fruity.}}
+
+Make their order,<ref name="steward-2">Sauce + Olive + Bell Pepper + Pineapple + Eggplant</ref> a pizza with Sauce, Olive, Bell Pepper, Pineapple and Eggplant, to pass the trial and complete the '''All the Fruit, Hold the Meat''' achievement for {{$|1|PG}}.
+
+==== Final Steward ====
+The final Steward will return a few days later during the Hawaiian Festival:
+
+{{quote|My partners report that you have passed all the trials, but the saucesayers foresaw a transcendent za.}}
+
+There are no ingredient requirements for this order, so you can make them any pizza you'd like. Regardless of what you make for them, their dialogue will still be the same. Completing this order will complete the '''Transcendent Za''' achievement for {{$|1|PG}}.
+
+==== Peppertiti ====
+Peppertiti will show up a couple times throughout the chapter: once during the Pineapple Festival and again during the Hawaiian Festival. Her last visit will be the day after the final festival:
+
+{{quote|Risen up from earth's decay and sun's radiant nectar required<br>Death's repose cannot be savored without sweet slice of life.<br>Two sides balanced and made whole.}}
+
+Make her order,<ref name="peppertiti">Wheat Dough + Sauce + Cheese + (Mushroom) + (Pineapple)</ref> a cheese pizza on Wheat Dough with half Mushroom and half Pineapple, to fulfil the prophecy and complete the '''Two Sides Balanced''' achievement for {{$|1|PG}}. You will also receive the '''Pizzaria Protector''' to display on the counter.
+
+== Side story ==
+=== Rufus Goldworthy ===
+Rufus will return to the shop:
+
+{{quote|Hello again, I know this is an odd request, but could you give me a pizza on the house?"<br>"I'm not begging for food. Just collecting data for an app idea I came up with recently. Any pizza would work fine.}}
+
+The free pizza and later first investment are optional and do not significantly affect later outcomes. You will need to invest {{$|150}} in his second startup to receive the final {{$|340}} reward from him, alongside the ZaZoom Poster. If you do not invest in his second business, which is later revealed to be the [[ZaZoom app|Zazoom delivery app]], it will still be accessible in Chapter 3.
+
+Like his orders in Chapter 1, you can make him any pizza you'd like.
+
+==== First investment ====
+Rufus will return with good news if you gave him a pizza:
+
+{{quote|I've hit a major breakthrough, thanks to your delicious donation! I just need 100.00 in cash, and Pizzapedia will finally get its worldwide release!}}
+
+Otherwise, he will struggle more, but still manage to mostly finish Pizzapedia.
+
+{{Quote|Well, it wasn't easy. I didn't get as much data as I would have liked, but Pizzapedia is almost done. All I need is 100.00 in cash to finish it up.}}
+
+Giving him {{$|100}} is optional at this point, and does not materially affect later outcomes of this story.
+
+==== Repayment ====
+It seems Rufus's app wasn't well-received:
+
+{{quote|I'm sorry, but the app hasn't been doing so well. This is only half of what you gave me, but I'll pay you back someday.}}
+
+You can choose to take the {{$|50}}, although he will mention that he now needs to find a place to sleep. If you choose to let him keep it, he will thank you for your generosity and be relieved that he doesn't have to skip meals.
+
+==== Second investment ====
+Rufus will return with an idea that he's certain will do great:
+
+{{quote|Look, I know you have no reason to trust me. But I came up with another idea, and it's gold. I just need... 150.00 in cash to get it going.}}
+
+Give him {{$|150}} for this investment and you will receive the '''ZaZoom Poster''' to display in the shop.
+
+==== Final repayment ====
+Rufus will come to the shop a final time:
+
+{{quote|Hey, remember me? I can't thank you enough. I might have still been living on the streets without your help. Please, allow me to pay it forward.}}
+
+He will give you {{$|340}} for helping to get his app launched, though the reward is reduced to {{$|290}} if you accepted his {{$|50}} from earlier.
+
+== Conclusion ==
+This chapter's events are not fixed and completion time will vary player to player. Once all the Stewards' trials have been completed along with Peppertiti's, [[Chapter 3]] should trigger.
+
+== Rewards ==
+* {{$|50}} from Rufus Goldworthy <small>(optional)</small>.
+* {{$|340}} from Rufus Goldworthy ({{$|290}} if you invested in his first app and took the {{$|50}} offered earlier)
+* Pizzaria Protector
+* ZaZoom Poster
+
+== Related achievements ==
+* Pizza of Peace - {{$|1|PG}}
+* All the Fruit, Hold the Meat - {{$|1|PG}}
+* ... - {{$|1|PG}}
+* Something Fishy - {{$|1|PG}}
+* Saddle Up, Buckaroo - {{$|1|PG}}
+* Transcendent Za - {{$|1|PG}}
+* Two Sides Balanced - {{$|1|PG}}
+* Toppings for Days III - {{$|1|PG}}
+
+== List of orders ==
+{{Main|List of orders}}
+<references />
+
+== See also ==
+{{Guide list}}
+
+{{WNAV|Walkthrough:Chapter 1|Walkthrough:Chapter 3}}
+
+[[Category:Walkthroughs]]
+[[Category:Chapter 2]]
+[[pt-br: Tutorial:Capítulo 2]]

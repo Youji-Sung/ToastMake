@@ -1,0 +1,37 @@
+TITLE: Police Officer
+TS: 2025-03-09T03:03:20Z
+{{Character
+| title = Police Officer
+| image = Character Profile Police Officer.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = 
+| likes =
+| dislikes =
+| affiliation = 
+| occupation = Law Enforcement
+| allies = [[Nasir|Nasir Amin]]
+| enemies = [[Deep Dish Gang]]
+| appearances = 
+| height = 
+}}
+
+The '''Police Officer''' is character that appears under special circumstances and may not appear for everyone.
+
+== Appearance ==
+The Police Officer has general police clothes consisting of a white shirt under a blue jacket with a black tie, a blue and yellow cap, and sunglasses.
+
+He is a serious and tall man with a big face and ears, a regular nose, and a moustache.
+
+== Plot ==
+After the player gets burgled by the [[Deep Dish Gang]] for not repairing the locks, the Police Officer will appear to inform the player that the thieves stole 10% of the total funds.
+
+== Gallery ==
+<gallery hideaddbutton="true" spacing="small">
+Police Office Statement.png|The Police Officer giving the statement about the stolen funds.
+</gallery>
+
+[[Category:Minor characters]]

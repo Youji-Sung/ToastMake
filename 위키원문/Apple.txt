@@ -1,0 +1,37 @@
+TITLE: Apple
+TS: 2026-11-23T12:13:38Z
+{{Ingredient
+| title = Apple
+| image = <gallery>
+Ingredients Apple.png|Default
+Ingredients Skins Apple Rose.png|Skin
+Ingredients Apple-Box.png|Box
+Recipe Apple.png|Recipe
+</gallery>
+| type = Fruit
+| unlocked = [[Pizza Pass - Season 4]]
+| cost_to_unlock = Free
+| value = {{$|5.40}}/pizza
+| cost = Free (via [[garden]]ing)<br/>{{$|4.86}}/pizza
+| previous = [[Peach]]
+| next = [[Scallop]]
+| name = Apple
+}}
+'''Apple''' is a [[:Category:Fruits|fruit]] [[Ingredients|ingredient]] introduced in [[Pizza Pass - Season 4]]. It is the thirty-first topping in the game.
+
+== Acquisition ==
+Apples are first introduced the night [[Pizza Pass - Season 4]] starts by [[Charlotte Pie]], who decides to share some from her orchard with you, only to forget them. On her visit, the topping becomes available temporarily. She then brings 100 apples the next day, and another 100 the following day.
+
+Apples are unlocked permanently once you reach level 30 of Pizza Pass or if you purchase either the '''Chef Pass''' or '''Master Pass'''. Its Autobuddy can be bought in the Pass Shop for {{$|600|PPT4}}. When you permanently unlock them, Charlotte will come to your pizzeria and gives you 100 apples.
+
+== Topping skin ==
+{| class="article-table"
+!Image
+!Name
+!Initial release
+|-
+| [[File:Ingredients Skins Apple Rose.png|center|80x80px|Apple Rose]] || Apple Rose || [[Pizza Pass - Season 4]] - '''Chef Pass''' and '''Master Pass'''
+|}
+{{Navbox ingredients}}
+[[Category:Fruits]]
+[[Category:Missable ingredients]]

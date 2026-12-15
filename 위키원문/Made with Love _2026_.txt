@@ -1,0 +1,407 @@
+TITLE: Made with Love (2026)
+TS: 2026-05-26T01:31:24Z
+The 2026 Mother's Day Event is an event available from May 6 (12:00 AM) to May 19, 2026 (11:59 PM) local time.<ref name=":0">[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1sojhcg/something_special_is_cooking_this_mothers_day/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Mother's Day Event announcement (Reddit)]</ref> It will be released in version 5.50.<ref name=":0" />
+
+== Story ==
+
+=== Synopsis ===
+Meet [[Sasha]], a busy mom on a mission to find the perfect recipe for her son, [[Luca]].
+
+=== Plot summary ===
+Sasha and her son, Luca stop by your pizzeria and introduces themselves. While ordering pizza, Luca suggests [[pineapple]], but Sasha suggests [[pepperoni]] instead because it is high in sugar. Sasha hints at needing help with something later and leaves.
+
+During Sasha's next visit, she asks for help in decoding her mom's cookbook, specifically the pepperoni pizza, because she heard Luca mumbling about it in his sleep. It is the only recipe she can't get right. You agree to help her and make a pepperoni pizza after reading the recipe book. After trying the pizza, Sasha says its close, but she can't figure out what's missing. She leaves and continues to look.
+
+[[Oliver Gaden|Oliver]] and Luca visit the next day and before Oliver can finish his pizza fact, Luca interrupts him and tells him to save it for [[Pizza News Network|PNN]]. Oliver tells you that he has learned that Luca is never allowed a sweet pizza so he is on a mission to order him one in secret. Luca refuses and says it will make his mom sad so they order a pepperoni and [[sausage]] pizza instead.
+
+Sasha and Luca visit again at the end of the day and requests to help her solve other recipes in the cookbook, hoping it will  give a hint. Luca starts to say he may know the ingredient before his mom interrupts and tells him to sit in the pizzeria. Luca sits in your pizzeria as you solve the stain covered ingredient. The secret ingredient is below:
+
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show spoilers" data-collapsetext="Hide spoilers">The secret ingredient is [[garlic]].</div>
+<br>
+Luca comes again late at night. He says his mom is working late at night again. He admits that sometimes he pretends to be asleep so she checks on him. he says she always smells like sweet tomato sauce so he knows. He continues saying he tried to tell her something about the cookbook during the previous day, but she was busy so he will be patient. He hurries home before his mom gets home to check on him.
+
+The next night Sasha comes back to tell you she needs help because [[Ms. Ferrara]], a food critic, is visiting her shop this week and she can't "mess this up...the shop really needs it." She requests help to remake her mom's [[mushroom]] pizza, but she needs help figuring out what the two missing ingredients are. The ingredients are listed below:
+
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show spoilers" data-collapsetext="Hide spoilers">The secret ingredients are [[Sausage]] and [[Bell Pepper]].</div>
+<br>
+After giving the pizza to Sasha, she thanks you again and wonders if she ever went to Doughland with her mom based on the note she put in the cookbook. She admits she would never do this to Luca, but she is repeating her mom's steps because she is too busy.
+
+Oliver and Luca stop by again and announces a plan: Operation Mother's Day. Luca says he wants to make his grandma's pepperoni pizza for his mom. He wants to try something he learned asks to borrow the book for the day. Meanwhile, Oliver has a binder filled with decoration plans and schedule. They order another pepperoni and sausage pizza. They come back at the end of the day and return the book without getting caught by Sasha. Luca tells you he found a bottle hidden in the medicine cabinet and says his mom never uses it around him because they eat the same food she he doesn't feel left out. He doesn't want to try it out since it was hidden. They leave as it's getting late.  
+
+Sasha stops by on her way home and admits she has tried every ingredient to make the pepperoni pizza with no luck. She says working through the recipes reminds her of her mom. However, she will not give up. She apologizes to you for unloading all the stress and thanks you for listening
+
+The next day, Oliver and Luca come in to decorate the whole shop. Luca asks for the cookbook again and compares the drawing of a bottle to the one he found at home. He believes it is sugar. He not allowed to eat it, but asks you to try to use it in the sauce ({{Icon|Made with Love special sauce and sugar.png}}) on a pepperoni pizza. After receiving it, Luca says it smells exactly how like his grandma's pizza. Oliver says it's the best pizza he has ever had.
+
+Later, Sasha frantically comes to your pizzeria after Oliver tells her Luca was in an emergency situation, only to be surprised by their plans. Luca wishes his mom a happy Mother's Day and presents her the pepperoni pizza they made. Sasha realizes that it is sugar in the pizza. Luka admits he found the bottle while playing hide and seek and reassures his mom that she can have grandma's pizza if she wants to even though he cannot. Sasha praises Luca for being the smartest kid and thanks you for helping her with the cookbook.
+
+Sasha and Luca visit one last time to thank you again. Luca says his mom taught him how to make pizza last night and that it was fun, however Sasha says her kitchen "now looks like a crime scene". She continued to say that she will take Luca to Doughland just as she promised and gifts you a [[MyPad]] case before leaving. 
+
+== List of orders ==
+{{Main|List of orders#Mother's Day (2026)}}
+
+== Gameplay ==
+
+=== Cookbook ===
+Help Sasha unlock the secret ingredients to her mom's cookbook ({{Icon|Sasha's Cookbook.png}}), located on the bottom left corner during a story moment. You are provided a recipe book containing different recipes in each section. Read through the notes on the corresponding recipe to receive tips about the correct ingredients. A hint can be provided by spending {{$|2|PG}}. 
+
+{| class="article-table
+!'''Recipe''' 
+'''Number'''
+!'''Mom's notes'''
+!'''Sasha's notes'''
+!'''Recipe'''
+|-
+|I
+|
+* "Margherita. Classic, fine. Gio says it should announce itself... the smell, before you even see it. He's probably right. Hate admitting that. Trying a few things this week.
+* "Durian: Tried once. The dog left. Took the chair with him. Sashka made a crying...or laughing noise? Couldn't look. Won't revisit for awhile."
+* Anchovy: Smells ...promising? Looks like something horribly wrong. Clearly tastes like it's angry at the other ingredients."
+* "Cheese, Basil and [Blank]. Looks unassuming. Then the smell of it hits the whole room. Stings and stinks just enough to notice its unmistakable presence. Gio was right again. DO NOT tell him this was right."
+|
+* "Who puts durian on a pizza? Mama and me apparently. Need a moment. Whew!"
+* Something spilled on this page. What was the ingredient name? Can't read. Look at Mama's experiments before to narrow it down."
+|
+<div class="mw-collapsible mw-collapsed" data-expandtext="Show Spoilers" data-collapsetext="Hide Spoilers>Sauce + Cheese + Basil + Garlic</div>
+|-
+|II
+|
+* "Trial 1: Pesto pizza. Slightly oily, added green herbs and Garlic. Smelled exactly right. Taste was a no-no. Sharp, bitter, burnt. Maybe something the oven does to it? Back to the drawing board."
+* "Trial 8: Less herbs this time. Same bitterness. Ugh! Giorgio says I am thinking too hard. He should think harder."
+* Trial 63: Same bitterness. Same moment. Whatever the heat does to it. I cannot stop it. Leaving one alone. Maybe I'll be back. Probably not. 
+|
+* "Ha. The temperature. High heat turns those herbs bitter. You were hitting the same wall every time and didn't know why. I got it on the first try. Mama, you should be proud of me. 
+* Mm-mm! Works every time now. Tomato base. Cheese. Pepperoni. Temperature consistent throughout. No bitterness. Luca is so sick of this recipe ...Understandably."
+|
+|-
+|III
+|
+* "Ham and Olive: make this when life is simple and you want it to stay that way. Olives go on top of the cheese, not under. Under they vanish. The whole point of an olive is that you can see it's there. Some things in life need to be predictable."
+* "Sashka asks for this one by name now. She points at the counter and says "owive". She's three. Ha!"
+|
+* "I don't remember this. I was three! But I did make this for Luca after his check-up, didn't explain why, and he ate four slices without saying anything. I think I have this recipe down, Mama."
+|
+|-
+|IV
+|
+* "Critic coming Thursday. A fancy lady. Cannot get this wrong. Build on Mushroom: something to compliment the quiet, steady, and earthy qualities. Maybe Anchovy an d Olive? Nevermind. Both strong, both salty. Will drown in embarrassment if served."
+* "Second pairing. Pepperoni and Bell Pepper: Bold and colorful, but the mushroom disappeared again. Too much pepperoni personality. Too loud. Critic should notice the cooking, not the show."
+* "Last pair before bed, Sashka, I promise. One is chunkier, confident, runs a little salty. Doesn't need to explain itself. The other is crisp, slightly sweet, comes in many colors, but I picked green. They don't echo the mushroom. They answer it. This is the one."
+* "Past midnight. Should sleep. Haven't taken Sashka to the Doughland Park. Kept putting it off. She hasn't asked again because she knows better than to ask again. After tomorrow, when this is done, we'll go. Just the two of us. She deserves a proper day. This note will hold me to it."
+|
+* "Crossed out. All of them, one after another. Can you see you getting frustrated, Mama. Every pair just picked a fight with the mushroom. I feel like one of the four ingredients from the past trials is correct... But what's the other one?"
+* "No names anywhere. Just how they felt. Chunky. Many colors. Always made us work for it, Mama."
+* "Did we ever go?"
+|<div class="mw-collapsible mw-collapsed" data-expandtext="Show Spoilers" data-collapsetext="Hide Spoilers>Sauce + Cheese + Sausage + Mushroom + Bell Pepper</div>
+|-
+|V
+|
+* "Pepperoni. Made this three hundred times. Know it by heart. Especially the sauce. Don't touch the sauce, Gio, Sashka would agree. She's eaten it exactly two hundred fifty nine times of those times. Some recipes don't need improving. I said what I said."
+* "Drew it instead of writing it. Too specific to name. A little goes a long way. Dumped the whole thing on first try ...felt like chewing sand. A bit embarrassing for a Master Ovenist. Has its own container. This note is a good reminder."
+* "I write small if I'm not sure what I should be writing. This is one of those times."
+|
+* "More tomatoes. Wrong. Less garlic. Wrong. Balsamic, Wrong. Longer cook. Wrong. Olive oil. Wrong. Onion. Wrong. Pepper. Wrong. Anger. Wrong. Love. Wrong. Twenty times, Mama. What did you put in the sauce?" 
+* "I circled everything twice in the little note... What are you dumping? More tomatoes, garlic, balsamic, longer cook times? Everything has a container, Mama. Every time. Still not right. Something's here and it's laughing at me."
+|Sauce + Cheese + Pepperoni
+|}
+
+=== Event Quests ===
+There are three activities available during the span of the event: serve 30 happy customers, use 4 Oven Boosts, and complete 4 daily [[Quest app|quests]].
+{| class="article-table"
+!'''Level'''
+!'''Serve 30 Happy Customers'''
+!'''Use 4 Oven Boosts'''
+!'''Complete 4 Daily Quests'''
+|-
+|1
+|{{$|2|OT}}
+|{{$|3|OT}}
+|{{$|2|OT}}
+|-
+|2
+|{{$|50}}
+|{{$|75}}
+|{{$|75}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|70}}
+|{{$|100}}
+|{{$|100}}
+|-
+|5
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Beary Important Calender.png}} '''Beary Important Calendar'''
+|-
+|6
+|{{$|4|PT}}
+|{{$|5|PT}}
+|{{$|5|PT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|90}}
+|{{$|120}}
+|{{$|120}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Bedtime Story Vase.png}} '''Bedtime Story Vase'''
+|}
+
+== Decorations ==
+{{Main|Decorations}}
+
+=== New items ===
+
+==== Interior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Information
+! scope="col" |Cost
+|-
+|[[File:Decorations Shiny Confetti Balloons.png|80x60px|center|Shiny Confetti Balloons]]
+|Shiny Confetti Balloons
+|Rare item
+|{{$|4000}}
+|-
+|[[File:Decorations Elegant Bellflower Lights.png|80x60px|center|Elegant Bellflower Lights]]
+|Elegant Bellflower Lights
+|Rare item
+|{{$|4700}}
+|-
+|[[File:Decorations Sweet Checkered Floor.png|80x60px|center|Sweet Checkered Floor]]
+|Sweet Checkered Floor
+|
+|{{$|800}}
+|-
+|[[File:Decorations Spring Antique Wall.png|80x60px|center|Spring Antique Wall]]
+|Spring Antique Wall
+|
+|{{$|650}}
+|-
+|[[File:Decorations Tulip Vase Centerpiece.png|80x60px|center|Tulip Vase Centerpiece]]
+|Tulip Vase Centerpiece
+|
+|{{$|9|PG}}
+|-
+|[[File:Decorations Woven Tip Jar.png|80x60px|center|Woven Tip Jar]]
+|Woven Tip Jar
+|
+|{{$|10|PG}}
+|-
+|[[File:Decorations Sunflower Bunch.png|80x60px|center|Sunflower Bunch]]
+|Sunflower Bunch
+|
+|{{$|18|PG}}
+|-
+|[[File:Decorations Teal Flower Rack.png|80x60px|center|Teal Flower Rack]]
+|Teal Flower Rack
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Honey Glow Chandelier.png|80x60px|center|Honey Glow Chandelier]]
+|Honey Glow Chandelier
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Mama's Dish Rack.png|80x60px|center|Mama's Dish Rack]]
+|Mama's Dish Rack
+|
+|{{$|340}}
+|-
+|[[File:Decorations Flowery Drapes.png|80x60px|center|Flowery Drapes]]
+|Flowery Drapes
+|
+|{{$|350}}
+|-
+|[[File:Decorations Garden Ivy Stand.png|80x60px|center|Garden Ivy Stand]]
+|Garden Ivy Stand
+|
+|{{$|600}}
+|-
+|[[File:Decorations Orange Round Set.png|80x60px|center|Orange Round Set]]
+|Orange Round Set
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Fluffy Moss Counter.png|80x60px|center|Fluffy Moss Counter]]
+|Fluffy Moss Counter
+|
+|{{$|1250}}
+|-
+|[[File:Decorations Honey Bear Frame.png|80x60px|center|Honey Bear Frame]]
+|Honey Bear Frame
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Beary Important Calender.png|80x60px|center|Beary Important Calender]]
+|Beary Important Calender
+|
+* Serve 150 happy customers
+* Use 20 oven boosts
+* Complete 20 quests
+|Free
+|-
+|[[File:Decorations Bedtime Story Vase.png|80x60px|center|Bedtime Story Vase]]
+|Bedtime Story Vase
+|
+* Unlock '''[[Vase]]''' [[Upgrades|upgrade]]
+* Serve 300 happy customers
+* Use 40 oven boosts
+* Complete 40 quests
+|Free
+|-
+|[[File:Decorations Daisy Bunch Case.png|80x60px|center|Daisy Bunch Case]]
+|Daisy Bunch Case
+|Finish the event story
+|Free
+|-
+|[[File:Decorations Bubble Bath Bears.png|80x60px|center|Bubble Bath Bears]]
+|Bubble Bath Bears
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Beary Cozy Register.png|80x60px|center|Beary Cozy Register]]
+|Beary Cozy Register
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Full Bloom Topping Skins.png|80x60px|center|Full Bloom Topping Skins]]
+|Full Bloom Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Blooming Bear Set.png|80x60px|center|Blooming Bear Set]]
+|Blooming Bear Set
+|In-app purchase
+|US$6.99
+|}
+
+==== Garden ====
+{| class="sortable article-table"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Bear Track Pathway.png|80x60px|center|Bear Track Pathway]]
+|Bear Track Pathway
+|
+|{{$|18|PG}}
+|-
+|[[File:Decorations Floral Side Nook.png|80x60px|center|Floral Side Nook]]
+|Floral Side Nook
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Pastel Bloom Bushes.png|80x60px|center|Pastel Bloom Bushes]]
+|Pastel Bloom Bushes
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Cozy Place Rug.png|80x60px|center|Cozy Place Rug]]
+|Cozy Place Rug
+|
+|{{$|450}}
+|-
+|[[File:Decorations Burnt Orange Edging.png|80x60px|center|Burnt Orange Edging]]
+|Burnt Orange Edging
+|
+|{{$|500}}
+|-
+|[[File:Decorations Full Bloom Sunflowers.png|80x60px|center|Full Bloom Sunflowers]]
+|Full Bloom Sunflowers
+|
+|{{$|550}}
+|-
+|[[File:Decorations Spring Bloom Deck.png|80x60px|center|Spring Bloom Deck]]
+|Spring Bloom Deck
+|
+|{{$|700}}
+|-
+|[[File:Decorations Bear Brick Fence.png|80x60px|center|Bear Brick Fence]]
+|Bear Brick Fence
+|
+|{{$|1150}}
+|-
+|[[File:Decorations Honey Bee Tree.png|80x60px|center|Honey Bee Tree]]
+|Honey Bee Tree
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Proud Honey Bear.png|80x60px|center|Proud Honey Bear]]
+|Proud Honey Bear
+|In-app purchase
+|US$1.99
+|}
+
+==== Exterior ====
+{| class="sortable article-table"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Afternoon Tea Set.png|80x60px|center|Afternoon Tea Set]]
+|Afternoon Tea Set
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Sweet Bloom Trees.png|80x60px|center|Sweet Bloom Trees]]
+|Sweet Bloom Trees
+|
+|{{$|38|PG}}
+|-
+|[[File:Decorations Heart Welcome Mat.png|80x60px|center|Heart Welcome Mat]]
+|Heart Welcome Mat
+|
+|{{$|800}}
+|-
+|[[File:Decorations Garden Bistro Table Set.png|80x60px|center|Garden Bistro Table Set]]
+|Garden Bistro Table Set
+|
+|{{$|2600}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+File:Made with Love 2026 Sasha and Luca1.png|[[Sasha]] visits your pizzeria with her son [[Luca]]
+File:Made with Love 2026 Oliver and Luca.png|[[Oliver Gaden|Oliver]] and Luca visit your pizzeria
+File:Made with Love special sauce.png|Special tomato sauce
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+File:Made with Love 2026 promo.png|In-game announcement for the event
+File:Made with Love 2026 intro.png|The event's introduction
+File:Made with Love 2026 deco promo.png|Promo for Mother's Day decorations
+File:Made with Love 2026 game start screen.png|The game's start screen during the event
+File:Made with Love 2026 Story app.png|The event in the [[Story app]]
+File:Made with Love 2026 Story Progression.png|The story's progression screen in the [[MyPad]]
+File:Made with Love 2026 event uncompleted1.png|The event activities for the Floral Appreciation Event (uncompleted)
+File:Made with Love 2026 event uncompleted2.png
+File:Made with Love 2026 Cookbook P1.png|The first two pages of Sasha's mom's cookbook
+File:Made with Love 2026 ending.png|Event ending
+</gallery>
+
+== References ==
+{{Reflist}}
+[[Category:2026 events]]
+[[Category:Mother's Day]]
+[[Category:Events]]

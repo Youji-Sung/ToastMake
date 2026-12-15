@@ -1,0 +1,71 @@
+TITLE: Wheat Dough
+TS: 2026-01-19T22:49:31Z
+{{Ingredient
+| title = Wheat Dough
+| image = <gallery>
+Ingredients WheatDough.png|Single
+Ingredients WheatDough-Box.png|Box
+</gallery>
+| name = Wheat Dough
+| other_names = *Brown dough
+*Fiber
+*Wheat bread
+*Whole wheat
+| type = Dough
+| unlocked = [[Chapter 2]]
+| cost_to_unlock = {{$|115}}
+| value = {{$|5.00}}/pizza
+| cost = {{$|2.00}}/pizza
+| previous = [[Bell Pepper]]
+| next = [[Pesto Sauce]]
+}}
+'''Wheat Dough''' is a [[:Category:Doughs|dough]] [[Ingredients|ingredient]] unlocked in [[Chapter 2]]. Wheat Dough is classified as a grain along with [[Corn]].
+
+== Acquisition ==
+Wheat Dough becomes available for {{$|115}} on Night 28, one day after meeting the [[Stewards of Sacred Ingredients]].
+
+== Cooking levels ==
+Depending on a customer's order, the appearance of wheat dough changes based on how many times it is put in the oven.
+
+{| class="article-table" style="text-align: center;"
+! '''Raw'''
+! '''Cook Level'''
+! '''Times Cooked'''
+|-
+| [[File:Ingredients WheatDough.png|80px|thumb|center]]
+| Raw
+| None
+|-
+|[[File:Ingredients WheatDough-Cooked.png|80px|thumb|center]]
+|Cooked
+|Baked once
+|-
+|[[File:Ingredients WheatDough-WellDone.png|80px|thumb|center]]
+|Well Done
+|Baked twice
+|-
+|[[File:Ingredients WheatDough-Burnt.png|80px|thumb|center]]
+|Burnt
+|Baked three times
+|-
+|[[File:Ingredients Wheat Dough Very Burnt.png|center|thumb|80x80px]]
+|Very Burnt
+|Baked four times
+|-
+|[[File:Ingredients Wheat Dough Extremely Burnt.png|center|thumb|81x81px]]
+|Extremely Burnt
+|Baked five or more times
+|}
+
+== Related events ==
+* [[Wheat Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Doughs]]
+[[Category:Chapter 2 ingredients]]
+[[fr:Pâte de blé]]
+[[pt-br:Massa Integral]]

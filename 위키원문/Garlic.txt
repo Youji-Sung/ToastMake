@@ -1,0 +1,70 @@
+TITLE: Garlic
+TS: 2026-12-11T19:00:41Z
+{{Ingredient
+| title = Garlic
+| image = <gallery>
+Ingredients Garlic.png|Single
+Ingredients Skins Mummified Garlic.png|Skin 1
+Ingredients Skins Bunny Garlic.png|Skin 2
+Ingredients Garlic-Box.png|Box
+Recipe Garlic.png|Recipe
+</gallery>
+| name = Garlic
+| type = Vegetable
+| type2 = Stinky
+| type3 = White
+| unlocked = [[Chapter 4]]
+| cost_to_unlock = Free, then {{$|200}}
+| value = {{$|3.60}}/pizza
+| cost = Free (via [[garden]]ing)<br>{{$|3.24}}/pizza
+| previous = [[Chicken]]
+| next = [[Sliced Tomato]]
+}}
+'''Garlic''' is a [[:Category:Vegetables|vegetable]] [[Ingredients|ingredient]] unlocked in [[Chapter 4]]. It is the sixteenth topping available in the game.
+
+== Acquisition ==
+Before finishing Chapter 4, Garlic is unlocked when [[Plant Lady]] gives some Garlic Seeds to you. Garlic is initially available for free in Chapter 4 by planting Garlic Seeds in the [[Garden]] for 12 real-life hours.
+
+After finishing Chapter 4, it will be available to purchase from the store for {{$|200}}, which gives access to Garlic even if its topping gauge is depleted. This will also make the '''Garlic Buddy''' [[upgrade]] available in the store.
+
+== Upgrade ==
+The '''Garlic Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image 
+! Name 
+! Initial release 
+! Also included
+|-
+|[[File:Ingredients Skins Mummified Garlic.png|80x60px|center|Mummified Garlic]]
+|Mummified Garlic
+|[[Monster Mash (2024)]] - '''Spooky Topping Skins'''
+|[[Anchovy]], [[Sliced Tomato]]
+|-
+|[[File:Ingredients Skins Bunny Garlic.png|80x60px|center|Bunny Garlic]]
+|Bunny Garlic
+|[[Little Ovenists Event (2026)]] - '''Curioser Topping Skins'''
+|[[Anchovy]], [[Ham]]
+|-
+|[[File:Ingredients Skins Knitwear Garlic.png|80x60px|center|Knitwear Garlic]]
+|Knitwear Garlic
+|[[Winter Festival (2026)]] - '''Jolly Topping Skins'''
+|[[Onion]], [[Jalapeno]]
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Vegetables]]
+[[Category:White ingredients]]
+[[Category:Stinky ingredients]]
+[[Category:Garden]]
+[[Category:Chapter 4 ingredients]]
+[[fr:Ail]]
+[[id:Bawang Putih]]
+[[pt-br: Alho]]

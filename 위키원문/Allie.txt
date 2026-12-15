@@ -1,0 +1,50 @@
+TITLE: Allie
+TS: 2026-08-03T18:44:17Z
+{{Stub}}
+{{Character
+| image = <gallery>
+Character Profile Allie 2.png|Mother's Day 1
+Character Profile Allie.png|Mother's Day 2
+Character Profile Allie Autumn.png|Autumn
+</gallery>
+| title = Allie Alicante
+| species = Human
+| gender = Female
+| relationships = * [[Alicante]] <small>(father)</small>
+* [[Valentina]] <small>(grandmother)</small>
+| appearances = * Floral Appreciation ([[Floral Appreciation (2024)|2024]],  [[Floral Appreciation (2025)|2025]])
+* [[w:c:good-coffee-great-coffee|Good Coffee, Great Coffee]]
+| birthday =
+| height = }}
+{{Quote|My papa owns a pizzeria. He makes the best pie in the city!}}
+'''Allie Alicante''' is an [[:Category:Event characters|event character]] introduced in the [[Floral Appreciation (2024)|2024 Mother's Day]] [[event]]. She is the daughter of [[Alicante]], your rival from [[Chapter 1]], and the granddaughter of [[Valentina]].
+
+== Appearance ==
+Allie is a small girl with a medium skin tone. She has small eyes, thick eyebrows, and a large nose. Her brown hair is tied into pigtails with frilly hair ties. She wears a pink dress with white frills on the collar, short sleeves, a pleated skirt, and a white band around the waist.
+
+== Personality ==
+She is an energetic girl who tries not to disappoint no one of his family.
+
+== History ==
+
+== Plot ==
+=== Mother's Day Event (2024/2025) ===
+{{Main|Floral Appreciation (2024)}}
+Allie asks for your help to make her grandmother, Valentina, a bouquet because [[Kevin]]'s plant nursery is currently closed. As you gather more flowers for the bouquet, Allie tells you that she keeps losing them: from giving them to her friends to them catching fire in her father's kitchen. Valentina also finds out that Allie has been taking flowers from her garden to make the bouquets. In the end, Allie rewards you with the '''Alicante Family Photo''', which features Allie, her father, and grandmother in a photo together placed in a wooden frame decorated with leftover flowers from the bouquets.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Floral Appreciation Day 2024 Allie in Pizzeria.png|Allie visiting the pizzeria
+Floral Appreciation Day 2024 Allie Asking for Help.png|Allie asking for help
+Floral Appreciation Day 2024 Allie Declining a Pizzza.png|Allie declining a pizza
+Allie Special Order.png|Allie's special order out of the [[Floral Appreciation (2024)]] event
+Allie and Alicante Father's Day.png|Allie with her father [[Alicante]] in the Father's Day special
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Event characters]]

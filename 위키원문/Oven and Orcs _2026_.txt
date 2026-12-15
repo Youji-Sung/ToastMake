@@ -1,0 +1,1352 @@
+TITLE: Oven and Orcs (2026)
+TS: 2026-11-21T01:07:57Z
+'''Oven and Orcs''' is an [[event]] available from August 26 (12:00 AM) to September 9, 2026, (11:59 PM) local time. It is available in version 5.56.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/s/BOEMnzmLVx Event announcement (Reddit)]</ref>
+
+== Gameplay ==
+The core loop of the game follows this pattern:
+
+# Pick a contract from the '''Contract Scroll.'''
+# Pick your party and match their strengths to the job
+# Bake a send-off pizza with toppings they love
+# Start the contract quest and spin the '''Pizza Wheel'''  at encounters by picking the most advantageous choice.
+# Collect rewards, level up the guild and repeat. 
+
+=== Guild Characters ===
+This is a chart of the various guild characters you can pick for your quests. It shows their likes and dislikes as well as their skills and roles.
+
+After using a guild character, they must recover with the time length dependent on the quest. You can watch an ad to reduce the time by 15 minutes or pay {{$|1|PG}} to help them recovery instantly.
+
+Complete quests with each character to level them up.
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Img
+! scope="col" |Name
+! scope="col" class="unsortable" |STR-INT-DEX L1
+! scope="col" class="unsortable" |STR-INT-DEX L2
+!STR-INT-DEX L3
+! scope="col" |STR-INT-DEX L4
+!STR-INT-DEX L5
+!Likes
+!Dislikes
+!Role
+!Skills
+|-
+|[[File:Guild Character Profile Nic.png|60x60px|center|Nic]]
+|[[Nic]]
+|1-3-4
+|1-3-5
+|1-3-6
+|1-3-7
+|1-3-8
+|Pepperoni, Sausage, Bacon
+|Olive, Basil, Zucchini
+|Bard
+|
+* Lv. 1: +1 slice per party member.
+* Lv. 4: Party members earn 25% more XP from quests.
+|-
+|[[File:Guild Character Profile Burt.png|60x60px|center|Burt]]
+|[[Burt]]
+|4-2-2
+|5-2-2
+|6-2-2
+|7-2-2
+|8-2-2
+|Bell Pepper, Basil, Artichoke
+|Shrimp, Pepperoni, Sausage
+|Fighter
+|
+* Lv. 1: +1 skill slice. _3 if encounter favors STR.
+* Lv. 4:  30% chance to negate a critical-fail slice.
+|-
+|[[File:Guild Character Profile Brynn.png|60x60px|center|Brynn]]
+|[[Brynn]]
+|4-3-1
+|5-3-1
+|6-3-1
+|7-3-1
+|8-3-1
+|Mushroom, Sliced Tomato, Pepperoni
+|Pineapple, Corn, Bell Pepper
+|Paladin
+|
+* Lv. 1: +2 skill slices to the first encounter per quest.
+* Serving cheese pizza adds +1 to all party stats.
+|-
+|[[File:Guild Character Profile Buddy.png|60x60px|center|Buddy]]
+|[[Buddy]]
+|4-3-1
+|5-3-1
+|6-3-1
+|7-3-1
+|8-3-1
+|Ham, Fig, Shrimp
+|Artichoke, Corn, Sliced Tomato
+|Druid
+|
+* Lv. 1: Become a bear and use the bear's stats.
+* Lv. 4: Reduce the party's cooldown time by 10%.
+|-
+|[[File:Guild Character Profile Flash.png|60x60px|center|Flash]]
+|[[Flash]]
+|1-2-5
+|1-2-6
+|1-2-7
+|1-2-8
+|1-2-9
+|Olive, Chicken, Bell Pepper
+|Garlic, Onion, Anchovy
+|Rogue
+|
+* Lv. 1: +1 skill slice. +3 if encounter favors DEX.
+* Lv. 4: Respin 1 time per quest for free
+|-
+|[[File:Guild Character Profile Miguel.png|60x60px|center|Miguel]]
+|[[Dr. Miguel McPizza|Miguel]]
+|2-4-2
+|2-5-2
+|2-6-2
+|2-7-2
+|2-8-2
+|Sliced Tomato, Basil, Artichoke
+|Jalapeno, Anchovy, Chicken
+|Cleric
+|
+* Lv. 1: Turn 1 critical-fail slice into a success.
+* Lv. 4: 15% chance to instantly recharge a party member.
+|-
+|[[File:Guild Character Profile Kaia.png|60x60px|center|Kaia]]
+|[[Kaia]]
+|3-1-4
+|3-1-5
+|3-1-6
+|3-1-7
+|3-1-8
+|Onion, Garlic, Zucchini
+|Bell Pepper, Ham, Bacon
+|Monk
+|
+* Lv. 1: If adventuring solo, increase stats by 100%.
+* Lv. 4: Reduce cooldown time by 20%.
+|-
+|[[File:Guild Character Profile Minnie.png|60x60px|center|Minnie]]
+|[[Minnie]]
+|1-5-2
+|1-6-2
+|1-7-2
+|1-8-2
+|1-9-2
+|Mushroom, Corn, Jalapeno
+|Basil, Artichoke, Shrimp
+|Wizard
+|
+* Lv. 1: +1 skill slice. +3 if encounters favors INT
+* Lv. 4: Quest Guild Coins earned +20%.
+|-
+|[[File:Guild Character Profile Corvin.png|60x60px|center|Corvin]]
+|[[Corvin]]
+|1-4-3
+|1-5-3
+|1-6-3
+|1-7-3
+|1-8-3
+|Anchovy, Olive, Pineapple
+|Mushroom, Sliced Tomato, Fig
+|Warlock
+|
+* Lv. 1: Remove -2 from the wheel for +25% Guild Coins.
+* Lv. 4: Failed encounters have a 20% chance to pay 10 extra Guild Coins.
+|}
+
+=== Guild Workshop ===
+The Guild Workshop is where you can use Guild Coins ({{$|2=GC}}) to upgrade toppings, adventure effects, and kitchen items. Each level upgrades needs a minimum guild level in order to upgrade to the next level. You can earn Guild Experience Points ({{$|2=GXP}}) and Guild Coins by completing contracts. 
+
+==== Toppings ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Level
+! scope="col" |img
+! scope="col" class="unsortable" |Name
+! scope="col" class="unsortable" |Info
+!Upgrade Time
+! scope="col" |Cost
+|-
+| rowspan="6" |0
+|[[File:Upgrade Ember Coins Familiar.png|center|60x60px|Ember Coins Familiar]]
+|Ember Coins Familiar
+|Auto-places ember coins.
+|5 min
+|{{$|70|GC}}
+|-
+|[[File:Upgrade Ogre Knuckles Familiar.png|center|60x60px|Ember Ogre Knuckles Familiar]]
+|Ogre Knuckles Familiar
+|Auto-places ogre knuckles.
+|5 min
+|{{$|70|GC}}
+|-
+|[[File:Upgrade Pixie Parasols Familiar.png|center|60x60px|Pixie Parasols Familiar]]
+|Pixie Parasols Familiar
+|Auto-places picie parasols.
+|5 min
+|{{$|70|GC}}
+|-
+|[[File:Upgrade Beholder Eyes Familiar.png|center|60x60px|Beholder Eyes Familiar]]
+|Beholder Eyes Familiar
+|Auto-places beholder eyes
+|5 min
+|{{$|70|GC}}
+|-
+|[[File:Upgrade Hydra Rings Familiar.png|center|60x60px|Hydra Rings Familiar]]
+|Hydra Rings Familiar
+|Auto-places hydra rings.
+|5 min
+|{{$|70|GC}}
+|-
+|[[File:Upgrade Goblin Claws Familiar.png|center|60x60px|Goblin Claws Familiar]]
+|Goblin Claws Familiar
+|Auto-places goblin claws.
+|5 min
+|{{$|70|GC}}
+|-
+| rowspan="10" |2
+|[[File:Upgrade Merfolk Silvers.png|center|60x60px|Merfolk Silvers]]
+|Merfolk Silvers
+|Unlocks merfolk silvers. 
+|10 sec
+|{{$|100|GC}}
+|-
+|[[File:Upgrade Merfolk Silvers Familiar.png|center|60x60px|Merfolk Silvers Familiar]]
+|Merfolk Silvers Familiar
+|Auto-places merfolk silvers.
+|1 min
+|{{$|140|GC}}
+|-
+|[[File:Ingredients Basil.png|center|60x60px|Fey Leaves.png]]
+|Fey Leaves
+|Unlocks fey leaves. 
+|10 sec
+|{{$|100|GC}}
+|-
+|[[File:Upgrade Fey Leaves Familiar.png|center|60x60px|Fey Leaves Familiar]]
+|Fey Leaves Familiar
+|Auto-places fey leaves.
+|1 min
+|{{$|140|GC}}
+|-
+|[[File:Ingredients Bacon.png|center|60x60px|Salamandar Strips]]
+|Salamander Strips
+|Unlocks salamander strips. 
+|10 sec
+|{{$|100|GC}}
+|-
+|[[File:Upgrade Salamander Strips Familiar.png|center|60x60px|Salamandar Strips Familiar]]
+|Salamander Strips Familiar
+|Auto-places salamander strips.
+|1 min
+|{{$|140|GC}}
+|-
+|[[File:Ingredients Ham.png|center|60x60px|Chimera Cuts]]
+|Chimera Cuts
+|Unlocks chimera cuts. 
+|10 sec
+|{{$|100|GC}}
+|-
+|[[File:Upgrade Chimera Cuts Familiar.png|center|60x60px|Chimera Cuts Familiar]]
+|Chimera Cuts Familiar
+|Auto-places chimera cuts.
+|1 min
+|{{$|140|GC}}
+|-
+|[[File:Ingredients Pineapple.png|center|60x60px|Dawn Nuggets]]
+|Dawn Nuggets
+|Unlocks dawn nuggets. 
+|10 sec
+|{{$|100|GC}}
+|-
+|[[File:Upgrade Dawn Nuggets Familiar.png|center|60x60px|Dawn Nuggets Familiar]]
+|Dawn Nuggets Familiar
+|Auto-places dawn nuggets.
+|1 min
+|{{$|140|GC}}
+|-
+| rowspan="6" |3
+|[[File:Ingredients Shrimp.png|center|60x60px|Sea Sprite Hooks]]
+|Sea Sprite Hooks
+|Unlocks sea sprite hooks. 
+|10 sec
+|{{$|180|GC}}
+|-
+|[[File:Upgrade Sea Sprite Hooks Familiar.png|center|60x60px|Sea Sprite Hooks Familiar]]
+|Sea Sprite Hooks Familiar
+|Auto-places sea sprite hooks.
+|1 min
+|{{$|240|GC}}
+|-
+|[[File:Ingredients Corn.png|center|60x60px|Gnome's Gold]]
+|Gnome's Gold
+|Unlocks gnome's gold. 
+|10 sec
+|{{$|180|GC}}
+|-
+|[[File:Upgrade Gnome's Gold Familiar.png|center|60x60px|Gnome's Gold Familiar]]
+|Gnome's Gold Familiar
+|Auto-places gnome's gold.
+|1 min
+|{{$|240|GC}}
+|-
+|[[File:Ingredients Chicken.png|center|60x60px|Cockatrice Chunks]]
+|Cockatrice Chunks
+|Unlocks cockatrice chunks. 
+|10 sec
+|{{$|180|GC}}
+|-
+|[[File:Upgrade Cockatrice Chunks Familiar.png|center|60x60px|Cockatrice Chunks Familiar]]
+|Cockatrice Chunks Familiar
+|Auto-places cockatrice chunks.
+|1 min
+|{{$|240|GC}}
+|-
+| rowspan="6" |4
+|[[File:Ingredients Jalapeno.png|center|60x60px|Wyrm Crescent]]
+|Wyrm Crescent
+|Unlocks wyrm crescent. 
+|10 sec
+|{{$|300|GC}}
+|-
+|[[File:Upgrade Wyrm Crescent Familiar.png|center|60x60px|Wyrm Crescent Familiar]]
+|Wyrm Crescent Familiar
+|Auto-places wyrm crescent.
+|1 min
+|{{$|400|GC}}
+|-
+|[[File:Ingredients Garlic.png|center|60x60px|Dracula's Bane]]
+|Dracula's Bane
+|Unlocks Dracula's bane. 
+|10 sec
+|{{$|300|GC}}
+|-
+|[[File:Upgrade Dracula's Bane Familiar.png|center|60x60px|Dracula's Bane Familiar]]
+|Dracula's Bane Familiar
+|Auto-places Dracula's bane.
+|1 min
+|{{$|400|GC}}
+|-
+|[[File:Ingredients Sliced Tomato.png|center|60x60px|Sunset Sigils]]
+|Sunset Sigils
+|Unlocks sunset sigils. 
+|10 sec
+|{{$|300|GC}}
+|-
+|[[File:Upgrade Sunset Sigils Familiar.png|center|60x60px|Sunset Sigils Familiar]]
+|Sunset Sigils Familiar
+|Auto-places sunset sigils.
+|1 min
+|{{$|400|GC}}
+|-
+| rowspan="6" |5
+|[[File:Ingredients Fig.png|center|60x60px|Dryad Hearts]]
+|Dryad Hearts
+|Unlocks dryad hearts.
+|10 sec
+|{{$|460|GC}}
+|-
+|[[File:Upgrade Dryad Hearts Familiar.png|center|60x60px|Dryad Hearts Familiar]]
+|Dryad Hearts Familiar
+|Auto-places dryad hearts.
+|1 min
+|{{$|540|GC}}
+|-
+|[[File:Ingredients Zucchini.png|center|60x60px|Serpent Rounds]]
+|Serpent Rounds
+|Unlocks serpent rounds.
+|10 sec
+|{{$|460|GC}}
+|-
+|[[File:Upgrade Serpent Rounds Familiar.png|center|60x60px|Serpent Rounds Familiar]]
+|Serpent Rounds Familiar
+|Auto-places serpent rounds.
+|1 min
+|{{$|540|GC}}
+|-
+|[[File:Ingredients Artichoke.png|center|60x60px|Wyvern Buds]]
+|Wyvern Buds
+|Unlocks wyvern buds.
+|10 sec
+|{{$|460|GC}}
+|-
+|[[File:Upgrade Wyvern Buds Familiar.png|center|60x60px|Wyvern Buds Familiar]]
+|Wyvern Buds Familiar
+|Auto-places wyvern buds.
+|1 min
+|{{$|540|GC}}
+|}
+
+==== Adventure ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Guild Level
+! scope="col" |img
+! scope="col" class="unsortable" |Name
+! scope="col" class="unsortable" |Info
+!Upgrade Time
+! scope="col" |Cost
+|-
+| rowspan="3" |1
+|[[File:Upgrade Feather Bunks.png|center|60x60px|Feather Bunks I]]
+|Feather Bunks I
+|Reduce rest time by 25%.
+|30 min
+|{{$|200|GC}}
+|-
+|[[File:Upgrade Guild Ledger.png|center|60x60px|Guild Ledger I]]
+|Guild Ledger I
+|Contract payouts give 10% more Guild Coins
+|10 min
+|{{$|200|GC}}
+|-
+|[[File:Upgrade Sharpened Tools.png|center|60x60px|Sharpened Tools I]]
+|Sharpened Tools I
+|Add 1 more slice on every wheel.
+|10 min
+|{{$|180|GC}}
+|-
+|2
+|[[File:Upgrade Second Chances.png|center|60x60px|Second Chances I]]
+|Second Chances I
+|Contracts have a 5% chance to grant a bonus reroll.
+|30 min
+|{{$|280|GC}}
+|-
+| rowspan="4" |3
+|[[File:Upgrade Feather Bunks.png|center|60x60px|Feather Bunks II]]
+|Feather Bunks II
+|Reduce rest time by 40%.
+|
+|
+|-
+|[[File:Upgrade Guild Ledger.png|center|60x60px|Guild Ledger II]]
+|Guild Ledger II
+|Contract payouts give 20% more Guild Coins
+|
+|
+|-
+|[[File:Upgrade Favorite's Blessing.png|center|60x60px|Favorite's Blessing I]]
+|Favorite's Blessing I
+|A liked topping gives that member +2 to all attributes.
+|60 min
+|{{$|360|GC}}
+|-
+|[[File:Upgrade Guild Cookbook.png|center|60x60px|Guild Cookbook I]]
+|Guild Cookbook I
+|Disliked toppings have a 50% chance to not count.
+|60 min
+|{{$|300|GC}}
+|-
+| rowspan="2" |4
+|[[File:Upgrade Second Chances.png|center|60x60px|Second Chances I]]
+|Second Chances I
+|Contracts have a 10% chance to grant a bonus reroll.
+|30 min
+|{{$|280|GC}}
+|-
+|[[File:Upgrade Sharpened Tools.png|center|60x60px|Sharpened Tools II]]
+|Sharpened Tools II
+|Add 2 more slice on every wheel.
+|87 min
+|{{$|520|GC}}
+|-
+| rowspan="4" |5
+|[[File:Upgrade Feather Bunks.png|center|60x60px|Feather Bunks III]]
+|Feather Bunks III
+|Reduce rest time by 50%.
+|100 min
+|{{$|720|GC}}
+|-
+|[[File:Upgrade Guild Ledger.png|center|60x60px|Guild Ledger III]]
+|Guild Ledger III
+|Contract payouts give 35% more Guild Coins
+|100 min
+|{{$|760|GC}}
+|-
+|[[File:Upgrade Favorite's Blessing.png|center|60x60px|Favorite's Blessing II]]
+|Favorite's Blessing II
+|A liked topping gives that member +3 to all attributes.
+|100 min
+|{{$|680|GC}}
+|-
+|[[File:Upgrade Guild Cookbook.png|center|60x60px|Guild Cookbook I]]
+|Guild Cookbook II
+|Cooking so good even disliked toppings taste great
+|100 min
+|{{$|600|GC}}
+|}
+
+==== Kitchen ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Guild Level
+! scope="col" |img
+! scope="col" class="unsortable" |Name
+! scope="col" class="unsortable" |Info
+!Upgrade Time
+! scope="col" |Cost
+|-
+| rowspan="2" |1
+|[[File:Upgrade Bigger Oven.png|center|60x60px|Bigger Oven I]]
+|Bigger Oven I
+|Bake 9 send-off pizzas per hour.
+|10 sec
+|{{$|10|GC}}
+|-
+|[[File:Upgrade Pantry Cellar.png|center|60x60px|Pantry Cellar I]]
+|Pantry Cellar I
+|The counter hold up to a max 6 hours of send-off pizzas.
+|10 min
+|{{$|200|GC}}
+|-
+| rowspan="3" |2
+|[[File:Upgrade Bigger Oven.png|center|60x60px|Bigger Oven II]]
+|Bigger Oven II
+|Bake 13 send-off pizzas per hour.
+|30 min
+|{{$|300|GC}}
+|-
+|[[File:Upgrade Master Chef's Recipe.png|center|60x60px|Master Chef's Recipe I]]
+|Master Chef's Recipe I
+|Send-off pizzas sell for 15% more.
+|30 min
+|{{$|300|GC}}
+|-
+|[[File:Upgrade Guild Mastery.png|center|60x60px|Guild Mastery I]]
+|Guild Mastery I
+|Guild upgrades build 20% faster.
+|30 min
+|{{$|320|GC}}
+|-
+| rowspan="3" |3
+|[[File:Upgrade Bigger Oven.png|center|60x60px|Bigger Oven III]]
+|Bigger Oven III
+|Bake 18 send-off pizzas per hour.
+|60 min
+|{{$|480|GC}}
+|-
+|[[File:Upgrade Pantry Cellar.png|center|60x60px|Pantry Cellar II]]
+|Pantry Cellar II
+|The counter hold up to a max 8 hours of send-off pizzas.
+|60 min
+|{{$|400|GC}}
+|-
+|[[File:Upgrade Dragon's Hoard.png|center|60x60px|Dragon's Hoard I]]
+|Dragon's Hoard I
+|All Guild Coins earned are increased by 10%.
+|60 min
+|{{$|400|GC}}
+|-
+| rowspan="3" |4
+|[[File:Upgrade Bigger Oven.png|center|60x60px|Bigger Oven IV]]
+|Bigger Oven IV
+|Bake 22 send-off pizzas per hour.
+|
+|
+|-
+|[[File:Upgrade Master Chef's Recipe.png|center|60x60px|Master Chef's Recipe II]]
+|Master Chef's Recipe II
+|Send-off pizzas sell for 30% more.
+|75 min
+|{{$|600|GC}}
+|-
+|[[File:Upgrade Guild Mastery.png|center|60x60px|Guild Mastery II]]
+|Guild Mastery II
+|Guild upgrades build 40% faster.
+|72 min
+|{{$|560|GC}}
+|-
+| rowspan="3" |5
+|[[File:Upgrade Bigger Oven.png|center|60x60px|Bigger Oven V]]
+|Bigger Oven V
+|Bake 27 send-off pizzas per hour.
+|115 min
+|{{$|960|GC}}
+|-
+|[[File:Upgrade Pantry Cellar.png|center|60x60px|Pantry Cellar III]]
+|Pantry Cellar III
+|The counter hold up to a max 10 hours of send-off pizzas.
+|115 min
+|{{$|760|GC}}
+|-
+|[[File:Upgrade Dragon's Hoard.png|center|60x60px|Dragon's Hoard II]]
+|Dragon's Hoard II
+|All Guild Coins earned are increased by 25%.
+|115 min
+|{{$|760|GC}}
+|}
+
+=== Contract Scroll ===
+Below are the contracts you can complete to earn Guild Coins and Guild XP.
+
+==== Main Contracts ====
+Each quest continues the whole tale. Finish one to unlock the next. Look at the adventurer's three skills: STR, INT, and DEX and match it to the contract's description for the best odds. 
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Guild Level
+! scope="col" class="unsortable" |Contract Name
+! scope="col" class="unsortable" |Description
+!Guild Coins
+!EXP
+!Dice
+!Problems
+!Party Size 
+!Recovery time
+|-
+|1
+|Lucky Pick, Lost
+|Nic's lucky guitar pick is somewhere in the woods where the wild ones are fast asleep. It seems any big movement will wake them
+|{{$|20|GC}}
+|{{$|10|GXP}}
+|
+|1
+|1
+|0m
+|-
+|1
+|Trouble on the Road
+|A simple walk in the strangely sticky terrain that seems though on the leg muscles
+|{{$|24|GC}}
+|{{$|15|GXP}}
+|{{$|1|DI}}
+|1
+|3
+|5m
+|-
+|1
+|Restless Vines
+|Orchard vines are showing some strange movements. If you can figure it out, there might be a specific <small>(rest of the text needs to be added)</small>
+|{{$|30|GC}}
+|{{$|15|GXP}}
+|
+|1
+|3
+|15m
+|-
+|1
+|The Lady's Request
+|A palace lady's sister is missing. Take a close look and analyre her carriage's tracks in the woods
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|{{$|1|DI}}
+|1
+|1-3
+|10min
+|-
+|1
+|The Pineapple Trail
+|A trail of holden nuggets is blocked by a boulder with a strange marking.
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|
+|1
+|1-3
+|10min
+|-
+|2
+|The Hollow Depths
+|A humming hole, a scrap of fine fabric, and loose rocks. Might need some tricky thinking...
+|{{$|120|GC}}
+|{{$|25|GXP}}
+|{{$|1|DI}}
+|2
+|1-4
+|1h
+|-
+|2
+|The Pineapple Dress
+|Orc captains gossip about something 'pineapple'. Listen in and think fast.
+|{{$|125|GC}}
+|{{$|25|GXP}}
+|
+|2
+|1-4
+|1h
+|-
+|3
+|The Sweet-Scented Door
+|Sweet scents and loud Orcish murmurs come from a door. Steady hands for a disguise.
+|{{$|20|GC}}
+|{{$|60|GXP}}
+|{{$|1|DI}}
+|3
+|2-4
+|3h30min
+|-
+|3
+|The Girl at the Oven
+|A little cook is too focused to notice the commotion. What's the best way to approach?
+|{{$|20|GC}}
+|{{$|60|GXP}}
+|{{$|1|DI}}
+|3
+|2-4
+|3h30min
+|-
+|1
+|Rumors of a Talking Box
+|The guild picked up a rumor about a talking box at the tavern. Someone might know more info.
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|
+|1
+|1-3
+|10min
+|-
+|1
+|The Underground Market
+|A conniving map seller lurks below the ciry. Win it or can it.
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|
+|1
+|1-3
+|10min
+|-
+|1
+|The Guarded Ruins
+|A very beefy guard is checking everyone's permits to enter. The guild has to fina a way to get through <small>(rest of the text needs to be added)</small>
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|
+|1
+|1-3
+|10min
+|-
+|2
+|The Pizza-Shaped Gem
+|A free gem on the ground of infamously tricky ruins. Interesting.
+|{{$|120|GC}}
+|{{$|25|GXP}}
+|{{$|1|DI}}
+|2
+|1-4
+|1h
+|-
+|3
+|Sword or Song
+|Two routes to the x: a sword and a song. Make a choice before you march.
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|
+|3
+|2-4
+|3h30min
+|-
+|2
+|The Invisible Chest
+|X' marks the spot. Literally.
+|{{$|120|GC}}
+|{{$|25|GXP}}
+|
+|2
+|1-4
+|1h
+|-
+|3
+|The Man in the Chest
+|Someone is IN the chest. Friend or foe? Be ready to answer.
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|
+|3
+|2-4
+|3h30min
+|-
+|3
+|The Rare Chest
+|Three riddles stand between the guild and the treasure. Know your toppings
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|{{$|1|DI}}
+|3
+|2-4
+|3h30min
+|-
+|1
+|The Royal Plea
+|The royal guards beg for help: a mahic dragon missing soldiers, a smoking mountain.
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|
+|1
+|1-3
+|10min
+|-
+|1
+|Extra Precautions
+|Getting detected poses the risk of becoming a pizza topping. Prepare accordingly.
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|
+|1
+|1-3
+|10min
+|-
+|2
+|Kobold Ambush
+|Dragon-worshipping kobolds guard the path. Prepare for battle.
+|{{$|120|GC}}
+|{{$|25|GXP}}
+|
+|2
+|1-4
+|1h
+|-
+|4
+|The Suspicious Tassel
+|A tassel in the bushes, a rug lyring too flat. Nothing with tassels is simple.
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|{{$|1|DI}}
+|3
+|2-4
+|3h30min
+|-
+|4
+|The Golem Gauntlet
+|Stone, gold, or hardened dough. Pick your door - and your golem.
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|{{$|1|DI}}
+|3
+|2-4
+|3h30min
+|-
+|4
+|Skulls and Cushions
+|Two passages: skulls or cushions. Trust neither. Cover your ears.
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|{{$|1|DI}}
+|3
+|2-4
+|3h30min
+|-
+|4
+|The Cushion Mountain
+|The cry has a source, small-and scaly. Approach with care - and snacks.
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|{{$|1|DI}}
+|3
+|2-4
+|3h30min
+|-
+|4
+|Words in Draconic
+|A glimmering potion, a babbling baby, and a story worth understanding.
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|{{$|1|DI}}
+|3
+|2-4
+|3h30min
+|-
+|5
+|THE DRAGON'S DEN
+|Teach a dragon to cook. Save the realm. No pressure.
+|{{$|800|GC}}
+|{{$|60|GXP}}
+|
+|3
+|3-4
+|3h30min
+|}
+
+==== Side Contracts ====
+Side contracts refresh every 8 hours or by paying {{Currency icon|5|PG}} to refresh them instantly.
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Guild Level Required
+! scope="col" class="unsortable" |Contract Name
+!Gold
+!EXP
+!Problems
+!Party Size 
+!Recovery time
+|-
+| rowspan="3" |1
+|Rat Cellar Cleanup
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|1
+|1-2
+|5m
+|-
+|Herb Run
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|1
+|1-2
+|5m
+|-
+|Potion-Pie Delivery
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|1
+|1-2
+|5m
+|-
+| rowspan="2" |2
+|The Lost Cat
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|1
+|1-3
+|5m
+|-
+|Escort the Turnip Cart
+|{{$|50|GC}}
+|{{$|10|GXP}}
+|1
+|1-3
+|5m
+|-
+|3
+|Mimic in the Pantry
+|{{$|120|GC}}
+|{{$|25|GXP}}
+|2
+|1-4
+|30m
+|-
+| rowspan="3" |4
+|The Witch's Garden
+|{{$|360|GC}}
+|{{$|60|GXP}}
+|3
+|1-4
+|1h
+|-
+|The Counterfeit Coins
+|{{$|120|GC}}
+|{{$|25|GXP}}
+|2
+|1-4
+|30m
+|-
+|Wyvern Post
+|{{$|120|GC}}
+|{{$|25|GXP}}
+|2
+|1-4
+|30m
+|}
+
+=== Send-Off Pizzas ===
+This event has no fixed orders. 
+
+Before every quest, after picking your party, you will need to bake one send-off pizza. Send-off pizzas don't require sauce, cheese or cutting. 
+
+Each member of your party has three liked and three disliked toppings. 
+
+* One liked topping = increase that party members every stat by +1.
+
+* One disliked topping = will decrease that party members every stat by -1.
+
+* No liked or dislike topping = no effect.
+
+You will need to land on a net positive to get the buff. It would, for example, be possible to get the +1 buff even if you use one disliked topping. In that case you will need to counter act that with two liked toppings.
+
+=== Pizza Wheel ===
+During a contract quest, you will have encounters (named as dangers in the quest)  in which you will choose an action option for the character in your party. Active skills can be spent once per contract. Tap each option to see the success/fail rate on the pizza wheel. Each skill slice from a character guarantees success, while an empty slice slot is a failure. Any slice with a skull is a critical failure. 
+
+There are three outcomes for each encounter: 
+
+* Landing on a success slice will let you pass the encounter
+* Landing on a failure slice will fail that encounter and result in less rewards
+* Landing on a critical fail will fail the contract and the contract will need to be repeated 
+
+You can watch an ad or use a dice ({{Icon|Dice.png}}) to re-spin or accept your fate and fail the contract. 
+
+=== Oven and Orcs Zazoom ===
+Upgrading your pizza cooking rate will get Zazoom drivers to deliver pizzas across town which can earn you passive Guild Coins income. 
+
+=== Reward Pot ===
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" class="unsortable" |Quest
+!Reward
+|-
+| rowspan="6" |[[File:Quest Complete Contracts.png|60x60px|center|Complete Contracts]]
+|Complete 3 contracts.
+|{{$|20}}
+|-
+|Complete 10 contracts.
+|{{$|30}}
+|-
+|Complete 20 contracts.
+|{{$|40}}
+|-
+|Complete 35 contracts.
+|{{Icon|Decorations Stone Keep Fireplace.png}} '''Stone Keep Fireplace'''
+|-
+|Complete 60 contracts.
+|{{$|45}}
+|-
+|Complete 90 contracts.
+|{{$|50}}
+|-
+| rowspan="4" |[[File:Quest Reach Guild Level.png|center|60x60px|Reach Guild Level]]
+|Reach Guild level 2.
+|{{$|30}}
+|-
+|Reach Guild level 3.
+|{{$|40}}
+|-
+|Reach Guild level 4.
+|{{$|4|PG}}
+|-
+|Reach Guild level 5.
+|{{$|6|PG}}
+|-
+| rowspan="5" |[[File:Quest Pass Encounters.png|center|60x60px|Pass Encounters]]
+|Pass 10 encounters.
+|{{$|20}}
+|-
+|Pass 25 encounters.
+|{{$|30}}
+|-
+|Pass 50 encounters.
+|{{$|35}}
+|-
+|Pass 90 encounters.
+|{{$|45}}
+|-
+|Pass 130 encounters.
+|{{$|50}}
+|-
+| rowspan="4" |[[File:Quest Sell Send-Off Pizzas.png|60x60px|center|Sell Send-Off Pizzas]]
+|Sell 100 send-off pizzas.
+|{{$|25}}
+|-
+|Sell 400 send-off pizzas.
+|{{$|30}}
+|-
+|Sell 1200 send-off pizzas.
+|{{$|40}}
+|-
+|Sell 5000 send-off pizzas.
+|{{$|50}}
+|-
+| rowspan="4" |[[File:Quest Log In Days.png|60x60px|center|Log in Days]]
+|Log in 2 days.
+|{{$|3|PG}}
+|-
+|Log in 5 days.
+|{{$|30}}
+|-
+|Log in 8 days.
+|{{$|5|PG}}
+|-
+|Log in 12 days.
+|{{$|40}}
+|-
+| rowspan="2" |[[File:Quest Watch Ads 2.png|center|60x60px|Watch Ads]]
+|Watch 5 rewarded ads. 
+|{{$|3|PG}}
+|-
+|Watch 15 rewarded ads. 
+|{{$|40}}
+|-
+| rowspan="6" |[[File:Quest Level Up A Character.png|center|60x60px|Level Up Character]]
+|Level up a character to level 3.
+|{{$|30}}
+|-
+|Level up a character to level 4.
+|{{$|40}}
+|-
+|Level up a character to level 5.
+|{{$|5|PG}}
+|-
+|Level up 1 character to max level.
+|{{$|40}}
+|-
+|Level up 5 character to max level.
+|{{Icon|Decorations Dungeon Tip Jar.png}} '''Dungeon Tip Jar'''
+|-
+|Level up 8 character to max level.
+|{{$|8|PG}}
+|}
+
+
+== Decorations ==
+{{Main|Decorations}}
+
+=== Interior ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Guild Pizza Box.png|80x60px|center|Guild Pizza Box]]
+|Guild Pizza Box
+|
+|Kitchen
+|{{$|300}}
+|-
+|[[File:Decorations Cobblestone Floor.png|80x60px|center|Cobblestone Floor]]
+|Cobblestone Floor
+|
+|Interior
+|{{$|800}}
+|-
+|[[File:Decorations Guild Hall Wall.png|80x60px|center|Guild Hall Wall]]
+|Guild Hall Wall
+|
+|Interior
+|{{$|650}}
+|-
+|[[File:Decorations Dungeon Lanterns.png|80x60px|center|Dungeon Lanterns]]
+|Dungeon Lanterns
+|
+|Interior
+|{{$|15|PG}}
+|-
+|[[File:Decorations Brewmaster's Pot.png|80x60px|center|Brewmaster's Pot]]
+|Brewmaster's Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Wall Torch.png|80x60px|center|Wall Torch]]
+|Wall Torch
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Arcane Order Case.png|80x60px|center|Arcane Order Case]]
+|Arcane Order Case
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations Pizza Owlbear.png|80x60px|center|Pizza Owlbear]]
+|Pizza Owlbear
+|
+|Interior
+|{{$|45|PG}}
+|-
+|[[File:Decorations Wailing Mandrake.png|80x60px|center|Wailing Mandrake]]
+|Wailing Mandrake
+|
+|Interior
+|{{$|60|PG}}
+|-
+|[[File:Decorations Scarlet Guild Drapes.png|80x60px|center|Scarlet Guild Drapes]]
+|Scarlet Guild Drapes
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations Guild Crest Banner.png|80x60px|center|Guild Crest Banner]]
+|Guild Crest Banner
+|
+|Interior
+|{{$|400}}
+|-
+|[[File:Decorations Guild Hall Counter.png|80x60px|center|Guild Hall Counter]]
+|Guild Hall Counter
+|
+|Interior
+|{{$|1250}}
+|-
+|[[File:Decorations Guild Hall Table Set.png|80x60px|center|Guild Hall Table Set]]
+|Guild Hall Table Set
+|
+|Interior
+|{{$|1500}}
+|-
+|[[File:Decorations Guild Entry Frame.png|80x60px|center|Guild Entry Frame]]
+|Guild Entry Frame
+|
+|Interior
+|{{$|1600}}
+|-
+|[[File:Decorations Dungeon Tip Jar.png|80x60px|center|Dungeon Tip Jar]]
+|Dungeon Tip Jar
+|Reward
+|Interior
+|Free
+|-
+|[[File:Decorations Stone Keep Fireplace.png|80x60px|center|Stone Keep Fireplace]]
+|Stone Keep Fireplace
+|Reward
+|Interior
+|Free
+|-
+|[[File:Decorations Ember Baby Dragon.png|80x60px|center|Ember Baby Dragon]]
+|Ember Baby Dragon
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Mimic Register.png|80x60px|center|Mimic Register]]
+|Mimic Register
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Lute Bard Imp.png|80x60px|center|Lute Bard Imp]]
+|Lute Bard Imp
+|In-app purchase
+|Interior
+|US$2.99
+|-
+|[[File:Decorations Dragon Hunter Mascot.png|80x60px|center|Dragon Hunter Mascot]]
+|Dragon Hunter Mascot
+|In-app purchase
+|Interior
+|US$2.99
+|-
+|[[File:Decorations Oven and Orcs Mascot.png|80x60px|center|Oven and Orcs Mascot]]
+|Oven and Orcs Mascot
+|In-app purchase
+|Interior
+|US$2.99
+|-
+|[[File:Decorations Dungeon Fighter Topping Skins.png|80x60px|center|Dungeon Fighter Topping Skins]]
+|Dungeon Fighter Topping Skins
+|In-app purchase
+|Kitchen
+|US$3.99
+|}
+
+=== Kitchen Items ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+!Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Dungeon_Pizza_Board.png|center|60x60px|Dungeon Pizza Board]]
+|Dungeon Pizza Board
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Rune_Prep_Table.png|center|60x60px|Rune Prep Table]]
+|Rune Prep Table
+|
+|{{$|1750}}
+|-
+|[[File:Decorations_Pizza_Slash_Table.png|center|62x62px|Pizza Slash Table]]
+|Pizza Slash Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Scarlet_Boxing_Table.png|center|60x60px|Scarlet Boxing Table]]
+|Scarlet Boxing Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Dough_Chest.png|center|80x80px|Dough Chest]]
+|Dough Chest
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Topping_Chest.png|center|63x63px|Topping Chest]]
+|Topping Chest
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Dragon_Claw_Ladle.png|center|63x63px|Dragon Claw Ladle]]
+|Dragon Claw Ladle
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Dragon_Claw_Cutter.png|center|69x69px|Dragon Claw Cutter]]
+|Dragon Claw Cutter
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Stone_Oven.png|center|60x60px|Stone Oven]]
+|Stone Oven
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations_Flame_Keep_Warmer.png|center|60x60px|Flame Keep Warmer]]
+|Flame Keep Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|50|PG}}
+|-
+|[[File:Decorations_Orc's_Slop_Bin.png|center|60x60px|Orc's Slop Bin]]
+|Orc's Slop Bin
+|
+|{{$|1000}}
+|-
+|[[File:Decorations_Ember_Drake_Oven.png|center|60x60px|Ember Drake Oven]]
+|Ember Drake Oven
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations_Amethyst_Drake_Oven.png|center|60x60px|Amethyst Drake Oven]]
+|Amethyst Drake Oven
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations_Shadow_Drake_Oven.png|center|60x60px|Shadow Drake Oven]]
+|Shadow Drake Oven
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations_Jade_Drake_Oven.png|center|60x60px|Jade Drake Oven]]
+|Jade Drake Oven
+|In-app purchase
+|US$4.99
+|}
+
+== Avatar customizations ==
+{{Main|BakedIn app}}
+{| class="article-table"
+!Image
+!Description
+!Cost
+|-
+|[[File:BakedIn_Avatar_Hair_Trinket_Braids.png|center|60x60px]]
+|Trinket braids
+|{{$|3|PG}}
+|-
+|[[File:BakedIn_Avatar_Clothes_Swashbuckler_Outfit.png|center|60x60px]]
+|Swashbuckler's outfit
+|{{$|5|PG}}
+|-
+|[[File:BakedIn_Avatar_Accessories_Horns.png|center|60x60px|Horns]]
+|Horns
+|{{$|400}}
+|-
+|[[File:BakedIn_Avatar_Accessories_Goblin_Ears_with_Earrings.png|center|60x60px|Goblin Ears with Earrings]]
+|Goblin ears with earrings
+|{{$|400}}
+|-
+|[[File:BakedIn_Avatar_Accessories_Purple_Cowl.png|center|60x60px]]
+|Purple cowl
+|{{$|400}}
+|-
+|[[File:BakedIn_Avatar_Accessories_Magenta_War_Paint.png|center|60x60px]]
+|Magenta war paint
+|{{$|5|PG}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Interface ===
+<gallery spacing="small">
+File:Oven and Orcs 2026 promo.png|In-game announcement for the event
+File:Oven and Orcs 2026 intro.png|The event's intro
+File:Oven and Orcs 2026 deco promo.png|Promo for event decorations
+File:Oven and Orcs 2026 kitchen deco promo.png|Promo for event kitchen decorations
+File:Oven and Orcs 2026 end.png|Event ending
+</gallery>
+
+=== Story ===
+<gallery spacing="small">
+Oven and Orcs 2026 Nic in O&O Outfit.png|[[Nic]] wearing her Oven and Orcs character outfit
+</gallery>
+
+== References ==
+<references/>
+[[Category:2026 events]]

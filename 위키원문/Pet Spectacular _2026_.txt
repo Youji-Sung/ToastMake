@@ -1,0 +1,305 @@
+TITLE: Pet Spectacular (2026)
+TS: 2026-11-21T01:08:24Z
+The '''Pet Spectacular Event''' is an [[event]] available from August 12 (12:00 AM, local time) until August 25, 2026 (11:59 PM, local time). It is available in version 5.55.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/s/oQgSz2uxMo Event announcement (Reddit)]</ref>
+
+== Event activities ==
+There are three activities available during the span of the event: serve 30 happy customers with 70% happy meter or higher, use 4 Oven Boosts, and complete 4 Quests.
+{| class="article-table"
+!Level
+!Serve 30 Happy Customers
+!Use 4 Oven Boosts
+!Complete 4 Quests
+|-
+|1
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|2
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|70}}
+|{{$|70}}
+|{{$|70}}
+|-
+|5
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Strawberry Plant Stool.png}} '''Strawberry Plant Stool'''
+|-
+|6
+|{{$|4|PT}}
+|{{$|4|PT}}
+|{{$|4|PT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|90}}
+|{{$|90}}
+|{{$|90}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Bow Bunny Case.png}} '''Bow Bunny Case'''
+|}
+== List of orders ==
+{{Main|List of orders#Pet Spectacular (2026)}}
+
+== Decorations ==
+{{Main|Decorations}}
+
+=== Interior ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Bunny_Print_Floor.png|center|80x80px|Bunny Print Floor]]
+|Bunny Print Floor
+|
+|Interior
+|{{$|800}}
+|-
+|[[File:Decorations_Garden_Bow_Wall.png|center|60x60px|Garden Bow Wall]]
+|Garden Bow Wall
+|
+|Interior
+|{{$|650}}
+|-
+|[[File:Decorations_Healthy_Snacks.png|center|77x77px|Healthy Snacks]]
+|Healthy Snacks
+|
+|Interior
+|{{$|9|PG}}
+|-
+|[[File:Decorations_Hamster_Tip_Jar.png|center|68x68px|Hamster Tip Jar]]
+|Hamster Tip Jar
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Bird_Perch_Lanterns.png|center|80x80px|Bird Perch Lanterns]]
+|Bird Perch Lanterns
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Pet_Leash_Rack.png|center|60x60px|Pet Leash Rack]]
+|Pet Leash Rack
+|
+|Interior
+|{{$|500}}
+|-
+|[[File:Decorations_Hamster_Adventure_Wall.png|center|60x60px|Hamster Adventure Wall]]
+|Hamster Adventure Wall
+|
+|Interior
+|{{$|500}}
+|-
+|[[File:Decorations_Hedgehog_Pot.png|center|67x67px|Hedgehog Pot]]
+|Hedgehog Pot
+|
+|Interior
+|{{$|600}}
+|-
+|[[File:Decorations_Pet_Supply_Shelf.png|center|60x60px|Pet Supply Shelf]]
+|Pet Supply Shelf
+|
+|Interior
+|{{$|600}}
+|-
+|[[File:Decorations_Cottontail_Table_Set_2.png|center|80x80px|Cottontail Table Set]]
+|Cottontail Table Set
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations_Bunny_Pink_Register.png|center|60x60px|Bunny Pink Register]]
+|Bunny Pink Register
+|
+|Interior
+|{{$|1250}}
+|-
+|[[File:Decorations_Garden_Fresh_Counter.png|center|62x62px|Garden Fresh Counter]]
+|Garden Fresh Counter
+|
+|Interior
+|{{$|1250}}
+|-
+|[[File:Decorations_Waffle_Wood_Frame.png|center|80x80px|Waffle Wood Frame]]
+|Waffle Wood Frame
+|
+|Interior
+|{{$|1500}}
+|-
+|[[File:Decorations_Strawberry_Plant_Stool.png|center|80x80px|Strawberry Plant Stool]]
+|Strawberry Plant Stool
+|Reach level 5 in all event activities
+|Interior
+|Free
+|-
+|[[File:Decorations_Bow_Bunny_Case.png|center|80x80px|Bow Bunny Case]]
+|Bow Bunny Case
+|Reach level 10 in all event activities
+|Interior
+|Free
+|-
+|[[File:Decorations_Nibbling_Hamster.png|center|60x60px|Nibbling Hamster]]
+|Nibbling Hamster
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations_Tweeting_Perch.png|center|60x60px|Tweeting Perch]]
+|Tweeting Perch
+|
+|Interior
+|US$2.99
+|-
+|[[File:Decorations_Little_Critters_Set.png|center|80x80px|Little Critters Set]]
+|Little Critters Set
+|
+|
+|US$6.99
+|-
+|[[File:Decorations_Pet_Topping_Skins.png|center|69x69px|Pet Topping Skins]]
+|Pet Topping Skins
+|In-app purchase
+|Kitchen
+|US$3.99
+|}
+=== Garden ===
+
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Stepping_Paw_Stones.png|center|60x60px|Stepping Paw Stones]]
+|Stepping Paw Stones
+|Unlock the [[garden]]
+|Garden
+|{{$|18|PG}}
+|-
+|[[File:Decorations_Garden_Birdhouse.png|center|60x60px|Garden Birdhouse]]
+|Garden Birdhouse
+|Unlock the [[garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Rosy_Apple_Trees.png|center|60x60px|Rosy Apple Trees]]
+|Rosy Apple Trees
+|Unlock the [[garden]]
+|Garden
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Hamster_Blob_Rug.png|center|80x80px|Hamster Blob Rug]]
+|Hamster Blob Rug
+|Unlock the [[garden]]
+|Garden
+|{{$|450}}
+|-
+|[[File:Decorations_Apple_Blossom_Basket.png|center|67x67px|Apple Blossom Basket]]
+|Apple Blossom Basket
+|Unlock the [[garden]]
+|Garden
+|{{$|500}}
+|-
+|[[File:Decorations_Wood_Block_Edging.png|center|80x80px|Wood Block Edging]]
+|Wood Block Edging
+|Unlock the [[garden]]
+|Garden
+|{{$|500}}
+|-
+|[[File:Decorations_Carrot_Farm.png|center|60x60px|Carrot Farm]]
+|Carrot Farm
+|Unlock the [[garden]]
+|Garden
+|{{$|550}}
+|-
+|[[File:Decorations_Critter_Balloons.png|center|60x60px|Critter Balloons]]
+|Critter Balloons
+|Unlock the [[garden]]
+|Garden
+|{{$|600}}
+|-
+|[[File:Decorations_Bunny_Bloom_Fence.png|center|80x80px|Bunny Bloom Fence]]
+|Bunny Bloom Fence
+|Unlock the [[garden]]
+|Garden
+|{{$|1150}}
+|-
+|[[File:Decorations_Fluffy_Grass_Deck.png|center|80x80px|Fluffy Grass Deck]]
+|Fluffy Grass Deck
+|Unlock the [[garden]]
+|Garden
+|{{$|700}}
+|-
+|[[File:Decorations_Snacking_Bunnies.png|center|69x69px|Snacking Bunnies]]
+|Snacking Bunnies
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+|Garden
+|US$1.99
+|-
+|[[File:Decorations_Training_Hamster.png|center|67x67px|Training Hamster]]
+|Training Hamster
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+|Garden
+|US$1.99
+|}
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+=== Interface ===
+<gallery spacing="small">
+File:Pet Spectacular 2026 promo.png|In-game announcement for the event
+File:Pet Spectacular 2026 Intro.png|Event intro
+File:Pet Spectacular 2026 Decor Promo.png|Event decor promo
+File:Pet Spectacular 2026 game start screen.png|The game's start screen during the event
+File:Pet Spectacular 2026 Event UI.png|Event UI
+File:Pet Spectacular 2026 Ending.png|Event ending
+</gallery>
+
+=== Pets ===
+<gallery captionalign="center" spacing="small" widths="120" bordersize="none">
+File:Character_Profile_Female_Customer_006_Pet.png|Female Customer 006 & Hannibal
+File:Character_Profile_Greta_Pet.png|Greta & Mumu
+File:Character_Profile_Nia_Pet.png|Nia & Chili
+File:Character_Profile_Delia_Pet.png|Delia & Nora
+File:Character_Profile_Riley_Pet.png|Riley & Kisa
+File:Character_Profile_Male_Customer_009_Pet.png|Male Customer 009 & Eggtart
+File:Character_Profile_Male_Customer_022_Pet.png|Male Customer 022 & Pep, Ollie, Belle
+File:Character_Profile_Male_Customer_032_Pet.png|Male Customer 032 & Bubbles
+File:Character_Profile_Oliver_Gaden_Pet.png|[[Oliver Gaden]] & Samy
+File:Character_Profile_Mimi_Pet.png|[[Mimi]] & Coco
+</gallery>
+
+== References ==
+<references/>
+[[Category:2026 events]]

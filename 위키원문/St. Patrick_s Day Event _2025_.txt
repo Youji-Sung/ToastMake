@@ -1,0 +1,393 @@
+TITLE: St. Patrick's Day Event (2025)
+TS: 2026-05-14T02:32:33Z
+The '''2025 St. Patrick's Day Event''' is an [[event]] running from March 13 (12:00 AM) to 26 (11:59 PM), 2025 local time.<ref>[https://x.com/goodpizzagame/status/1899164122706551098 St. Patrick's Day Event 2025 announcement (Twitter)]</ref> It is available on version 5.25.0 for players past day 8.<ref>[https://x.com/goodpizzagame/status/1899840086667051217 St. Patrick's Day Event 2025 announcement (Twitter)]</ref>
+
+== Event activities ==
+There are three types of activities you can do during the event: serve 25 happy customers, use 4 Oven Boosts, and finish 4 Quests. Every activity has 10 levels, which you can skip to a higher one using gems.
+{| class="article-table"
+!Level
+!Serve 25 Happy Customers
+!Use 4 Oven Boosts
+!Finish 4 Quests
+|-
+|1
+|{{$|3|OT}}
+|{{$|3|OT}}
+|{{$|3|OT}}
+|-
+|2
+|{{$|75}}
+|{{$|75}}
+|{{$|75}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|100}}
+|{{$|100}}
+|{{$|100}}
+|-
+|5
+|colspan="3" style="text-align:center;"|{{Icon|Decorations Shamrock Awning.png}} '''Shamrock Awning'''
+|-
+|6*
+|{{$|5|PT}}
+|{{$|5|PT}}
+|{{$|5|PT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|120}}
+|{{$|120}}
+|{{$|120}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+|colspan="3" style="text-align:center;"|{{Icon|Decorations Shamrock MyPad.png}} '''Shamrock MyPad'''
+|}
+<nowiki>*</nowiki>The milestone for level 6 is 180 customers and, starting then, you need to serve 30 happy customers per level.
+
+== Decorations ==
+=== New items ===
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Good Luck Balloons.png|80x60px|center|Good Luck Balloons]]
+|Good Luck Balloons ''(Rare)''
+|
+|Interior
+|{{$|2,500}}
+|-
+|[[File:Decorations Shamrock MyPad.png|80x60px|center|Shamrock MyPad]]
+|Shamrock MyPad
+|Serve 300 happy customers, use 40 Oven Boosts, and finish 40 quests during the event
+|Interior
+|Free
+|-
+|[[File:Decorations Lucky Clover Mascot.png|80x60px|center|Lucky Clover Mascot]]
+|Lucky Clover Mascot
+|In-app purchase
+|Interior
+|US$2.99
+|-
+|[[File:Decorations Flourishing Clovers.png|80x60px|center|Flourishing Clovers]]
+|Flourishing Clovers
+|In-app purchase
+|Exterior
+|US$0.99
+|-
+|[[File:Decorations Good Luck Charm Set.png|80x60px|center|Good Luck Charm Set]]
+|Good Luck Charm Set
+|In-app purchase
+|Interior
+|US$5.99
+|-
+|[[File:Decorations Lucky Clovers Set.png|80x60px|center|Lucky Clovers Set]]
+|Lucky Clovers Set
+|In-app purchase
+|Garden
+|US$4.99
+|-
+|[[File:Decorations Shaking Shamrocks Set.png|80x60px|center|Shaking Shamrocks Set]]
+|Shaking Shamrocks Set
+|In-app purchase
+|Interior
+|US$3.99
+|-
+|[[File:Decorations Glittery Four Leaf Pathway.png|80x60px|center|Glittery Four Leaf Pathway]]
+|Glittery Four Leaf Pathway ''(Rare)''
+|Unlock the [[garden]]
+|Garden
+|{{$|3,000}}
+|-
+|[[File:Decorations Shamrock Awning.png|80x60px|center|Shamrock Awning]]
+|Shamrock Awning
+|Serve 125 happy customers, use 20 Oven Boosts, and finish 20 quests during the event
+|Exterior
+|Free
+|}
+</table-progress-tracking>
+
+=== Returning items ===
+<table-progress-tracking table-id="2" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Shamrock Garland.png|80x60px|center|Shamrock Garland]]
+|Shamrock Garland
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Lucky Horseshoe.png|80x60px|center|Lucky Horseshoe]]
+|Lucky Horseshoe
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Leprechaun Hat Stack.png|80x60px|center|Leprechaun Hat Stack]]
+|Leprechaun Hat Stack
+|
+|Interior
+|{{$|250}}
+|-
+|[[File:Decorations Paper Ring Chain.png|80x60px|center|Paper Ring Chain]]
+|Paper Ring Chain
+|
+|Interior
+|{{$|400}}
+|-
+|[[File:Decorations Shamrock Wall Garland.png|80x60px|center|Shamrock Wall Garland]]
+|Shamrock Wall Garland
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Clover Leaf.png|80x60px|center|Clover Leaf]]
+|Clover Leaf
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Lucky Clover Box.png|80x60px|center|Lucky Clover Box]]
+|Lucky Clover Box
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Rustic Clover Tables.png|80x60px|center|Rustic Clover Tables]]
+|Rustic Clover Tables
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations Green Plaid Tables.png|80x60px|center|Green Plaid Tables]]
+|Green Plaid Tables
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations Table Clover Plant.png|80x60px|center|Table Clover Plant]]
+|Table Clover Plant
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations Green Flower Bottles.png|80x60px|center|Green Flower Bottles]]
+|Green Flower Bottles
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations Clover Flower Baskets.png|80x60px|center|Clover Flower Baskets]]
+|Clover Flower Baskets
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations Pot O' Gold Neon.png|80x60px|center|Pot O' Gold Neon]]
+|Pot O' Gold Neon
+|
+|Interior
+|{{$|125}}
+|-
+|[[File:Decorations Clover Patch Case.png|80x60px|center|Clover Patch Case]]
+|Clover Patch Case
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Leprechaun Hat Pot.png|80x60px|center|Leprechaun Hat Pot]]
+|Leprechaun Hat Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Porcelain Clover Pot.png|80x60px|center|Porcelain Clover Pot]]
+|Porcelain Clover Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Leprechaun Box.png|80x60px|center|Leprechaun Box]]
+|Leprechaun Box
+|
+|Interior
+|{{$|280}}
+|-
+|[[File:Decorations Pot of Tips.png|80x60px|center|Pot of Tips]]
+|Pot of Tips
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations Lucky Irish Charms.png|80x60px|center|Lucky Irish Charms]]
+|Lucky Irish Charms
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Leprechaun's Balloons.png|80x60px|center|Leprechaun's Balloons]]
+|Leprechaun's Balloons
+|
+|Interior
+|{{$|280}}
+|-
+|[[File:Decorations Green Frame.png|80x60px|center|Green Frame]]
+|Green Frame
+|
+|Interior
+|{{$|777}}
+|-
+|[[File:Decorations Terracotta Floor Tile.png|80x60px|center|Terracotta Floor Tile]]
+|Terracotta Floor Tile
+|
+|Interior
+|{{$|220}}
+|-
+|[[File:Decorations Leprechaun Neon.png|80x60px|center|Leprechaun Neon]]
+|Leprechaun Neon
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Rainbow Backdrop.png|80x60px|center|Rainbow Backdrop]]
+|Rainbow Backdrop
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations Leprechaun Pal.png|80x60px|center|Leprechaun Pal]]
+|Leprechaun Pal
+|In-app purchase
+|Interior
+|US$0.99
+|-
+|[[File:Decorations Leprechaun's Topping Skins.png|80x60px|center|Leprechaun's Topping Skins]]
+|Leprechaun's Topping Skins
+|In-app purchase
+|Kitchen
+|US$3.99
+|-
+|[[File:Decorations Lively Leprechaun Buddies.png|80x60px|center|Lively Leprechaun Buddies]]
+|Lively Leprechaun Buddies
+|In-app purchase
+|Interior and Garden
+|US$2.99
+|-
+|[[File:Decorations Lucky Little Ensemble.png|80x60px|center|Lucky Little Ensemble]]
+|Lucky Little Ensemble 
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Pot O Leprechaun.png|80x60px|center|Pot O Leprechaun]]
+|Pot O' Leprechaun
+|In-app purchase
+|Garden
+|US$0.99
+|-
+|[[File:Decorations Bubbly Leprechaun.png|80x60px|center|Bubbly Leprechaun]]
+|Bubbly Leprechaun
+|In-app purchase
+|Garden
+|US$0.99
+|-
+|[[File:Decorations Balancing Leprechaun.png|80x60px|center|Balancing Leprechaun]]
+|Balancing Leprechaun
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Rustic Green Set.png|80x60px|center|Rustic Green Set]]
+|Rustic Green Set
+|In-app purchase
+|Interior
+|US$7.99
+|-
+|[[File:Decorations Edging Lucky Orbs.png|80x60px|center|Edging Lucky Orbs]]
+|Edging Lucky Orbs
+|Unlock the [[garden]]
+|Garden
+|{{$|100}}
+|-
+|[[File:Decorations Fluffy Rainbow Carpet.png|80x60px|center|Fluffy Rainbow Carpet]]
+|Fluffy Rainbow Carpet 
+|Unlock the [[garden]]
+|Garden
+|{{$|150}}
+|-
+|[[File:Decorations Clover Green Deck.png|80x60px|center|Clover Green Deck]]
+|Clover Green Deck
+|Unlock the [[garden]]
+|Garden
+|{{$|160}}
+|-
+|[[File:Decorations Lucky Windmills.png|80x60px|center|Lucky Windmills]]
+|Lucky Windmills
+|Unlock the [[garden]]
+|Garden
+|{{$|35|PG}}
+|-
+|[[File:Decorations Spring Clover Bushes.png|80x60px|center|Spring Clover Bushes]]
+|Spring Clover Bushes
+|Unlock the [[garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations Four Leaf Pathway.png|80x60px|center|Four Leaf Pathway]]
+|Four Leaf Pathway
+|Unlock the [[garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations Clover Wood Fence.png|80x60px|center|Clover Wood Fence]]
+|Clover Wood Fence
+|Unlock the [[garden]]
+|Garden
+|{{$|328}}
+|-
+|[[File:Decorations Festive Top Hat.png|80x60px|center|Festive Top Hat]]
+|Festive Top Hat
+|Unlock the [[garden]]
+|Garden
+|{{$|350}}
+|}
+</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+St. Patrick's Day 2025 promo.png|Announcement for the event
+St. Patrick's Day 2025 intro.png|The event's introduction
+St. Patrick's Day 2025 deco promo.png|Promo for St. Patrick's Day-themed decorations
+St. Patrick's Day 2025 event activities uncompleted1.png|Event activities UI (uncompleted)
+St. Patrick's Day 2025 event activities uncompleted2.png
+St. Patrick's Day 2025 customer dressed for St. Patrick's Day.png|A customer dressed in green for St. Patrick's Day 
+St. Patrick's Day 2025 ending.png|The event's ending
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2025 events]]
+[[Category:St. Patrick's Day]]

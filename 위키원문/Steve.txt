@@ -1,0 +1,54 @@
+TITLE: Steve
+TS: 2025-07-21T19:02:56Z
+{{Stub}}
+{{Character
+| title =
+| image = Character Profile Steve.png
+| caption =
+| nicknames =
+| species = Human
+| age =
+| gender = Male
+| relationships =*[[Che Monterey]] (friend)
+*[[Stephanie Cheesemore]] (friend)
+*[[Jeff Pestoli]] (friend)
+*[[Brodi Utah]] (friend)
+| likes =
+| dislikes =
+| affiliation =
+| occupation =Surfer
+| allies =
+| enemies =
+| appearances = * [[Chapter 3]]
+* [[Earth Day Event (2022)]]
+* Bonfyre Fest ([[Bonfyre Fest (2022)|2022]], [[Bonfyre Fest (2023)|2023]],  [[Bonfyre Fest (2025)|2025]])
+*[[w:c:good-coffee-great-coffee|Good Coffee, Great Coffee]]
+}}
+'''Steve''' is a [[:Category:Characters|character]] that appears in [[Chapter 3]]. He also appeared in the [[Earth Day Event (2022)|2022 Earth Day]] and [[Bonfyre Fest|Summer]] [[event]]s.
+
+== Appearance ==
+Steve has tanned skin and beach-blond wavy hair, most likely bleached from spending so much time in the sun. He wears an open, light-blue Hawaiian shirt with a palm tree print and a plain white t-shirt underneath. He is always shown carrying a yellow surfboard with orange rails.
+
+== Personality ==
+
+== History ==
+
+== Plot ==
+=== Chapter 3 ===
+Steve comes to your pizzeria to order a seafood pizza. The next day [[Shrimp]] becomes available.
+
+=== 2022 Earth Day Event ===
+=== 2022-2023 Bonfyre Fest ===
+
+== Gallery ==
+<gallery spacing="small">
+File:Earth Day 2022 Surfer meeting.jpg|First meeting in the [[Earth Day Event (2022)|2022 Earth Day event]].
+File:Bonfyre Fest 2022 Steve at festival.png|Steve at the [[Wedge]] during [[Bonfyre Fest]].
+File:Steve at GCGC.PNG|Steve in Good Coffee, Great Coffee promoting [[Bonfyre Fest (2025)]]
+</gallery>
+
+== Trivia ==
+* Steve's name was not revealed until the [[Bonfyre Fest|2022 Summer Event]] and was simply referred to as "Surfer" in the game's files.
+[[Category:Chapter 3 characters]]
+[[Category:Event characters]]
+[[Category:Minor characters]]

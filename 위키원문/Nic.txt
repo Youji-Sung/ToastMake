@@ -1,0 +1,75 @@
+TITLE: Nic
+TS: 2026-11-21T00:59:24Z
+{{Stub}}
+{{Character
+| title = Nic
+| image = <gallery>
+Character Profile Nic.png|Default
+Character Profile Nic OnO.png|Oven & Orcs
+</gallery>
+| caption =
+| nicknames =
+| species = Human
+| gender = Female
+| hair = Blue
+| relationships = *[[Lulu]] (bandmate)
+*[[Hector]] (bandmate)
+*[[Jade Wheaten]] (bandmate)
+| affiliation = [[Nic and the Pizza Eaters]]
+| occupation = * Student
+* Band Member
+| allies =
+| enemies =
+| appearances = * Valentine's Day Event ([[Valentine's Day Event (2020)|2020]], [[Valentine's Day Event (2021)|2021]], [[Valentine's Day Event (2024)|2024]], [[Valentine's Day Event (2025)|2025]])
+* [[Pizza City Festival (2026)]]
+* Bonfyre Fest ([[Bonfyre Fest (2022)|2022]], [[Bonfyre Fest (2023)|2023]], [[Bonfyre Fest (2024)|2024]])
+* [[10th Year Anniversary]]
+* [[Oven and Orcs (2026)]]
+}}
+{{Quote|Hey, I'm Nic! You can probably tell by my hair, heh.}}
+'''Nic''' is a [[:Category:Event characters|character]] who first appeared in the [[Valentine's Day Event (2020)|2020 Valentine's Day Event]] and again in its [[Valentine's Day Event (2021)|rerelease]] the following year. She and her band, [[Nic and the Pizza Eaters]], have performed at several [[event]]s, including [[Bonfyre Fest (2022)|Bonfyre Fest]], [[Eleanor Greenfield]]'s [[10th Year Anniversary|gala]], and [[Valentine's Day Event (2024)|Kevin and Flora's wedding]].
+
+== Appearance ==
+Nic has short blue hair, pierced ears, and pale skin. She is wearing a white crop top, an open jacket with rolled up sleeves with a yellow pin on the left, a loose belt, jeans, a black choker, and a couple wristbands on both arms. She also carries a black guitar case over her right shoulder.
+
+== Personality ==
+
+== History ==
+
+== Plot ==
+=== Valentine's Day Event (2021–2022) ===
+{{Main|Valentine's Day Event (2021)|Valentine's Day Event (2022)}}
+In the "I'm Your Biggest Fan" event story, Nic appeared at your pizzeria after finding out [[Lulu]] had secretly orchestrated having her favorite pizza delivered to her during one of her band's rehearsals. She thanked you for the pizza and said she was inviting Lulu to one of their shows for being so thoughtful. She gave you the '''Vinyl Record''' [[Decorations|decoration]] as thanks for your part in the secret plan.
+
+=== Valentine's Day Event (2024–2025) ===
+{{Main|Valentine's Day Event (2024)|Valentine's Day Event (2025)}}
+Nic appeared with Lulu in Level 3 of the event and mentioned that the band was performing at [[Kevin]] and [[Flora]]'s wedding, with Lulu as the new keyboardist. Since Lulu was nervous, Nic suggested they order a pizza and asked for one with [[Pineapple]], [[Basil]], and [[Rose Petal]]s to share.
+
+In Level 9, Nic said the band was starving and they had to keep their energy up for their performance, but that she didn't want to overdo it with the toppings. She asked for an "all grain, no pain" pizza. She commented that Lulu was doing amazing for her first gig, and said she'd bring her over after their next set finished to celebrate.
+
+Despite her initial anxiety, Lulu said that the whole experience was thrilling when you next see her with Nic, who said Lulu was a natural and that she was glad she joined the band. To celebrate the success of the gig, they ordered a Pineapple pizza with Rose Petals on [[Pesto Sauce|Pesto]].
+
+=== Bonfyre Fest (2022–2024) ===
+{{Main|Bonfyre Fest (2022)|Bonfyre Fest (2023)|Bonfyre Fest (2024)}}
+
+=== 10th Year Anniversary ===
+{{Main|10th Year Anniversary}}
+Nic and her band perform at the Greenfield Gala. It is shown at the end of Level 16 that she is the vocalist of the band.
+
+=== [[Oven and Orcs (2026)]] ===
+Nic invites you to participate in Oven and Orcs. An event where you join guild members to complete quests. Nic poses as a Bard.
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Valentine's Day 2024 Nic and Lulu in venue.png|Nic and [[Lulu]] about to order a pizza before performing
+Collection Treasure Nic's Band Demo Album.png|Nic's band's demo album, found in [[Cicero Burrata|Cicero]]'s pizzeria
+</gallery>
+
+== Trivia ==
+* While [[Chapter 5|investigating a theft]], you discover pizza archaeologist [[Cicero Burrata]] is a fan of Nic's band and has a demo of their album.
+* The name of her band was finally revealed in the [[Bonfyre Fest (2024)|2024 Bonfyre Fest]] event.
+
+[[Category:Event characters]]

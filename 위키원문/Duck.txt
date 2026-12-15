@@ -1,0 +1,43 @@
+TITLE: Duck
+TS: 2025-04-05T19:03:12Z
+{{Ingredient
+| title = Duck
+| image = <gallery>
+Ingredients Duck.png|Default
+Ingredients Skins Duck Notes.png|Skin
+Ingredients Duck-Box.png|Box
+Recipe Duck.png|Recipe
+</gallery>
+| name = Duck
+| type = Meat
+| unlocked = *[[Pizza Pass - Season 2]]
+*[[Pizza Pass - Season 3]]
+| cost_to_unlock = Free
+| value = {{$|5.40}}/pizza
+| cost = {{$|4.86}}/pizza
+| previous = [[Rose Petal]]
+| next = [[Peach]]
+}}
+'''Duck''' is a [[:Category:Meats|meat]] [[Ingredients|ingredient]] introduced in [[Pizza Pass - Season 2]]. It is the eighth meat ingredient and the twenty-ninth topping in the game.
+
+== Acquisition ==
+Duck immediately becomes available once the [[Pizza Pass - Season 2]] event begins, by collecting the initial free reward of the Pizza Pass. Duck becomes temporarily available during the event until you reach level 25 of the Pizza Pass, where you can own the topping permanently. Buying the '''Chef Pass''' or '''Master Pass''' will allow you to unlock it permanently without having to get to level 25. While getting the Autobuddy requires you to get to level 5 of Chef Pass.
+
+Duck and its Autobuddy return again in [[Pizza Pass - Season 3]] with Duck costing {{$|450|PPT3}} and the Autobuddy  {{$|600|PPT3}}.
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release
+|-
+| [[File:Ingredients Skins Duck Notes.png|80x60px|center|Duck Notes]] || Duck Notes || [[Pizza Pass - Season 2]] - '''Chef Pass''' and '''Master Pass'''
+|}
+
+== References ==
+<references/>
+
+{{Navbox ingredients}}
+
+[[Category:Pizza Pass]]
+[[Category:Missable ingredients]]
+[[Category:Meats]]
+[[fr:Canard]]

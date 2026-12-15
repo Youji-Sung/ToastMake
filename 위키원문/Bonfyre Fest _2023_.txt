@@ -1,0 +1,466 @@
+TITLE: Bonfyre Fest (2023)
+TS: 2025-04-02T21:11:14Z
+'''Bonfyre Fest''' was the name of 2023's Summer event, available from July 6 (12:00 AM) to July 19, 2023 (11:59 PM) local time.<ref name="bonfyre2023">[https://twitter.com/goodpizzagame/status/1672318326989819904 Bonfyre Fest 2023 announcement (Twiiter)]</ref> It was available in version 4.26.0 on mobile or 1.26.0 on Steam.<ref name="bonfyre2023req">[https://twitter.com/goodpizzagame/status/1672318329233756160 Bonfyre Fest 2023 requirements (Twitter)]</ref>
+
+== Gameplay ==
+=== Plot ===
+[[Steve]] asked you to sell pizzas in the Bonfyre Fest at the Wedge. However, you were still missing [[Avocado]]s for the Fest. When you had obtained some, you had the option to sell in the food truck to customers at the end of each in-game day.
+
+At the end of the event, the [[Plant Lady]] asked you about the new Avocados. If you had completed Night 3, she said you could keep planting Avocados because you had obtained the Avocado License.
+
+=== List of orders ===
+{{Main|List of orders#Summer Event 2023}}
+
+=== Prizes ===
+{| class="article-table"
+!Night #
+!Release Date
+!Reward
+|-
+|1
+|July 6, 2023
+|{{$|30}}
+|-
+|2
+|July 7, 2023
+|{{$|5|OT}}
+|-
+|3
+|July 8, 2023
+|Avocado license
+|-
+|4
+|July 9, 2023
+|{{$|5|AT}}
+|-
+|5
+|July 10, 2023
+|20 Avocado seeds
+|-
+|6
+|July 11, 2023
+|{{$|5|PG}}
+|-
+|7
+|July 12, 2023
+|{{$|50}}
+|-
+|8
+|July 13, 2023
+|{{Icon|Decorations Shoreside Wall.png}} Shoreside Wall
+|-
+|9
+|July 14, 2023
+|{{$|10|PG}}
+|-
+|10
+|July 15, 2022
+|{{$|75}}
+|-
+|11
+|July 16, 2022
+|{{$|8|AT}}
+|-
+|12
+|July 17, 2022
+|20 Avocado seeds
+|-
+|13
+|July 18, 2022
+|{{$|10|PG}}
+|-
+|14
+|July 19, 2022
+|{{Icon|Decorations Melon Shark.png}} Melon Shark
+|}
+
+== Decorations ==
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost 
+|-
+| [[File:Decorations Honeybee Fan.png|80x60px|center|Honeybee Fan]]
+|Honeybee Fan
+|
+|{{$|250}}
+|-
+|[[File:Decorations Hanging Plant Wall.png|80x60px|center|Hanging Plant Wall]]
+|Hanging Plant Wall
+|
+|{{$|300}}
+|-
+|[[File:Decorations Fire Extinguisher.png|80x60px|center|Fire Extinguisher]]
+|Fire Extinguisher
+|
+|{{$|90}}
+|-
+|[[File:Decorations Tiki Tip Jar.png|80x60px|center|Tiki Tip Jar]] 
+|Tiki Tip Jar
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Duckling Tube.png|80x60px|center|Duckling Tube]]
+|Duckling Tube
+|
+|{{$|200}}
+|-
+|[[File:Decorations Nautical Fish Net.png|80x60px|center|Nautical Fish Net]]
+|Nautical Fish Net
+|
+|{{$|200}}
+|-
+|[[File:Decorations Coconut Tree.png|80x60px|center|Coconut Tree]]
+|Coconut Tree
+|
+|{{$|300}}
+|-
+|[[File:Decorations Tropical Ceiling Fan.png|80x60px|center|Tropical Ceiling Fan]]
+|Tropical Ceiling Fan
+|
+|{{$|300}} 
+|-
+|[[File:Decorations Rainbow Sticker.png|80x60px|center|Rainbow Sticker]]
+|Rainbow Sticker
+|
+|{{$|80}}
+|-
+| [[File:Decorations Honeybee Clock.png|80x60px|center|Honeybee Clock]] 
+|Honeybee Clock
+|
+|{{$|100}}
+|-
+|[[File:Decorations Vintage Ceiling Lights.png|80x60px|center|Vintage Ceiling Lights]]
+| Vintage Ceiling Lights
+|
+|{{$|250}}
+|-
+|[[File:Decorations Drinking Vending Machine.png|80x60px|center|Drinking Vending Machine]]
+|Drinking Vending Machine
+|
+|{{$|800}}
+|-
+|[[File:Decorations Llama Tip Jar.png|80x60px|center|Llama Tip Jar]]
+|Llama Tip Jar
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Split Leaf.png|80x60px|center|Split Leaf]]
+|Split Leaf
+|
+|{{$|200}}
+|-
+|[[File:Decorations Surfboard.png|80x60px|center|Surfboard]]
+|Surfboard
+|
+|{{$|200}}
+|-
+|[[File:Decorations Ceiling Fan.png|80x60px|center|Ceiling Fan]]
+|Ceiling Fan
+|
+|{{$|300}}
+|-
+|[[File:Decorations Half Tile Wall.png|80x60px|center|Half Tile Wall]] 
+|Half Tile Wall
+|
+|{{$|10|PG}}
+|-
+|[[File:Decorations Blue Panel Wall.png|80x60px|center|Blue Panel Wall]]
+|Blue Panel Wall
+|
+|{{$|150}}
+|-
+|[[File:Decorations Half Green.png|80x60px|center|Half Green]]
+|Half Green 
+|
+|{{$|150}}
+|-
+|[[File:Decorations Sand Floor.png|80x60px|center|Sand Floor]]
+|Sand Floor 
+|
+|{{$|200}}
+|-
+|[[File:Decorations Summer Box.png|80x60px|center|Summer Box]]
+|Summer Box
+|
+|{{$|150}}
+|-
+| [[File:Decorations Beach Table Set.png|80x60px|center|Beach Table Set]]
+|Beach Table Set
+|
+|{{$|200}}
+|-
+|[[File:Decorations Pink Stripes Table.png|80x60px|center|Pink Stripes]]
+| Pink Stripes
+|
+|{{$|80}}
+|-
+|[[File:Decorations Table Ice Cream Float.png|80x60px|center|Table Ice Cream Float]]
+|Table Ice Cream Float
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Table Pineapples.png|80x60px|center|Table Pineapples]]
+|Table Pineapples
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Summer Open.png|80x60px|center|Summer Open]]
+|Summer Open
+|
+|{{$|100}}
+|-
+|[[File:Decorations Garden Gnome.png|80x60px|center|Garden Gnome]]
+|Garden Gnome
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Shark Jaw Case.png|80x60px|center|Shark Jaw Case]]
+|Shark Jaw Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Ladybug.png|80x60px|center|Ladybug]]
+|Ladybug
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Cactus Pot.png|80x60px|center|Cactus Pot]]
+|Cactus Pot
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Shark Zone Sign.png|80x60px|center|Shark Zone Sign]]
+|Shark Zone Sign
+| 
+|{{$|120}}
+|-
+|[[File:Decorations Summer Sunset Box.png|80x60px|center|Summer Sunset Box]]
+|Summer Sunset Box
+|
+|{{$|180}}
+|-
+|[[File:Decorations Table Coconut Drinks.png|80x60px|center|Table Coconut Drinks]]
+|Table Coconut Drinks
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Tropical Oven.png|80x60px|center|Tropical Oven]]
+|Tropical Oven
+|
+|{{$|30|PG}}
+|-
+| [[File:Decorations Tropical Table Set.png|80x60px|center|Tropical Table Set]]
+|Tropical Table Set
+|
+|{{$|220}}
+|-
+| [[File:Decorations Tiki Doorframe.png|80x60px|center|Tiki Doorframe]]
+|Tiki Doorframe
+|
+|{{$|300}}
+|-
+| [[File:Decorations Scoop Mobile.png|80x60px|center|Scoop Mobile]]
+|Scoop Mobile
+|
+|{{$|300}}
+|-
+| [[File:Decorations Light Wood Register.png|80x60px|center|Light Wood Register]]
+|Light Wood Register
+|
+|{{$|500}}
+|-
+|[[File:Decorations Sailing Seagull.png|80x60px|center|Sailing Seagull]]
+|Sailing Seagull
+|
+|US$0.99
+|-
+|[[File:Decorations Dancing Plumeria.png|80x60px|center|Dancing Plumeria]]
+|Dancing Plumeria
+|
+|US$0.99 
+|-
+|[[File:Decorations Counter Fan.png|80x60px|center|Counter Fan]]
+|Counter Fan
+|
+|US$0.99
+|-
+|[[File:Decorations Tiki Torch.png|80x60px|center|Tiki Torch]]
+|Tiki Torch 
+|Unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Shark Mascot.png|80x60px|center|Shark Mascot]]
+|Shark Mascot
+|Purchase '''Hire Mascot''' [[upgrade]] 
+|US$2.99
+|-
+|[[File:Decorations Teddy Baywatch.png|80x60px|center|Teddy Baywatch]]
+|Teddy Baywatch
+|
+|US$0.99
+|-
+|[[File:Decorations Pool Glass Tiles.png|80x60px|center|Pool Glass Tiles]]
+|Pool Glass Tiles
+|
+|US$1.99
+|-
+|[[File:Decorations Splashy Cove.png|80x60px|center|Splashy Cove]]
+|Splashy Cove
+|Unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Tiki Bird Fence.png|80x60px|center|Tiki Bird Fence]]
+|Tiki Bird Fence
+|Unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Soda Mascot.png|80x60px|center|Soda Mascot]]
+|Soda Mascot
+|Purchase '''Hire Mascot''' [[upgrade]] 
+|US$2.99
+|-
+|[[File:Decorations Summer Slices Set.png|80x60px|center|Summer Slices Set]]
+|Summer Slices Set
+|
+|US$5.99
+|-
+|[[File:Decorations Aloha Garden Set.png|80x60px|center|Aloha Garden Set]]
+|Aloha Garden Set
+|
+|US$7.99
+|-
+|[[File:Decorations Splash Spectacular Set.png|80x60px|center|Splash Spectacular Set]]
+|Splash Spectacular Set
+|
+|US$7.99
+|-
+|[[File:Decorations Edging Candles.png|80x60px|center|Edging Candles]]
+|Edging Candles
+|Unlock the [[Garden]]
+|{{$|80}}
+|-
+|[[File:Decorations Summer Wave Rug.png|80x60px|center|Summer Wave Rug]]
+|Summer Wave Rug
+|Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Sand Castle.png|80x60px|center|Sand Castle]]
+|Sand Castle
+|Unlock the [[Garden]] 
+|{{$|25|PG}}
+|-
+|[[File:Decorations Hanging Hammock Chair.png|80x60px|center|Hanging Hammock Chair]]
+|Hanging Hammock Chair
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Teak Wood Floor.png|80x60px|center|Teak Wood Floor]]
+|Teak Wood Floor
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Tree Stump Pathway.png|80x60px|center|Tree Stump Pathway]]
+|Tree Stump Pathway
+|Unlock the [[Garden]]
+| {{$|200}}
+|-
+|[[File:Decorations False Indigo Flowers.png|80x60px|center|False Indigo Flowers]]
+|False Indigo Flowers
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Tiki Hut Fence.png|80x60px|center|Tiki Hut Fence]]
+|Tiki Hut Fence
+| Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Banana Trees.png|80x60px|center|Banana Trees]]
+|Banana Trees
+| Unlock the [[Garden]]
+| {{$|300}}
+|-
+|[[File:Decorations Edging Flower Pots.png|80x60px|center|Edging Flower Pots]]
+|Edging Flower Pots
+| Unlock the [[Garden]]
+| {{$|75}}
+|-
+|[[File:Decorations Concrete Edging.png|80x60px|center|Concrete Edging]]
+|Concrete Edging
+| Unlock the [[Garden]]
+| {{$|120}}
+|-
+|[[File:Decorations Oasis Rug.png|80x60px|center|Oasis Rug]]
+|Oasis Rug
+| Unlock the [[Garden]]
+| {{$|120}}
+|-
+|[[File:Decorations Sunburst Surfboard.png|80x60px|center|Sunburst Surfboard]]
+|Sunburst Surfboard
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Paradise Juice Hut.png|80x60px|center|Paradise Juice Hut]]
+|Paradise Juice Hut
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Sand Castle Deck.png|80x60px|center|Sand Castle Deck]]
+|Sand Castle Deck
+| Unlock the [[Garden]]
+| {{$|150}}
+|-
+|[[File:Decorations Mossy Pathway.png|80x60px|center|Mossy Pathway]]
+|Mossy Pathway
+| Unlock the [[Garden]]
+| {{$|160}}
+|-
+|[[File:Decorations Sunny Palm Trees.png|80x60px|center|Sunny Palm Trees]]
+|Sunny Palm Trees
+| Unlock the [[Garden]]
+| {{$|270}}
+|-
+|[[File:Decorations Lily Pad Pond.png|80x60px|center|Lily Pad Pond]]
+|Lily Pad Pond
+| Unlock the [[Garden]]
+| {{$|300}}
+|-
+|[[File:Decorations Shoreside Wall.png|80x60px|center|Shoreside Wall]]
+|Shoreside Wall
+|Complete Night 8 in the event
+|Free
+|-
+|[[File:Decorations Melon Shark.png|80x60px|center|Melon Shark]]
+|Melon Shark
+|Complete Night 14 in the event
+|Free
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Bonfyre Fest 2023 Steve in Pizzeria.png|[[Steve]] visits your pizzeria
+Bonfyre Fest 2022 Plant Lady introduction.png|[[Plant Lady]] in your pizzeria
+Bonfyre Fest 2023 Steve at festival.png|[[Steve]] at the Bonfyre Fest, The Wedge
+Bonfyre Fest 2022 Plant Lady ending.png|[[Plant Lady]] happy about your success with [[Avocado]]s
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Bonfyre Fest 2023 promo.png|In-game announcement of the event
+Bonfyre Fest 2023 game start screen.png|The game's start screen during the event
+Bonfyre Fest 2023 intro.png|The event's introduction
+Bonfyre Fest 2023 deco promo.png|Promo for Summer decorations
+Bonfyre Fest 2023 ui uncompleted.png|The event's rewards, still uncompleted
+Bonfyre Fest 2022 ending.png|The event's ending
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:Summer]]
+[[Category:2023 events]]

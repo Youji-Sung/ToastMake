@@ -1,0 +1,458 @@
+TITLE: Little Ovenists Event (2025)
+TS: 2026-05-31T16:34:25Z
+The '''Little Ovenists Event''' is an [[event]] available from May 28 (12:00 AM, local time) until June 10, 2025 (11:59 PM, local time). It is available in version 5.30.0.<ref name="promo">[https://x.com/goodpizzagame/status/1927420145854480887 Little Ovenists Event promotion (Twitter)]</ref>
+
+== Event Activities ==
+=== Event quests ===
+
+{| class="article-table"
+!Level
+!Obtain 30 Candy
+!Use 4 Oven Boosts
+!Finish 4 Quests
+|-
+|1
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|2
+|{{$|30}}
+|{{$|30}}
+|{{$|30}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|5
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Wisteria Patio.png}} '''Wisteria Patio'''
+|-
+|6
+|{{$|5|OT}}
+|{{$|5|OT}}
+|{{$|5|OT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|75}}
+|{{$|75}}
+|{{$|75}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Tinker The Pizza Elf.png}} '''Tinker The Pizza Elf'''
+|}
+
+=== Scavenger Hunt ===
+You can visit Doughland Park, where you will need to find a certain number of {{$||CD}} with a specific pattern in each level. 
+
+Every real-life day, you receive 3 free entries to Doughland Park; if all 3 entries are used up, you can either watch an ad for the next two times or pay a number of gems to play again. The cost of gems doubles with each try. There is a limit of {{$|50|CD}} that can be collected on one single real-life day. 
+
+There are 3 different difficulties; easy (find {{$|5|CD}} in 25 seconds), medium (find {{$|8|CD}} in 25 seconds), and hard (find {{$|10|CD}} in 25 seconds). Medium and Hard levels will have additional challenges and distractions (e.g. reduced time).  The candy positions and challenges are randomly generated and therefore will differ for players.
+
+If you fail, you can either watch an ad or pay a gem for extra time or leave and come back to Doughland Park. Regardless of your victory, the candy that you manage to find will get counted on the daily {{$||CD}} count.
+
+== List of orders ==
+{{main|List of orders#Little Ovenists Event 2025}}
+
+== Decorations ==
+
+=== New Items ===
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Oak_Wood_Floor.png|alt=|center|80x60px]]
+|Oak Wood Floor
+|
+|{{$|750}}
+|-
+|[[File:Decorations_Forest_Leaf_Wall.png|alt=|center|80x60px]]
+|Forest Leaf Wall
+|
+|{{$|500}}
+|-
+|[[File:Decorations_Table_Enchanted_Flower.png|alt=|center|80x60px]]
+|Table Enchanted Flower
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations_Cute_Birdhouse.png|alt=|center|80x60px]]
+|Cute Birdhourse
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations_Tree_Stump_Pot.png|alt=|center|80x60px]]
+|Tree Stump Pot
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Waterfall_Register.png|alt=|center|80x60px]]
+|Waterfall Register
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Rustic_Door_Curtain.png|alt=|center|80x60px]]
+|Rustic Door Curtain
+|
+|{{$|200}}
+|-
+|[[File:Decorations_Neon_Magic_Wand.png|alt=|center|80x60px]]
+|Neon Magic Wand
+|
+|{{$|300}}
+|-
+|[[File:Decorations_Wild_Branches.png|alt=|center|80x60px]]
+|Wild Branches
+|
+|{{$|350}}
+|-
+|[[File:Decorations_Wildflower_Installation.png|alt=|center|80x60px]]
+|Wildflower Installation
+|
+|{{$|400}}
+|-
+|[[File:Decorations_Woodland_Table_Set.png|alt=|center|80x60px]]
+|Woodland Table Set
+|
+|{{$|1000}}
+|-
+|[[File:Decorations_Tree_Branch_Frame.png|alt=|center|80x60px]]
+|Tree Branch Frame
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Wisteria_Patio.png|alt=|center|80x60px]]
+|Wisteria Patio
+|Obtain 150 Candy, use 20 Oven Boosts, and finish 20 quests during the event
+|Free
+|-
+|[[File:Decorations_Tinker_The_Pizza_Elf.png|alt=|center|80x60px]]
+|Tinker The Pizza Elf
+|Obtain 300 Candy, use 40 Oven Boosts, and finish 40 quests during the event
+|Free
+|-
+|[[File:Decorations_Tree_Slice_Mat.png|alt=|center|80x60px]]
+|Tree Slice Mat
+|
+|{{$|700}}
+|-
+|[[File:Decorations_Yellow_Vine_Awning.png|alt=|center|80x60px]]
+|Yellow Vine Awning
+|
+|{{$|2800}}
+|-
+|[[File:Decorations_Acorn_Lampposts.png|alt=|center|80x60px]]
+|Acorn Lampposts
+|
+|{{$|3100}}
+|-
+|[[File:Decorations_Mushroom_Table_Set.png|alt=|center|80x60px]]
+|Mushroom Table Set
+|
+|{{$|3300}}
+|-
+|[[File:Decorations_Oak_Wood_Frame.png|alt=|center|80x60px]]
+|Oak Wood Frame
+|
+|{{$|4200}}
+|-
+|[[File:Decorations_Squirrel_Treehouse.png|alt=|center|80x60px]]
+|Squirrel Treehouse
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations_Forest_Hideout.png|alt=|center|80x60px]]
+|Forest Hideout
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations_Hanging_Wisteria.png|alt=|center|80x60px]]
+|Hanging Wisteria
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations_Forest_Elf_Mascot.png|alt=|center|80x60px]]
+|Forest Elf Mascot
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations_Fantasy_Topping_Skins.png|alt=|center|80x60px]]
+|Fantasy Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Woodland Trees Set.png|alt=|center|80x60px]]
+|Woodland Trees Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Colorful Classroom Set.png|alt=|center|80x60px]]
+|Colorful Classroom Set
+|In-app purchase
+|US$8.99
+|}
+</table-progress-tracking>
+
+=== Returning Items ===
+<table-progress-tracking table-id="2" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Table_Color_Pencils.png|center|80x60px|Table Color Pencils]]
+|Table Color Pencils
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Adventurer's_Map.png|center|80x60px|Adventurer's Map]]
+|Adventurer's Map
+|
+|{{$|100}}
+|-
+|[[File:Decorations_Astro_Express.png|center|80x60px|Astro Express]]
+|Astro Express
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Starship_Windows.png|center|80x60px|Starship Windows]]
+|Starship Windows
+|
+|{{$|150}}
+|-
+|[[File:Decorations_Spectrum_Garland.png|center|80x60px|Spectrum Garland]]
+|Spectrum Garland
+|
+|{{$|240}}
+|-
+|[[File:Decorations_Planetarium_Table_Set.png|center|80x60px|Planetarium Table Set]]
+|Planetarium Table Set
+|
+|{{$|260}}
+|-
+|[[File:Decorations_Star_Struck_Wall.png|center|80x60px|Star Struck Wall]]
+|Star Struck Wall
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Puzzle_Floor.png|center|80x60px|Puzzle Floor]]
+|Puzzle Floor
+|
+|{{$|160}}
+|-
+|[[File:Decorations_Traveler's_Teepee.png|center|80x60px|Traveler's Teepee]]
+|Traveler's Teepee
+|
+|{{$|300}}
+|-
+|[[File:Decorations_Table_Color_Blocks.png|center|80x60px|Table Color Blocks]]
+|Table Color Blocks
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Hot_Air_Balloon.png|center|80x60px|Hot Air Balloon]]
+|Hot Air Balloon
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Toy_Register.png|center|80x60px|Toy Register]]
+|Toy Register
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Climbing_Panel.png|center|80x60px|Climbing Panel]]
+|Climbing Panel
+|
+|{{$|220}}
+|-
+|[[File:Decorations_Neon_Colored_Pencil.png|center|80x60px|Neon Colored Pencil]]
+|Neon Colored Pencil
+|
+|{{$|290}}
+|-
+|[[File:Decorations_Ball_Pit_Slide.png|center|80x60px|Ball Pit Slide]]
+|Ball Pit Slide
+|
+|{{$|480}}
+|-
+|[[File:Decorations_Ovenist_Hideout.png|center|80x60px|Ovenist Hideout]]
+|Ovenist Hideout
+|
+|{{$|500}}
+|-
+|[[File:Decorations_Playtime_Table_Set.png|center|80x60px|Playtime Table Set]]
+|Playtime Table Set
+|
+|{{$|500}}
+|-
+|[[File:Decorations_Toy_Blocks_Frame.png|center|80x60px|Toy Blocks Frame]]
+|Toy Blocks Frame
+|
+|{{$|750}}
+|-
+|[[File:Decorations_Cloud_Wall.png|center|80x60px|Cloud Wall]]
+|Cloud Wall
+|
+|{{$|420}}
+|-
+|[[File:Decorations_School_Floor.png|center|80x60px|School Floor]]
+|School Floor
+|
+|{{$|320}}
+|-
+|[[File:Decorations_Giraffe_Ruler.png|center|80x60px|Giraffe Ruler]]
+|Giraffe Ruler
+|
+|{{$|280}}
+|-
+|[[File:Decorations_Playful_Ceiling_Light.png|center|80x60px|Playful Ceiling Light]]
+|Playful Ceiling Light
+|
+|{{$|400}}
+|-
+|[[File:Decorations_Cosmo_Cruiser.png|center|80x60px|Cosmo Cruiser]]
+|Cosmo Cruiser
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations_Space_Traveler's_Plane.png|center|80x60px|Space Traveler's Plane]]
+|Space Traveler's Plane
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations_Shuttle_Light.png|center|80x60px|Shuttle Light]]
+|Shuttle Light
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations_Young_Warrior.png|center|80x60px|Young Warrior]]
+|Young Warrior
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations_Doodle_Pad.png|center|80x60px|Doodle Pad]]
+|Doodle Pad
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations_Baby_Bear_Collection.png|center|80x60px|Baby Bear Collection]]
+|Baby Bear Collection
+|In-app purchase, unlock the [[garden]]
+|US$1.99
+|-
+|[[File:Decorations_Whack-A-Mole.png|center|80x60px|Whack-A-Mole]]
+|Whack-A-Mole
+|In-app purchase, unlock the [[garden]]
+|US$3.99
+|-
+|[[File:Decorations_Space_Race_Set.png|center|80x60px|Space Race Set]]
+|Space Race Set
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations_Playful_Imagination_Set.png|center|80x60px|Playful Imagination Set]]
+|Playful Imagination Set
+|In-app purchase
+|US$6.99
+|-
+|[[File:Decorations_Basket_Bash.png|center|80x60px|Basket Bash]]
+|Basket Bash
+|Unlock the [[garden]]
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Kiddie_Scooter.png|center|80x60px|Kiddie Scooter]]
+|Kiddie Scooter
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Flower_Fantasy_Way.png|center|80x60px|Flower Fantasy Way]]
+|Flower Fantasy Way
+|Unlock the [[garden]]
+|{{$|180}}
+|-
+|[[File:Decorations_Trees_of_Imagination.png|center|80x60px|Trees of Imagination]]
+|Trees of Imagination
+|Unlock the [[garden]]
+|{{$|300}}
+|-
+|[[File:Decorations_Hopscotch_Rug.png|center|80x60px|Hopscotch Rug]]
+|Hopscotch Rug
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Edging_Letter_Blocks.png|center|80x60px|Edging Letter Blocks]]
+|Edging Letter Blocks
+|Unlock the [[garden]]
+|{{$|290}}
+|-
+|[[File:Decorations_Rainbow_Brick_Edging.png|center|80x60px|Rainbow Brick Edging]]
+|Rainbow Brick Edging
+|Unlock the [[garden]]
+|{{$|340}}
+|-
+|[[File:Decorations_Pastel_Balloons.png|center|80x60px|Pastel Balloons]]
+|Pastel Balloons
+|Unlock the [[garden]]
+|{{$|420}}
+|-
+|[[File:Decorations_Colorful_Puzzle_Deck.png|center|80x60px|Colorful Puzzle Deck]]
+|Colorful Puzzle Deck
+|Unlock the [[garden]]
+|{{$|560}}
+|-
+|[[File:Decorations_Playground_Fence.png|center|80x60px|Playground Fence]]
+|Playground Fence
+|Unlock the [[garden]]
+|{{$|1,000}}
+|}
+</table-progress-tracking>
+
+== Related Achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+
+=== Interface ===
+<gallery spacing="small">
+File:Little Ovenists Event 2025 uncompleted.PNG|The uncompleted event activities
+File:Little Ovenists Event 2025 Candy Hunt Difficulty.PNG|The difficulty selection of the Candy Hunt mode
+File:Little Ovenists Event 2025 Doughland Park Candy Hunt.png|Doughland Park Candy Hunt
+File:Little Ovenists Event 2025 Candy Hunt hard.png|The start screen on a Hard Mode level, showing an objective and the candy that fulfill said objective
+File:Little Ovenists Event 2025 Candy Hunt win.png|Winning a Candy Hunt level
+File:Little Ovenists Event 2025 Candy Hunt loss.png|Losing a Candy Hunt level
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+File:Little Ovenists Event 2025 promo.png|Announcement for the event
+File:Little Ovenists Event 2025 intro.png|The event's introduction
+File:Little Ovenists Event 2025 deco promo.png|Promo for Little Ovenists Event decorations
+File:Little Ovenists Event (2025) end.png
+</gallery>
+
+== References ==
+<references/>
+[[Category:2025 events]]
+[[Category:Events]]
+[[Category:Children's Day]]

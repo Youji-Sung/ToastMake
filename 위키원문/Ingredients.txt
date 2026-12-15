@@ -1,0 +1,342 @@
+TITLE: Ingredients
+TS: 2026-11-22T11:08:38Z
+Most '''ingredients''' available in the game are unlocked through normal progression and can be purchased from the shop with [[Currency|Pizza Funds]], while others are only available during certain [[event]]s and bought with unique event currency.
+
+== Ingredients ==
+=== Chapter ===
+Chapter ingredients are unlocked as you progress through each [[:Category:Chapters|chapter]] in the main story.
+
+{| class="article-table sortable"
+! scope="col" class="unsortable" | Image
+! scope="col" | Name
+! scope="col" | Available
+! scope="col" | Unlock Cost
+! scope="col" | Type
+|-
+| [[File:Ingredients PlainDough-Box.png|80x60px|center|Dough]]
+| [[Dough]]
+| [[Chapter 1]]
+| Free
+| [[:Category:Doughs|Dough]]
+|-
+| [[File:Tomato Sauce.png|80x60px|center|Tomato Sauce]]
+| [[Tomato Sauce]]
+| [[Chapter 1]]
+| Free
+| [[:Category:Sauces|Sauce]]
+|-
+| [[File:Ingredients Cheese-Box.png|80x60px|center|Cheese]]
+| [[Cheese]]
+| [[Chapter 1]]
+| Free
+| [[:Category:Cheeses|Cheese]]
+|-
+| [[File:Ingredients Pepperoni-Box.png|80x60px|center|Pepperoni]]
+| [[Pepperoni]]
+| [[Chapter 1]]
+| Free
+| [[:Category:Meats|Meat]]
+|-
+| [[File:Ingredients Sausage-Box.png|80x60px|center|Sausage]]
+| [[Sausage]]
+| [[Chapter 1]]
+| {{$|20}}
+| [[:Category:Meats|Meat]]
+|-
+| [[File:Ingredients Mushroom-Box.png|80x60px|center|Mushroom]]
+| [[Mushroom]]
+| [[Chapter 1]]
+| {{$|35}}
+| [[:Category:Fungi|Fungus]]
+|-
+| [[File:Ingredients Eggplant-Box.png|80x60px|center|Eggplant]]
+| [[Eggplant]]
+| [[Chapter 1]]
+| Free
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients Olive-Box.png|80x60px|center|Olive]]
+| [[Olive]]
+| [[Chapter 1]]
+| {{$|50}}
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients Onion-Box.png|80x60px|center|Onion]]
+| [[Onion]]
+| [[Chapter 1]]
+| {{$|70}}
+| [[:Category:Vegetables|Vegetable]]
+|-
+| [[File:Ingredients Bell-Pepper-Box.png|80x60px|center|Bell Pepper]]
+| [[Bell Pepper]]
+| [[Chapter 1]]
+| {{$|100}}
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients WheatDough-Box.png|80x60px|center|Wheat Dough]]
+| [[Wheat Dough]]
+| [[Chapter 2]]
+| {{$|115}}
+| [[:Category:Doughs|Dough]]
+|-
+| [[File:Pesto Sauce.png|80x60px|center|Pesto Sauce]]
+| [[Pesto Sauce]]
+| [[Chapter 2]]
+| {{$|100}}
+| [[:Category:Sauces|Sauce]]
+|-
+| [[File:Ingredients Bacon-Box.png|80x60px|center|Bacon]]
+| [[Bacon]]
+| [[Chapter 2]]
+| {{$|115}}
+| [[:Category:Meats|Meat]]
+|-
+| [[File:Ingredients Pineapple-Box.png|80x60px|center|Pineapple]]
+| [[Pineapple]]
+| [[Chapter 2]]
+| {{$|115}}
+| [[:Category:Fruits|Fruit]]
+|-
+| rowspan="2" | [[File:Ingredients Anchovy-Box.png|80x60px|center|Anchovy]]
+| rowspan="2" | [[Anchovy]]
+| rowspan="2" |[[Chapter 2]]
+| rowspan="2" | {{$|125}}
+| [[:Category:Meats|Meat]]
+|-
+| [[:Category:Seafood|Seafood]]
+|-
+| [[File:Ingredients Ham-Box.png|80x60px|center|Ham]]
+| [[Ham]]
+| [[Chapter 2]]
+| {{$|125}}
+| [[:Category:Meats|Meat]]
+|-
+| [[File:Ingredients Basil-Box.png|80x60px|center|Basil]]
+| [[Basil]]
+| [[Chapter 2]]
+| {{$|125}}
+| [[:Category:Vegetables|Vegetable]]
+|-
+| rowspan="2" | [[File:Ingredients Shrimp-Box.png|80x60px|center|Shrimp]]
+| rowspan="2" | [[Shrimp]]
+| rowspan="2" |[[Chapter 3]]
+| rowspan="2" | {{$|150}}
+| [[:Category:Meats|Meat]]
+|-
+| [[:Category:Seafood|Seafood]]
+|-
+| [[File:Ingredients Corn-Box.png|80x60px|center|Corn]]
+| [[Corn]]
+| [[Chapter 3]]
+| {{$|150}}
+| [[:Category:Vegetables|Vegetable]]
+|-
+| [[File:Ingredients Chicken-Box.png|80x60px|center|Chicken]]
+| [[Chicken]]
+| [[Chapter 3]]
+| {{$|150}}
+| [[:Category:Meats|Meat]]
+|-
+| [[File:Ingredients Garlic-Box.png|80x60px|center|Garlic]]
+| [[Garlic]]
+| [[Chapter 4]]
+| {{$|200}}
+| [[:Category:Vegetables|Vegetable]]
+|-
+| [[File:Ingredients Sliced Tomato-Box.png|80x60px|center|Sliced Tomato]]
+| [[Sliced Tomato]]
+| [[Chapter 4]]
+| {{$|200}}
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients Jalapeno-Box.png|80x60px|center|Jalapeno]]
+| [[Jalapeno]]
+| [[Chapter 4]]
+| {{$|200}}
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients Figs License.png|80x60px|center|Figs License]]
+| [[Fig|Figs License]]<ref group="note" name="license">The License is pictured in the Ingredients section of the shop instead of the ingredient</ref>
+| [[Chapter 5]]
+| Free
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients Zucchini License.png|80x60px|center|Zucchini License]]
+| [[Zucchini|Zucchini License]]<ref group="note" name="license">The License is pictured in the Ingredients section of the shop instead of the ingredient</ref>
+| [[Chapter 5]]
+| Free
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients Artichoke License.png|80x60px|center|Artichoke License]]
+| [[Artichoke|Artichoke License]]<ref group="note" name="license">The License is pictured in the Ingredients section of the shop instead of the ingredient</ref>
+| [[Chapter 5]]
+| Free
+| [[:Category:Vegetables|Vegetable]]
+|}
+
+=== Missable ===
+Missable ingredients can be permanently unlocked by participating in certain events.
+
+{| class="article-table sortable"
+! scope="col" class="unsortable" | Image
+! scope="col" | Name
+! scope="col" | Available
+! scope="col" | Unlock Cost
+! scope="col" | Type
+|-
+| [[File:Ingredients Truffle-Box.png|80x60px|center|Truffle]]
+| [[Truffle]]
+|
+* [[Pizza Pass - Season 1]]
+* [[Pizza Pass - Season 2]] 
+* [[Pizza Pass - Season 3]]
+|
+*Free (Season 1), and then {{$|45}}/300 pieces (Pre Season 2)
+*{{$|450|PPT2}} (Season 2)
+*{{$|450|PPT3}} (Season 3)
+| [[:Category:Fungi|Fungus]]
+|-
+| [[File:Ingredients Avocado License.png|80x60px|center|Avocado License]]
+| [[Avocado|Avocado License]]<ref group="note" name="license">The License is pictured in the Ingredients section of the shop instead of the ingredient</ref>
+|
+* [[Bonfyre Fest (2023)]]
+* [[Bonfyre Fest (2024)]]
+* [[Bonfyre Fest (2025)]]
+* [[Bonfyre Fest (2026)]]
+| 
+*Free (Bonfyre 2022–2023)
+*Earn 42 stars (Bonfyre 2024–2025)
+*Earn 55 stars (Bonfyre 2026)
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients Pumpkin License.png|80x60px|center|Pumpkin License]]
+| [[Pumpkin]]<ref name="FoF26">[https://www.instagram.com/reel/DfVTYdfj0Oc/?rpxt=anI1NGQxbjc4YWR0 Feast of Friendship 2026 announcement (Instagram)]</ref><ref group="note" name="fof-license">Once you finish [[Feast of Friendship (2026)]], the License will be shown instead of the ingredient</ref>
+|
+* [[Pumpkin Pizza Palooza]]
+* Pumpkin Harvest ([[Pumpkin Harvest (2024)|2024]], [[Pumpkin Harvest (2025)|2025]])
+* [[Feast of Friendship (2026)]]
+| Free
+| [[:Category:Fruits|Fruit]]
+|-
+| [[File:Ingredients Duck-Box.png|80x60px|center|Duck]]
+| [[Duck]]
+|
+* [[Pizza Pass - Season 2]]
+* [[Pizza Pass - Season 3]]
+|
+*Free (Season 2)
+*{{$|450|PPT3}} (Season 3)
+| [[:Category:Meats|Meat]]
+|-
+| [[File:Ingredients Peach-Box.png|80x60px|center|Peach|alt=Duck]]
+| [[Peach]]
+| [[Pizza Pass - Season 3]]
+| Free
+| [[:Category:Fruits|Fruit]]
+|-
+|[[File:Ingredients Apple-Box.png|80x60px|center|Apple]]
+| [[Apple]]
+|[[Pizza Pass - Season 4]]
+| Free
+|[[:Category:Fruits|Fruit]]
+|-
+|rowspan=2|[[File:Ingredients Scallop-Box.png|80x60px|center|Scallop]]
+|rowspan=2|[[Scallop]]
+|rowspan=2|[[Pizza Pass - Season 5]]
+|rowspan=2|Free
+|[[:Category:Meats|Meat]]
+|-
+|[[:Category:Seafood|Seafood]]
+|}
+
+=== Temporary ===
+Temporary or limited-time ingredients are only available during certain events and cannot be unlocked permanently.
+
+{| class="article-table sortable"
+! scope="col" class="unsortable" | Image
+! scope="col" | Name
+! scope="col" | Available
+! scope="col" | Unlock Cost
+! scope="col" | Type
+|-
+| [[File:Chili Bean Sauce.png|80x60px|center|Chili Bean Sauce]]
+| [[Chili Bean Sauce]]
+| [[Grand Pi]]
+| Free
+| [[:Category:Sauces|Sauce]]
+|-
+| [[File:Ingredients Pork Belly-Box.png|80x60px|center|Pork Belly]]
+| [[Pork Belly]]
+| [[Grand Pi]]
+| Free
+| [[:Category:Meats|Meat]]
+|-
+| [[File:Ingredients Potato-Box.png|80x60px|center|Potato]]
+| [[Potato]]
+| [[Grand Pi]]
+| Free
+| [[:Category:Vegetables|Vegetable]]
+|-
+| [[File:Ingredients Tofu-Box.png|80x60px|center|Tofu]]
+| [[Tofu]]
+| [[Grand Pi]]
+| Free
+| [[:Category:Other ingredients|Other]]
+|-
+| [[File:Ingredients Rose Petal-Box.png|80x60px|center|Rose Petal]]
+| [[Rose Petal]]
+|
+* [[Valentine's Day Event (2024)]]
+* [[Valentine's Day Event (2025)]]
+* [[Valentine's Day Event (2026)]]
+| Free
+| [[:Category:Vegetables|Vegetable]]
+|}
+
+== Autobuddies ==
+{{Main|Upgrades}}
+
+All ingredients except for Doughs have a corresponding Autobuddy [[upgrade]]. Autobuddies add an ingredient to half of a pizza with a single tap/click, placing them evenly spaced on the Dough and decreasing preparation time, which helps to increase tips from customers.
+
+== Custom topping arrangement ==
+A new feature to be able to customize the contents of your topping bins was introduced in version 5.18.0. This feature is accessed via the '''Kitchen''' button on [[Home]]. Here you can place your toppings in an order that best suits your needs.
+
+There are a few limitations to this feature: 
+* You cannot change the location of the actual bins, only their contents.
+* Dough and Wheat Dough placement cannot be changed.
+* Tomato Sauce and Pesto Sauce can only be swapped between the two designated sauce bins.
+* All toppings must be equipped to save your changes.
+A feature to hide Pizza pass toppings was introduced in version 5.34.0.<gallery spacing="small">
+Topping Tutorial 01-Topping Categories.png|Topping Categories (01/07)
+Topping Tutorial 02-Remove Topping.png|Remove Topping (02/07)
+Topping Tutorial 03-Topping Placement.png|Topping Placement (03/07)
+Topping Tutorial 04-Dragging.png|Dragging (04/07)
+Topping Tutorial 05-Topping Removal.png|Topping Removal (05/07)
+Topping Tutorial 06-Unplaced Toppings.png|Unplaced Toppings (06/07)
+Topping Tutorial 07-Save Layout.png|Save Layout (07/07)
+</gallery>
+
+== Cost and profit ==
+{{Main|Ingredients/Cost and profit}}
+
+Each ingredient costs a set amount of [[Currency|Pizza Funds]] to use and is charged to you immediately during the pizza-making process. Utilizing the counter Plant Pot and the [[Garden]] will help keep ingredient costs down and profit up.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Trivia ==
+*The only time you get to use the [[Grand Pi]] toppings outside of the event is in [[Dr. Michael Keh]]'s kitchen in [[Chapter 5]].
+*The toppings from Chapter 5 - Figs, Zucchini, and Artichoke - are currently the only toppings from the main game (not from events) that can only be obtained by [[garden]]ing.
+
+== References ==
+<references/>
+
+== Notes ==
+<references group="note" />
+
+[[Category:Ingredients]]
+[[Category:Game mechanics]]
+[[fr:Ingrédients]]
+[[id:Bahan]]
+[[pl:Składniki]]
+[[pt-br:Ingredientes]]

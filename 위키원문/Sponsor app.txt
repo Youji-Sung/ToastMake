@@ -1,0 +1,22 @@
+TITLE: Sponsor app
+TS: 2023-10-18T18:39:01Z
+{{Stub}}
+{{App
+|title = Sponsor app
+|image = Sponsor app-icon.png
+|location = [[MyPad]]
+|features = Watch advertisements for [[Pizza Gem]]s
+|unlocked = [[Chapter 1]]
+}}
+The '''Sponsor app''' is one of {{Count}} available apps for the [[MyPad]]. It rewards players with [[Pizza Gem]]s in exchange for watching advertisements.
+
+== Acquisition ==
+It is unlocked on Day 3 when you first receive the MyPad.
+
+== Gameplay ==
+Up to 10 advertisements can be watched per day for {{$|1|PG}} each, totaling {{$|10|PG}} per day. The app is refreshed daily at 12:00 am local time.
+
+== Related achievements ==
+{{Related achievements}}
+
+[[Category:Game mechanics]]

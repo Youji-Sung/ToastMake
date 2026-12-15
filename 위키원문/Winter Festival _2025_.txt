@@ -1,0 +1,493 @@
+TITLE: Winter Festival (2025)
+TS: 2026-12-11T19:17:09Z
+'''Winter Festival''' is the name of the [[Events|event]] for Christmas 2025, beginning on December 16, 2025 (12:00 AM, local time) and ending on December 29, 2025 (11:59 PM, local time). This event was available in version 5.41.0 or higher, past in-game day 8.<ref>[https://x.com/goodpizzagame/status/1996611662208516471?s=20 Event announcement (x, formerly Twitter)]</ref>
+
+== Plot ==
+[[Jingles|Jingles the Elf]] arrives to your pizzeria and states your pizza reputation has reach the North Pole. [[Winter Festival (2024)#Arctic Friends|Friends]] of his will be visiting your pizzeria to sample your creations. However, his friends are picky and you must have their topping(s) of choice available before they will visit. Jingles also introduces you to '''Wintermints''' {{$||WM}}. This allows you to translate the language of his arctic friends.
+
+== Gameplay ==
+
+=== Overview ===
+[[Kimmy Slice]] visits your pizzeria and informs you that she hopes to meet all the friends that Jingles brought for Christmas and to share hearts {{$||HE}}. She reiterates that the friends that will arrive will only visit if you have their specific topping(s) available. The friends visit in a random order, but are:
+
+* [[Winston]] - [[Bell Pepper]]
+* [[Felix]] - [[Sausage]]
+* [[Albert]] - [[Eggplant]]
+* [[Mama and Little Capy]] - [[Olive]]
+* [[Gull Brothers]] - None
+* [[Chester]] - [[Mushroom]]
+* [[Mira]] - [[Pepperoni]]
+
+You can give hearts to the Arctic Friends to earn a gift from them and also increase their global vote. Once a friend receives 45 hearts, you will earn the special gift they have to offer at the end of the in-game day. ('''Note''': Holly and Pippin will still visit your pizzeria, but you cannot vote for her this year.)
+
+=== Hearts ===
+Hearts {{$||HE}} are given to each animal to show them love. There is no limit to number of hearts you can give to a particular friend, but you earn a special gift from the friend after giving them {{$|45|HE}}.
+
+Hearts are also used in the global vote for the most-loved character. The global heart count refreshes every 30 minutes. The winner will was [[Mira]]
+The maximum number of hearts that can be given during the day is {{$|1,000|HE}}. The day renews at 12:00 AM local time.
+
+==== Earning ====
+Hearts can be earned by completing missions, watching ads, or using pizza gems {{$||PG}}. Every 6 hours, Jingle's will visit to give you time-limited challenges. Complete the challenges in the time allotted to earn additional hearts.
+
+==== Mission and challenges ====
+You earn hearts by doing missions: 
+
+* Serve 8 perfect pizzas 
+* Serve 5 happy customers.
+
+Each real-life day allows you to earn {{$|3|HE}} per mission for the first 12 missions. Afterwards, you can only earn {{$|1|HE}} per mission.
+
+Every 6 real-life hours, Jingles will come with a challenge with a time limit. Complete the challenge within the time limit and Jingles will give you the number of hearts he promises. You can double the reward by paying {{$|2|PG}}. If you fail a challenge, you can extend the time limit for 15 minutes by watching an ad or paying {{$|1|PG}} or give it up. Consecutive failures require you to pay more gems if you wish to keep extending the time.
+
+== Event activities ==
+{| class="article-table"
+!Level
+!Play 3 In-Game Days
+!Give 24 Hearts
+!Finish 4 Quests
+|-
+|1
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|2
+|{{$|3|OT}}
+|{{$|3|OT}}
+|{{$|3|OT}}
+|-
+|3
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|4
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|5
+|colspan="3" style="text-align:center;"|{{Icon|Decorations Starry Wall.png}} '''Sleigh Bell Wall'''
+|-
+|6
+|{{$|100}}
+|{{$|100}}
+|{{$|100}}
+|-
+|7
+|{{$|2|PT}}
+|{{$|2|PT}}
+|{{$|2|PT}}
+|-
+|8
+|{{$|100}}
+|{{$|100}}
+|{{$|100}}
+|-
+|9
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|10
+|colspan="3" style="text-align:center;"|{{Icon|Decorations Igloo.png}} '''Igloo'''
+|-
+|11
+|{{$|150}}
+|{{$|150}}
+|{{$|150}}
+|-
+|12
+|{{$|3|PT}}
+|{{$|3|PT}}
+|{{$|3|PT}}
+|-
+|13
+|{{$|200}}
+|{{$|200}}
+|{{$|200}}
+|-
+|14
+|{{$|10|PG}}
+|{{$|10|PG}}
+|{{$|10|PG}}
+|-
+| 15
+|colspan="3" style="text-align:center;"|{{Icon|Decorations Sweet Snowman MyPad.png}} '''Sweet Snowman MyPad'''
+|}
+
+== List of orders ==
+{{Main|List of orders#Winter Festival (2025)}}
+
+== Decorations ==
+{{Main|Decorations#Christmas Event|Decorations#Kitchen items}}
+
+=== Kitchen items ===
+These items were available one week prior to the main event from December 9–29, 2025 in version 5.40.0.<ref>[https://x.com/goodpizzagame/status/1995521919764869456?s=20 Winter Kitchen Set announcement (x, formerly Twitter)]</ref>
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Festive Dough Bin.png|center|60x60px|Festive Dough Bin]]
+|Festive Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Festive Topping Bin.png|center|60x60px|Festive Topping Bin]]
+|Festive Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Festive Pizza Cutter.png|center|60x60px|Festive Pizza Cutter]]
+|Festive Pizza Cutter
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Festive Ladle.png|center|60x60px|Festive Ladle]]
+|Festive Ladle
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Festive Pizza Board.png|center|60x60px|Festive Pizza Board]]
+|Festive Pizza Board
+|
+|{{$|40|PG}}
+|-
+|[[File:Decorations Festive Oven.png|center|60x60px|Festive Oven]]
+|Festive Oven
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations Festive Warmer.png|center|60x60px|Festive Warmer]]
+|Festive Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|55|PG}}
+|-
+|[[File:Decorations Festive Garbage Can.png|center|60x60px|Festive Garbage Can]]
+|Festive Garbage Can
+|
+|{{$|1200}}
+|-
+|[[File:Decorations Festive Prep Table.png|center|60x60px|Festive Prep Table]]
+|Festive Prep Table
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Festive Cutting Table.png|center|60x60px|Festive Cutting Table]]
+|Festive Cutting Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Festive Boxing Table.png|center|60x60px|Festive Boxing Table]]
+|Festive Boxing Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Festive Kitchen Set.png|center|60x60px|Festive Kitchen Set]]
+|Festive Kitchen Set
+|In-app purchase
+|US$9.99
+|-
+|[[File:Decorations Frosty Snowman Set.png|center|60x60px|Frosty Snowman Set]]
+|Frosty Snowman Set
+|In-app purchase
+|US$4.99
+|}
+
+=== New items ===
+
+==== Interior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Classy Candles.png|center|68x68px|Classy Candles]]
+|Classy Candles
+|
+|{{$|12|PG}}
+|-
+|[[File:Decorations Festive Tree.png|center|60x60px|Festive Tree]]
+|Festive Tree
+|
+|{{$|500}}
+|-
+|[[File:Decorations Gift Pot.png|center|60x60px|Gift Pot]]
+|Gift Pot
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Winter Fairytale Register.png|center|60x60px|Winter Fairytale Register]]
+|Winter Fairytale Register
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Nutcracker Tip Jar.png|center|60x60px|Nutcracker Tip Jar]]
+|Nutcracker Tip Jar
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Gift Station Counter.png|center|60x60px|Gift Station Counter]]
+|Gift Station Counter
+|
+|{{$|1250}}
+|-
+|[[File:Decorations Winter Elf Window.png|center|60x60px|Winter Elf Window]]
+|Winter Elf Window
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Modern Holiday Floor.png|center|60x60px|Modern Holiday Floor]]
+|Modern Holiday Floor
+|
+|{{$|600}}
+|-
+|[[File:Decorations Holiday Frame.png|center|60x60px|Holiday Frame]]
+|Holiday Frame
+|
+|{{$|1200}}
+|-
+|[[File:Decorations Garland Curtains.png|center|60x60px|Garland Curtains]]
+|Garland Curtains
+|
+|{{$|400}}
+|-
+|[[File:Decorations Winter Lights.png|center|60x60px|Winter Lights]]
+|Winter Lights
+|
+|{{$|700}}
+|-
+|[[File:Decorations Jolly Table Set.png|center|60x60px|Jolly Table Set]]
+|Jolly Table Set
+|
+|{{$|750}}
+|-
+|[[File:Decorations Table Gift Wrapping.png|center|60x60px|Table Gift Wrapping]]
+|Table Gift Wrapping
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Festive Topping Skins.png|center|60x60px|Festive Topping Skins]]
+|Festive Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Gingerbread Toy.png|center|60x60px|Gomgerbread Toy]]
+|Gingerbread Toy
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Winter Tree Mascot.png|center|60x60px|Winter Tree Mascot]]
+|Winter Tree Mascot
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations Starry Wall.png|center|60x60px|Starry Wall]]
+|Decorations Starry Wall.png
+|
+* Play 15 game days
+* Give 120 hearts
+* Complete 20 quests 
+|Free
+|-
+|[[File:Decorations Sweet Snowman MyPad.png|center|60x60px|Sweet Snowman MyPad]]
+|Sweet Snowman MyPad
+|
+* Play 45 game days
+* Give 360 hearts
+* Complete 60 quests 
+|Free
+|-
+|[[File:Decorations Albert Wreath.png|center|60x60px|Albert Wreath]]
+|Albert Wreath
+|Reach Max Hearts with [[Albert]] 
+|Free
+|-
+|[[File:Decorations Capybaras Wreath.png|center|60x60px|Capybaras Wreath.png]]
+|Capybaras Wreath
+|Reach Max Hearts with [[Mama and Little Capy]]
+|Free
+|-
+|[[File:Decorations Chester Wreath.png|center|60x60px|Chester Wreath]]
+|Chester Wreath
+|Reach Max Hearts with [[Chester]]
+|Free
+|-
+|[[File:Decorations Felix Wreath.png|center|60x60px|Felix Wreath]]
+|Felix Wreath
+|Reach Max Hearts with [[Felix]]
+|Free
+|-
+|[[File:Decorations Gull Brothers Wreath.png|center|60x60px|Gull Brothers Wreath]]
+|Gull Brothers Wreath
+|Reach Max Hearts with [[Gull Brothers]]
+|Free
+|-
+|[[File:Decorations Winston Wreath.png|center|60x60px|Winston Wreath]]
+|Winston
+|Reach Max Hearts with [[Winston]]
+|Free
+|-
+|[[File:Decorations Mira Wreath.png|center|60x60px|Mira Wreath]]
+|Mira Wreath
+|Reach Max Hearts with [[Mira]]
+|Free
+|-
+|[[File:Decorations Mira's Box.png|center|60x60px|Mira's Box]]
+|Mira's Box
+|Thank you gift for every player who voted during the event
+|Free
+|-
+|}
+
+==== Exterior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Candy Cane Light.png|center|60x60px|Candy Cane Light]]
+|Candy Cane Light
+|
+|{{$|2700}}
+|-
+|[[File:Decorations Frosting Awning.png|center|60x60px|Frosting Awning]]
+|Frosting Awning
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Winter Mailbox.png|center|60x60px|Winter Mailbox]]
+|Winter Mailbox
+|
+|{{$|700}}
+|-
+|[[File:Decorations Holiday Nutcrackers.png|center|60x60px|Holiday Nutcrackers]]
+|Holiday Nutcrackers
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Holiday Toy Set.png|center|60x60px|Holiday Toy Set]]
+|Holiday Toy Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Cozy Winter Set.png|center|60x60px|Cozy Winter Set]]
+|Cozy Winter Set
+|In-app purchase
+|US$10.99
+|}
+
+==== Garden ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Holiday Sleigh.png|center|60x60px|Holiday Sleigh]]
+|Holiday Sleigh
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Snowy Birch Trees.png|center|60x60px|Snowy Birch Trees]]
+|Snow Birch Trees
+|
+|{{$|560}}
+|-
+|[[File:Decorations Ice Rink.png|center|60x60px|Ice Rink]]
+|Ice Rink
+|
+|{{$|600}}
+|-
+|[[File:Decorations Festive Fence.png|center|60x60px|Festive Fence]]
+|Festive Fence
+|
+|{{$|1050}}
+|-
+|[[File:Decorations Snowy Edging.png|center|60x60px|Snowy Edging]]
+|Snowy Edging
+|
+|{{$|420}}
+|-
+|[[File:Decorations Edging Snowmen.png|center|60x60px|Edging Snowmen]]
+|Edging Snowmen
+|
+|{{$|18|PG}}
+|-
+|[[File:Decorations Snowball Pathway.png|center|60x60px|Snowball Pathway]]
+|Snowball Pathway
+|
+|{{$|500}}
+|-
+|[[File:Decorations Multi-Wood Deck.png|center|60x60px|Multi-Wood Deck]]
+|Multi-Wood Deck
+|
+|{{$|620}}
+|-
+|[[File:Decorations Winter Games.png|center|60x60px|Winter Games]]
+|Winter Games
+|
+|{{$|400}}
+|-
+|[[File:Decorations Holiday Rug.png|center|60x60px|Holiday Rug]]
+|Holiday Rug
+|
+|{{$|500}}
+|-
+|[[File:Decorations Penguin Slopes.png|center|60x60px|Penguin Slopes]]
+|Penguin Slopes
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations Igloo.png|center|60x60px|Igloo]]
+|Igloo
+|
+* Play 30 game days
+* Give 240 hearts
+* Complete 40 quests
+|Free
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+=== Interface ===
+<gallery spacing="small">
+File:Winter Fest 2025 kitchen items promo.png|Winter kitchen set promo
+File:Winterfest 2025 event into.png|Event intro
+File:Winter Fest 2025 decor promo.png|Decor promo
+File:Winter Festival 2025 Hearts.png|Hearts event
+File:Winter Festival 2025 Event activities 1.png|Event UI 1
+File:Winter Festival 2025 Event activities 2.png|Event UI 2
+File:Winter Festival 2025 Event activities 3.png|Event UI 3
+File:Winter Festival 2025 promo GCGC.png|Event promo on [https://good-coffee-great-coffee.fandom.com/wiki/Good_Coffee,_Great_Coffee_Wiki Good Coffee, Great Coffee]
+File:Winterfest 2025 event ending.png|Event ending
+File:Winter Festival 2025 gift from Mira.png|Event ending
+</gallery>
+
+=== Arctic Friends ===
+<gallery spacing="small" navigation="true" position="center" captionalign="center" bordersize="none">
+File:Character Profile Jingles.png|[[Jingles]]
+File:Character Profile Pippin.png|[[Pippin]]
+File:Character Profile Winston.png|[[Winston]]
+File:Character Profile Felix.png|[[Felix]]
+File:Character Profile Albert.png|[[Albert]]
+File:Character Profile Mama and Little Capy.png|[[Mama and Little Capy]]
+File:Character Profile Gull Brothers.png|[[Gull Brothers]]
+File:Character Profile Chester.png|[[Chester]]
+File:Character Profile Holly.png|[[Holly]]
+File:Character Profile Mira.png|[[Mira]]
+File:Winter Festival group photo.png|Arctic friends saying goodbye
+</gallery>
+
+== References ==
+<references/>
+[[Category:2025 events]]
+[[Category:Events]]
+[[Category:Christmas]]

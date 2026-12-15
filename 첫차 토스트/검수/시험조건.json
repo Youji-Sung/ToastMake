@@ -1,0 +1,12 @@
+{
+  "productsMax": 9,
+  "requirementsMax": 14,
+  "chapterMeanMax": 11,
+  "interpretMinPct": [18, 25, 30, 36, 40],
+  "handSeconds": [1, 2, 3],
+  "guaranteeThrough": 2,
+  "mistakeEvery": [0, 10],
+  "askEvery": 5,
+  "wasteEvery": 12,
+  "facility": ["창에 숫자판 달기", "양면 거치대 달기", "접이 의자 장만", "잠깐 짐 놓는 선반", "큰 시계 사기", "개인 사물함 설치", "창가 불을 고치자", "번호식 열쇠함 달기"]
+}

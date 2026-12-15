@@ -1,0 +1,77 @@
+TITLE: Burt
+TS: 2026-09-02T00:00:58Z
+{{Stub}}
+{{Character
+| title = Burt Baker
+| image = <gallery>
+Character Profile Veggie Man.png|Default
+Character Profile Veggie Man PizzaCon.png|PizzaCon
+Character Profile Veggie Man Valentine.png|Valentine's Day
+Character Profile Burt Baker OnO.png|Oven & Orcs
+</gallery>
+| caption =
+| nicknames =
+| species = Human
+| age =
+| gender = Male
+| relationships =
+| likes =
+| dislikes =
+| affiliation = [[PizzaCon]] (formerly)
+| occupation =PizzaCon Judge (formerly)
+| allies =
+| enemies =
+| appearances = * [[Chapter 1]]
+* [[Chapter 3]]
+* [[Pizza Pass - Season 1]]
+* [[Valentine's Day Event (2024)]]
+* [[Oven and Orcs (2026)]]
+| birthday=June 17{{Ref|Artbook|43}}
+| height = 160&nbsp;cm{{Ref|Artbook|43}}
+}}
+{{Quote|Can I get a vegetarian pizza, please?}}
+'''Burt Baker''',{{Ref|Artbook|43}} also colloquially known as the '''Veggie Man,''' is a minor [[:Category:Characters|character]] who appears in [[Chapter 1]] and [[Chapter 3]]. He also made a brief appearance in the [[Valentine's Day Event (2024)|2024 Valentine's Day]] [[event]].
+
+== Appearance ==
+Burt is short and has brown skin. He has very short dark brown hair with a tuft. He also has thick eyebrows and a thick handlebar mustache, which seem to cover up his eyes and mouth, respectively. He wears a gray-blue sweater with a white collared shirt underneath.
+
+When he was a guest at [[Kevin]] and [[Flora]]'s [[Valentine's Day Event (2024)|wedding]], he wore a lavender flower boutonniere pinned to his sweater.
+
+== Personality ==
+
+== History ==
+
+== Plot ==
+=== Chapter 1 ===
+{{See also|Walkthrough:Chapter 1}}
+
+=== Chapter 3 ===
+{{See also|Walkthrough:Chapter 3}}
+Burt returns once again to the main story as a judge in PizzaCon.
+
+=== Pizza Pass Season 1 ===
+{{Main|Pizza Pass - Season 1}}
+Burt visits your pizzeria and challenges you to get some [[Truffle]]s. Once the player has the topping, he orders a Truffle pizza.
+
+=== Valentine's Day Event (2024) ===
+{{Main|Valentine's Day Event (2024)}}
+Burt is one of the guests invited to [[Kevin]]'s and [[Flora]]'s wedding and he can be seen ordering a pizza from the player.
+
+=== [[Oven and Orcs (2026)]] ===
+Burt joins you as a guild member posing as a Fighter to complete quests.
+
+== Gallery ==
+<gallery spacing="small">
+Character Veggie Man meeting.jpg
+</gallery>
+
+== Trivia ==
+* His favorite pizza is vegetarian pizza, and he is shown to get sick if he orders anything else.
+
+==References==
+<references/>
+
+[[Category:Minor characters]]
+[[Category:Chapter 1 characters]]
+[[Category:Chapter 3 characters]]
+[[Category:Event characters]]

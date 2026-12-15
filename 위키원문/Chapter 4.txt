@@ -1,0 +1,59 @@
+TITLE: Chapter 4
+TS: 2026-07-25T21:44:24Z
+{{About|the fourth chapter in ''Good Pizza, Great Pizza''|a walkthrough of this chapter|Walkthrough:Chapter 4}}
+
+{{Chapter
+| title = Chapter 4
+| image = Chapter 4.png
+| start = Day 73+ (varies)
+| end = Day 122+ (varies)
+| previous = [[Chapter 3]]
+| next = [[Chapter 5]]
+}}
+'''Chapter 4: Béchamel's Master Plan''' starts with the grand opening of [[Big Data Pizza]] (BDP), a famous pizza chain run by CEO [[Angelica Béchamel]].
+
+== Prerequisites ==
+Chapter 4 is triggered several in-game days following the events of [[Chapter 3]].
+
+== Appearances ==
+=== Main characters ===
+* [[Angelica Béchamel]]
+* [[Megabyte]]
+* [[Nasir]]
+* [[Dr. Price|Dr. Andrew Price]]
+* [[Sasha]]
+* [[Plant Lady|Eleanor Greenfield]]
+* [[Alicante]]
+
+=== Other characters ===
+* [[Elliot St. Claire]]
+* [[Jack O'Lanter‎‎]]
+
+=== Groups and organizations ===
+* [[Big Data Pizza]]
+* [[World Pizza Association]]
+
+== List of unlocks ==
+=== [[Ingredients]] ===
+* [[Garlic]]
+* [[Sliced Tomato]]
+* [[Jalapeno]]
+
+=== Items ===
+* Honorary WPA Plaque
+* Record Player
+
+=== Gadgets ===
+Throughout Chapter 4, you can buy Gadgets from [[Dr. Andrew Price|Dr. Price]] in the shop for 5 [[Currency|Pizza Funds]] each. You can no longer buy them once the chapter is completed.
+* Bug Spray
+* Cleaning Machine
+* Lock
+* Mountain Rain
+* Oven Glue
+
+== See also ==
+* [[Walkthrough:Chapter 4]]
+[[Category:Chapters]]
+[[Category:Chapter 4]]
+[[pl:Rozdział 4]]
+[[pt-br: Capítulo 4]]

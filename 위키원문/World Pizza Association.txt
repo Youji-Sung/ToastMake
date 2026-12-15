@@ -1,0 +1,54 @@
+TITLE: World Pizza Association
+TS: 2026-07-25T21:52:45Z
+{{Stub}}
+{{Group
+| title = World Pizza Association
+| image = World Pizza Association.png
+| caption =
+| aliases = WPA
+| type =
+| known_members = [[Nasir]]
+| location =
+| affiliations =
+| allies =
+| enemies =
+| appearances = * [[Chapter 1]]
+* [[Chapter 4]]
+* [[Chapter 5]]
+}}
+{{Quote|We want to welcome you into the wonderful world of pizza.}}
+The '''World Pizza Association''', best known by the acronym '''WPA''', is an international organization which promotes fair business practices and healthy competition among pizza restaurants across the globe. It is first mentioned in [[Chapter 1]] on Day 1 when you receive the [[MyPad]] and later plays a major role in [[Chapter 4]] and [[Chapter 5]].
+
+== Plot ==
+=== Chapter 1 ===
+On Day 1, a delivery person will stop by the pizzeria and bring you a package containing a new MyPad and a note from the WPA:
+: ''Dear Ovenist!<br><br>Greetings from the World Pizza Association (WPA). We want to welcome you into the wonderful world of pizza. Here is a MyPad where you can compete in international pizza challenges to win rewards to grow your business. Enjoy!<br><br>Sincerely,<br>WPA.''
+
+=== Chapter 4 ===
+In Chapter 4, you are approached by Nasir who reveals he is an undercover WPA agent working at [[Big Data Pizza|Big Data Pizza (BDP)]] to investigate it.
+
+You eventually help launch a formal investigation into either BDP or its CEO, [[Angelica Béchamel]], depending on your choices. Later, the WPA sues BDP for allegedly price gouging pizza ingredients, but with only circumstantial evidence to support their claims, the case is thrown out.
+
+It isn't until Nasir is able to find enough data from BDP that any action is taken against the company, with detrimental effects for BDP and/or Béchamel depending on your choices.
+
+===Chapter 5===
+In Chapter 5, you are recruited by Nasir to help solve who stole the dough from the ZArena. 
+
+After you find a lockpick at the crime scene, the WPA eventually tracks down and arrests the owner of the lockpick, a [[Flash|former member]] of the [[Deep Dish Gang]] who later proves to be innocent and is released by the WPA shortly after.
+
+==List of known members==
+* [[Nasir]] (Intelligence Department)
+* Ovenist/Player (Detective)
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+World Pizza Association delivery.jpg|Delivery note to you in [[Chapter 1]] when receiving the [[MyPad]].
+</gallery>
+
+[[Category:Chapter 1 groups and organizations]]
+[[Category:Chapter 4 groups and organizations]]
+[[Category:Chapter 5 groups and organizations]]
+[[pl:World Pizza Association]]

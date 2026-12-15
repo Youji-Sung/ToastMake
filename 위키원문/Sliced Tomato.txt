@@ -1,0 +1,74 @@
+TITLE: Sliced Tomato
+TS: 2026-11-27T21:27:14Z
+{{Ingredient
+| title = Sliced Tomato
+| image = <gallery>
+Ingredients Sliced Tomato.png|Default
+Ingredients Skins Fiery Sliced Tomato.png|Skin 1
+Ingredients Skins Starry Sliced Tomato.png|Skin 2
+Ingredients Skins Sliced Tomato Hearts.png|Skin 3
+Ingredients Skins Lemure Sliced Tomato.png|Skin 4
+Ingredients Skins Maple Sliced Tomato.png|Skin 5
+Ingredients Sliced Tomato-Box.png|Box
+Recipe Tomato.png|Recipe
+</gallery>
+| name = Sliced Tomato
+| type = Fruit
+| type2 = Red
+| unlocked = [[Chapter 4]]
+| cost_to_unlock = Free, then {{$|200}}
+| value = {{$|3.20}}/pizza
+| cost = Free (via [[garden]]ing)<br>{{$|2.88}}/pizza
+| previous = [[Garlic]]
+| next = [[Jalapeno]]
+}}
+'''Sliced Tomato''' is a [[:Category:Fruits|fruit]] [[Ingredients|ingredient]] unlocked in [[Chapter 4]]. It is the seventeenth topping available in the game.
+
+== Acquisition ==
+Sliced Tomato is unlocked when [[Plant Lady]] gives you her spare Tomato Seeds. Sliced Tomato is initially available for free in Chapter 4 by planting Tomato Seeds in the [[Garden]] for 10 real-life hours.
+
+After finishing Chapter 4, it will be available to purchase from the store for {{$|200}}, which gives access to Sliced Tomato even if its topping gauge is depleted. This will also make the '''Sliced Tomato Buddy''' [[upgrade]] available in the store.
+
+== Upgrade ==
+The '''Sliced Tomato Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Fiery Sliced Tomato.png|80x60px|center|Fiery Sliced Tomato]] || Fiery Sliced Tomato || [[Monster Mash (2024)]] - '''Spooky Topping Skins''' || [[Anchovy]], [[Garlic]]
+|-
+|[[File:Ingredients Skins Starry Sliced Tomato.png|80x60px|center|Starry Sliced Tomato]]
+|Starry Sliced Tomato
+|Black Friday Sale '''- Jurassic Topping Skins'''
+|[[Basil]], [[Ham]]
+|-
+|[[File:Ingredients Skins Sliced Tomato Hearts.png|center|80x60px|Sliced Tomato Hearts.png]]
+|Sliced Tomato Hearts
+|[[Valentine's Day Event (2026)|Valentine's Day (2026)]] - '''Cupid's Topping Skins'''
+|[[Fig]], [[Bacon]]
+|-
+|[[File:Ingredients Skins Lemure Sliced Tomato.png|center|80x60px|Lemure Sliced Tomato]]
+|Lemure Sliced Tomato
+|[[Oven and Orcs (2026)]] - '''Dungeon Fighter Topping Skins'''
+|[[Fig]], [[Zucchini]]
+|-
+|[[File:Ingredients Skins Maple Sliced Tomato.png|80x60px|center|Maple Sliced Tomato]]
+|Maple Sliced Tomato
+|[[Feast of Friendship (2026)]] - '''Feast Topping Skins'''
+|[[Chicken]], [[Pumpkin]]
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Red ingredients]]
+[[Category:Garden]]
+[[Category:Chapter 4 ingredients]]
+[[fr:Tomate en tranches]]
+[[id:Irisan Tomat]]

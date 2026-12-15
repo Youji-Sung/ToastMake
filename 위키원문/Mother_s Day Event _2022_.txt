@@ -1,0 +1,207 @@
+TITLE: Mother's Day Event (2022)
+TS: 2025-09-03T10:08:44Z
+The '''2022 Mother's Day Event''' was an [[event]] available from May 4 (12:00 AM) until May 27, 2022 (11:59 PM) local time.<ref name="mother2022">[https://twitter.com/goodpizzagame/status/1519115476005101568 Mother's Day 2022 announcement (Twitter)]</ref><ref name="mother2022-promo">[https://twitter.com/goodpizzagame/status/1519855879448801280 Mother's Day 2022 promotion (Twitter)]</ref> The original end date was extended by 10 days due to download issues and bugs reported by players.<ref name="mother2022ext">[https://twitter.com/goodpizzagame/status/1526618348946984960 Mother's Day 2022 extension (Twitter)]</ref> The event was released in version 4.7.0.
+
+== Gameplay ==
+=== Plot ===
+[[Alicante]]'s mother, [[Valentina]], visited you for the first time and ordered a classic meat pizza with [[Pepperoni]] and [[Sausage]] behind her son's back. After fulfilling the order, Alicante appeared, admitting their relationship wasn't the best and feeling bad that she would try your pizza instead of his. He said he would stop by again in a few days, giving you some time to come up with a plan to help the two Alicantes reconnect.
+
+The next day, [[Kevin]] returned and told you his nursery was hosting a giveaway, offering rare flower buds to local businesses. Later on, after relaying this information to Alicante, he revealed that Valentina had a garden and he wanted you to figure out her favorite flower.
+
+Valentina revealed that, although she didn't have a favorite flower, her favorite color was orange, and she ordered her usual. By midday, Kevin returned to give you 3 choices of flower buds: the '''Red Star Hibiscus''', '''Moonflower''' and '''Tropicana Rose'''. Pick '''Tropicana Rose''' as it's orange and Kevin's personal favorite for Mother's Day. He then offered to replace your pot of [[Eggplant]] with the flower pot.
+* If you picked the correct flower, Alicante said that the flowers aren't enough to repay Valentina for everything she'd done for him, prompting you to also decorate your pizzeria.
+* If you picked the wrong flower, you had to replant a new one and wait for it to grow.
+
+After purchasing all the necessary decorations, Alicante returned, asking you to make his mother's usual order and put it in the '''Lilipad Box'''. When Valentina arrived, he became emotional, and they enjoyed the pizza together.
+
+Afterwards, Alicante thanked you and apologized for your troubles, and Valentina gave you '''Valentina's Vase'''. You also got the '''Momma's Boy''' [[achievement]] upon completing the story.
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Purchased?">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Cuckoo Clock.png|80x60px|center|Cuckoo Clock|link=Special:FilePath/Decorations_Cuckoo_Clock.png]]
+|Cuckoo Clock
+| 
+| {{$|120}}
+|-
+|[[File:Decorations Floral Door Decor.png|80x60px|center|Floral Door Decor|link=Special:FilePath/Decorations_Floral_Door_Decor.png]]
+|Floral Door Decor
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Orchid Plant.png|80x60px|center|Orchid Plant|link=Special:FilePath/Decorations_Orchid_Plant.png]]
+|Orchid Plant
+| 
+| {{$|120}}
+|-
+|[[File:Decorations Balloon Flowers.png|80x60px|center|Balloon Flowers|link=Special:FilePath/Decorations_Balloon_Flowers.png]]
+|Balloon Flowers
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Hanging Flower Balls.png|80x60px|center|Hanging Flower Balls|link=Special:FilePath/Decorations_Hanging_Flower_Balls.png]]
+|Hanging Flower Balls
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Fig Tree Pot.png|80x60px|center|Fig Tree Pot|link=Special:FilePath/Decorations_Fig_Tree_Pot.png]]
+|Fig Tree Pot
+| 
+| {{$|250}}
+|-
+|[[File:Decorations Party Side Table.png|80x60px|center|Party Side Table|link=Special:FilePath/Decorations_Party_Side_Table.png]]
+|Party Side Table
+| 
+| {{$|250}}
+|-
+|[[File:Decorations I Love Mom Poster.png|80x60px|center|I Love Mom Poster|link=Special:FilePath/Decorations_I_Love_Mom_Poster.png]]
+|I Love Mom Poster
+| 
+| {{$|120}}
+|-
+|[[File:Decorations Yellow Floral Wall.png|80x60px|center|Yellow Floral Wall|link=Special:FilePath/Decorations_Yellow_Floral_Wall.png]]
+|Yellow Floral Wall
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Vintage.png|80x60px|center|Vintage|link=Special:FilePath/Decorations_Vintage.png]]
+|Vintage
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Tulip Accent Wall.png|80x60px|center|Tulip Accent Wall|link=Special:FilePath/Decorations_Tulip_Accent_Wall.png]]
+|Tulip Accent Wall
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Alicante's Box.png|80x60px|center|Alicante's Box|link=Special:FilePath/Decorations_Alicante's_Box.png]]
+|Alicante's Box
+|Complete [[Mother's Day Event (2020)]]
+| Free
+|-
+|[[File:Decorations Pizza My Heart Box.png|80x60px|center|Pizza My Heart Box|link=Special:FilePath/Decorations_Pizza_My_Heart_Box.png]]
+|Pizza My Heart Box
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Lilipad Box.png|80x60px|center|Lilipad Box|link=Special:FilePath/Decorations_Lilipad_Box.png]]
+|Lilipad Box
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Yellow Cloth.png|80x60px|center|Yellow Cloth|link=Special:FilePath/Decorations_Yellow_Cloth.png]]
+|Yellow Cloth
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Green Bottles.png|80x60px|center|Green Bottles|link=Special:FilePath/Decorations_Green_Bottles.png]]
+|Green Bottles
+| 
+| {{$|4|PG}}
+|-
+|[[File:Decorations Table Tulips.png|80x60px|center|Table Tulips|link=Special:FilePath/Decorations_Table_Tulips.png]]
+|Table Tulips
+| 
+| {{$|4|PG}}
+|-
+|[[File:Decorations Table Flower Basket.png|80x60px|center|Table Flower Basket|link=Special:FilePath/Decorations_Table_Flower_Basket.png]]
+|Table Flower Basket
+| 
+| {{$|4|PG}}
+|-
+|[[File:Decorations Butterfly Open.png|80x60px|center|Butterfly Open|link=Special:FilePath/Decorations_Butterfly_Open.png]]
+|Butterfly Open
+| 
+| {{$|125}}
+|-
+|[[File:Decorations Love Mom Neon.png|80x60px|center|Love Mom Neon|link=Special:FilePath/Decorations_Love_Mom_Neon.png]]
+|Love Mom Neon
+| 
+| {{$|125}}
+|-
+|[[File:Decorations Bouquet Neon.png|80x60px|center|Bouquet Neon|link=Special:FilePath/Decorations_Bouquet_Neon.png]]
+|Bouquet Neon
+|Make 270 pizzas during the event
+| Free
+|-
+|[[File:Decorations Bear Figures.png|80x60px|center|Bear Figures|link=Special:FilePath/Decorations_Bear_Figures.png]]
+|Bear Figures
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Momma Duck.png|80x60px|center|Momma Duck|link=Special:FilePath/Decorations_Momma_Duck.png]]
+|Momma Duck
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Sleepy Bears.png|80x60px|center|Sleepy Bears|link=Special:FilePath/Decorations_Sleepy_Bears.png]]
+|Sleepy Bears
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Flower Pot.png|80x60px|center|Flower Pot|link=Special:FilePath/Decorations_Flower_Pot.png]]
+|Flower Pot
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Default Vase.png|80x60px|center|Default Vase|link=Special:FilePath/Decorations_Default_Vase.png]]
+|Default Vase
+|Play 5 days in the event
+| Free
+|-
+|[[File:Decorations Valentina's Vase.png|80x60px|center|Valentina's Vase|link=Special:FilePath/Decorations_Valentina's_Vase.png]]
+|Valentina's Vase
+|Complete Mother's Day Event (2022)
+| Free
+|-
+|[[File:Decorations Wind Chimes.png|80x60px|center|Wind Chimes|link=Special:FilePath/Decorations_Wind_Chimes.png]]
+|Wind Chimes
+|Unlock the [[Garden]]
+| {{$|25|PG}}
+|-
+|[[File:Decorations Cherry Blossom Trees.png|80x60px|center|Cherry Blossom Trees|link=Special:FilePath/Decorations_Cherry_Blossom_Trees.png]]
+|Cherry Blossom Trees
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Bouquet of Red Flowers.png|80x60px|center|Bouquet of Red Flowers|link=Special:FilePath/Decorations_Bouquet_of_Red_Flowers.png]]
+|Bouquet of Red Flowers
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Flower Petal Pathway.png|80x60px|center|Flower Petal Pathway|link=Special:FilePath/Decorations_Flower_Petal_Pathway.png]]
+|Flower Petal Pathway
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Antique Floor Rug.png|80x60px|center|Antique Floor Rug|link=Special:FilePath/Decorations_Antique_Floor_Rug.png]]
+|Antique Floor Rug
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Spring Flower Fence.png|80x60px|center|Spring Flower Fence|link=Special:FilePath/Decorations_Spring_Flower_Fence.png]]
+|Spring Flower Fence
+|Unlock the [[Garden]]
+|{{$|250}}
+|}</table-progress-tracking>
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Mother's Day 2022 Valentina introduction.jpg|Meeting [[Valentina]] for the first time.
+Mother's Day 2022 Alicante return.jpg|[[Alicante]] returning for the event.
+Mother's Day 2022 Kevin return.jpg|[[Kevin]] returning for the event.
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:Mother's Day]]
+[[Category:2022 events]]

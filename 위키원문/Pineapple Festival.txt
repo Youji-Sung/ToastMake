@@ -1,0 +1,34 @@
+TITLE: Pineapple Festival
+TS: 2026-07-25T21:23:28Z
+{{stub}}
+{{Chapter event
+| image = Chapter 2 Events Pineapple Festival.png
+| occurs = [[Chapter 2]], Days 37-39
+| requires = [[Pineapple]]
+| prev = [[Wheat Festival]]
+| next = [[Hawaiian Festival]]
+}}
+The '''Pineapple Festival''', also known as '''Pineapple Fest''', is a [[:Category:Chapter events|chapter event]] in [[Chapter 2]]. It occurs after the player has purchased the [[Pineapple]] topping.
+
+In this festival, customers will order any pizzas with [[Pineapple]] on them. Additionally, you must complete the [[Stewards of Sacred Ingredients|Pineapple Steward]]'s [[List of orders#Pineapple Steward|trial]].
+
+== Theme ==
+[[File:Chapter 2 Events Pineapple Festival decor New.jpg|right|200px]]
+Yellow and light green streamers are set up on the ceiling while a poster depicting two pineapples and two pineapple slices on a field is taped to the storefront window.
+
+== Gallery ==
+<gallery>
+Chapter 2 Events Pineapple Festival decor.jpg|The old version of the festival. Nothing is changed besides the poster.
+</gallery>
+
+== Trivia ==
+* Previously, the festival had a poster featuring a pineapple house. The pineapple house is a reference to SpongeBob SquarePants' house, from the Nickelodeon TV show of the [[Wikipedia:SpongeBob SquarePants|same name]].
+
+== See also ==
+* [[Anchovy Festival]]
+* [[Basil Festival]]
+* [[Pork Festival]]
+* [[Wheat Festival]]
+* [[Hawaiian Festival]]
+
+[[Category:Chapter events]]

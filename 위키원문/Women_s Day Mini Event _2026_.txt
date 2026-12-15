@@ -1,0 +1,273 @@
+TITLE: Women's Day Mini Event (2026)
+TS: 2026-05-14T02:51:02Z
+The '''Women's Day Mini Event''' is an [[Events|event]] available from February 24 (12:00 AM, local time) until March 11, 2026 (11:59 PM, local time). It was released in version 5.46.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1r6qfkw/something_inspiring_is_coming_wday_event_224_311/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Event announcement (Reddit)]</ref>
+
+== Plot ==
+
+=== Synopsis ===
+A special event is on the horizon..one that celebrates curiosity, creativity, and the women who dare to dream big.
+
+=== Story ===
+[[Simone]] visits your pizzeria with her best friend [[Luna]], whom she introduces to you. After hearing the [[Pizza News Network|PNN]] [[Pizza News Network/Broadcasts|broadcast]] about [[Christina Starfield]], Luna asks for your help to get the astronaut to visit by making space-themed pizza and posting it to Pizzagram. After a few attempts, Christina finally visits your pizzeria and you tell her that Luna wants to meet her. She agrees and they both meet the next day.
+
+== Event activities ==
+There are three activities available during the span of the event: serve 30 happy customers, use 5 Oven Boosts, and play 4 in-game days
+{| class="article-table"
+!Level
+!Serve 30 Happy Customers
+!Complete 4 Quests
+!Use 4 Oven Boosts
+|-
+|1
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|2
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|70}}
+|{{$|70}}
+|{{$|70}}
+|-
+|5
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Stargazer Telescope.png}} '''Stargazer Telescope'''
+|-
+|6
+|{{$|4|PT}}
+|{{$|4|PT}}
+|{{$|4|PT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|90}}
+|{{$|90}}
+|{{$|90}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Fluffy Dream Case.png}} '''Fluffy Dream Case'''
+|}
+
+== Decorations ==
+{{Main|Decorations#Women's Day Mini Event}}
+
+=== Interior ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Stardrop Vase.png|80x60px|center|Stardrop Vase]]
+|Stardrop Vase
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Aerospace Register.png|80x60px|center|Aerospace Register]]
+|Aerospace Register
+|Finish the event story
+|Free
+|-
+|[[File:Decorations Crane Tip Jar.png|80x60px|center|Crane Tip Jar]]
+|Crane Tip Jar
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Moonbeam Counter.png|80x60px|center|Moonbean Counter]]
+|Moonbean Counter
+|
+|{{$|1250}}
+|-
+|[[File:Decorations Stargazing Chair.png|80x60px|center|Stargazing Chair]]
+|Stargazing Chair
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Stargazer Telescope.png|80x60px|center|Stargazer Telescope]]
+|Stargazer Telescope
+|
+* Serve 150 happy customers
+* Use 20 Oven Boosts
+* Finish 20 daily quests
+|Free
+|-
+|[[File:Decorations Fluffy Dream Case.png|80x60px|center|Fluffy Dream Case]]
+|Fluffy Dream Case
+|
+* Serve 300 happy customers
+* Use 40 Oven Boosts
+* Finish 40 daily quests
+|Free
+|-
+|[[File:Decorations Celestial Mural.png|80x60px|center|Celestial Mural]]
+|Celestial Mural
+|
+|{{$|460}}
+|-
+|[[File:Decorations Shooting Star.png|80x60px|center|Celestial Mural]]
+|Shooting Star
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations Stardust Floor.png|80x60px|center|Stardust Floor]]
+|Stardust Floor
+|
+|{{$|780}}
+|-
+|[[File:Decorations Starry Frame.png|80x60px|center|Starry Frame]]
+|Starry Frame
+|
+|{{$|1300}}
+|-
+|[[File:Decorations Dual-Star Neon.png|80x60px|center|Duel-Star Neon]]
+|Duel-Star Neon
+|
+|{{$|280}}
+|-
+|[[File:Decorations Stardust Curtains.png|80x60px|center|Stardust Curtains]]
+|Stardust Curtains
+|
+|{{$|400}}
+|-
+|[[File:Decorations Celestial Hangings.png|80x60px|center|Celestial Hangings]]
+|Celestial Hangings
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Moonpetal Table Set.png|80x60px|center|Moonpetal Table Set]]
+|Moonpetal Table Set
+|
+|{{$|1080}}
+|-
+|[[File:Decorations Stardrop Lanters.png|80x60px|center|Stardrop Lanterns]]
+|Moonpetal Table Set
+|
+|{{$|8|PG}}
+|-
+|[[File:Decorations Dreamy Topping Skins.png|80x60px|center|Dreamy Topping Skins]]
+|Dreamy Topping Skins
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Starfishing Bunny.png|center|80x60px|Starfishing Bunny]]
+|Starfishing Bunny
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Cloud Crane Claw.png|center|80x60px|Cloud Crane Claw]]
+|Cloud Crane Claw
+|In-app purchase
+|US$2.99
+|}
+
+=== Exterior ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Twinkle Frame.png|80x60px|center|Twinkle Frame]]
+|Twinkle Frame
+|
+|{{$|3200}}
+|-
+|[[File:Decorations Dreamy Awning.png|80x60px|center|Dreamy Awning]]
+|Dreamy Awning
+|
+|{{$|2750}}
+|-
+|[[File:Decorations Celestial Banner.png|80x60px|center|Celestial Banner]]
+|Celestial Banner
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Starry Table Set.png|80x60px|center|Starry Table Set]]
+|Celestial Banner
+|
+|{{$|2750}}
+|-
+|[[File:Decorations Moon Rug.png|80x60px|center|Moon Rug]]
+|Moon Rug
+|
+|{{$|600}}
+|-
+|[[File:Decorations Standing Menu.png|80x60px|center|Standing Menu]]
+|Standing Menu
+|
+|{{$|800}}
+|-
+|[[File:Decorations Dreamy Flower Bush.png|80x60px|center|Dreamy Flower Bush]]
+|Dreamy Flower Bush
+|
+|{{$|2500}}
+|-
+|[[File:Decorations Wishing Willow Tree.png|80x60px|center|Wishing Willow Tree]]
+|Wishing Willow Tree
+|
+|{{$|45|PG}}
+|-
+|[[File:Decorations Lavender Fence.png|80x60px|center|Lavender Fence]]
+|Lavender Fence
+|
+|{{$|1800}}
+|-
+|[[File:Decorations Dreamy Bunny.png|80x60px|center|Dreamy Bunny]]
+|Dreamy Bunny
+|
+|US$1.99
+|}
+
+=== Garden ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Exalted Starry Pond.png|80x60px|center|Exalted Starry Pond]]
+|Exalted Starry Pond ''(rare)''
+|Unlock the [[Garden]]
+|{{$|5500}}
+|-
+|[[File:Decorations Grand Astral Floor.png|80x60px|center|Grand Astral Floor]]
+|Grand Astral Floor ''(rare)''
+|Unlock the [[Garden]]
+|{{$|4800}}
+|}
+
+== List of orders ==
+{{Main|List of orders#Women's Day Event (2026)}}
+
+== Gallery ==
+<gallery spacing="small">
+File:Women's Day 2026 intro.png|Event intro
+File:Women's Day 2026 deco promo.png|Event deco promo
+File:Women's Day 2026 game start screen.png|The game's start screen during the event
+File:Women's Day 2026 event ui 1.png|Event UI 1
+File:Women's Day 2026 event ui 2.png|Event UI 2
+File:Women's Day 2025 ending.png|Event ending
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2026 events]]
+[[Category:Women's Day]]

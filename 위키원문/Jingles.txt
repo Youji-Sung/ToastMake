@@ -1,0 +1,51 @@
+TITLE: Jingles
+TS: 2026-12-11T20:08:46Z
+{{Stub}}
+{{Character
+| title = Jingles
+| image = Character Profile Jingles.png
+| caption =
+| nicknames ="Pesky Cat" <small>(By Felix)</small>
+| species = Cat
+| birthday = 
+| gender = Male
+| relationships =Tinsel<ref>appears in Good Coffee, Great Coffee</ref> (friend) 
+| likes =
+| dislikes =
+| affiliation = "The Big Man Up North"
+| occupation = Christmas elf
+| allies =
+| enemies = 
+| appearances = *Winter Festival ([[Winter Festival (2020)|2020]], [[Winter Festival (2021)|2021]], [[Winter Festival (2022)|2022]], [[Winter Festival (2023)|2023]], [[Winter Festival (2024)|2024]], [[Winter Festival (2025)|2025]], [[Winter Festival (2026)|2026]])
+*[[Chapter 5]] (mentioned)
+}}
+'''Jingles''' is a recurring special [[:Category:Characters|character]] in the [[Winter Festival]] [[event]]s. He is also mentioned near the end of [[Chapter 5]].
+
+== Appearance ==
+Jingles is a small, anthropomorphic tan tabby cat that appears to be partially covered in soot. He has a round head, thick brows, a triangular pink nose, and straight pointy ears. He has four whiskers, two on each cheek, with a crooked bottom-right whisker. He has a long tail featuring the same tabby pattern.
+
+Jingles is dressed in a Christmas hat and dark sunglasses that cover his eyes. He has on a pair of green overalls with round, red-and-white buttons that look like peppermint candies. Under the overalls is a red-and-gray striped shirt with the sleeves rolled up halfway. A red bow with a golden jingle bell in the center hangs around his neck. He is also wearing a pair of black pointy elf shoes with a round tuft of fluffy material at the top of each one.
+
+== Personality ==
+
+== Plot ==
+=== Winter Festival (2020) ===
+{{Main|Winter Festival (2020)}}
+
+=== Winter Festival (2021–2022) ===
+{{Main|Winter Festival (2021)|Winter Festival (2022)}}
+=== Winter Festival (2023) ===
+{{Main|Winter Festival (2023)}}
+Jingles visits your pizzeria once again, this time bringing new friends from the North Pole. Occasionally, he will come and give you a time-limited challenge, completing which lets you earn extra hearts. [[Pizza News Network|PNN]] reports that he likes to start snowball fights. Customers who lost against him will come to your pizzeria telling you that, according to Jingles, they owe him a [[pepperoni]] pizza. At the end of the event, Jingles tells you that he and his friends had to leave, asking you to make a well-done pepperoni pizza for the "Big Man Up North" before leaving for the North Pole.
+
+=== Chapter 5 ===
+{{See also|Walkthrough:Chapter 5}}
+When you finally add the correct polar bear in the [[BakedIn app]], the polar bear mentions that Jingles gave them an '''Ice Crystal Medallion''' to help you upgrade [[Dr. Michael Keh|Dr. Keh]]'s freezer.
+
+== Notes ==
+
+==References==
+<references/>
+[[Category:Event characters]]
+[[Category:Christmas]]
+[[Category:Chapter 5 characters]]

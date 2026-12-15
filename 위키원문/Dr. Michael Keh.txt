@@ -1,0 +1,85 @@
+TITLE: Dr. Michael Keh
+TS: 2026-09-22T22:58:08Z
+{{Needs image}}
+{{Outdated}}
+{{Character
+| image = Character Profile Keh.png
+| title = Michael Keh
+| species = Human
+| gender = Male
+| affiliation = *[[Ambrosia]] (formerly)
+*Keh-lifornia Pizza Kitchen
+| relationships = [[Angelica Béchamel]] (former rival)
+| occupation = * Pie-Chemist
+* Entrepreneur
+* Restaurant owner<ref group="note">Keh owned a restaurant called Ambrosia pre-[[Chapter 3]] but shut it down post-Chapter 3. He then opens a new pizzeria named Keh-lifornia Pizza Kitchen on [[Chapter 5]]</ref>
+*Master chef (player determined)
+| appearances = * [[Chapter 3]]
+* [[Chapter 4]] (mentioned)
+* [[Chapter 5]]
+* [[Pumpkin Pizza Palooza]] (Pizzagram hashtag only)
+* [[Pizza City Festival (2026)]]
+| height = 6'3" (191&nbsp;cm)
+| birthday = September 20
+| hair = Blue
+}}
+{{Quote|I know what it takes to make success, and you don’t have it. Everyone will know that soon enough.}}
+'''Michael Keh''', also known as '''Dr. Keh''', is the main antagonist in [[Chapter 3]]. He is a world-renowned master chef and entrepreneur. He is mentioned in [[Chapter 4]] by his former rival, [[Angelica Béchamel]]. In [[Chapter 5]], he makes another major appearance as one of the [[ZArena]] competitors.
+
+== Appearance ==
+Keh has wavy medium-length blue hair and a long, pointy nose. He wears a white lab coat over a blue dress shirt and teal necktie. He has blue eyebrows with large ears and a grey pen sticking out of his pocket.
+
+== Personality ==
+His life's work in finding the perfect flavor proves him to be a dedicated and capable scientist. However, it also reveals his weakness of being a highly analytical perfectionist who is not averse to cheating to get what he wants. He is shown to be egoistic, excessively caring for his reputation.
+
+== History ==
+Keh graduated with a doctorate's degree in Food Science. He gained fame as an entrepreneur after crafting the "perfect pizza" and opened his own five-star restaurant, Ambrosia. He created a flavor enhancer after he lost one of the annual Ovenist competitions at the National Institute of Toppings as his pizzas were too bland. The use of his secret flavor enhancer enabled him to win PizzaPalooza five years in a row and caused Ambrosia's business to skyrocket, stealing customers from local pizzerias and forcing Béchamel's family's pizzeria to permanently close.
+
+== Plot ==
+=== Chapter 3 ===
+{{See also|Walkthrough:Chapter 3}}
+{{Quote|Mark my words: the prize money, the accolades, it's all mine. I'm about to show you what happens to fools who stand in my way.}}
+In Chapter 3, Keh checks out his competition and visits your pizzeria, which has been trending on [[OrderUp]]. [[Plant Lady]], who suspects Keh has become famous through illegitimate means, warns you to watch your back while she tries to find out more. It is later revealed that Keh has been using a flavor enhancer formula to make his food taste better. Plant Lady will give you the option of using the formula against Keh to win [[PizzaPalooza]].
+
+If you win PizzaPalooza, Keh will accuse you of stealing his formula and using it against him to win the competition. If you did use it, he will vow his revenge, saying there was no way he could have been beaten without the formula. If you did not use it, Keh will admit there is something his years of research failed to yield and that he still has much to learn.
+
+At the end of Chapter 3, depending on the outcome of PizzaPalooza and whether you used the formula or not, Keh will either be discredited and wanted for fraud or he will close down Ambrosia and dedicate the rest of his life to finding the perfect flavor.
+
+=== Chapter 4 ===
+Keh and his flavor enhancer is mentioned in Chapter 4 as being the reason why Béchamel's family's restaurant shut down.
+
+=== Chapter 5 ===
+{{See also|Walkthrough:Chapter 5}}
+If Keh is shown his mugshot after the other characters have been interviewed and realizes his reputation isn't positive, he's willing to prove he's innocent. After you get him 300 Artichokes, Keh lets you search his shop. A '''Pizza Chain Mockup''' is found, showing his plans to acquire the dough and sell frozen pizzas. This, when shown to Nasir, does not influence the story and becomes redundant.
+
+Near the end of the chapter, when he is shown the completed Stone Tablet, he admits [[Octavia Bell]] speaks like an ancient Romano sometimes. He also decides that he is in terrible danger, as [[Julius Cheeser]] wants to take over the mind of the best Ovenist (which Keh thinks is himself). He is willing to let you use his freezer to seal the Dough, which will defeat Cheeser, as long as something can enhance its power. At the end of the chapter, he visits your pizzeria to praise himself for his part in sealing the Dough.
+
+=== Pumpkin Pizza Palooza ===
+One of the trending hashtags on Pizzagram is #AngeliKeh, meaning that the netizens in the game's universe are shipping him and [[Angelica Béchamel]] together.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+File:Chapter 5 Keh first appearance.png|Dr. Keh's reappearance on [[Chapter 5]]
+File:Pizzagram AngeliKeh.png|One of the hashtags on Pizzagram is #AngeliKeh
+File:Dr Keh Mugshot.png|PNN when investigating Dr. Keh in Chapter 5
+File:Michael Keh Pizzeria.png|Dr. Keh's Pizzeria (Keh-Lifornia Pizza Kitchen)
+File:Michael Keh kitchen.png|Dr. Keh's kitchen
+</gallery>
+
+== Trivia ==
+* At the National Institute of Toppings, Dr. Keh was voted "Most Likely To Become A Household Name", which probably contributed to his excessive pride.
+* Dr. Keh's hair color is a result of a chemical explosion in his lab during an experiment with blue corn.
+* Dr. Keh visits at least one shop a day to criticize them.
+
+== Notes ==
+<references group="note"/>
+
+[[Category:Main characters]]
+[[Category:Chapter 3 characters]]
+[[Category:Chapter 5 characters]]
+[[Category:Antagonists]]
+[[pl:Dr Michael Keh]]
+[[pt-br:Dr. Michael Keh]]

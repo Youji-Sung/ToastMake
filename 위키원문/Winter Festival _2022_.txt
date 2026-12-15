@@ -1,0 +1,581 @@
+TITLE: Winter Festival (2022)
+TS: 2025-10-26T11:54:35Z
+'''Winter Festival''' was the name of the event for Christmas 2022, beginning on December 21, 2022 (12:00 AM, local time) and ending on January 3, 2023 (11:59 PM, local time).<ref name="likechallenge">[https://twitter.com/goodpizzagame/status/1603846897898500096?s=20&t=4PT7wCTbKLdWz2cWqOJGjw ''Good Pizza, Great Pizza'''s Global Like Challenge]</ref><ref name="winterpromo">[https://twitter.com/goodpizzagame/status/1605386512282968064 Winter Festival 2022 Promo (Twitter)]</ref>
+
+== Gameplay ==
+In this event, the player had to collect as many Wintermints as possible by, in order to buy decorations. The player could buy decorations in the in-game shop using Pizza Fund and Pizza Gems and premium decorations using real currency. At the end of the event, any remaining Wintermints the player had will be converted to Pizza Funds.
+
+=== Wintermints ===
+Wintermints were earned by doing event activities. They were only required to open giftboxes, which contained special decorations.
+
+=== Giftboxes and tier system ===
+There were nine gift boxes the player can open this year. Unlike in [[Winter Festival (2021)|2021]], the player could open as many gift boxes as possible and as they pleased, provided they had enough Wintermints. Furthermore, the decorations in the boxes were not random. The nine boxes were divided into three tiers: six Tier 1, 2 Tier 2, and one Tier 3, with higher-tier boxes costing more Wintermints. One had to buy the gift boxes in sequence (open Gift 1 before Gift 2) and, therefore, all lower-tier boxes before higher-tier ones.
+
+{| class="article-table"
+!Image
+!Item
+!Price
+!Gift No.
+!Decorations
+|-
+| rowspan="6" |[[File:Winter Festival 2022 Giftbox Tier 1.png|center|80x60px|Tier 1 Giftbox]]
+| rowspan="6" |Tier 1 Giftbox
+| rowspan="6" |{{$|30|WM}}
+|1
+|Green Winter Wall
+|-
+|2
+|Log Cabin Floor
+|-
+|3
+|Window Stockings
+|-
+|4
+|Winter's Eve Neon
+|-
+|5
+|Jolly Helpers Table Set
+|-
+|6
+|Merry Table Candles
+|-
+| rowspan="2" |[[File:Winter Festival 2022 Giftbox Tier 2.png|center|80x60px|Tier 2 Giftbox]]
+| rowspan="2" |Tier 2 Giftbox
+| rowspan="2" |{{$|120|WM}}
+|7
+|Frosty Reindeer Lights
+|-
+|8
+|Log Cabin Frame
+|-
+| [[File:Winter Festival 2022 Giftbox Tier 3.png|center|80x60px|Tier 3 Giftbox]]
+| Tier 3 Giftbox
+| {{$|300|WM}}
+|9
+|Very Merry Tree
+|}
+
+== Event activities ==
+There were three types of activities the player could do during the event: serve 30 pizzas, use 4 Oven Boosts, and finish 4 Quests. Every activity had 15 levels, which the player could skip to a higher one using gems.
+
+{| class="article-table"
+!Level
+!Serve 30 Pizzas
+!Use 4 Oven Boosts
+!Finish 4 Quests
+|-
+|1
+|{{$|30|WM}}
+|{{$|30|WM}}
+|{{$|30|WM}}
+|-
+|2
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|3
+|{{$|30|WM}}
+|{{$|30|WM}}
+|{{$|30|WM}}
+|-
+|4
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|5
+|colspan=3; style="text-align:center"|{{Icon|Decorations Merry Buddy Poster.png}} '''Merry Buddy Poster'''
+|-
+|6
+|{{$|40}}
+|{{$|40}}
+|{{$|40}}
+|-
+|7
+|{{$|40|WM}}
+|{{$|40|WM}}
+|{{$|40|WM}}
+|-
+|8
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|9
+|{{$|40|WM}}
+|{{$|40|WM}}
+|{{$|40|WM}}
+|-
+|10
+|colspan=3; style="text-align:center"|{{Icon|Decorations Mistletoe Box.png}} '''Mistletoe Box'''
+|-
+|11
+|{{$|40|WM}}
+|{{$|40|WM}}
+|{{$|$0|WM}}
+|-
+|12
+|{{$|60}}
+|{{$|60}}
+|{{$|60}}
+|-
+|13
+|{{$|60|WM}}
+|{{$|60|WM}}
+|{{$|60|WM}}
+|-
+|14
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+| 15
+|colspan=3; style="text-align:center"|{{Icon|Decorations Polar Present Case.png}} '''Polar Present Case'''
+|}
+
+== Decorations==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! data-sort-type="number" scope="col" |Cost
+|-
+|[[File:Decorations Winter Garland White.png|80x60px|center|Winter Garland White]]
+|Winter Garland White
+|
+|{{$|50}}
+|-
+|[[File:Decorations White Wreath.png|80x60px|center|White Wreath]]
+|White Wreath
+|
+|{{$|80}}
+|-
+|[[File:Decorations Ball Ornament.png|80x60px|center|Ball Ornament]]
+|Ball Ornament
+|
+|{{$|40}}
+|-
+|[[File:Decorations String Lights.png|80x60px|center|String Lights]]
+|String Lights
+|
+|{{$|50}}
+|-
+|[[File:Decorations Winter Garland.png|80x60px|center|Winter Garland]]
+|Winter Garland
+|
+|{{$|50}}
+|-
+|[[File:Decorations Neon Snowflakes.png|80x60px|center|Neon Snowflakes]]
+|Neon Snowflakes
+|
+|{{$|75}}
+|-
+|[[File:Decorations Wreath.png|80x60px|center|Wreath]]
+|Wreath
+|
+|{{$|80}}
+|-
+|[[File:Decorations Colored Ball Ornament.png|80x60px|center|Colored Ball Ornament]]
+|Colored Ball Ornament
+|
+|{{$|40}}
+|-
+|[[File:Decorations Colored String Lights.png|80x60px|center|Colored String Lights]]
+|Colored String Lights
+|
+|{{$|50}}
+|-
+|[[File:Decorations Snowman Poster.png|80x60px|center|Snowman Poster]]
+|Snowman Poster
+|
+|{{$|50}}
+|-
+|[[File:Decorations Table Snowmen.png|80x60px|center|Table Snowmen]]
+|Table Snowmen
+|
+|{{$|50}}
+|-
+|[[File:Decorations Modern Register.png|80x60px|center|Modern Register]]
+|Modern Register
+|
+|{{$|500}}
+|-
+|[[File:Decorations Snowy Tree.png|80x60px|center|Snowy Tree]]
+|Snowy Tree
+|
+|{{$|200}}
+|-
+|[[File:Decorations Evergreen Tree.png|80x60px|center|Evergreen Tree]]
+|Evergreen Tree
+|
+|{{$|200}}
+|-
+|[[File:Decorations White Counter.png|80x60px|center|White Counter]]
+|White Counter
+|
+|{{$|500}}
+|-
+|[[File:Decorations Deer Bud White.png|80x60px|center|Deer Bud White]]
+|Deer Bud White
+|
+| data-sort-value="{{DSV|20|PG}}" |{{$|20|PG}}
+|-
+|[[File:Decorations Deer Bud.png|80x60px|center|Deer Bud]]
+|Deer Bud
+|
+| data-sort-value="{{DSV|20|PG}}" |{{$|20|PG}}
+|-
+|[[File:Decorations White Round.png|80x60px|center|White Round]]
+|White Round
+|
+|{{$|250}}
+|-
+|[[File:Decorations Snowy Snowman.png|80x60px|center|Snowy Snowman]]
+|Snowy Snowman
+|In-app purchase
+| data-sort-value="{{DSV|.99|US}}" |US$0.99
+|-
+|[[File:Decorations North Pole Express.png|80x60px|center|North Pole Express]]
+|North Pole Express
+|In-app purchase
+| data-sort-value="{{DSV|.99|US}}" |US$0.99
+|-
+|[[File:Decorations Jingle Topping Skins.png|80x60px|center|Jingle Topping Skins]]
+|Jingle Topping Skins
+|In-app purchase
+| data-sort-value="{{DSV|3.99|US}}" |US$3.99
+|-
+|[[File:Decorations Cheerful Helpers Set.png|80x60px|center|Cheerful Helpers Set]]
+|Cheerful Helpers Set
+|In-app purchase
+| data-sort-value="{{DSV|3.99|US}}" |US$3.99
+|-
+|[[File:Decorations Festive Bundle.png|80x60px|center|Festive Bundle]]
+|Festive Bundle
+|In-app purchase
+| data-sort-value="{{DSV|1.99|US}}" |US$1.99
+|-
+|[[File:Decorations Winter Holidays Set.png|80x60px|center|Winter Holidays Set]]
+|Winter Holiday Set
+|In-app purchase
+| data-sort-value="{{DSV|1.99|US}}" |US$1.99
+|-
+|[[File:Decorations White Carpet.png|80x60px|center|White Carpet]]
+|White Carpet
+|
+|{{$|100}}
+|-
+|[[File:Decorations Plain Red.png|80x60px|center|Plain Red]]
+|Plain Red
+|
+|{{$|100}}
+|-
+|[[File:Decorations Golden Star Tree.png|80x60px|center|Golden Star Tree]]
+|Golden Star Tree
+|
+|{{$|250}}
+|-
+|[[File:Decorations Log Cabin.png|80x60px|center|Log Cabin]]
+|Log Cabin
+|
+|{{$|120}}
+|-
+|[[File:Decorations Neon Gift Box.png|80x60px|center|Neon Gift Box]]
+|Neon Gift Box
+|
+|{{$|100}}
+|-
+|[[File:Decorations Ye Olde Candle.png|80x60px|center|Ye Olde Candle]]
+|Ye Olde Candle
+|
+|{{$|80}}
+|-
+|[[File:Decorations Festive Lamppost.png|80x60px|center|Festive Lamppost]]
+|Festive Lamppost
+|
+|{{$|80}}
+|-
+|[[File:Decorations Red Cloth.png|80x60px|center|Red Cloth]]
+|Red Cloth
+|
+|{{$|80}}
+|-
+|[[File:Decorations Festive Table.png|80x60px|center|Festive Table]]
+|Festive Table
+|
+|{{$|200}}
+|-
+|[[File:Decorations Frosty Windows.png|80x60px|center|Frosty Windows]]
+|Frosty Windows
+|
+|{{$|250}}
+|-
+|[[File:Decorations Patchwork Deer Mount.png|80x60px|center|Patchwork Deer Mount]]
+|Patchwork Deer Mount
+|
+| data-sort-value="{{DSV|20|PG}}" |{{$|20|PG}}
+|-
+|[[File:Decorations Patchwork Bear Mount.png|80x60px|center|Patchwork Bear Mount]]
+|Patchwork Bear Mount
+|
+| data-sort-value="{{DSV|20|PG}}" |{{$|20|PG}}
+|-
+|[[File:Decorations Grandfather Clock.png|80x60px|center|Grandfather Clock]]
+|Grandfather Clock
+|
+|{{$|300}}
+|-
+|[[File:Decorations Festive Fireplace.png|80x60px|center|Festive Fireplace]]
+|Festive Fireplace
+|
+|{{$|300}}
+|-
+|[[File:Decorations Nutcracker.png|80x60px|center|Nutcracker]]
+|Nutcracker
+|
+| data-sort-value="{{DSV|20|PG}}" |{{$|20|PG}}
+|-
+|[[File:Decorations Dark Green Wood.png|80x60px|center|Dark Green Wood]]
+|Dark Green Wood
+|
+| ?
+|-
+|[[File:Decorations Holiday Balloons.png|80x60px|center|Holiday Balloons]]
+|Holiday Balloons
+|
+| ?
+|-
+|[[File:Decorations Table Stocking Stuffers.png|80x60px|center|Table Stocking Stuffers]]
+|Table Stocking Stuffers
+|
+| ?
+|-
+|[[File:Decorations Holiday Bell Tinsel.png|80x60px|center|Holiday Bell Tinsel]]
+|Holiday Bell Tinsel
+|
+| ?
+|-
+|[[File:Decorations Reindeer Neon.png|80x60px|center|Reindeer Neon]]
+|Reindeer Neon
+|
+| ?
+|-
+|[[File:Decorations Snowflakes Sticker.png|80x60px|center|Snowflakes Sticker]]
+|Snowflakes Sticker
+|
+| ?
+|-
+|[[File:Decorations Holiday Gift Stack.png|80x60px|center|Holiday Gift Stack]]
+|Holiday Gift Stack
+|
+| ?
+|-
+|[[File:Decorations Holiday Red Table Set.png|80x60px|center|Holiday Red Table Set]]
+|Holiday Red Table Set
+|
+| ?
+|-
+|[[File:Decorations Holiday Log Frame.png|80x60px|center|Holiday Log Frame]]
+|Holiday Log Frame
+|
+| ?
+|-
+|[[File:Decorations Frosty Tip Jar.png|80x60px|center|Frosty Tip Jar]]
+|Frosty Tip Jar
+|
+| ?
+|-
+|[[File:Decorations Golden Brick Counter.png|80x60px|center|Golden Brick Counter]]
+|Golden Brick Counter
+|
+| ?
+|-
+|[[File:Decorations Merry Machine 3000.png|80x60px|center|Merry Machine 3000]]
+|Merry Machine 3000
+|
+| ?
+|-
+|[[File:Decorations Mrs. Claus' Clock.png|80x60px|center|Mrs. Claus' Clock]]
+|Mrs. Claus' Clock
+|Use the gift code '''10kWinterWish2022'''<ref group="note" name="giftcode1">Expires December 27, 2022</ref><ref name="giftcode2">[https://twitter.com/goodpizzagame/status/1606016479907831808?s=20&t=JHtimVh5ZxNjrF8-8GtlLg The gift code from winning the Like Challenge (Twitter)]</ref><ref name="giftcode3">[https://twitter.com/goodpizzagame/status/1606021652575158273?s=20&t=JHtimVh5ZxNjrF8-8GtlLg Requirements for and the expiry date of the gift code]</ref>
+| data-sort-value="0" |Free
+|-
+|[[File:Decorations Merry Buddy Poster.png|80x60px|center|Merry Buddy Poster]]
+|Merry Buddy Poster
+|Serve 150 pizzas, use 20 Oven Boosts, and finish 20 Quests in the Winter Festival event
+| data-sort-value="0" |Free
+|-
+|[[File:Decorations Mistletoe Box.png|80x60px|center|Mistletoe Box]]
+|Mistletoe Box
+|Serve 300 pizzas, use 40 Oven Boosts, and finish 40 Quests in the Winter Festival event
+| data-sort-value="0" |Free
+|-
+|[[File:Decorations Polar Present Case.png|80x60px|center|Polar Present Case]]
+|Polar Present Case
+|Serve 450 pizzas, use 60 Oven Boosts, and finish 60 Quests in the Winter Festival event
+| data-sort-value="0" |Free
+|-
+|[[File:Decorations Green Winter Wall.png|80x60px|center|Green Winter Wall]]
+|Green Winter Wall
+|From Tier 1 Giftboxes
+| data-sort-value="{{DSV|30|WM}}" |{{$|30|WM}}
+|-
+|[[File:Decorations Log Cabin Floor.png|80x60px|center|Log Cabin Floor]]
+|Log Cabin Floor
+|From Tier 1 Giftboxes
+| data-sort-value="{{DSV|30|WM}}" |{{$|30|WM}}
+|-
+|[[File:Decorations Window Stockings.png|80x60px|center|Window Stockings]]
+|Window Stockings
+|From Tier 1 Giftboxes
+| data-sort-value="{{DSV|30|WM}}" |{{$|30|WM}}
+|-
+|[[File:Decorations Winter's Eve Neon.png|80x60px|center|Winter's Eve Neon]]
+|Winter's Eve Neon
+|From Tier 1 Giftboxes
+| data-sort-value="{{DSV|30|WM}}" |{{$|30|WM}}
+|-
+|[[File:Decorations Jolly Helpers Table Set.png|center|60x60px|Jolly Helpers Table Set]]
+|Jolly Helpers Table Set
+|From Tier 1 Giftboxes
+| data-sort-value="{{DSV|30|WM}}" |{{$|30|WM}}
+|-
+|[[File:Decorations Merry Table Candles.png|center|58x58px|Merry Table Candles]]
+|Merry Table Candles
+|From Tier 1 Giftboxes
+| data-sort-value="{{DSV|30|WM}}" |{{$|30|WM}}
+|-
+|[[File:Decorations Frosty Reindeer Lights.png|center|58x58px|Frosty Reindeer Lights]]
+|Frosty Reindeer Lights
+|Unlock Tier 1 decorations
+| data-sort-value="{{DSV|120|WM}}" |{{$|120|WM}}
+|-
+|[[File:Decorations Log Cabin Frame.png|center|58x58px|Log Cabin Frame]]
+|Log Cabin Frame
+|Unlock Tier 1 decorations
+| data-sort-value="{{DSV|120|WM}}" |{{$|120|WM}}
+|-
+|[[File:Decorations Very Merry Tree.png|center|58x58px|Very Merry Tree]]
+|Very Merry Tree
+|Unlock Tier 2 decorations
+| data-sort-value="{{DSV|300|WM}}" |{{$|300|WM}}
+|-
+|[[File:Decorations Edging Gift Boxes.png|80x60px|center|Edging Gift Boxes]]
+|Edging Gift Boxes
+|Unlock the [[garden]]
+|{{$|50}}
+|-
+|[[File:Decorations Festive Red Edging.png|80x60px|center|Festive Red Edging]]
+|Festive Red Edging
+|Unlock the [[garden]]
+|{{$|80}}
+|-
+|[[File:Decorations Cozy Checkered Rug.png|80x60px|center|Cozy Checkered Rug]]
+|Cozy Checkered Rug
+|Unlock the [[garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Snowy Twisted Trees.png|80x60px|center|Snowy Twisted Trees|link=Special:FilePath/Decorations_Snowy_Twisted_Trees.png]]
+|Snowy Twisted Trees
+| Unlock the [[garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Glitter Reindeer Figure.png|80x60px|center|Glitter Reindeer Figure]]
+|Glitter Reindeer Figure
+|Unlock the [[garden]]
+| data-sort-value="{{DSV|25|PG}}" |{{$|25|PG}}
+|-
+|[[File:Decorations Snowy Bushes.png|80x60px|center|Snowy Bushes]]
+|Snowy Bushes
+|Unlock the [[garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Elegant Iron Fence.png|80x60px|center|Elegant Iron Fence]]
+|Elegant Iron Fence
+|Unlock the [[garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Sleigh Bell Fence.png|80x60px|center|Sleigh Bell Fence]]
+|Sleigh Bell Fence
+|In-app purchase and unlock the [[garden]]
+| data-sort-value="{{DSV|.99|US}}" |US$0.99
+|-
+|[[File:Decorations Peppermint Gift Pipe.png|80x60px|center|Peppermint Gift Pipe]]
+|Peppermint Gift Pipe
+|In-app purchase and unlock the [[garden]]
+| data-sort-value="{{DSV|1.99|US}}" |US$1.99
+|-
+|[[File:Decorations Tinsel Transporter Edging.png|80x60px|center|Tinsel Transporter Edging]]
+|Tinsel Transporter Edging
+|Unlock the [[garden]]
+|{{$|85}}
+|-
+|[[File:Decorations Cranberry Rug.png|80x60px|center|Cranberry Rug]]
+|Cranberry Rug
+|Unlock the [[garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Gift Wrapper's Tools.png|80x60px|center|Gift Wrapper's Tools]]
+|Gift Wrapper's Tools
+|Unlock the [[garden]]
+| data-sort-value="{{DSV|25|PG}}" |{{$|25|PG}}
+|-
+|[[File:Decorations Naughty Or Nice Elves.png|80x60px|center|Naughty Or Nice Elves]]
+|Naughty Or Nice Elves
+|Unlock the [[garden]]
+| data-sort-value="{{DSV|25|PG}}" |{{$|25|PG}}
+|-
+|[[File:Decorations Hot Chocolate Deck.png|80x60px|center|Hot Chocolate Deck]]
+|Hot Chocolate Deck
+|Unlock the [[garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Santa's Gifts.png|80x60px|center|Santa's Gifts]]
+|Santa's Gifts
+|Unlock the [[garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Holiday Greetings Pathway.png|80x60px|center|Holiday Greetings Pathway]]
+|Holiday Greetings Pathway
+|Unlock the [[garden]]
+|{{$|250}}
+|}
+</table-progress-tracking>
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Winter Festival 2022 Jingles in Pizzeria.png|[[Jingles]] visiting the player's pizzeria
+Winter Festival 2022 Jingles in Pizzeria ending.png|[[Jingles]] visiting the player's pizzeria, saying goodbye</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Winter Festival 2022 intro.png|The event's introduction
+Winter Festival 2022 game start screen.png|The game's start screen during the event's period
+Winter Festival 2022 Decos promo.png|Promotion for Christmas- and Winter-themed decorations
+Winter Festival 2022 premium Decos promo.png|Promotion for premium Christmas- and Winter-themed decorations
+Winter Festival 2022 ui incomplete.png
+Winter Festival 2022 gifts incomplete.png
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Winter Festival 2022 costumed customer.png|A customer wearing reindeer antlers and a scarf
+Winter Festival 2022 customer Joy to the World.png|A customer referencing ''Joy to The World'' when leaving
+</gallery>
+
+== Trivia ==
+*Players could get star-shaped Pineapple, bow-shaped Bacon, and Christmas tree-shaped Bell Pepper if they buy the '''Jingle Topping Skins'''.
+*When thanking the player for their pizzas, some customers would reference Christmas songs, like ''Joy to The World'' and ''White Christmas''.
+
+== Notes ==
+<references group="note" />
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2022 events]]
+[[Category:Christmas]]

@@ -1,0 +1,25 @@
+TITLE: Wheat Festival
+TS: 2026-07-25T21:22:42Z
+{{Chapter event
+| image = Chapter 2 Events Wheat Festival.png
+| occurs = [[Chapter 2]], Days 34-36
+| requires = [[Wheat Dough]]
+| prev = [[Pork Festival]]
+| next = [[Pineapple Festival]]
+}}
+The '''Wheat Festival''' is a [[:Category:Chapter events|chapter event]] in [[Chapter 2]]. It occurs after [[Pork Festival]] when the player purchases [[Wheat Dough]].
+
+In this festival, customers are more likely to order any pizzas with [[Wheat Dough]] as the bases. You must also complete the [[Stewards of Sacred Ingredients|Wheat Steward]]'s [[List of orders#Wheat Steward|trial]].
+
+== Theme ==
+[[File:Chapter 2 Events Wheat Festival decor.jpg|right|200px]]
+Orange and yellow streamers are hung and a poster is taped to the storefront window. The poster depicts a wheat field under a pizza representing the Sun.
+
+== See also ==
+* [[Anchovy Festival]]
+* [[Basil Festival]]
+* [[Pork Festival]]
+* [[Pineapple Festival]]
+* [[Hawaiian Festival]]
+
+[[Category:Chapter events]]

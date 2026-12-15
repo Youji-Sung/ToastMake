@@ -1,0 +1,69 @@
+TITLE: Chapter 1
+TS: 2026-07-25T21:46:22Z
+{{About|the first chapter in ''Good Pizza, Great Pizza''|a walkthrough of this chapter|Walkthrough:Chapter 1}}
+
+{{Chapter
+| title = Chapter 1
+| image = Chapter 1.png
+| start = Day 1
+| end = Day 21
+| previous = 
+| next = [[Chapter 2]]
+}}
+'''Chapter 1: The Rival Across the Street''' begins with the grand opening of your own pizzeria, located across the street from [[Alicante]]'s, an eponymous restaurant owned by a grouchy pizzaiolo.
+
+== Appearances ==
+=== Main characters ===
+* [[Alicante|Allesandro Alicante]]
+* [[Buddy]]
+
+=== Other characters ===
+* [[Plant Lady|Eleanor Greenfield]]
+* [[Rufus Goldworthy]]
+* [[Veggie Man|Burt Baker]]
+
+=== Groups and organizations ===
+* [[Pizza News Network]]
+* [[World Pizza Association]]
+
+== Festivals ==
+* [[Half Day]]
+* [[Sausage Festival]]
+* [[Mushroom Ceremony]]
+* [["O" Festival]]
+
+== List of unlocks ==
+=== [[Ingredients]] ===
+* [[Dough]]
+* [[Tomato Sauce]]
+* [[Cheese]]
+* [[Pepperoni]]
+* [[Sausage]]
+* [[Mushroom]]
+* [[Olive]]
+* [[Onion]]
+* [[Bell Pepper]]
+* [[Eggplant]]
+
+=== Items ===
+* [[MyPad]]
+** [[Achievement app]]
+** [[Quest app]]
+** [[Sponsor app]]
+** [[Story app]]
+** [[BakedIn app]] (day 9)
+
+=== [[Upgrades]] ===
+* Oven Booster
+* Undo
+
+=== Areas ===
+
+* [[Garden]] (day 13)
+
+== See also ==
+* [[Walkthrough:Chapter 1]]
+[[Category:Chapters]]
+[[Category:Chapter 1]]
+[[pl:Rozdział 1]]
+[[pt-br: Capítulo 1]]

@@ -1,0 +1,69 @@
+TITLE: Pineapple
+TS: 2025-11-18T21:18:47Z
+{{Ingredient
+| title = Pineapple
+| image = <gallery>
+Ingredients Pineapple.png|Default
+Ingredients Skins Starry Pineapple.png|Skin 1
+Ingredients Skins Sunflower Pineapple.png|Skin 2
+Ingredients Skins Pineapple Honey Wand.png|Skin 3 
+Ingredients Pineapple-Box.png|Box
+Recipe Pineapple.png|Recipe
+</gallery>
+| name = Pineapple
+| type = Fruit
+| unlocked = [[Chapter 2]]
+| cost_to_unlock = {{$|115}}
+| value = {{$|1.50}}/pizza
+| cost = {{$|1.26}}/pizza
+| previous = [[Bacon]]
+| next = [[Anchovy]]
+}}
+'''Pineapple''' is a [[:Category:Fruits|Fruit]] [[Ingredients|ingredient]] unlocked in [[Chapter 2]].
+
+== Acquisition ==
+Pineapple becomes available for {{$|115}} in the '''Toppings''' section of the shop on Night 28, one day after meeting the [[Stewards of Sacred Ingredients]].
+
+== Pricing ==
+* Costs {{$|1.26}} per pizza ({{$|0.07}} a piece).
+* Sells for {{$|1.50}} per pizza.
+
+== Upgrade ==
+The '''Pineapple Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Starry Pineapple.png|80x60px|center|Starry Pineapple]] || Starry Pineapple || [[Winter Festival (2022)]] - '''Jingles' Topping Skins''' || [[Bell Pepper]], [[Bacon]]
+|-
+|[[File:Ingredients Skins Sunflower Pineapple.png|center|80x60px|Sunflower Pineapple]]
+|Sunflower Pineapple
+|[[Bonfyre Fest (2025)]] - '''Sunny Topping Skins'''
+|[[Bell Pepper]], [[Fig]]
+|-
+|[[File:Ingredients Skins Pineapple Honey Wand.png|center|80x80px|Pineapple Honey Wand]]
+|Pineapple Honey Wand
+|[[Pumpkin Harvest (2025)]] - '''Cozy Topping Skins'''
+|[[Bacon]], [[Zucchini]]
+|}
+
+== Related events ==
+* [[Pineapple Festival]]
+* [[Hawaiian Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Trivia ==
+*Two orders that involve this ingredient are references to the first lyric of the ''[[Wikipedia:SpongeBob SquarePants|SpongeBob SquarePants]]'' theme song.
+*In Italy, pineapple on pizza is strongly discouraged by some. A contributing factor is that some Italians don't like sweet fruits on savory pizzas.
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Chapter 2 ingredients]]
+[[fr:Ananas]]
+[[id:Nanas]]

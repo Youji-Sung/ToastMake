@@ -1,0 +1,43 @@
+TITLE: Supreme Day
+TS: 2025-02-15T17:55:58Z
+{{Retired}}
+{{Chapter event
+| image = Chapter 1 Events Supreme Day.png
+| occurs = [[Chapter 1]], Day 30 (formerly)
+| requires =
+* [[Pepperoni]]
+* [[Sausage]]
+* [[Mushroom]]
+* [[Olive]]
+* [[Onion]]
+* [[Bell Pepper]]
+| prev = [["O" Festival]]
+| next = [[Basil Festival]]
+}}
+'''Supreme Day''' was a [[:Category:Chapter events|chapter event]] that occurred on Day 30 of [[Chapter 1]]. It was previously the last of five topping festivals scheduled to appear in the chapter. The event was removed from the game when the length of Chapter 1 was shortened to 21 days.
+
+On Supreme Day, customers were more likely to order supreme pizzas, which contain all Chapter 1 ingredients: [[Pepperoni]], [[Sausage]], [[Mushroom]], [[Olive]], [[Onion]], and [[Bell Pepper]].
+
+== Acquisition ==
+It was triggered automatically on Day 30.
+
+== Preparation ==
+The event required all ingredients that were required for prior events in addition to Bell Pepper, which was unlocked for {{$|100}} on Night 25.
+
+== Theme ==
+[[File:Chapter 1 Events Supreme Day decor.jpg|right|200px]]
+Light and dark green streamers were set up and a poster depicting a supreme pizza was taped to the storefront window.
+
+== Appearances ==
+=== In [[PNN]] news ===
+: "Today, Supreme Day crashes into town. Plus, special guest - PIZZASAURUS!"
+
+== Trivia ==
+* A silhouette of Pizzasaurus was shown in the background of the news segment image for Supreme Day, but it was absent from the poster design displayed in the shop.
+
+== See also ==
+* [[National Half Day]]
+* [[Sausage Festival]]
+* [[Mushroom Ceremony]]
+* [["O" Festival]]
+[[Category:Chapter events]]

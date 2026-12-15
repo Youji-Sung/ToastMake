@@ -1,0 +1,77 @@
+TITLE: Miles
+TS: 2026-03-16T19:01:40Z
+{{Needs image}}
+{{Character
+| title = Miles
+| image = <gallery>
+Character Profile Miles-Work.png|Work
+Character Profile Miles-Casual.png|Casual
+Character Profile Miles-Valentine.png|Valentine's Day
+Character Profile Miles Valentine's Day 2.png|Valentine's Day II
+Character Profile Miles-Summer.png|Summer
+</gallery>
+| caption =
+| nicknames =
+| species = Human
+| birthday =December 16{{Ref|Artbook|47}}
+| gender = Male
+| relationships = * [[Kevin]] (friend)
+* [[Kimmy Slice]] (date)
+| likes =
+| dislikes =
+| affiliation = 
+| occupation = Mail Carrier
+| allies =
+| enemies = 
+| appearances = *[[Chapter 1]]
+*[[Chapter 2]] onwards (player determined)
+*Thankful Hearts ([[Thankful Hearts (2021)|2021]], [[Thankful Hearts (2022)|2022]])
+* Valentine's Day Event ([[Valentine's Day Event (2024)|2024]], [[Valentine's Day Event (2026)|2026]])
+* [[Pizza City Festival (2026)]]
+*[[w:c:good-coffee-great-coffee|Good Coffee, Great Coffee]]
+| height = 185&nbsp;cm{{Ref|Artbook|47}}
+}}
+'''Miles Parcel''',{{Ref|Artbook|47}} also colloquially known as the '''Mailman''', is a [[:Category:Characters|character]] introduced at the end of [[Chapter 1]], Day 1 and subsequently appears if you buy [[decorations]] that need to be delivered to your pizzeria. He also played minor roles in the [[Thankful Hearts (2021)|2021]] and [[Thankful Hearts (2022)|2022]] runs of the Thankful Hearts [[event]] and in the [[Valentine's Day Event (2024)|2024 Valentine's Day]] event, where he first reveals his name to the player.
+
+== Appearance ==
+Miles is a tall, lanky man with tanned skin. His face is long and oval, and he has round eyes, a long nose, and his long light brown hair is always tied back.
+
+As a delivery person, Miles wears a light blue mail carrier uniform, which consists of a matching hat and shirt. The hat features the logo of the postal company where he works and the shirt has a white collar and a light blue button below the collar. The logo on the shirt is on the upper left side and shown as a white square with a light blue square within, and a white curved graphic inside of that.<ref>The logo on his uniform is a simplified, mirrored version of the logo for the United States Postal Service.</ref> He also wears a satchel with a navy-blue strap to work.
+
+As a customer, Miles wears a pink beanie on his head and a white-and-yellow raglan shirt. He has green headphones with black ear cushions around his neck.
+
+In the 2024 Valentine's Day event, Miles had a different hairdo: the center part of his hair was styled while the hair behind his head was less spread out. He also wore a black suit jacket over a white dress shirt and black tie. Inside the suit pocket was a pink pocket square.
+
+In the 2024 Bonfyre Fest, Miles wore a white wetsuit with a light blue collar, with its left sleeve being light blue and its right sleeve dark gray. He had his hair tied into a bun with a green hair band and also carried a white surfboard with two turquoise stripes near its middle part.
+
+== Plot ==
+=== Chapter 1 ===
+{{Main|Chapter 1}}
+Miles first visits your pizzeria at the end of Day 1 where he delivers a [[MyPad]] from the [[World Pizza Association|WPA]] to you.
+
+=== Thankful Hearts 2021-2022 ===
+On one of the days of Thankful Hearts, a woman told you that her bag was stolen but she was helped by a passerby in blue, who also had a bag. As a sign of gratitude, she got a gift for him. You had to get him to visit your pizzeria and give him the gift.
+
+=== Valentine's Day Event (2024) ===
+{{Main|Valentine's Day Event (2024)}}
+Miles was one of the friends invited to [[Kevin]] and [[Flora]]'s wedding and was Kevin's best man.<ref>[https://twitter.com/goodpizzagame/status/1754218646870593816 Miles' character reveal announcement (Twitter)]</ref>
+
+=== Bonfyre Fest (2024) ===
+{{Main|Bonfyre Fest (2024)}}
+Miles was one of the participants of the 2024 Bonfyre Fest.
+
+=== Valentine's Day Event (2026) ===
+{{Main|Valentine's Day Event (2026)}}
+Miles asks [[Kimmy Slice]] out on a date to the skatepark and shopping. 
+
+== Gallery ==
+<gallery>
+File:Kimmy and Miles.png|Kimmy Slice and Miles during Valentine's Day 
+</gallery>
+
+== Notes and references ==
+<references />
+[[Category:Event characters]]
+[[Category:Autumn]]
+[[Category:Valentine's Day]]
+[[Category:Regular characters]]

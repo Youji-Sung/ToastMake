@@ -1,0 +1,575 @@
+TITLE: Pizza Pass - Season 4
+TS: 2025-12-07T23:50:59Z
+The '''Fourth Season''' of the '''Pizza Pass Event''' is a month-long [[event]] available from August 21 (12:00 AM) to September 17, 2025 (11:59 PM) local time. This event features a new topping: [[Apple]]. It is available in version 5.34.0.<ref>[https://x.com/goodpizzagame/status/1953834840521941372 Pizza Pass Season 4 Announcement (x, formerly Twitter)]</ref>
+
+== Story ==
+Apple enthusiast [[Charlotte Pie]] has too many apples at her orchard, Apple Acres. She provides them to you to use on your pizza periodically through the event. 
+
+== List of orders ==
+{{main|List of orders#Pizza Pass - Season 4}}
+
+== Gameplay ==
+
+=== Pizza Pass ===
+In this event, you have to gain as many Pass Points ({{$||PPP4}}) as possible by completing quests (Daily, Weekly, and Pass Quests) to increase your Pizza Pass level and get rewards, such as Pass Tokens ({{$||PPT4}}) to use in the [[#Pass Shop|Pass Shop]]. You can jump to higher levels using gems, which cost {{$|20|PG}} a level. The Chef Pass, purchasable with actual money, boosts your progress and unlocks milestones with exclusive rewards.
+
+{| class="fandom-table article-table"
+!Level
+!Points
+!Rewards
+!Chef Pass Rewards
+|-
+|0
+|{{$|0|PPP4}}
+|Apple topping unlocked (temporary)
+|Apple topping unlocked (permanent)
+|-
+|1
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|2
+|{{$|100|PPP4}}
+|{{$|60}}
+|{{$|180}}
+|-
+|3
+|{{$|100|PPP4}}
+|{{$|3|AT}}
+|{{$|6|AT}}
+|-
+|4
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|5
+|{{$|100|PPP4}}
+|{{$|10|PG}}
+|
+*{{$|20|PG}}
+*{{Icon|Ingredients Skins Apple Rose.png}} '''Apple Rose''' skin
+|-
+|6
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|7
+|{{$|100|PPP4}}
+|{{$|75}}
+|{{$|225}}
+|-
+|8
+|{{$|100|PPP4}}
+|{{$|5|PT}}
+|{{$|10|PT}}
+|-
+|9
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|10
+|{{$|100|PPP4}}
+|{{Icon|Decorations Cottage Chandelier.png}} '''Cottage Chandelier'''
+|
+*{{Icon|Decorations Apple Mascot.png}} '''Apple Mascot'''
+*{{$|200|PPT4}}
+|-
+|11
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|12
+|{{$|100|PPP4}}
+|{{$|90}}
+|{{$|270}}
+|-
+|13
+|{{$|100|PPP4}}
+|{{$|4|AT}}
+|{{$|8|AT}}
+|-
+|14
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|15
+|{{$|100|PPP4}}
+|{{$|10|PG}}
+|
+*{{$|20|PG}}
+*{{Icon|Decorations Apple Register.png}} '''Apple Register'''
+|-
+|16
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|17
+|{{$|100|PPP4}}
+|{{$|120}}
+|{{$|360}}
+|-
+|18
+|{{$|100|PPP4}}
+|{{$|7|AT}}
+|{{$|14|AT}}
+|-
+|19
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|20
+|{{$|100|PPP4}}
+|{{Icon|Decorations Apple MyPad.png}} '''Apple MyPad'''
+|
+*{{$|200|PPT4}}
+*{{Icon|Decorations Sweet Apple Trees.png}} '''Sweet Apple Trees'''
+|-
+|21
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|22
+|{{$|100|PPP4}}
+|{{$|180}}
+|{{$|540}}
+|-
+|23
+|{{$|100|PPP4}}
+|{{$|5|AT}}
+|{{$|10|AT}}
+|-
+|24
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|25
+|{{$|100|PPP4}}
+|{{$|10|PG}}
+|
+*{{$|20|PG}}
+*{{Icon|Decorations Apple Basket.png}} '''Apple Basket'''
+|-
+|26
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|27
+|{{$|100|PPP4}}
+|{{$|240}}
+|{{$|720}}
+|-
+|28
+|{{$|100|PPP4}}
+|{{$|10|PT}}
+|{{$|20|PT}}
+|-
+|29
+|{{$|100|PPP4}}
+|{{$|100|PPT4}}
+|{{$|150|PPT4}}
+|-
+|30
+|{{$|100|PPP4}}
+|Apple topping unlocked (permanent)
+|
+*{{$|200|PPT4}}
+*{{Icon|Decorations Apple Rooftop.png}} '''Apple Rooftop'''
+|-
+|31
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|32
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|33
+|{{$|100|PPP4}}
+|{{$|25|PPT4}}
+|{{$|25|PPT4}}
+|-
+|34
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|35
+|{{$|100|PPP4}}
+|{{$|25|PPT4}}
+|{{$|25|PPT4}}
+|-
+|36
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|37
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|38
+|{{$|100|PPP4}}
+|{{$|25|PPT4}}
+|{{$|25|PPT4}}
+|-
+|39
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|40
+|{{$|100|PPP4}}
+|{{$|25|PPT4}}
+|{{$|25|PPT4}}
+|-
+|41
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|42
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|43
+|{{$|100|PPP4}}
+|{{$|25|PPT4}}
+|{{$|25|PPT4}}
+|-
+|44
+|{{$|100|PPP4}}
+| -
+|{{$|25|PPT4}}
+|-
+|45
+|{{$|100|PPP4}}
+|{{$|25|PPT4}}
+|{{$|25|PPT4}}
+|}
+
+=== Daily Quests ===
+{{main|Quest app}}
+
+In Pizza Pass events, [[Quest app|Daily Quests]] allow you to earn {{$||PPP4}}. Like in Season 2, watching ads will no longer double {{$||PPP4}} rewards (i.e. only Pizza Gems or Pizza Funds can get doubled).
+
+=== Weekly Quests ===
+You can also win even more {{$||PPP4}} by completing quests that refresh weekly. Examples are in the table below.
+
+{| class="article-table"
+! Image
+! Description
+! Reward
+|-
+| [[File:Quest Serve Apple Pizza.png|80px]]
+| Serve 40 perfect apple pizzas.
+| {{$|100|PPP4}}
+|-
+| [[File:Quest Meet Charlotte Pie.png|92x92px]]
+| Meet Charlotte Pie.
+| {{$|75|PPP4}}
+|-
+| [[File:Quest Play Days.png|80px]]
+| Play 15 in-game days
+| {{$|75|PPP4}}
+|-
+| [[File:Quest Send Stars.png|80px]]
+| Send 20 stars to friends in BakedIn
+| {{$|75|PPP4}}
+|-
+| [[File:Quest Finish Quests.png|80px]]
+| Finish 20 daily quests.
+| {{$|125|PPP4}}
+|}
+
+=== Pass Quests ===
+Pass quests last the entire event and are the same for every player.
+{| class="article-table"
+! Image
+! Description
+! Reward
+|-
+| [[File:Quest Serve Apple Pizza.png|80px]]
+| Serve 100 perfect apple pizzas.
+| {{$|150|PPP4}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use oven booster 50 times
+| {{$|100|PPP4}}
+|-
+| [[File:Quest Make Profits in A Row.png|80px]]
+| Make a {{$|100}} profit for 10 game days in a row
+| {{$|100|PPP4}}
+|-
+| [[File:Quest Make Profit.png|80px]]
+| Make a {{$|2500}} profit
+| {{$|100|PPP4}}
+|-
+| [[File:Quest No Refunds in A Row.png|80px]]
+| Do not give refunds for 30 orders in a row
+| {{$|125|PPP4}}
+|-
+| [[File:Quest Serve Customers in A Row.png|80px]]
+| Serve 20 happy customers in a row
+| {{$|125|PPP4}}
+|}
+
+== Pass shop ==
+
+=== Decorations ===
+
+==== Interior ====
+{| class="sortable article-table"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Apple Shelves.png|center|80x60px|Apple Shelves]]
+|Apple Shelves
+|
+|{{$|165|PPT4}}
+|-
+|[[File:Decorations_Angled Wood Floor.png|center|80x60px|Angled Wood Floor]]
+|Angled Wood Floor
+|
+|{{$|140|PPT4}}
+|-
+|[[File:Decorations_Table Lamps.png|center|80x60px|Table Lamps]]
+|Table Lamps
+|
+|{{$|60|PPT4}}
+|-
+|[[File:Decorations_Apple Table Set.png|center|80x60px|Apple Table Set]]
+|Apple Table Set
+|
+|{{$|250|PPT4}}
+|-
+|[[File:Decorations_Apple Cabinet.png|center|80x60px|Apple Cabinet]]
+|Apple Cabinet
+|
+|{{$|110|PPT4}}
+|-
+|[[File:Decorations_Apple Clock.png|center|80x60px|Apple Clock]]
+|Apple Clock
+|
+|{{$|65|PPT4}}
+|-
+|[[File:Decorations_Cottage Frame.png|center|80x60px|Cottage Frame]]
+|Cottage Frame
+|
+|{{$|300|PPT4}}
+|-
+|[[File:Decorations_Apple Wall.png|center|80x60px|Apple Wall]]
+|Apple Wall
+|
+|{{$|120|PPT4}}
+|-
+|[[File:Decorations_Apple Vase.png|center|80x60px|Apple Vase]]
+|Apple Vase
+|Reach Level 30 in Pizza Pass
+|{{$|130|PPT4}}
+|-
+|[[File:Decorations_Apple Neon.png|center|80x60px|Apple Neon]]
+|Apple Neon
+|Reach Level 30 in Pizza Pass
+|{{$|90|PPT4}}
+|-
+|[[File:Decorations_Cottage Chandelier.png|center|80x60px|Cottage Chandelier]]
+|Cottage Chandelier
+|Reach Level 10 in Pizza Pass
+|Free
+|-
+|[[File:Decorations_Apple MyPad.png|center|80x60px|Apple MyPad]]
+|Apple MyPad
+|Reach Level 20 in Pizza Pass
+|Free
+|-
+|[[File:Decorations_Apple Mascot.png|center|80x60px|Apple Mascot]]
+|Apple Mascot
+|Reach Level 10 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations_Apple Register.png|center|80x60px|Apple Register]]
+|Apple Register
+|Reach Level 15 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations_Apple Basket.png|center|80x60px|Apple Basket]]
+|Apple Basket
+|Reach Level 25 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations_Apple Box.png|center|80x60px|Apple Box]]
+|Apple Box
+|'''Master Pass''' required
+|Free
+|}
+
+==== Exterior ====
+{| class="sortable article-table"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Yellow Striped Awning.png|center|80x60px|Yellow Striped Awning]]
+|Yellow Striped Awning
+|
+|{{$|150|PPT4}}
+|-
+|[[File:Decorations_Apple Arch Swing.png|center|80x60px|Apple Arch Swing]]
+|Apple Arch Swing
+|
+|{{$|140|PPT4}}
+|-
+|[[File:Decorations_Cottage Fence.png|center|80x60px|Cottage Fence]]
+|Cottage Fence
+|
+|{{$|160|PPT4}}
+|-
+|[[File:Decorations_Fruity Table Set.png|center|80x60px|Fruity Table Set]]
+|Fruity Table Set
+|
+|{{$|220|PPT4}}
+|-
+|[[File:Decorations_Apple Rug.png|center|80x60px|Apple Rug]]
+|Apple Rug
+|
+|{{$|80|PPT4}}
+|-
+|[[File:Decorations_Cottage Shop Frame.png|center|80x60px|Cottage Shop Frame]]
+|Cottage Shop Frame
+|
+|{{$|300|PPT4}}
+|-
+|[[File:Decorations_Apple Banner.png|center|80x60px|Apple Banner]]
+|Apple Banner
+|
+|{{$|120|PPT4}}
+|-
+|[[File:Decorations_Sweet Apple Trees.png|center|80x60px|Sweet Apple Trees]]
+|Sweet Apple Trees
+|Reach Level 20 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations_Apple Rooftop.png|center|80x60px|Apple Rooftop]]
+|Apple Rooftop
+|Reach Level 30 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|}
+
+=== Toppings ===
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" |Cost
+|-
+|[[File:Ingredients Apple.png|center|62x62px]]
+|Hire Apple Buddy
+|{{$|600|PPT4}}
+|}
+
+=== Avatar customizations ===
+{| class="sortable article-table"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" |Cost
+|-
+| [[File:BakedIn Avatar Accessories Red White Bonnet.png|80x60px|center|Red and white bonnet]]
+| Red and white bonnet
+| {{$|80|PPT4}}
+|-
+| [[File:BakedIn Avatar Clothes Apple Frilly Dress.png|80x60px|center|Frilly apple dress]]
+| Frilly apple dress
+| {{$|80|PPT4}}
+|-
+| [[File:BakedIn Avatar Hair Long Braided Pigtails Bows.png|80x60px|center|Long braided pigtails with bows]]
+|Long braided pigtails with bows
+|{{$|80|PPT4}}
+|-
+| [[File:BakedIn Avatar Eyebrows Thin Long.png|80x60px|center|Long thin eyebrows]]
+| Long thin eyebrows
+| {{$|80|PPT4}}
+|-
+| [[File:BakedIn Avatar Eyes Round Large Lashes.png|80x60px|center|Large round eyes with eyelashes]]
+| Large round eyes with eyelashes
+| {{$|80|PPT4}}
+|}
+
+
+=== Resources ===
+{| class="sortable article-table"
+! scope="col" |Item
+! scope="col" class="unsortable" |Limit
+! scope="col" |Cost
+|-
+|{{$|10}}
+| -
+|{{$|20|PPT4}}
+|-
+|{{$|25}}
+|5
+|{{$|30|PPT4}}
+|-
+|{{$|3|PG}}
+|3
+|{{$|30|PPT4}}
+|}
+
+== Related Achievements ==
+{{ACHTH|
+{{ACHTR|name=Apple Advocate|description=Reach the last Apple Pass level.|reward=2|hid=n}}
+}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Pizza Pass S4 Charlotte introduces herself.png|[[Charlotte Pie]] introducing herself
+Pizza Pass S4 Charlotte brings apples.png|Charlotte bringing you apple the next day
+Pizza Pass S4 Charlotte saying goodbye.png|Charlotte at the end of the event
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Pizza Pass S4 announcement.png|Announcement for the event
+Pizza Pass S4 intro.png|The event's introduction
+Pizza Pass S4 game start screen.png|The game's start screen during the event
+Pizza Pass S4 deco promo.png|Promo for event decorations
+Pizza Pass S4 Pizza Pass part completed.png|The Pizza Pass (partially completed)
+Pizza Pass S4 Pass Shop.png|The Pass Shop, where you can spend Pizza Pass Tokens
+Pizza Pass S4 Chef Pass promo.png|Promo for the Chef Pass
+Pizza Pass season 4 advertisement on GCGC.png|Pizza pass season 4 advertisement on [https://good-coffee-great-coffee.fandom.com/wiki/Good_Coffee,_Great_Coffee_Wiki Good Coffee, Great Coffee]
+Pizza Pass S4 Ending Reminder.png|Event ending reminder
+Pizza Pass S4 Apple Garden promo.png|Reminder for growing apples in the garden
+Pizza Pass S4 ending.png|The event's ending
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Pizza Pass S4 Doctor.png|The doctor from [[Pizza Pass - Season 3|Season 3]] returns as a special customer
+Pizza Pass S4 Designer.png|The fashion designer from [[Pizza Pass - Season 3|Season 3]] returns as a special customer
+Pizza Pass S4 Garlan.png|[[Garlan]] as a special customer
+Pizza Pass S4 Historian.png|The historian from [[Pizza Pass - Season 3|Season 3]] returns as a special customer
+Pizza Pass S4 Miles apple hat.png|[[Miles]] wearing an apple-themed beanie hat
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2025 events]]
+[[Category:Pizza Pass]]

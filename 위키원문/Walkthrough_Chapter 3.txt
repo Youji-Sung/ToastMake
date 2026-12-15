@@ -1,0 +1,101 @@
+TITLE: Walkthrough:Chapter 3
+TS: 2025-04-19T14:04:04Z
+<!--
+Note: Walkthroughs are not meant to go into detail about the story. Do not include story details unless mentioning them leads to a reward, achievement, or specific ending. Story details can instead be included in the appropriate sections of character pages.
+-->
+{{WNAV|Walkthrough:Chapter 2|Walkthrough:Chapter 4}}
+
+This is a walkthrough for [[Chapter 3]] in ''[[Good Pizza, Great Pizza]]''.
+
+In this chapter, the story follows the events of [[Chapter 2]]. You will meet [[Dr. Michael Keh]] during [[PizzaCon]], an international pizza convention whose venue will replace the headquarters of the [[Stewards of Sacred Ingredients]] across the street, with return appearances by [[Plant Lady]] and [[Veggie Man]].
+
+New [[ingredients]] in this chapter are [[Shrimp]], [[Corn]] and [[Chicken]].
+
+A courier will acquaint you with a new app on the [[MyPad]], ''[[ZaZoom app|ZaZoom]]'', which opens up a new delivery service for the pizzeria. A new app, [[OrderUp]], is also mentioned in the chapter; however, it is only available for a limited time and will be removed after finishing the main story in Chapter 3.
+
+== Events ==
+Unlike previous chapters, Chapter 3 does not have any festivals. The main event is PizzaCon, followed by a cook-off and the final competition, PizzaPalooza.
+
+== Exposing Dr. Michael Keh ==
+It is possible to win both the cook-off and PizzaPalooza competitions against Dr. Michael Keh without using the secret formula he offers you later in the chapter as long as you make the judge's orders in the final competition correctly and before their satisfaction drops below 50%.
+
+=== Winning the cook-off ===
+Veggie Man appears as one of the judges at PizzaCon and will be sole judge of the cook-off. He asks for his usual:
+
+{{quote|You’ve seen me before. Now, make my usual and let’s be done with this stupid competition.}}
+
+Make him a vegetarian pizza,<ref name="vegetarian">Sauce + Cheese + Mushroom + Olive + Onion + Bell Pepper + Eggplant + Pineapple + Basil + Corn</ref> with Sauce, Cheese, Mushroom, Olive, Onion, Bell Pepper, Eggplant, Pineapple, Basil and Corn.
+
+=== PizzaPalooza ===
+To win PizzaPalooza, you just have to make the correct pizzas for the judges. You can tell PizzaCon judges apart from regular attendees by the emblem on their shirt. There are thirteen judges in total, although they may not appear in the order listed below.
+
+{{quote|What a neat restaurant! You definitely get points for aesthetics. Now, how’s your supreme pizza?}}
+
+Make a supreme pizza,<ref name="supreme-pizza">Sauce + Cheese + Pepperoni + Sausage + Mushroom + Olive + Onion + Bell Pepper</ref> with Sauce, Cheese, Pepperoni, Sausage, Mushroom, Olive, Onion and Bell Pepper.
+
+{{quote|See this orange shirt? It means I’m a judge! Now, make me a pizza with veggies. Double baked.}}
+
+Make a well done pizza with vegetables,<ref name="veggies">Sauce + Cheese + Onion + Basil + Corn</ref> with Sauce, Cheese, Onion, Basil and Corn. Be sure to put it in the oven twice.
+
+{{quote|Let’s see how you multitask in the kitchen. One supreme, and a meat lover’s with ham on one half only.}}
+
+Make two pizzas,<ref name="judge-3">I. Sauce + Cheese + Pepperoni + Sausage + Mushroom + Olive + Onion + Bell Pepper<br>II. Sauce + Cheese + Pepperoni + Sausage + Bacon + (Ham)</ref> one supreme with Sauce, Cheese, Pepperoni, Sausage, Mushroom, Olive, Onion and Bell Pepper; the other with Sauce, Cheese, Pepperoni, Sausage and Bacon on both sides with Ham on only one side.
+
+{{quote|Get me three pepperoni pizzas as fast as you can! I’m late to a PizzaCon judge’s meeting!}}
+
+Make three pepperoni pizzas,<ref name="pepperoni-pizza-3">[Sauce + Cheese + Pepperoni] x3</ref> with Sauce, Cheese and Pepperoni.
+
+{{quote|I’m supposed to be off-duty for judging, but… How about you make me your best Margherita pizza anyway?}}
+
+Make a Margherita pizza,<ref name="margherita">Tomato Sauce + Cheese + Basil</ref> with Tomato Sauce, Cheese and Basil.
+
+{{quote|Man, judging pizza all day is hard work. I want to take it easy tonight with a Hawaiian pizza.}}
+
+Make a Hawaiian pizza,<ref name="hawaiian-pizza">Sauce + Cheese + Pineapple + Ham</ref> with Sauce, Cheese, Pineapple and Ham.
+
+{{quote|Other competitors were really lacking in seafood options. So, what about you?}}
+
+Make a pizza with seafood,<ref name="seafood">Sauce + Cheese + Anchovy + Shrimp</ref> with Sauce, Cheese, Anchovy and Shrimp.
+
+{{quote|Let's test how well you know pizza. Make me a flammkuchen.}}
+
+Make a flammkuchen pizza,<ref name="flammkuchen">Cheese + Onion + Bacon</ref> with Cheese, Onion and Bacon. Do not put any Sauce on it.
+
+{{quote|A half-cheeseless pepperoni, half-sauceless chicken pizza to get my good graces.}}
+
+Make one pizza,<ref name="judge-9">(Sauce + Pepperoni) + (Cheese + Chicken)</ref> with half Sauce and Pepperoni; the other half with Cheese and Chicken.
+
+{{quote|Make me two pepperoni and mushroom pizzas, put them through the oven twice.}}
+
+Make two well done pizzas with pepperoni and mushrooms,<ref name="judge-10">[Sauce + Cheese + Pepperoni + Mushroom] x2</ref> with Sauce, Cheese, Pepperoni and Mushroom. Be sure to put both pizzas in the oven twice.
+
+{{quote|How's your variety? One meat lover's, one vegetarian, and one seafood.}}
+
+Make three pizzas,<ref name="judge-11">I. Sauce + Cheese + Pepperoni + Sausage + Bacon + Ham<br>II. Sauce + Cheese + Mushroom + Olive + Onion + Bell Pepper + Pineapple + Basil + Corn<br>III. Sauce + Cheese + Anchovy + Shrimp</ref> one with Sauce, Cheese, Pepperoni, Sausage, Bacon and Ham; one with Sauce, Cheese, Mushroom, Olive, Onion, Bell Pepper, Pineapple, Basil and Corn; and one with Sauce, Cheese, Anchovy and Shrimp.
+
+{{quote|I just had the best pepperoni pizza I've ever had! So, how does yours stack up?}}
+
+Make a pepperoni pizza,<ref name="pepperoni-pizza">Sauce + Cheese + Pepperoni</ref> with Sauce, Cheese and Pepperoni.
+
+{{quote|I've lived in France for years. Let's see how your pissaladière represents its origins.}}
+
+Make a pissaladière pizza,<ref name="pissaladiere">Olive + Onion + Anchovy</ref> with Olive, Onion and Anchovy. Do not put any Sauce or Cheese on it.
+
+== Conclusion ==
+This chapter's events are not fixed and completion time will vary player to player. Once PizzaPalooza is over, the winner is announced, and you have placed the [[:File:Decorations Palooza Flag.png|Palooza Flag]] and/or [[:File:Decorations Palooza Trophy.png|Palooza Trophy]], the events of Chapter 3 will end and [[Chapter 4]] will start.
+
+== Rewards ==
+* [[:File:Decorations Palooza Flag.png|Palooza Flag]]
+* [[:File:Decorations Palooza Trophy.png|Palooza Trophy]]
+
+== List of orders ==
+<references />
+
+== See also ==
+{{Guide list}}
+
+{{WNAV|Walkthrough:Chapter 2|Walkthrough:Chapter 4}}
+
+[[Category:Walkthroughs]]
+[[Category:Chapter 3]]
+[[pt-br: Tutorial:Capítulo 3]]

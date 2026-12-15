@@ -1,0 +1,75 @@
+TITLE: Onion
+TS: 2026-12-11T19:00:18Z
+{{Needs image}}
+{{Ingredient
+| title = Onion
+| image = <gallery>
+Ingredients Onion.png|Default
+Ingredients Skins Witch Hat Onion.png|Skin 1
+Ingredients Skins Onion Rings.png|Skin 2
+Ingredients Skins Blooming Onion.png|Skin 3
+Ingredients Skins Magic Staff Onion.png|Skin 4
+Ingredients Onion-Box.png|Box
+Recipe Onion.png|Recipe
+Recipe Onion Halloween.png|Halloween
+</gallery>
+| name = Onion
+| other_names = Turnip
+| type = Vegetable
+| type2 = Stinky
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = {{$|70}}
+| value = {{$|1.60}}/pizza
+| cost = Free (via [[garden]]ing)<br>{{$|1.44}}/pizza
+| previous = [[Olive]]
+| next = [[Bell Pepper]]
+}}
+'''Onion''' is a [[:Category:Vegetables|Veggie]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]]. It is the sixth topping available in the game.
+
+== Acquisition ==
+Onion can be unlocked for {{$|70}} on Night 11 in the '''Toppings''' section of the shop.
+
+== Pricing ==
+* Costs {{$|1.44}} per pizza ({{$|0.08}} a piece).
+* Sells for {{$|1.60}} per pizza.
+
+== Upgrade ==
+The '''Onion Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Witch Hat Onion.png|80x60px|center|Witch Hat Onion]] || Witch Hat Onion || [[Monster Mash (2022)]] - '''Halloween Topping Trio''' || [[Mushroom]], [[Eggplant]]
+|-
+| [[File:Ingredients Skins Onion Rings.png|80x60px|center|Onion Rings]] || Onion Rings || [[Valentine's Day Event (2024)]] - '''Devoted Topping Skins''' || [[Olive]], [[Ham]]
+|-
+| [[File:Ingredients Skins Blooming Onion.png|80x60px|center|Blooming Onion]] || Blooming Onion || [[Floral Appreciation (2024)]] - '''Botanical Topping Skins''' || [[Pepperoni]], [[Eggplant]]
+|-
+|[[File:Ingredients Skins Magic Staff Onion.png|center|60x60px]]
+|Magic Staff Onion
+|[[Little Ovenists Event (2025)]] - '''Fantasy Topping Skins'''
+|[[Corn]], [[Eggplant]]
+|-
+|[[File:Ingredients Skins Ribbon Onion.png|center|80x60px|Ribbon Onion]]
+|Ribbon Onion
+|[[Winter Festival (2026)]] - '''Jolly Topping Skins'''
+|[[Jalapeno]], [[Garlic]]
+|}
+
+== Related events ==
+* [["O" Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Vegetables]]
+[[Category:Stinky ingredients]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Oignon]]
+[[id:Bawang]]
+[[pt-br: Cebola]]

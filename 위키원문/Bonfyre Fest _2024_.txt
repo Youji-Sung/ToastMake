@@ -1,0 +1,927 @@
+TITLE: Bonfyre Fest (2024)
+TS: 2025-08-29T14:40:36Z
+'''Bonfyre Fest Event''' is the name of the 2024 Summer event, available from July 2 (12:00 AM) to July 15, 2024 (11:59 PM) local time.<ref name="bonfyre2024">[https://x.com/goodpizzagame/status/1802906609254904154 Bonfyre Fest 2024 announcement (X - formerly Twitter)]</ref> It is available in version 5.14.0 or higher and past game day 8.<ref name="bonfyre2024req">[https://x.com/goodpizzagame/status/1802906611163205660 Bonfyre Fest 2024 requirements (Twitter)]</ref>
+
+== Gameplay ==
+=== Plot ===
+[[Steve]] asked you to sell pizzas in the Bonfyre Fest at the Wedge. The Fest needs [[Avocado]]s but Steve has prepared you some. Collect 42 stars from Bonfyre Fest levels to get the Avocado License.
+
+=== Bonfyre Fest ===
+Visit the Bonfyre Fest by tapping or clicking on the bonfire icon on the top-right-hand corner. Two levels are unlocked every real-life day. To visit a level, you need to pay with some Ice Cream ({{$||IC}}), where you can get {{$|1|IC}} every hour. You can also get {{$|5|IC}} by watching an advertisement or {{$|25|IC}} by paying {{$|5|PG}}. Losing or quitting a level means losing the ice cream. Unlike in the previous runs of Bonfyre Fest, you can play the levels at any time during a level.
+
+In each level you can earn Hype ({{$||HY}}). Earn Hype by serving pizzas. Perfect pizzas—pizzas where the toppings are correctly positioned—earn more Hype. You can also get {{$|15|HY}} by tapping or clicking on icons in your kitchen. Serving a perfect pizza to a customer with at least 70% happiness will let you have a Hype multiplier for the next customer. If you have ({{$|0|HY}}), you lose the level.
+
+Each Fest level has three missions, where completing a mission earns you a star. You do not need to complete all three to win a level. Each level is replayable again and again, regardless of whether you have won all three stars for that level. Make an order incorrectly and you can either pay with Pizza Gems or start the level over. Restarting the level will require you to pay again with Ice Cream.
+<table-progress-tracking table-id="1" unique-column-index="1">
+{| class="article-table"
+! Level #
+! Release date
+! Cost
+! Mission
+! Challenge
+|-
+| 1
+| Jul. 2, 2024
+| {{$|15|IC}}
+|
+#Finish the level with {{$|500|HY}}.
+#Do not throw away any pizza.
+#Do not ask "what?"
+| None
+|-
+| 2
+| Jul. 2, 2024
+| {{$|15|IC}}
+|
+#Finish the level with {{$|600|HY}}.
+#Do not throw away any pizza.
+#Serve 3 perfect pizza orders.
+| None
+|-
+| 3
+| Jul. 2, 2024
+| {{$|15|IC}}
+|
+#Finish the level with {{$|600|HY}}.
+#Do not ask "what?"
+#Keep 3 orders above 70 percent happiness.
+| None
+|-
+| 4
+| Jul. 2, 2024
+| {{$|15|IC}}
+|
+#Finish the level with {{$|800|HY}}.
+#Finish under 5 minutes
+#Serve 4 perfect pizza orders.
+| Autobuddies are DISABLED for this level.
+|-
+| 5
+| Jul. 3, 2024
+| {{$|18|IC}}
+|
+#Finish the level with {{$|850|HY}}.
+#Do not ask "what?"
+#Serve 3 consecutive orders with the {{$|2=HY}} Multiplyer active.
+| None
+|-
+| 6
+| Jul. 3, 2024
+| {{$|18|IC}}
+|
+#Finish level with {{$|950|HY}}.
+#Do not ask "what?"
+#Serve 4 perfect pizza orders.
+| None
+|-
+| 7
+| Jul. 3, 2024
+| {{$|18|IC}}
+|
+#Finish level with {{$|1,000|HY}}
+#Do not ask "what?"
+#Serve 3 consecutive orders with the {{$|2=HY}} Multiplier active.
+| None
+|-
+| 8
+| Jul. 3, 2024
+| {{$|18|IC}}
+|
+#Finish level with {{$|1,250|HY}}.
+#Finish under 06:30.
+#Do not ask "what?"
+| Autobuddies are DISABLED for this level.
+|-
+| 9
+| Jul. 4, 2024
+| {{$|21|IC}}
+|
+#Finish level with {{$|1,300|HY}}.
+#Do not ask "what?"
+#Keep 5 orders above 70 percent happiness.
+| None
+|-
+| 10
+| Jul. 4, 2024
+| {{$|21|IC}}
+|
+#Finish level with {{$|1,300|HY}}.
+#Serve 4 consecutive orders with the {{$|2=HY}} Multiplier active.
+#Do not ask "what?"
+| None
+|-
+| 11
+| Jul. 4, 2024
+| {{$|21|IC}}
+|
+#Finish level with {{$|1,300|HY}}.
+#Finish under 04:30.
+#Serve 5 perfect pizza orders.
+| Autobuddies are DISABLED for this level.
+|-
+| 12
+| Jul. 4, 2024
+| {{$|21|IC}}
+|
+#Finish level with {{$|1,500|HY}}.
+#Do not ask "what?"
+#Keep 6 orders above 70 percent happiness.
+| None
+|-
+| 13
+| Jul. 4, 2024
+| {{$|21|IC}}
+|
+#Finish level with {{$|1,750|HY}}.
+#Do not ask "what?"
+#Serve 5 consecutive orders with the {{$|2=HY}} Multiplier active.
+| None
+|-
+| 14
+| Jul. 4, 2024
+| {{$|21|IC}}
+|
+#Finish level with {{$|2,000|HY}}.
+#Finish under 07:30.
+#Do not ask "what?"
+| Autobuddies are DISABLED for this level.
+|}
+</table-progress-tracking>
+=== Boosters ===
+You can use boosters to help you in a level. There are four different boosters:
+*'''Pizza Ad''': gives extra {{$|50|HY}} per order.
+*'''Shaved Ice''': increases each customer's happiness by 25%.
+*'''Oven Accelerator''': makes the oven faster.
+*'''Autobuddy Helper''': allows you to have all autobuddies.
+You can earn a boost by watching an advertisement or three by paying {{$|5|PG}}, except for the Autobuddy Helper boost, where you can only get with gems (one for {{$|3|PG}}, three for {{$|8|PG}}). Each boost only works in a level. Winning or losing the level will cause them to expire and you have to use or get another more.
+
+=== Star Rewards ===
+Earn rewards by collecting as many stars as possible. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+<table-progress-tracking table-id="2" unique-column-index="1">
+{| class="article-table"
+!Stars Earned
+!Reward
+|-
+|3
+|{{$|100}}
+|-
+|6
+|{{$|3|AT}}
+|-
+|9
+|{{$|6|PG}}
+|-
+|12
+|{{Icon|Decorations Custom Surfboard.png}} '''Custom Surfboard'''
+|-
+|15
+|{{$|2|PT}}
+|-
+|18
+|{{$|150}}
+|-
+|21
+|{{$|4|AT}}
+|-
+|24
+|{{$|12|PG}}
+|-
+|27
+|{{$|3|PT}}
+|-
+|30
+|{{$|200}}
+|-
+|33
+|{{$|5|AT}}
+|-
+|36
+|{{$|18|PG}}
+|-
+|39
+|{{$|4|PT}}
+|-
+|42
+|{{Icon|Ingredients Avocado License.png}} '''Avocado License'''
+|-
+|42&nbsp;
+|{{Icon|Decorations Nautical MyPad.png}} '''Nautical MyPad'''
+|}
+</table-progress-tracking>
+=== Challenge ===
+Open July 4, 2024, you can play the Challenge level after finishing levels 1–14, which requires only {{$|10|IC}} to enter. In this level, you earn as much Hype as possible within the time limit given. Completing an order gives you an extra 20 seconds to the timer. When the timer runs out, the level ends and you collect your Hype.
+
+=== Hype Rewards ===
+Earn rewards by collecting as much Hype as possible. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+<table-progress-tracking table-id="3" unique-column-index="1">
+{| class="article-table"
+!Hype Earned
+!Reward
+|-
+|1,100
+|{{$|120}}
+|-
+|1,150
+|{{$|6|AT}}
+|-
+|1,200
+|{{$|120}}
+|-
+|1,250
+|{{$|3|PT}}
+|-
+|1,300
+|{{$|12|PG}}
+|-
+|1,350
+|{{$|120}}
+|-
+|1,400
+|{{$|6|AT}}
+|-
+|1,450
+|{{$|120}}
+|-
+|1,500
+|{{$|3|PT}}
+|-
+|1,550
+|{{$|12|PG}}
+|-
+|1,600
+|{{Icon|Decorations Surfing Slice Box.png}} '''Surfing Slice Box'''
+|-
+|1,800
+|{{$|1|PT}}
+|-
+|2,000
+|{{$|50}}
+|-
+|2,250
+|{{$|1|PT}}
+|-
+|2,500
+|{{$|50}}
+|-
+|2,750
+|{{$|1|PT}}
+|-
+|3,000
+|{{$|50}}
+|-
+|3,250
+|{{$|1|PT}}
+|-
+|3,500
+|{{$|50}}
+|-
+|3,750
+|{{$|1|PT}}
+|-
+|4,000
+|{{$|50}}
+|-
+|4,250
+|{{$|1|PT}}
+|-
+|4,500
+|{{$|50}}
+|-
+|4,750
+|{{$|1|PT}}
+|-
+|5,000
+|{{$|50}}
+|-
+|5,250
+|{{$|1|PT}}
+|-
+|5,500
+|{{$|50}}
+|-
+|5,750
+|{{$|1|PT}}
+|-
+|6,000
+|{{$|50}}
+|-
+|6,250
+|{{$|1|PT}}
+|-
+|6,500
+|{{$|50}}
+|-
+|6,750
+|{{$|1|PT}}
+|-
+|7,000
+|{{$|50}}
+|-
+|7,250
+|{{$|1|PT}}
+|-
+|7,500
+|{{$|50}}
+|-
+|7,750
+|{{$|1|PT}}
+|-
+|8,000
+|{{$|50}}
+|}
+</table-progress-tracking>
+== Decorations ==
+<table-progress-tracking table-id="4" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Honeybee Fan.png|80x60px|center|Honeybee Fan]]
+|Honeybee Fan 
+|
+|{{$|250}}
+|-
+|[[File:Decorations Hanging Plant Wall.png|80x60px|center|Hanging Plant Wall]]
+|Hanging Plant Wall
+|
+|{{$|300}}
+|-
+|[[File:Decorations Fire Extinguisher.png|80x60px|center|Fire Extinguisher]]
+|Fire Extinguisher
+|
+|{{$|90}}
+|-
+|[[File:Decorations Tiki Tip Jar.png|80x60px|center|Tiki Tip Jar]]
+|Tiki Tip Jar
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Duckling Tube.png|80x60px|center|Duckling Tube]]
+|Duckling Tube 
+|
+|{{$|200}}
+|-
+|[[File:Decorations Nautical Fish Net.png|80x60px|center|Nautical Fish Net]]
+|Nautical Fish Net
+|
+|{{$|200}}
+|-
+|[[File:Decorations Coconut Tree.png|80x60px|center|Coconut Tree]]
+|Coconut Tree
+|
+|{{$|300}}
+|-
+|[[File:Decorations Tropical Ceiling Fan.png|80x60px|center|Tropical Ceiling Fan]]
+|Tropical Ceiling Fan
+|
+|{{$|300}}
+|-
+|[[File:Decorations Rainbow Sticker.png|80x60px|center|Rainbow Sticker]]
+|Rainbow Sticker
+|
+|{{$|80}}
+|-
+|[[File:Decorations Honeybee Clock.png|80x60px|center|Honeybee Clock]]
+|Honeybee Clock
+|
+|{{$|100}}
+|-
+|[[File:Decorations Vintage Ceiling Lights.png|80x60px|center|Vintage Ceiling Lights]]
+|Vintage Ceiling Lights
+|
+|{{$|250}}
+|-
+|[[File:Decorations Drinking Vending Machine.png|80x60px|center|Drinking Vending Machine]]
+|Drinking Vending Machine
+|
+|{{$|800}}
+|-
+|[[File:Decorations Llama Tip Jar.png|80x60px|center|Llama Tip Jar]]
+|Llama Tip Jar
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Split Leaf.png|80x60px|center|Split Leaf]]
+|Split Leaf
+|
+|{{$|200}}
+|-
+|[[File:Decorations Surfboard.png|80x60px|center|Surfboard]]
+|Surfboard
+|
+|{{$|200}}
+|-
+|[[File:Decorations Ceiling Fan.png|80x60px|center|Ceiling Fan]]
+|Ceiling Fan
+|
+|{{$|300}}
+|-
+|[[File:Decorations Half Tile Wall.png|80x60px|center|Half Tile Wall]]
+|Half Tile Wall
+|
+|{{$|10|PG}}
+|-
+|[[File:Decorations Blue Panel Wall.png|80x60px|center|Blue Panel Wall]]
+| Blue Panel Wall
+|
+|{{$|150}}
+|-
+|[[File:Decorations Half Green.png|80x60px|center|Half Green]]
+|Half Green
+|
+|{{$|150}}
+|-
+|[[File:Decorations Sand Floor.png|80x60px|center|Sand Floor]]
+|Sand Floor
+|
+|{{$|200}}
+|-
+|[[File:Decorations Summer Box.png|80x60px|center|Summer Box]]
+|Summer Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Beach Table Set.png|80x60px|center|Beach Table Set]]
+|Beach Table Set 
+|
+|{{$|200}}
+|-
+|[[File:Decorations Pink Stripes Table.png|80x60px|center|Pink Stripes]]
+|Pink Stripes
+|
+|{{$|80}}
+|-
+|[[File:Decorations Table Ice Cream Float.png|80x60px|center|Table Ice Cream Float]]
+|Table Ice Cream Float
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Table Pineapples.png|80x60px|center|Table Pineapples]]
+| Table Pineapples
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Summer Open.png|80x60px|center|Summer Open]]
+|Summer Open
+|
+|{{$|100}}
+|-
+|[[File:Decorations Garden Gnome.png|80x60px|center|Garden Gnome]]
+|Garden Gnome
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Shark Jaw Case.png|80x60px|center|Shark Jaw Case]]
+|Shark Jaw Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Ladybug.png|80x60px|center|Ladybug]]
+|Ladybug
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Cactus Pot.png|80x60px|center|Cactus Pot]]
+|Cactus Pot
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Shark Zone Sign.png|80x60px|center|Shark Zone Sign]]
+| Shark Zone Sign 
+|
+|{{$|120}}
+|-
+|[[File:Decorations Summer Sunset Box.png|80x60px|center|Summer Sunset Box]]
+|Summer Sunset Box 
+|
+|{{$|180}}
+|-
+|[[File:Decorations Table Coconut Drinks.png|80x60px|center|Table Coconut Drinks]]
+|Table Coconut Drinks
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Tropical Oven.png|80x60px|center|Tropical Oven]]
+|Tropical Oven
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Tropical Table Set.png|80x60px|center|Tropical Table Set]]
+|Tropical Table Set
+|
+|{{$|220}}
+|-
+|[[File:Decorations Tiki Doorframe.png|80x60px|center|Tiki Doorframe]]
+|Tiki Doorframe
+|
+|{{$|300}}
+|-
+|[[File:Decorations Scoop Mobile.png|80x60px|center|Scoop Mobile]]
+|Scoop Mobile
+|
+|{{$|300}}
+|-
+|[[File:Decorations Light Wood Register.png|80x60px|center|Light Wood Register]]
+|Light Wood Register
+|
+|{{$|500}}
+|-
+|[[File:Decorations Shoreside Wall.png|80x60px|center|Shoreside Wall]]
+|Shoreside Wall
+|
+|{{$|280}}
+|-
+|[[File:Decorations Melon Shark.png|80x60px|center|Melon Shark]]
+|Melon Shark
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Wall Paddles.png|80x60px|center|Wall Paddles]]
+|Wall Paddles ''(Customizable)''
+|
+|{{$|520}}
+|-
+|[[File:Decorations Resort Floor.png|80x60px|center|Resort Floor]]
+|Resort Floor
+|
+|{{$|390}}
+|-
+|[[File:Decorations Resort Wall.png|80x60px|center|Resort Wall]]
+|Resort Wall
+|
+|{{$|510}}
+|-
+|[[File:Decorations Table Bottle Message.png|80x60px|center|Table Bottle Message]]
+|Table Bottle Message
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Lounge Seating.png|80x60px|center|Lounge Seating]]
+|Lounge Seating
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Tropical Tip Jar.png|80x60px|center|Tropical Tip Jar]]
+|Tropical Tip Jar
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Summer Curtain.png|80x60px|center|Summer Curtain]]
+|Summer Curtain
+|
+|{{$|280}}
+|-
+|[[File:Decorations Rattan Table Set.png|80x60px|center|Rattan Table Set]]
+|Rattan Table Set
+|
+|{{$|590}}
+|-
+|[[File:Decorations Island Lamp Post.png|80x60px|center|Island Lamp Post]]
+|Island Lamp Post
+|
+|{{$|650}}
+|-
+|[[File:Decorations Fishy Wind Chimes.png|80x60px|center|Fishy Wind Chimes]]
+|Fishy Wind Chimes
+|
+|{{$|740}}
+|-
+|[[File:Decorations Fancy Scoop Mobile.png|80x60px|center|Fancy Scoop Mobile]]
+|Fancy Scoop Mobile ''(Rare)''
+|
+|{{$|3,500}}
+|-
+|[[File:Decorations Strawberry Vending Machine.png|80x60px|center|Strawberry Vending Machine]]
+|Strawberry Vending Machine ''(Rare)''
+|
+|{{$|4,000}}
+|-
+|[[File:Decorations Custom Surfboard.png|80x60px|center|Custom Surfboard]]
+|Custom Surfboard ''(Customizable)''
+|Collect 12 stars on Bonfyre Fest
+|Free
+|-
+|[[File:Decorations Nautical MyPad.png|80x60px|center|Nautical MyPad]]
+|Nautical MyPad
+|Collect 42 stars on Bonfyre Fest
+|Free
+|-
+|[[File:Decorations Surfing Slice Box.png|80x60px|center|Surfing Slice Box]]
+|Surfing Slice Box
+|Reach {{$|1,600|HY}} on the Bonfyre Fest Challenge level
+|Free
+|-
+|[[File:Decorations Sailing Seagull.png|80x60px|center|Sailing Seagull]]
+|Sailing Seagull
+|
+|US$0.99
+|-
+|[[File:Decorations Dancing Plumeria.png|80x60px|center|Dancing Plumeria]]
+|Dancing Plumeria
+|
+|US$0.99
+|-
+|[[File:Decorations Counter Fan.png|80x60px|center|Counter Fan]]
+|Counter Fan
+|
+|US$0.99
+|-
+|[[File:Decorations Tiki Torch.png|80x60px|center|Tiki Torch]]
+|Tiki Torch
+|Unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Shark Mascot.png|80x60px|center|Shark Mascot]]
+|Shark Mascot
+|Purchase '''Hire Mascot''' [[upgrade]]
+|US$2.99
+|-
+|[[File:Decorations Teddy Baywatch.png|80x60px|center|Teddy Baywatch]]
+| Teddy Baywatch
+|
+|US$0.99
+|-
+|[[File:Decorations Pool Glass Tiles.png|80x60px|center|Pool Glass Tiles]]
+|Pool Glass Tiles
+|
+|US$1.99
+|-
+|[[File:Decorations Tropical Topping Skins.png|80x60px|center|Tropical Topping Skins]]
+|Tropical Topping Skins
+|
+|US$3.99
+|-
+|[[File:Decorations Swinging Chair.png|80x60px|center|Swinging Chair]]
+|Swinging Chair
+|
+|US$0.99
+|-
+|[[File:Decorations Whale Music Box.png|80x60px|center|Whale Music Box]]
+|Whale Music Box
+|
+|US$2.99
+|-
+|[[File:Decorations Splashy Cove.png|80x60px|center|Splashy Cove]]
+|Splashy Cove
+|Unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Tiki Bird Fence.png|80x60px|center|Tiki Bird Fence]]
+|Tiki Bird Fence
+|Unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Paradise Waterfall.png|80x60px|center|Paradise Waterfall]]
+|Paradise Waterfall
+|Unlock the [[Garden]]
+|US$2.99
+|-
+|[[File:Decorations Soda Mascot.png|80x60px|center|Soda Mascot]]
+|Soda Mascot
+|Purchase '''Hire Mascot''' [[upgrade]]
+|US$2.99
+|-
+|[[File:Decorations Tiki Hut Set.png|80x60px|center|Tiki Hut Set]]
+|Tiki Hut Set
+|
+|US$7.99
+|-
+|[[File:Decorations Summer Slices Set.png|80x60px|center|Summer Slices Set]]
+|Summer Slices Set
+|
+|US$5.99
+|-
+|[[File:Decorations Island Party Set.png|80x60px|center|Island Party Set]]
+|Island Party Set
+|
+|US$5.99
+|-
+|[[File:Decorations Aloha Garden Set.png|80x60px|center|Aloha Garden Set]]
+|Aloha Garden Set
+|
+|US$7.99
+|-
+|[[File:Decorations Splash Spectacular Set.png|80x60px|center|Splash Spectacular Set]]
+|Splash Spectacular Set
+|
+|US$7.99
+|-
+|[[File:Decorations Sunflower Fiesta Set.png|80x60px|center|Sunflower Fiesta Set]]
+|Sunflower Fiesta Set
+|
+|US$6.99
+|-
+|[[File:Decorations Surf and Sun Set.png|80x60px|center|Surf and Sun Set]]
+|Surf and Sun Set
+|
+|US$7.99
+|-
+|[[File:Decorations Relaxed Summer Set.png|80x60px|center|Relaxed Summer Set]]
+|Relaxed Summer Set
+|
+|US$5.99
+|-
+|[[File:Decorations Edging Candles.png|80x60px|center|Edging Candles]]
+|Edging Candles
+|Unlock the [[Garden]]
+|{{$|80}}
+|-
+|[[File:Decorations Summer Wave Rug.png|80x60px|center|Summer Wave Rug]]
+|Summer Wave Rug
+|Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Sand Castle.png|80x60px|center|Sand Castle]]
+|Sand Castle
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Hanging Hammock Chair.png|80x60px|center|Hanging Hammock Chair]]
+|Hanging Hammock Chair
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Teak Wood Floor.png|80x60px|center|Teak Wood Floor]]
+|Teak Wood Floor
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Tree Stump Pathway.png|80x60px|center|Tree Stump Pathway]]
+|Tree Stump Pathway
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations False Indigo Flowers.png|80x60px|center|False Indigo Flowers]]
+|False Indigo Flowers
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Tiki Hut Fence.png|80x60px|center|Tiki Hut Fence]]
+|Tiki Hut Fence
+|Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Banana Trees.png|80x60px|center|Banana Trees]]
+|Banana Trees
+|Unlock the [[Garden]]
+|{{$|300}}
+|-
+|[[File:Decorations Edging Flower Pots.png|80x60px|center|Edging Flower Pots]]
+|Edging Flower Pots
+|Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Concrete Edging.png|80x60px|center|Concrete Edging]]
+|Concrete Edging
+|Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Oasis Rug.png|80x60px|center|Oasis Rug]]
+|Oasis Rug
+|Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Sunburst Surfboard.png|80x60px|center|Sunburst Surfboard]]
+|Sunburst Surfboard
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Paradise Juice Hut.png|80x60px|center|Paradise Juice Hut]]
+|Paradise Juice Hut
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Sand Castle Deck.png|80x60px|center|Sand Castle Deck]]
+|Sand Castle Deck
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Mossy Pathway.png|80x60px|center|Mossy Pathway]]
+|Mossy Pathway
+|Unlock the [[Garden]]
+|{{$|160}}
+|-
+|[[File:Decorations Sunny Palm Trees.png|80x60px|center|Sunny Palm Trees]]
+|Sunny Palm Trees
+|Unlock the [[Garden]]
+|{{$|270}}
+|-
+|[[File:Decorations Lily Pad Pond.png|80x60px|center|Lily Pad Pond]]
+|Lily Pad Pond
+|Unlock the [[Garden]]
+|{{$|300}}
+|-
+|[[File:Decorations Edging Stone Statues.png|80x60px|center|Edging Stone Statues]]
+|Edging Stone Statues
+|Unlock the [[Garden]]
+|{{$|15|PG}}
+|-
+|[[File:Decorations Luxury Curtain.png|80x60px|center|Luxury Curtain]]
+|Luxury Curtain
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Spa Bed.png|80x60px|center|Spa Bed]]
+|Spa Bed
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Citrus Tree.png|80x60px|center|Citrus Tree]]
+|Citrus Tree
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Spa Towel.png|80x60px|center|Spa Towel]]
+|Spa Towel
+|Unlock the [[Garden]]
+|{{$|260}}
+|-
+|[[File:Decorations Peaceful Pathway.png|80x60px|center|Peaceful Pathway]]
+|Peaceful Pathway
+|Unlock the [[Garden]]
+|{{$|390}}
+|-
+|[[File:Decorations Woven Rug.png|80x60px|center|Woven Rug]]
+|Woven Rug
+|Unlock the [[Garden]]
+|{{$|460}}
+|-
+|[[File:Decorations Tropical Bushes.png|80x60px|center|Tropical Bushes]]
+|Tropical Bushes
+|Unlock the [[Garden]]
+|{{$|490}}
+|-
+|[[File:Decorations Island Floor Tile.png|80x60px|center|Island Floor Tile]]
+|Island Floor Tile
+|Unlock the [[Garden]]
+|{{$|620}}
+|-
+|[[File:Decorations Plumeria Trees.png|80x60px|center|Plumeria Trees]]
+|Plumeria Trees
+|Unlock the [[Garden]]
+|{{$|800}}
+|-
+|[[File:Decorations Resort Fence.png|80x60px|center|Resort Fence]]
+|Resort Fence
+|Unlock the [[Garden]]
+|{{$|990}}
+|}
+</table-progress-tracking>
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Bonfyre Fest 2023 Steve in Pizzeria.png|[[Steve]] visits your pizzeria
+Bonfyre Fest 2024 Steve at festival.png|[[Steve]] at the Bonfyre Fest, The Wedge
+Bonfyre Fest 2024 Stephanie at festival.png|[[Stephanie Cheesemore]]'s first appearance in the Bonfyre Fest
+Bonfyre Fest 2024 Brodie at festival.png|[[Brodie Utah]]'s first appearance in the Bonfyre Fest. His name is misspelled as "Brodi"
+Bonfyre Fest 2024 Nani at festival.png|Nani's first appearance in the Bonfyre Fest
+Bonfyre Fest 2024 Jeff at festival.png|[[Jeff Pestoli]]'s first appearance in the Bonfyre Fest
+Bonfyre Fest 2024 Koa at festival.png|Koa's first appearance in the Bonfyre Fest
+Bonfyre Fest 2024 Steve ending.png|Steve visits your pizzeria again, telling you that the Fest is over
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Bonfyre Fest 2024 promo.png|In-game announcement of the event
+Bonfyre Fest 2024 game start screen.png|The game's start screen during the event
+Bonfyre Fest 2024 intro.png|The event's introduction
+Bonfyre Fest 2024 deco promo.png|Promo for Summer decorations
+Bonfyre Fest 2024 ui uncompleted 1.png|The event's rewards, still uncompleted, part 1
+Bonfyre Fest 2024 ui uncompleted 2.png|The event's rewards, still uncompleted, part 2
+Bonfyre Fest 2024 ui uncompleted 3.png|The event's rewards, still uncompleted, part 3
+Bonfyre Fest 2024 ending.png|The event's ending
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Bonfyre Fest 2024 Miles at festival.png|[[Miles]] joining in the Bonfyre Fest
+Bonfyre Fest 2024 Lifeguard in Pizzeria.png|The lifeguard from Bonfyre Fest ordering at your pizzeria
+</gallery>
+
+==== Incorrect Pizza Dialogue ====
+<gallery spacing="small">
+Bonfyre Fest 2024 Dialogue Blegh.png|A bad tasting pizza for [[Miles]].
+Bonfyre Fest 2024 Dialogue Bogus.png|A bogus pizza for [[Steve]]
+Bonfyre Fest 2024 Dialogue Buzzkill.png|The pizza was a buzzkill to [[Jeff]].
+Bonfyre Fest 2024 Dialogue Down Under.png|[[Stephanie]] says Australia has better pizza.
+Bonfyre Fest 2024 Dialogue Fish.png|Not fit for fish food, per [[Nani]].
+Bonfyre Fest 2024 Dialogue Nigtmare.png|[[Stephanie]]'s big green nightmare
+Bonfyre Fest 2024 Dialogue Not.png|Not great
+Bonfyre Fest 2024 Dialogue Performance.png|[[Nic]] states it is time to cancel '''your''' gig.
+Bonfyre Fest 2024 Dialogue Sitting.png|Not sitting right with [[Koa]].
+Bonfyre Fest 2024 Dialogue Spirit.png|[[Brodie]] says your pizza is like all the rest.
+Bonfyre Fest 2024 Dialogue Surfing.png|Better not be a surfer, according to [[Steve]].
+Bonfyre Fest 2024 Dialogue Tooth.png|Call a dentist
+Bonfyre Fest 2024 Dialogue Trash.png|Toss it out
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:Summer]]
+[[Category:2024 events]]

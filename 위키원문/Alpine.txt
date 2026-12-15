@@ -1,0 +1,33 @@
+TITLE: Alpine
+TS: 2026-12-11T20:03:47Z
+{{Character
+| title = Alpine
+| image = Character Profile Alpine.png
+| caption =
+| nicknames =
+| species = Ferret
+| birthday = 
+| gender = female
+| relationships =
+| likes = 
+| dislikes =
+| affiliation = 
+| occupation =
+| allies =
+| enemies =
+| appearances = Winter Festival ([[Winter Festival (2026)|2026]])
+}}
+'''Alpine the ferret''' was initially introduced in the [[Winter Festival (2026)|2026 Winter Festival]] [[event]].
+
+== Appearance ==
+Alpine is a ferret with snow white fur and rosy cheeks. They wear a red scarf featuring snowflakes around their neck and a hollyy-shaped pin on their head.
+
+== Plot ==
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+[[Category:Christmas]]
+[[Category:Event characters]]

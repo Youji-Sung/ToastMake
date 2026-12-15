@@ -1,0 +1,57 @@
+TITLE: Megabyte
+TS: 2026-03-16T18:57:22Z
+{{Stub}}
+{{Character
+| image = Character Profile Megabyte.png
+| title = Megabyte
+| species = Robot
+| gender = Male<ref name="bday">[https://x.com/goodpizzagame/status/1961806825231098125 Megabyte's birthday annoucement (Twitter)]</ref>
+| affiliation = * [[Big Data Pizza]]
+* Your pizzeria
+| occupation = Robot Assistant
+| appearances = * [[Chapter 4]]
+* [[Pizza City Festival (2026)]]
+| birthday = August 30{{Ref|Artbook|52}}
+| height = 182&nbsp;cm{{Ref|Artbook|52}}
+}}
+{{Quote|Megabyte may be a robot, but Megabyte is also 55% recycled aluminum and 100% awesome!}}
+'''Megabyte''', also stylized as '''MegaByte''', is the pizza-loving assistant robot of [[Big Data Pizza|Big Data Pizza (BDP)]], who starts appearing in [[Chapter 4]]. At the end of Chapter 4, Megabyte helps you make pizzas.
+
+== Appearance ==
+Megabyte is a silver-and-yellow robot, who has a TV screen for a head and a pizza-shaped body. Megabyte has a heart monitor screen on the left-side of the chest area. According to the BDP website,<ref name="bdp-site">[https://web.archive.org/web/20240901200805/https://bigdatapizza.com/ Big Data Pizza website]</ref> each of their robots, including Megabyte, are connected to a logistics and routing program, optimizing their performance and guaranteeing pizza delivery within 20 minutes.
+
+== Personality ==
+Megabyte always refers to himself in third person.
+
+== History ==
+
+== Plot ==
+Megabyte initially comes to your pizzeria asking for a pizza. When you refuse Megabyte's order, Megabyte will come by again after a few game days to order another pizza.
+
+At the end of Chapter 4, Megabyte offers to help you make pizzas.
+
+== Abilities ==
+After completing Chapter 4, Megabyte can assist you in making pizzas, immediately producing the customer's order and saving time. This ability can be used once daily for free, then you must pay [[Currency|Pizza Gems]] for each additional use.
+
+''Note: It is recommended to use Megabyte for complex or tedious orders that take a significant amount of time to complete manually.''
+
+When you ask Megabyte for help, a ZaZoom delivery person brings the customer's order in a unique box to be handed to the customer.
+
+== Gallery ==
+<gallery spacing="small">
+Character Megabyte introduction.jpg|Megabyte introduces himself
+Character Megabyte confused.jpg|Megabyte confused about his programming
+Character Megabyte angry.jpg|Megabyte becomes angry after discovering his programming was tampered with
+Character Megabyte helper.jpg|Megabyte returns to the store to assist you in making pizzas
+Megabyte Order Sample01.png|The button to ask for Megabyte's assistance
+Megabyte Order Sample02.png|The customer's order, in a different box, made by Megabyte
+</gallery>
+
+== References ==
+<references />
+
+[[Category:Main characters]]
+[[Category:Chapter 4 characters]]
+[[Category:Allies]]
+[[pl:Megabyte]]
+[[pt-br:Megabyte]]

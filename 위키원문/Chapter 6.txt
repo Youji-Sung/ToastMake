@@ -1,0 +1,28 @@
+TITLE: Chapter 6
+TS: 2025-10-03T07:45:34Z
+{{Stub}}
+{{Chapter
+| title = Chapter 6
+| image = Chapter 6 In Development.png
+| start = Day 154+ (varies) 
+| end = 
+| previous = [[Chapter 5]]
+| next = 
+}}
+This page is about the upcoming '''sixth chapter''' in the ''[[Good Pizza, Great Pizza]]'' saga. All that is known at this time is what has been released below by the developers.
+
+== Message from TapBlaze ==
+<poem>
+My story simmers, not yet done,
+: In ovens of time, under the sun.
+The pizzaiolo waits with care,
+: But this next slice isn't quite there.
+A journey ahead, through crust and cheese,
+: Patience required, like a gentle breeze.
+More than one trip around the sun,
+: Before Chapter 6 begins its run.
+How long to wait until it's served,
+: This tale you've long deserved?
+</poem>
+
+[[Category:Chapter 6]]

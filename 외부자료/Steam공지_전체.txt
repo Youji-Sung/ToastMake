@@ -1,0 +1,2892 @@
+=== 0 2026-12-11 GPGP Dev Stream: First Look at the Winter Event, LIVE! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120540
+First Look at the Winter Event, LIVE!
+
+Join the TapBlaze team for an early look at the Winter Event, the Good Pizza, Great Pizza holiday event starting December 17! We're streaming live on Steam and YouTube at the same time, so watch wherever you like.
+
+In this stream:
+
+[*] The story: meet Alpine, our new winter friend!
+[*] Play the first few game days with the devs
+[*] See how casting votes and the event rewards work
+[*] A peek at the new shop, garden and holiday decorations, plus the premium bundles
+[*] The Winter Kitchen Set, available now through December 30
+[*] Your questions, answered live
+
+
+This is an early dev preview. Some designs and details may still change with polish before launch.
+
+Also watching on YouTube: youtube.com/watch?v=P0K9fRoDYfs
+
+Also coming soon: Good Coffee, Great Coffee on Steam! Wishlist it here: Good Coffee, Great Coffee
+
+Play on mobile: iOS | Android
+Join our Discord: Discord
+
+=== 1 2026-12-11 The Jubilant Winter Kitchen Is Here! (12/10 - 12/30) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116726
+The Jubilant Winter Kitchen Is Here! (12/10 - 12/30)
+Winter has arrived at the pizzeria! Give your whole kitchen a cozy winter makeover with the new Jubilant kitchen set.
+What's New
+
+[*]New Jubilant winter kitchen set, available from 12/10 - 12/30
+[*]The Winter Event arrives a week later on 12/17 with a new customer, new decorations and voting
+
+Other
+
+[*]Crash fixes, translation fixes and optimization
+
+Warm up your kitchen from 12/10 - 12/30. Thanks for playing!
+
+=== 2 2026-11-18 The Feast of Friendship Autumn Event! (11/18 - 12/1) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110422428
+The Feast of Friendship Autumn Event Is Here! (11/18 - 12/1)
+A pumpkin thief is on the loose and the town's big autumn feast is in danger! Help Eleanor and Jack collect every kind of pumpkin, trade with friends and players around the world, and cook up a feast the whole town will remember.
+What's New
+
+[*]A new 14-part autumn story with new characters and a pumpkin-stealing troublemaker
+[*]New Pumpkin Patch feature: collect 1 of each of the 6 pumpkin kinds to fill a patch and exchange it for rewards
+[*]Trade pumpkins one for one with the town, your friends and players worldwide, or post your own offer
+[*]Finish the story to keep the Pumpkin topping permanently and grow it in your garden after the event
+[*]New Pumpkin Autobuddy in the Upgrades shop
+[*]100+ new autumn decorations for your shop, garden and exterior
+[*]Autumn kitchen set available early from 11/11
+[*]Limited edition autumn topping skins for the event
+[*]New event news and achievements
+
+Other
+
+[*]Crash fixes, translation fixes and optimization
+
+Trade, cook and celebrate the Feast of Friendship from 11/18 - 12/1. Thanks for playing!
+
+
+=== 3 2026-11-07 GPGP Dev Stream: Autumn 2026 Event First Look https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643348162
+Missed the stream? Watch the replay:
+
+Watch on YouTube: youtu.be/vYjq7VA-UeI
+
+A member of the TapBlaze team gives you a first look at the upcoming Autumn 2026 event for Good Pizza, Great Pizza: Jack and Eleanor and the Pumpkin Thief!
+
+This is a dev preview. Everything you see is still in development and may change before release.
+
+What we'll show:
+- The story setup and new characters
+- A walkthrough of the tutorial
+- A peek at the new content coming with this event: decorations, features, story and more!
+
+Play on iOS: itunes.apple.com/app/id911121200
+Play on Android: play.google.com/store/apps/details?id=com.tapblaze.pizzabusiness
+Join the GPGP Discord: discord.gg/r4Tu2zjme
+
+=== 4 2026-10-16 GPGP Dev Stream: Halloween Gameplay + What's Next for Good Pizza, Great Pizza https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706683342
+A member from the TapBlaze Team will be playing GPGP Monster Mash on Steam while answering your questions live.
+
+▶ Watch live on YouTube: https://youtube.com/live/me3YllUyhXk
+
+🍕 50% OFF GPGP on Steam until 10/19: store.steampowered.com/app/770810
+
+☕ Wishlist Good Coffee, Great Coffee on Steam: store.steampowered.com/app/4946350
+
+Play on iOS: itunes.apple.com/app/id911121200
+Play on Android: play.google.com/store/apps/details?id=com.tapblaze.pizzabusiness
+Join the GPGP Discord: discord.gg/r4Tu2zjme
+
+Feel free to write up some questions!
+
+Having a problem with your game or account? Tap the headset button in the in-game Settings so support can help properly. Chat is for questions and pizza talk.
+
+=== 5 2026-10-02 The Monster Mash Halloween Event! (10/15 - 10/31) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656387473
+The Monster Mash Halloween Event Is Here! (10/15 - 10/31)
+The spookiest night of the year comes to the pizzeria! Meet chilling new characters, uncover a haunting new story and get invited to cater a party at Dracula's castle. Serve great pizzas to fill the new Hype Meter, climb the star and spooky reward tracks, and deck out your shop for the season!
+What's New
+
+[*]New limited time characters, spooky story, orders and event news
+[*]14 event levels with the new Hype Meter and daily quests
+[*]Serve up potions to enter sessions and earn star and spooky rewards
+[*]Cater a party at Dracula's castle in an exclusive scene
+[*]100+ new decorations for your shop, garden and exterior
+[*]Limited edition Halloween topping skins from 10/15
+[*]Gothic Halloween kitchen set available from 10/8
+
+Halloween Classics: Final Appearance
+The I, II, III and IV Monster Mash decoration sets and garden sets I and II are back as part of this year's event, but this will be their last time in the seasonal lineup. After this year, these early sets will be retired from the event rotation. Unlocked decorations remain permanently in your collection! Select decorations may appear again in special or limited formats in the future.
+Other
+
+[*]Crash fixes, translation fixes and optimization
+
+Fill the Hype Meter and celebrate Halloween at the pizzeria from 10/15 - 10/31. Thanks for playing!
+
+
+=== 6 2026-09-22 Multiplayer Event is Here! (9/22 - 10/5) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844115010503186
+Multiplayer Event is Here! (9/22 - 10/5)
+Grab your friends and jump into a brand new multiplayer mode! Everyone paints a pizza from the same prompt, but one player has a secret imposter prompt. Bake, submit and vote for who you think it is. Win as the imposter or as a team for sweet rewards!
+What's New
+
+[*]New multiplayer mode: paint pizzas and find the imposter
+[*]Play with friends through quick match, private rooms or friend codes
+[*]Waiting rooms with new mini-games, play logs and achievements
+[*]Limited time event quests with detective themed rewards
+[*]20+ new decorations, avatar items and animated decor
+
+Other
+
+[*]Crash fixes, translation fixes and optimization
+
+Play with friends and find the imposter from 9/22 - 10/5. Can you find the imposter? Thanks for playing!
+
+
+
+=== 7 2026-09-08 Gold Decorations Are Here! (9/10 - 9/17) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814456842
+Gold Decorations Are Here! (9/10 - 9/17)The gold decoration rerun is here! See the Gold Ladle, Watering Can and new animal statues available for a limited time!Sneak peek:• 10 gold kitchen decorations: topping container, dough container, ladle, pizza board, prep table, cutting table, boxing table, pizza cutter, warmer, and trash can.• 15 gold shop decorations: chandelier, door frame, counter, checkered floor, vase, MyPad, plant pot, pizza box, register, table set, tip jar, wall, lucky cat statue, watering can and dialogue bubble• 7 premium gold counter statues: pig, rat, ox, tiger, bunny, dragon and snakeImprovements:• Crash issue improvedPlease press 'Contact' in-game for any issues!
+
+=== 8 2026-08-28 Oven and Orcs Event! (8/27 - 9/9) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951303204
+Oven and Orcs Event! (8/27 - 9/9)Roll for initiative! A tabletop adventure comes to the pizzeria as you form a guild, take on contracts, and battle orcs one pizza at a time.Sneak Peek:• 9+ new role playing game characters, story and orders!• New Guild Mastering mechanic: become the guildmaster and level up your party!• New Pizza Wheel Dice mechanic to decide quest outcomes!• 30+ new decorations!• 8+ animated premium decorations and 2+ bundle deals!• 30+ event quests, achievements and exclusive PNN news!• Themed ingredient names and an Oven and Orcs core upgrade!In order to participate, you need:• Game update version 5.56.0 or higher• Game data past Day 8• Android, iOS, Amazon or Steam device above Android 6/ iOS 13• Stable internet during gameplay• Patience until August 27, 12 AM local time to start the event!Event ends September 9, 11:59 PM in your local timezone!Other:• Crash issues, translation fixes and optimizationPlease press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 9 2026-08-12 Pet Spectacular Event (8/12 - 8/25) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183772767
+Serve new and returning furry friends, complete quests, and collect all the pet-friendly decorations during the event from August 12th - August 25th!Here's a sneak peek:• New and returning pet characters!• 30+ New Pet Spectacular decorations!• Limited time event quests!In order to participate, you need:• Game update version 5.55.0 or higher• Game data past Day 8 • Android, iOS, Amazon or Steam device above Android 6/ iOS 13 • Stable internet during gameplay • Patience until August 12, 12AM local time to start the event! Event ends August 25, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimizationPlease press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 10 2026-07-13 Bonfyre Fest Returns (7/22 - 8/4) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1837955055364149
+Bonfyre Fest Returns (7/22 - 8/4)Surf's up! The Bonfyre Fest crew are back for another year with a new story! Event runs July 22 - Aug 4!Sneak Peek:
+• 11 Exclusive event characters!
+• 100+ Limited-time decorations!
+• 17+ Premium items!
+• Exclusive summer premium deals!
+• Limited-time Hype mechanic for bonus rewards!
+• 16+ special event levels with boosters!In order to participate, you need:
+• Game update version 5.54.0 or higher
+• Game data past Day 8
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13
+• Stable internet during gameplay
+• Patience until July 22, 12 AM local time to start the event!
+
+Event ends August 4, 11:59 PM in your local timezone!
+Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 11 2026-07-01 Returning Rare Decorations! (7/2 - 7/15) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165566099
+Returning Rare Decorations! (7/2 - 7/15)Don't miss the rerun of 30+ limited-time rare decors from 7/2 - 7/15!Here's a sneak peek:- Ham Rose, Jalapeno Charms and Artichoke Butterfly topping skins- Sceptre Mascot- Shiny Table Set- Wooden Register- Wooden Floor Clock- Fancy Table Set- Fancy Register- Fancy Floor Clock- Deer Bud Pink Blossom- Candied Nutcracker- Glittery Love Birds- Shining Cupid's Arrow- Shiny Fishy Planter- Sparkling Porpoises- Bear's Starry Teepee- Strawberry Vending Machine- Fancy Scoop Mobile- Good Luck Balloons- Rosy Letter Bouquet- Dazzling Vintage Wall- Enchanted Rose Bush- Enchanted Night Rug- Sweet Gingerbread Fence- Sparkly Meadow Trees- Sparkly Heart Balloons- Glittery Four Leaf Pathway- Dreamy Rose Fence- Dreamy Reading RugOther:- Crash issues, translation fixes and optimizationPlease press 'Contact' in-game for more details!
+
+=== 12 2026-06-12 Children's Day Event! (6/1-6/14) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783562314
+Children's Day Event! (6/1-6/14)Head back to Doughland Park for another sweet scavenger hunt! Small visitors with a mighty appetite have arrived in Pizza City to celebrate Children's Day, and there are more decorations than ever this year.Sneak Peek:• All new Wonderland Kitchen decorations in the shop from 5/25!• Exclusive characters and story!• Candy scavenger hunt in Doughland Park!• New and returning limited time shop, garden and exterior decorations!• New avatar and customizable items!• Premium decoration items!• Limited time event quests for daily rewards!In order to participate, you need:• Game update version 5.51.0 or higher• Game data past Day 8• Android, iOS, Amazon or Steam device above Android 5/ iOS 13• Stable internet during gameplay• Patience until June 1st, 12AM local time to start the event!Event ends on June 14th, 11:59PM in your local timezone!Other:- Crash issues, translation fixes and optimizationPlease press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 13 2026-04-28 Mother's Day Event (5/6–5/19) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770246481
+Mother's Day Event (5/6–5/19)Sasha is on a mission to bring back her mom's famous pizza, and she needs your help to pull it off. Play the Grandma's Pepperoni event quests for rewards!Sneak Peek:• Event exclusive characters!• New pizza levels and Star Rewards feature available during the event only!• 100+ Limited time decorations!• 15+ Premium items!• Limited time event quests and story for more rewards!In order to participate, you need:• Game update version 5.50.0 or higher• Game data past Day 8• Android, iOS, Amazon or Steam device above Android 5/iOS 13• Stable internet during gameplay• Patience until May 6th, 12AM local time to start the event!Event ends on May 19th, 11:59PM in your local timezone!Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 14 2026-04-28 Earth Day Decorations (5/13–6/9) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770246470
+Earth Day Decorations (5/13–6/9)Last Chance! These Earth Day shop items won't be back again. Go green one last time and grab these earthy items for your pizzeria before they're gone!Sneak Peek:• Limited time Earth Day decorations!• Limited time premium animated Earth Day decorations!In order to participate, you need:• Game update version 5.50.0 or higher• Game data past Day 3• Android, iOS, Amazon or Steam device above Android 6/iOS 13• Stable internet during gameplay• Patience until May 13, 12AM local time to start the event!Event ends on June 9, 11:59PM in your local timezone!Other:• Crash issues, translation fixes and optimizationPlease contact us through the 'Support' button in your settings for any issues!
+
+=== 15 2026-04-28 Springtime Decorations (4/15–5/12) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770246353
+Springtime Decorations (4/15–5/12)Last Chance! These springtime shop items won't be back again. Grab cute spring items for your pizzeria before they're gone for good!Sneak Peek:• Limited time spring decorations!• Limited time premium animated spring decorations!In order to participate, you need:• Game update version 5.49.0 or higher• Game data past Day 3• Android, iOS, Amazon or Steam device above Android 6/iOS 13• Stable internet during gameplay• Patience until April 15, 12AM local time to start the event!Event ends on May 12, 11:59PM in your local timezone!Other:Crash issues, translation fixes and optimizationPlease contact us through the 'Support' button in your settings for any issues!
+
+=== 16 2026-04-02 Pizza Pass Season 5: Scallops! (4/1 - 5/1) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1828894815558334
+Pizza Pass Season 5: Scallops! (4/1 - 5/1)Join in on the fun during Pizza Pass Season 5, featuring new character Pebble the sea otter, special customers, and the exciting new topping: scallop!Sneak Peek:• Steam-exclusive special pass track!• New scallop ingredient and Coral Scallop topping skin!• New premium animated decorations!• New and returning special customers!• New scallop pizza recipe, orders and decorations!• Scallop auto buddy available in Pass Shop!• New quests, achievements, and more!New This Season:• Event currency: Pass Tokens! Earn them by making perfect pizzas and spend them in the exclusive event shop!• New characters Pebble and Oats join the pizzeria!• 30+ new decorations to collect across the pass!In order to participate, you need:• Game update version 5.48.0 or higher• Game data past Day 8• Stable internet during gameplay• Patience until April 1st, 12AM local time to start the event!Event ends on May 1st, 11:59PM in your local timezone!Other:• Crash issues, translation fixes and optimizationPlease press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 17 2026-03-19 St. Patrick's Day Decoration Event (3/18 - 4/14) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1827626365754880
+Ready to go green? Jump to the goodies at the end of the rainbow with our St. Patrick's Day decoration drop! This is the final scheduled time these lucky green decorations will appear as a standalone décor drop. Any decorations you unlock or purchase will stay in your collection permanently! 🍀Sneak Peek:• New, limited time decorations!• Limited time event quests!In order to participate, you need:• Game update version 5.47.0 or higher• Game data past Day 8• Android, iOS, Amazon or Steam device above Android 6/iOS 13• Stable internet during gameplay• Patience until Mar. 18, 12AM local time to start the event!Event ends on April 14th, 11:59PM in your local timezone!Other:• Crash issues, translation fixes and optimizationPlease submit a support ticket through 'Support' button in game for any issues!
+
+=== 18 2026-03-18 Pizza City Fest Event (3/12 – 3/25) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1827626365749139
+Pizza City Fest Event (3/12 – 3/25)The new Pizza City Fest starts March 12th! Join the annual city celebration and take part in this year’s exclusive character voting.Pizza City Fest (3/12 – 3/25):        •        Limited-time event exclusive characters and city voting (3/12 – 3/25 local time)        •        Limited-time event quests and themed rewards (3/12 – 3/25 local time)        •        New limited-time decorations and premium sets (3/12 – 3/25 local time)        •        New UTC time-based character voting feature (3/12 – 3/25 UTC)In order to participate, you need:        •        Game update version 5.47.0 or higher        •        Game data past Day 8        •        Stable internet during gameplay        •        Patience until March 12th, 12 AM local time to start the eventEvent ends on March 25th, 11:59 PM in your local timezone!Other:        •        Crash fixes, translation improvements and optimizationPlease press the “Help/Support” button to inform our team of any bugs or issues!
+
+=== 19 2026-02-17 Women’s Day Event (2/24 – 3/11) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1824644522848731
+Women’s Day Event (2/24 – 3/11)New and returning pizza pals will visit Pizza City for a special Women’s Day celebration starting February 24th! Share a slice to honour inspiring women and earn sweet rewards.Women's Day (2/24 – 3/11):        • Returning event characters        • PNN reports highlighting important women in tech.        • A milestone reward track available only during the event.        • 30+ Women’s Day–themed interior decor set and topping‑skin sets.Last rerun for Carnival Decorations (2/18-3/17):        • This is the final scheduled time these Carnival decorations will appear as a standalone decoration drop. Any Carnival decorations you unlock or purchase during this period will stay in your collection permanently — once they’re yours, they’re yours forever! Looking ahead, we may explore special ways to bring back select favorites in the future if there’s enough love for them.In order to participate, you need:        • Game update version 5.46.0 or higher.        • Game data past Day 8.        • Stable internet during gameplay.        • Patience until February 24th, 12 AM local time to start the event!Event ends on March 11th, 11:59 PM in your local timezone!Other:        •        Crash fixes, translation improvements and optimisation.Please press the “Help/Support” button to inform our team of any bugs or issues!
+
+=== 20 2026-02-04 Valentine's Day Event (2/3-2/16) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823825466495015
+Valentine's Day Event (2/3-2/16)New and returning pizza pals visit Pizza City for a new Valentine's Day tradition starting February 3rd! Make them a good pizza for sweet rewards!Sneak Peek:• 7 New and returning event animals!• Star Reward track available during the event only!• 125+ Limited time decorations!• 16+ Premium items!• Limited time event quests and story for more rewards!In order to participate, you need:• Game update version 5.45.0 or higher• Game data past Day 8 • Stable internet during gameplay • Patience until February 3rd, 12AM local time to start the event! Event ends on February 16th, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimization  Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 21 2025-12-15 Winter Festival Event (12/16-12/29) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1818752592133694
+Winter Festival Event (12/16-12/29)Winter critters visit Pizza City for the Winter Festival starting December 16th! Make them pizza for sweet rewards!Sneak Peek: • 9 New and returning event animals! • Animal voting feature available during the event only! • 75+ Limited time decorations! • 15+ Premium items! • Limited time event quests and story for more rewards!  In order to participate, you need: • Game update version 5.41.0 or higher • Game data past Day 8  • Stable internet during gameplay  • Patience until December 16th, 12AM local time to start the event!   Event ends on December 29th, 11:59PM in your local timezone!   Other: • Crash issues, translation fixes and optimization  Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 22 2025-12-10 Winter Kitchen Drop (12/9-12/29) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1818752592122144
+Winter Kitchen Drop (12/9-12/29)Bake in winter hues with the new winter kitchen set releasing from December 9th to 29th!Sneak Peek:• 11 new winter kitchen items In order to participate, you need:• Game update version 5.40.0 or higher• Game data past Day 8 • Stable internet during gameplay Event ends on December 29th, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimizationPlease press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 23 2025-11-25 Pumpkin Harvest Event (11/18-12/1) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1816849002022353
+Pumpkin Harvest Event (11/18-12/1)Help Jack make the most out of his pumpkin patch from November 18th to December 1st! Complete the quests and use the new pumpkin topping!Sneak Peek:• 6 returning event characters!• New Pumpkin Topping available during the event only!• New limited time decorations!• New premium items!• Limited time Pizzagram feature for more rewards!In order to participate, you need:• Game update version 5.39.0 or higher• Game data past Day 8 • Stable internet during gameplay • Patience until November 18, 12AM local time to start the event! Event ends on December 1st, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimization  Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 24 2025-11-10 Autumn Kitchen Drop (11/11-12/1) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1815580768398920
+Autumn Kitchen Drop (11/11-12/1)Bake in autumn hues with the new autumn kitchen set releasing from November 11th to December 1st!Sneak Peek:• 11 new autumn kitchen itemsIn order to participate, you need:• Game update version 5.38.0 or higher• Game data past Day 8 • Stable internet during gameplay • Patience until November 11, 12AM local time to start the event! Event ends on December 1st, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimization  Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 25 2025-10-22 Monster Mash Event (10/16 - 10/31) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641392866
+Monster Mash Event (10/16 - 10/31)Dracula is throwing a party for his monster friends! Play the Monster Mash event for a spooky good time! Event runs October 16 - 31!Sneak Peek:• New and returning event characters!• 80+ Limited time decorations!• 15+ Premium items!• Limited time Spooky feature for more rewards!• Limited time new event levels with boosters!In order to participate, you need:• Game update version 5.37.0 or higher• Game data past Day 8 • Android, iOS, Amazon or Steam device above Android 6/ iOS 13 • Stable internet during gameplay • Patience until October 16th, 12AM local time to start the event! Event ends on October 31st, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimizationPlease press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 26 2025-10-07 Halloween Kitchen Drop (10/9 - 10/31) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772650156
+Halloween Kitchen Drop (10/9 - 10/31)It's almost time to celebrate Halloween! This year, a brand new Halloween Kitchen Set is releasing 1 week prior to the main Halloween Monster Mash event from 10/9 - 10/31!Sneak Peek:• 11 new Halloween-themed kitchen decorations- ladle- topping bin- dough bin- trash can- kitchen counter- pizza board- oven- cutting table- boxing table- pizza cutter- pizza warmer• Items release 1 week earlier to keep the Halloween vibes going! Items are limited time from 10/9 - 10/31, 11:59PM in your local timezone.In order to participate, you need:• Game update version 5.36.0 or higher• Game data past Day 8 • Android, iOS, Amazon or Steam device above Android 6/ iOS 13 • Stable internet during gameplay • Patience until October 9th, 12AM local time to enter the drop! Drop ends on October 31st, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimizationPlease press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 27 2025-09-20 New & Returning Rare Decorations! (9/24 - 10/7) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811138915442942
+New & Returning Rare Decorations! (9/24 - 10/7)Don’t miss the rerun of previous rare decors and 10 new limited-time exclusives from 9/24 - 10/7!Here's a sneak peek:• 10 new rare decorations: - Ham Rose, Jalapeno Charms and Artichoke Butterfly topping skins- Sceptre Mascot- Fancy Table Set- Fancy Register- Fancy Floor Clock- choker necklace- hat- earrings• 5 returning decorations: - Deer Bud Pink Blossom- Glittery Love Birds- Sparkling Porpoises- Bear’s Starry Teepee- Strawberry Vending MachineOther:• Crash issues, translation fixes and optimizationPlease press 'Contact' in-game for more details!
+
+=== 28 2025-09-05 Shiny Crystal Kitchen Decor Rerun! (9/4 - 9/17) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1809869180074635
+Shiny Crystal Kitchen Decor Rerun! (9/4 - 9/17)The shine, the glitz, and glamour you never knew you needed...CRYSTAL Kitchen Decorations are coming back!!!Here's a sneak peek:• 10 new crystal theme kitchen decorations: ladle, trashcan, topping bin, dough bin, oven, boxing counter, cutting counter, pizza warmer, pizza board, and pizza cutter. Other:• Crash issues, translation fixes and optimizationPlease press 'Contact' in-game for any issues!
+
+=== 29 2025-08-19 Pizza Pass Season 4: Apples! (8/21 - 9/17) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1808061939485226
+Pizza Pass Season 4: Apples! (8/21 - 9/17)Join in on the fun during Pizza Pass Season 4, featuring new character Charlotte, special customers, and the fun new topping: apple!Sneak Peek:• Steam-exclusive special pass track!• New apple ingredient and topping skin!• New premium animated decorations!• New and returning special customers!• New apple pizza recipe, orders and decorations!• Apple auto buddy available in Pass Shop!• New quests, achievements, and more!Improved:We’re continuing to improve the Pizza Pass system—with plans to bring back previous Pass content in new ways, so players can earn past toppings and autobuddies. Starting this season, you can also hide unused Pizza Pass toppings in your kitchen for a cleaner, more organized cooking experience!• Ability to remove Pizza Pass toppings from your Kitchen• Apple topping removable from kitchen ONLY AFTER PPS4 ends on 9/17, 11:59PM local time. During pass Apple topping is mandatory for all players playing online.• Improved Pizza Pass track visuals• Future plans for past pass contents, auto buddies, toppings, etcIn order to participate, you need:• Game update version 5.34.0 or higher• Game data past Day 8• Stable internet during gameplay • Patience until August 21st, 12AM local time to start the event! Event ends on September 17th, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimization Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 30 2025-07-29 Pet Spectacular Event (7/31 - 8/13) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1806064758783839
+Pet Spectacular Event (7/31 - 8/13) Serve new and returning furry friends, complete quests, and collect all the pet-friendly decorations during the event from July 31st - August 13th!  Here's a sneak peek: • New and returning pet characters! • 30+ New Pet Spectacular decorations! • Limited time event quests!In order to participate, you need:• Game update version 5.33.0 or higher• Game data past Day 8 • Android, iOS, Amazon or Steam device above Android 6/ iOS 13 • Stable internet during gameplay • Patience until July 31, 12AM local time to start the event! Event ends August 13, 11:59PM in your local timezone! Other:• Crash issues, translation fixes and optimization Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 31 2025-07-03 Summer Event: Bonfyre Fest Returns (7/3 - 7/23) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891747816
+Bonfyre Fest Returns (7/3 - 7/23)Surf's up! Steve and the crew are back for another Bonfyre Fest, but this year there's a new face lighting up the beach: Mayor Che. He's calm, cool, and totally legendary! Event runs July 3 - 23!Sneak Peek:• 11 New and returning event characters!• 83+ Limited-time decorations!• New Avatar items!• 14+ Premium items!• Exclusive summer premium deals!• Limited-time Hype mechanic for bonus rewards!• 14 special event challenge levels with boosters!In order to participate, you need:• Game update version 5.32.0 or higher• Game data past Day 8• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 • Stable internet during gameplay Event ends July 23, 11:59 PM in your local timezone!Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 32 2025-06-25 Gold Decorations Are Here! (6/25 - 7/1) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891486575
+Gold Decorations Are Here! (6/25 - 7/1)
+The gold decoration rerun is here! See the new Gold Ladle, Watering Can and new animal statues available for a limited time!
+
+Sneak peek:• 10 gold kitchen decorations: topping container, dough container, ladle, pizza board, prep table, cutting table, boxing table, pizza cutter, warmer, and trash can.
+• 15 gold shop decorations: chandelier, door frame, counter, checkered floor, vase, MyPad, plant pot, pizza box, register, table set, tip jar, wall, lucky cat statue, watering can and dialogue bubble
+• 7 premium gold counter statues: pig, rart, ox, tiger, bunny, dragon and snake
+
+Improvements:
+• Crash issue improved
+
+Please press 'Contact' in-game for any issues!
+
+
+
+=== 33 2025-05-28 Children's Day Event (5/28-6/10) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1800991756267992
+Children's Day Event (5/28-6/10)
+
+Chaperone Pizza City kids to an amusement park! Help them find lots of candy for sweet rewards!
+
+Sneak Peek:
+• Event exclusive characters!
+• All new scavenger hunt levels available during the event only!
+• 48+ Limited time decorations!
+• New Avatar items!
+• 11+ Premium items!
+• Limited time event quests and story for more rewards!
+
+In order to participate, you need:
+• Game update version 5.30.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 5/ iOS 13 
+• Stable internet during gameplay 
+• Patience until May 28th, 12AM local time to start the event! 
+
+Event ends on June 10th, 11:59PM in your local timezone! 
+ 
+Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+
+
+=== 34 2025-04-28 Mother's Day Event (5/8-5/21) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1797820624603941
+Mother's Day Event (5/8-5/21)
+
+A friend needs your help making a gift for her grandma! Play the Floral Appreciation event quests for rewards!
+
+Sneak Peek:
+• Event exclusive characters!
+• New bouquet levels and Star Rewards feature available during the event only!
+• 75+ Limited time decorations!
+• New Avatar items!
+• 12+ Premium items!
+• Limited time event quests and story for more rewards!
+
+In order to participate, you need:
+• Game update version 5.29.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 5/ iOS 13 
+• Stable internet during gameplay 
+• Patience until May 8th, 12AM local time to start the event! 
+
+Event ends on May 21st, 11:59PM in your local timezone! 
+ 
+Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+=== 35 2025-04-22 Springtime Decorations Return! (4/24 - 5/7) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1797185861781435
+Springtime Decorations Return! (4/24 - 5/7)
+ 
+Springtime calls for pizza and pretty pizzeria decorations! Play now and get cute items for your shop!
+
+Sneak Peek:
+• Limited time spring decorations!
+• Limited time premium animated spring decorations!
+
+In order to participate, you need:
+• Game update version 5.28.0 or higher
+• Game data past Day 3 
+• Android, iOS, Amazon or Steam device above Android 6/iOS 13 
+• Stable internet during gameplay 
+• Patience until April 24, 12AM local time to start the event! 
+
+Event ends on May 7, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please contact us through the 'Support' button in your settings for any issues!
+
+
+
+
+
+=== 36 2025-04-16 Earth Day Decoration Rerun (4/17 - 4/30) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1797185861613304
+Earth Day Decoration Rerun (4/17 - 4/30)
+ 
+Help spread awareness and sauce up your shop with our returning decorations from April 17 - 30, 2025!
+
+Sneak Peek:
+• Limited time Earth Day decorations!
+• Limited time premium animated Earth Day decorations!
+
+In order to participate, you need:
+• Game update version 5.27.0 or higher
+• Game data past Day 3 
+• Android, iOS, Amazon or Steam device above Android 6/iOS 13 
+• Stable internet during gameplay 
+• Patience until April. 17, 12AM local time to start the event! 
+
+Event ends on April 30, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please contact us through the 'Support' button in your settings for any issues!
+
+
+
+
+
+
+=== 37 2025-04-03 Pizza Pass Season 3: Peaches! (4/3 - 4/30) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1795917897308351
+Pizza Pass Season 3: Peaches! (4/3 - 4/30)
+ 
+Spring has arrived in Pizza City! Join in on the fun during Pizza Pass Season 3, featuring the adorable bunny Oats, new special customers, and the fun new topping: peach!
+
+Sneak Peek:
+• Steam-exclusive special pass track!
+• New peach ingredient and topping skin!
+• New peach pizza recipe, orders and decorations!
+• Pass autobuddies now available in Pass Shop!
+• New and returning special customers!
+• New quests, achievements, and more!
+• New premium animated decorations!
+
+In order to participate, you need:
+• Game update version 5.26.0 or higher
+• Game data past Day 8
+• Stable internet during gameplay 
+• Patience until April 3rd, 12AM local time to start the event! 
+
+Event ends on April 30th, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please email us using the 'Contact' headset button in your game Settings for any issues!
+
+
+
+
+
+
+
+=== 38 2025-03-12 St.Patrick's Day Decoration Event (3/13 - 3/26) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1794102528049400
+St.Patrick's Day Decoration Event (3/13 - 3/26)
+ 
+Ready to go green? Jump to the goodies at the end of the rainbow with our St. Patrick's Day decoration drop!
+
+Sneak Peek:
+• Returning limited time decorations + new and rare decors!
+• Limited time event quests!
+
+In order to participate, you need:
+• Game update version 5.25.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/iOS 13 
+• Stable internet during gameplay 
+• Patience until Mar. 13, 12AM local time to start the event! 
+
+Event ends on March 26th, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please email pizza@tapblaze.com for any issues!
+
+
+
+
+=== 39 2025-02-26 Carnival & International Women's Day Event (Feb 25 – Mar 10) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1792751525966190
+Carnival & International Women's Day Event (Feb 25 – Mar 10)
+
+Get ready to celebrate two amazing events! The Carnival festivities are in full swing from Feb 25 – Mar 10, with a shared 2-week quest for International Women's Day happening from Mar 4 – 10. 🥳💜
+
+Event Highlights:
+• Returning and new Carnival decorations and characters! 🎭
+• 2-week shared event quest for both Carnival and International Women's Day! 🎉✨
+• Limited-time event rewards and decorations to collect! 🏡🌸
+• Special story content celebrating empowerment and fun! 📖
+
+To Join the Fun:
+• Update your game to version 5.24.0 for the Carnival event & 5.25.0 for Women's Day 🎮🔄
+• Reach Day 8 or beyond in your game progress 📅
+• Play on Android, iOS, Amazon, or Steam (Android 5+ / iOS 13+)
+• Make sure your internet connection is stable 🌐⚡
+• Wait for the event to start on Feb 25th at 12:00 AM (local time) ⏳
+
+Event Duration:
+• Carnival: Feb 25 – Mar 10
+• International Women’s Day (shared quest): Mar 4 – Mar 10
+
+Event ends on Mar 10th at 11:59 PM (local time)! 🏁
+
+Please contact us through the 'Help/Support' button if you encounter any bugs or issues. Enjoy the celebration! 🎭🎉💜
+
+
+
+
+
+
+
+
+=== 40 2025-02-10 🍕 Ver 5.22.5 (424) - V-Day Bug Fix Update! 💖 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1790848102757210
+iOS & Steam crash/ restart issues HAVE BEEN FIXED!
+
+Update ver. 5.22.5 (424) is out now! Go to your Steam page, search Good Pizza, Great Pizza, check for an update and see if it fixes the issues listed below!
+
+🔧 Fixes:
+✔ iOS & Steam crash issues 🛠️ (Steam is ver 5.22.5(424))
+✔ Valentine Level 11 Order 4 fixed 💌
+✔ Star-related achievement fixed ⭐
+✔ Missing Chinese achievement text added 🌏
+✔ Valentine’s decor display issue fixed 🎀
+✔ Bunny clothes avatar issue fixed 🐰
+✔ Unicorn Carousel animation updated 🎠
+
+Need help? Tap Help/Support in settings & include your TapBlaze ID! Thanks for playing! 🍕❤️
+
+=== 41 2025-01-24 Happily Ever After Event (2/6-2/19) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1789580505353123
+Happily Ever After Event (2/6-2/19)
+
+Kevin and Flora want you to cater their wedding extravaganza! Complete the v-day quests for new rewards and decorations!
+
+Sneak Peek:
+• 9 New and returning event characters!
+• New valentine levels and Star Rewards feature available during the event only!
+• 90+ Limited time decorations!
+• New Avatar items!
+• 12+ Premium items!
+• Limited time event quests and story for more rewards!
+
+In order to participate, you need:
+• Game update version 5.22.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 5/ iOS 13 
+• Stable internet during gameplay 
+• Patience until February 6th, 12AM local time to start the event! 
+
+Event ends on February 19th, 11:59PM in your local timezone!
+
+
+
+ 
+Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+=== 42 2025-01-10 Gold Decorations Are Here! (1/15-1/21) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1788311419061556
+Gold Decorations Are Here! (1/15-1/21)
+
+The gold decoration rerun is here! See the new Gold Ladle, Watering Can and new animal statues available for a limited time!
+
+Sneak peek:
+• 10 gold kitchen decorations: topping container, dough container, ladle, pizza board, prep table, cutting table, boxing table, pizza cutter, warmer, and trash can.
+• 15 gold shop decorations: chandelier, door frame, counter, checkered floor, vase, MyPad, plant pot, pizza box, register, table set, tip jar, wall, lucky cat statue, watering can and dialogue bubble
+• 7 premium gold counter statues: pig, rart, ox, tiger, bunny, dragon and snake
+
+Improvements:
+• Crash issue improved
+
+Please press 'Contact' in-game for any issues!
+
+
+
+
+
+=== 43 2025-01-09 Optimized New Steam Achievements https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1788311419028617
+Thank you for your recent feedback on the new Steam achievements. 
+According to player feedback, on January 6, 2025 new changes significantly reduced the amount of achievements to 40 achievements to follow the cozy and casual game vibe of GPGP Steam.
+
+The 40 new achievements will be synced with your game progress with the new game version 5.21.0 coming this afternoon.
+
+Changes:
+• Removed most "tiered" achievements: achievements with numbers 'I, II, III, etc'
+• Created a new, simplified Steam-only achievements to continue the satisfaction of 100% maxing out the game.
+- 'Done And Dusted I, II, III, IV and V' for completing each chapter of the game
+• Removed unrealistic high tiered achievements from 'Ovenist', ' Pizza Entrepreneur', 'Consistency', 'In Business', 'Place x topping 500-1000 times', and 'Delivery Master'.
+- If you really want to achieve all 300+ achievements in game, they still can be achieved in the game directly for Pizza Gems in the MyPad, but are removed on Steam achievements.
+• Removed the old unachievable achievements: 'Tip Top Shop', 'Consistent Yet Intense', 'Smells of Skunk', 'Pizza Genius' and 'A Great Start'
+• Modified 2 old achievements as simpler requirements: 'Great Service' and 'Toppings For Days' 
+• Removed unachievable 'watch x ad' achievements
+
+Done And Dusted Achievements work as follows. Please see if you still have an issue!
+
+• CH 1 - At the end of day 21 (most likely, because very old players might have longer chapter 1)
+- It is also a day after this PNN appears:
+"Hot topic of the week: People who don't like pizza and those who love them anyway.
+In other news: Chicago style or New York? Tonight, we let a bear decide."
+
+• CH 2 - Finish 2 more game days from the day of Peppertiti's final test:  "Risen up from earth's decay and sun's radiant nectar required. Death's repose cannot be savored without sweet slice of life. Two sides balanced and made whole."
+
+• CH 3 - Finishing 2 game days after PNN saying one of the following, based on CH 3 story: 
+- PNN: "Dr. Michael Keh, the discredited entrepreneur who was known for creating the “perfect pizza”, is currently missing and wanted for fraud."
+- PNN 2: "Tonight on BRICKFIRE: [Player’s Restaurant Name]. Is their newfound success founded on artificial flavoring, or is it the genuine article? More at 11."
+- PNN 3: "‘Ambrosia’ has closed its doors. Dr. Michael Keh announced that he is dedicating the rest of his life to finding the “perfect flavor”."
+- PNN 4: "In other news, pizza lovers are coming in droves to visit [Player’s Restaurant Name], which has reached No.1 on OrderUp. Is it a new and improved recipe, or do people just love a classic?"
+
+• CH 4 - Finish 2 more game days from the day Alicante visits saying:  "Well well well, looks like BDP is no longer a threat now, and all these new toppings are available on the market again."
+- It is also 2 game days after the day that garden decors are unlocked
+
+ CH 5 - After Peppertiti has finished saying:
+"Thanks to you, the threat of Julius Cheeser is gone. The pizza industry is safe with you around, Ovenist."
+
+Please let us know if you have any feedback regarding the achievement changes or the GPGP game. Thank you for playing GPGP!
+
+Best,
+
+TapBlaze Team
+
+=== 44 2025-01-03 New/ Updated Steam Achievements https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1787858252758173
+TLDR; 200 new Steam achievements were updated to better match the in-game MyPad achievements. Currently they aren't synced to reflect achievement progress in-game but the next update 5.20.3. aims to sync them. We apologize for the confusion and frustration this recent update has caused.
+
+Note from the Devs:
+
+Hello GPGP Steam Players,
+
+We apologize for the confusion and frustration caused with our recent Steam achievement addition. As many of you have noticed, we’ve added 200 new Steam achievements that better align and sync with the in-game MyPad achievements. To accommodate these changes, we’ve updated and changed many older Steam achievements from 2018.
+
+A new synchronization system will roll out with the upcoming update (version 5.20.3), scheduled for release this week. This update aims to sync the newly added Steam achievements with your in-game achievements.
+
+We understand the frustration and confusion these changes may have caused and sincerely apologize for the confusion this has caused. The upcoming update 5.20.3 focuses on core game achievements as well as ones from chapters 1 and 2.
+
+For better transparency, we are still experiencing some challenges uploading additional achievements to Steam from the sheer number of them as well as different criteria some achievements have. We may need some additional time to figure out the seasonal event achievement implementation, but rest assured chapters 3, 4, and 5 achievements will start uploading once we confirm achievement sync in 5.20.3 are fully implemented and functioning. 
+
+We know this process has taken longer than anticipated, and we deeply appreciate your patience and support. A special thanks to everyone who has provided feedback or reported issues—your input is invaluable. While we may not always be able to respond directly, please know that we read and consider every comment and suggestion.
+
+Looking ahead, we’re exploring ways to implement a windowed mode for the game. Unfortunately, the current design approach has proven unfeasible due to the game’s core layering structure. However, we hope to find new ways in 2025.
+
+Thank you for being part of our community. We wish you a healthy and happy 2025 filled with good news. We’re excited to continue improving GPGP and bringing you more updates in the future.
+
+Best regards,
+The TapBlaze Team
+
+=== 45 2024-12-26 Picnic Mashup, Game Update and Free Gift! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1786573930854531
+🌟 Happy Holidays, Everyone! 🎉
+
+Here is a free Exterior Decoration gift for you:
+Log in with version 5.20.0 between Dec 25th and 30th (by 11:59 PM local time) to claim the Hungry Holiday Bear decoration for your pizzeria roof! 🐻🍕
+
+
+
+Coming up soon is our Picnic Decor Mashup!
+
+Picnic Decor Mashup (1/1-1/7) - A Rerun of Select Past Event Decors!
+Decorations are available from January 1st to 7th, 11:59PM in your local timezone with version 5.20.0!
+
+
+Ver.5.20.0 Release Notes:
+
+New:
+• Free Hungry Holiday Bear exterior decoration giveaway (12/25-12/30, 11:59PM local time)
+• 11 previous event shop decorations (1/1-1/7)
+• 6 previous event garden decorations (1/1-1/7)
+• The Picnic Mashup release includes select decorations from the following events: Summer 2024, Mother’s 2020-2024, Bunny Basket 2021-2024, Pet 24 and Earth 2021.
+
+Fixed:
+• Trojan Virus Pop Up: Windows team has confirmed the flag was is a false positive from one of their recent system updates. Issue should be fixed for all Steam players on Windows!
+
+Other:
+• Crash issues, translation fixes and optimization
+
+Please press 'Contact' in-game for any issues!
+
+
+
+
+
+=== 46 2024-12-17 Winter Festival Event (12/16-12/29) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1785774543700689
+Winter Festival Event (12/16-12/29)
+
+Winter critters visit Pizza City for the Winter Festival starting December 16th! Make them pizza for sweet rewards!
+
+Sneak Peek:
+• 6 New and returning event animals!
+• New voting feature available during the event only!
+• 60+ Limited time decorations!
+• 10+ Premium items!
+• Limited time event quests and story for more rewards!
+
+In order to participate, you need:
+• Game update version 5.19.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until December 16th, 12AM local time to start the event! 
+
+Event ends on December 29th, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+
+
+=== 47 2024-11-27 10 Years of Pizza Passion – Nominate Good Pizza, Great Pizza! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506358985345
+Hello GPGP Steam!
+
+2024 marks the 10th anniversary of Good Pizza, Great Pizza, and it’s been an incredible journey crafting this game with care, passion, and plenty of pepperoni for players like you. Over the years, we’ve grown and evolved thanks to your support, and this year has been no exception.
+
+We’ve recently rolled out exciting updates just for our Steam players, including keyboard controls and quality-of-life improvements to make your pizzeria even better. Every update we deliver is fueled by our commitment to making Good Pizza, Great Pizza the best experience possible—and that’s why the Labor of Love Award means so much to us.
+
+This game is, and always has been, a labor of love. From the very first pizza order to today, we’ve been dedicated to creating something special for you, our amazing Ovenist community. If our dedication has resonated with you, we’d be honored to earn your nomination for this award.
+
+Here’s to 10 years of pizza-making magic, with plenty more to come. Thank you for your continued support—stay tuned for even more exciting updates ahead!
+
+Thank you,
+
+TapBlaze Team
+
+
+
+
+
+=== 48 2024-11-25 Windows Trojan Virus Warning Update https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783872412120887
+Hi GPGP Steam!
+
+It seems after the recent game update to 5.18.2 and higher, some players using a Windows PC have been receiving a Trojan Virus warning from attempting to run the game on their computer.
+
+Unfortunately nothing in the game's settings have been changed - the only addition was the 10th year event which is in the exact same event format as all our others ran throughout the year. We suspect the warning may have been triggered from an update on Windows' side.
+
+We have contacted the Windows support team and let them know of the issue, but still need help in better understanding the bug. If you have any video, more details, or have any other game that has similar issues, please let us know at pizza@tapblaze.com.
+
+We will do our best to get to the bottom of this issue and have it fixed soon. Thank you for your support and understanding, Ovenists.
+
+- TapBlaze Team
+
+=== 49 2024-11-19 10th Year Anniversary Event (11/22-12/12) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125383664
+10th Year Anniversary Event (11/22-12/12)
+
+It's time for the biggest 10th Year Anniversary pizza party you've ever seen! Join us in a month-long celebration filled with new stories, scenes, features, decorations and rewards!
+
+The 10th Anniversary Event runs from November 22nd to December 12th, 11:59PM in your local timezone!
+
+Sneak Peek:
+• New Steam control improvements, hotkeys, and keyboard configurations!
+• 20+ Returning characters!
+• 16+ new decorations!
+• A 4-part, month-long event story and final cut scene!
+• A new exterior feature with new decorations!
+• A new "Home" feature with useful shortcuts!
+• A new topping bin switcher feature!
+• 9+ new PNNs, 4+ new Pizza City scenes, and event achievement!
+
+In order to participate, you need:
+• Game update version 5.18.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam PC/ device
+• Stable internet during gameplay 
+• Patience until November 22, 12AM local time to start the event! 
+
+Event ends on December 12th, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+
+
+
+
+
+
+=== 50 2024-10-19 Version 5.16.1: Halloween Level 5 Bug Fix https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6212244583183763929
+Hi GPGP Steam Players,
+
+There seems to have been a bug on version 5.16.0 where players could not access level 5 of the game despite their local time being past October 19, 2024, 12AM. 
+
+If you are on Steam, the new update version 5.16.1 (434) is now available for you to download. Please check the newest update and let us know if you still face any issues.
+
+We apologize for the confusion this bug may have caused - please let our support team know of any other issues by accessing the Settings in-game, pressing the headset button, then submitting a support form. We will get back to you as soon as possible with the current priority on Halloween event bugs.
+
+Thank you for your understanding and patience.
+
+Good Pizza, Great Pizza team.
+
+
+
+=== 51 2024-10-11 Monster Mash Event (10/18 - 10/31) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6931694080293150480
+Monster Mash Event (10/18 - 10/31)
+
+Dracula is throwing a party for his monster friends! Play the Monster Mash event for a spooky good time! Event runs October 18 - 31!
+
+Sneak Peek:
+• 16 New and returning event characters!
+• 50+ Limited time decorations!
+• 10+ Premium items!
+• Limited time Spooky feature for more rewards!
+• Limited time new event levels with boosters!
+
+In order to participate, you need:
+• Game update version 5.16.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon above Android 6/ iOS 13 or a PC/ Laptop with Steam
+• Stable internet during gameplay 
+• Patience until October 18th, 12AM local time to start the event! 
+
+Event ends on October 31st, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+
+
+
+
+
+=== 52 2024-10-08 Marquina Black Marble Decorations Are Here! (10/9-10/15) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6350729003513317011
+Marquina Black Marble Decorations Are Here! (10/9-10/15)
+
+Upgrade your pizzeria's kitchen into a chic, modern black marble aesthetic! 
+
+Sneak peek:
+• 8 Marquina marble-themed kitchen decorations: topping container, dough container, pizza board, prep table, cutting table, boxing table, pizza cutter, and trash can.
+
+• Crash issue improved
+
+Please press 'Contact' in-game for any issues!
+
+
+
+=== 53 2024-09-29 Meadow Decor Mashup (10/1-10/7) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6339469370193338733
+Meadow Decor Mashup (10/1-10/7) - A Rerun of Select Past Event Decors!
+
+Check out the Meadow Mashup: a rerun of select decorations from previous events with a fairy forest theme!
+
+Sneak peek:
+• 14 previous event shop decorations
+• 6 previous event garden decorations
+• 3 topping skins from the St.Patrick's Event!
+
+Other:
+• Crash issues, translation fixes and optimization
+
+Please press 'Contact' in-game for any issues!
+
+
+
+
+
+
+=== 54 2024-09-11 Adorable Pet Theme Decor Drop Is Here! (9/12-9/18) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009510376465
+Adorable Pet Theme Accessories Are Here! (9/12-9/18)
+
+Check out the new pet-themed kitchen decorations, mascots, and topping skins available in the shop now!
+
+Sneak peek:
+• 8 pet-themed kitchen decorations: topping container, dough container, pizza board, prep table, cutting table, boxing table, pizza cutter, and trash can.
+• 2 new pet-themed Mascot Skins!
+• 3 new pet-themed Topping Skins!
+
+Other:
+• Crash issues, translation fixes and optimization
+
+Please press 'Contact' in-game for any issues!
+
+
+
+
+
+
+
+
+
+
+
+=== 55 2024-08-09 Pet Spectacular Event [8/8 - 8/21] https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5963414363395459024
+Pet Spectacular Event (8/8 - 8/21)
+ 
+Meet new furry friends, complete quests, and collect all the pet-friendly decorations during the new event from August 8th - August 21st!
+ 
+ Here's a sneak peek:
+ • New pet characters!
+ • 25+ New Pet Spectacular decorations!
+ • Limited time event quests!
+
+In order to participate, you need:
+• Game update version 5.15.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until August 8, 12AM local time to start the event! 
+
+Event ends August 21st, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+Please use the 'Contact Us' in your game Settings to inform us of any bugs or issues!
+
+=== 56 2024-07-24 Gold Decoration Rerun Starting 7/25! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5963413094345354389
+Gold Decoration Rerun Starting 7/25!
+
+Check out the shop for our special gilded decorations, now available for a limited time.
+
+Here's a sneak peek:
+🏅 Gold shop set!
+🏅 Gold kitchen set!
+
+Requirements:
+🌟 Game Ver 5.14.0 or higher
+🌟 Android, iOS, Amazon or Steam device above Android 5/iOS 13
+🌟 Stable internet
+🌟 Game data past Day 3
+🌟 Patience until July 25, 12AM in your local timezone
+
+Drop ends July 31st, 11:59PM local time! Please contact us through your game Settings > headset button > Contact Us for any issues!
+
+
+
+
+
+
+=== 57 2024-07-17 Shiny Crystal Kitchen Decorations Return! [7/17 - 7/23, 2024] https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5969041959959620583
+Shiny Crystal Kitchen Decorations Return! (7/17 - 7/23, 2024)
+ 
+The shine, the glitz, and glamour you never knew you needed...
+CRYSTAL Kitchen Decorations are coming!!!
+ 
+ Here's a sneak peek:
+ • 10 new crystal theme kitchen decorations: ladle, trashcan, topping bin, dough bin, oven, boxing counter, cutting counter, pizza warmer,  pizza board, and pizza cutter. 
+ 
+In order to participate, you need:
+• Game update version 5.14.0 or higher
+• Game data past Day 3
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+
+Decor release ends on July 23, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+
+
+
+
+=== 58 2024-07-01 Summer Bonfyre Fest Event (7/2 - 7/15) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5842939267325743406
+Summer Bonfyre Fest Event (7/2 - 7/15)
+
+Steve is back with his buddies for this year's Bonfyre Fest and surfin' fun in the summer sun! Event runs July 2 - 15!
+
+Sneak Peek:
+• 9 New and returning event characters!
+• 40+ Limited time decorations!
+• 10+ Premium items!
+• New paintable decors introduced!
+• Limited time Hype feature for more rewards!
+• Limited time new event levels with boosters!
+
+In order to participate, you need:
+• Game update version 5.14.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until July 2, 12AM local time to start the event! 
+
+Event ends on July 15, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+
+
+
+
+
+=== 59 2024-05-22 Pizza Pass Season 2 Event (5/23 - 6/19) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5741605105605077095
+Pizza Pass Season 2 Event (5/23 - 6/19)
+ 
+Are you ready to have the grooviest pizza making of all history? Join in for Pizza Pass Season 2 featuring your favorite mascot - Parker! Can you help him win this year's mascot dance competition and inspire him to out-dance his elegant competitor, Claire?
+
+Sneak Peek:
+• 3 new main story characters and more returning side characters!
+• Month-long event with weekly modular side stories to play with the new overarching main story!
+• 15+ New Pizza Pass Season 2 decorations!
+• New duck ingredient and topping skin!
+• Mascot skins with more dance moves!
+• New Duck Coin shop for exclusive event rewards!
+• 2 different pass tracks: Standard or premium Chef/ Master Pass!
+• New PNNs, quests, achievements and more!
+
+In order to participate, you need:
+• Game update version 5.11.0
+• Game data past Day 3 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until May 23rd, 12AM local time to start the event! 
+
+Event ends June 19, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+
+
+
+
+
+
+
+=== 60 2024-05-06 Floral Appreciation Event (5/7 - 5/20) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5766372999959139621
+Floral Appreciation Event (5/7 - 5/20)
+
+Arrange beautiful bouquets and cook delicious pizza to help your newest friend Allie make a Mother's Day present for her grandma!
+
+Sneak Peek:
+• A new character, Allie!
+• 35+ Limited time decorations!
+• 4+ New premium items!
+• Limited time flower mini game feature!
+• Limited time event quests!
+
+In order to participate, you need:
+• Game update version 5.10.0 or higher
+• Game data past Day 8
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13
+• Stable internet during gameplay
+• Patience until May 7, 12AM local time to start the event!
+
+Event ends on May 20, 11:59PM in your local timezone!
+
+Other:
+• Crash issues, translation fixes and optimization
+
+Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+
+
+
+=== 61 2024-04-25 All-new, Shiny Crystal Kitchen Decorations! (4/26 - 5/2) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5759616966662879617
+All-new, Shiny Crystal Kitchen Decorations! (4/26 - 5/2)
+ 
+The shine, the glitz, and glamour you never knew you needed...
+CRYSTAL Kitchen Decorations are coming!!!
+ 
+Here's a sneak peek:
+ • 10 new crystal theme kitchen decorations: ladle, trashcan, topping bin, dough bin, oven, boxing counter, cutting counter, pizza warmer,  pizza board, and pizza cutter. 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+
+
+
+=== 62 2024-04-12 Earth Day Event! [4/17 - 4/23, 2024] https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6474562312185687398
+Earth Day Event! 
+ 
+Help spread awareness and sauce up your shop with our new decorations from April 17 - 23, 2024!
+
+Sneak Peek:
+• 50+ Limited time decorations!
+• 4+ New premium items!
+• Limited time event quests!
+
+In order to participate, you need:
+• Game update version 5.9.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until Apr. 17, 12AM local time to start the event! 
+
+Event ends on April 23, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+=== 63 2024-03-25 Hop Into Bunny Baskets! [3/26 - 4/8] https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5686430301733488104
+Hop Into Bunny Baskets! 
+ 
+A bunny neighbor needs help! Join the Bunny Baskets egg hunt from March 26 to April 8 for exclusive event prizes!
+
+Sneak Peek:
+• A new hoppy neighbor, Oats!
+• 25+ Limited time decorations!
+• 4+ New premium items!
+• Limited time egg hunt feature!
+• Limited time event quests!
+
+In order to participate, you need:
+• Game update version 5.8.0 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until Mar. 26, 12AM local time to start the event! 
+
+Event ends on April 8, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please press the 'Help/Support' button to inform our team of any bugs or issues!
+
+
+
+
+=== 64 2024-03-20 Wooden Decoration Drop (3/20 - 3/26) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5686430301712962790
+🪵Wooden Decoration Drop (3/20 - 3/26)🪵
+ 
+Give your pizza shop a natural touch with new wooden decorations! Available from March 20 to 26th!
+
+🪵In order to participate, you need:🪵
+• Game update version 5.7.1 or higher
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until Mar. 20, 12AM local time to start the event! 
+
+Event ends on March 26th, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please press the 'Help/Support' button to inform our team of any bugs or issues! 🪵
+
+=== 65 2024-03-11 St.Patrick's Day Decoration Event (3/13 - 3/19) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5679673637668215530
+☘️St.Patrick's Day Decoration Event (3/13 - 3/19)☘️
+ 
+Ready to go green? Jump to the goodies at the end of the rainbow with our St. Patrick's Day decoration drop!
+
+Sneak Peek:
+☘️ New, limited time decorations!
+☘️ New premium item - Balancing Leprechaun!
+☘️ Limited time event quests!
+
+In order to participate, you need:
+• Game update version 5.7.0
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until Mar. 13, 12AM local time to start the event! 
+
+Event ends on March 19th, 11:59PM in your local timezone! [/I]
+
+Other Improvements:
+• Improved hints for finding the dough, inviting the bears, and freezing the dough in Chapter 5
+• Crash issues, translation fixes and optimization
+
+Currently working on:
+• Achievements issue - existing achievements have been checked, tested and confirmed. Please see the list here: https://store.steampowered.com/news/app/770810/view/3900744810066487821?l=english
+
+- For achievements that are not on this list, they have yet to be added on the Steam platform as our team is facing a bit of trouble Id-ing, confirming and checking the newer achievements on the MyPad, namely ones from chapters 2,3,4 and 5 as well as "stacking" achievements with roman numeral numbers next to the name. We will aim to add about 100 of these achievements on Steam by summer, 2024.
+ 
+ Please contact us through the 'Help/Support' button in your game for any issues!
+
+
+
+
+=== 66 2024-03-06 Women's Day Mini Event (3/5 - 3/11) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5679673637649624357
+Women's Day Mini Event (3/5 - 3/11)
+ 
+Get to know an aspiring software engineer during this empowering time of year, complete the quests and collect all the special decors!
+
+Sneak Peek:
+• A new character, Simone!
+• 8+ New, limited time decorations!
+• 2 New premium items!
+• Limited time event quests!
+
+In order to participate, you need:
+• Game update version 5.6.0
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until Mar. 5, 12AM local time to start the event! 
+
+Event ends on March 11th, 11:59PM in your local timezone! 
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please email pizza@tapblaze.com for any issues!
+
+
+
+
+=== 67 2024-02-13 New Carnival Decorations (2/13 - 2/19) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5589599109281624112
+New Carnival Decorations  (2/13 - 2/19)
+ 
+Ready to dance the night away in your festive costume? Come adorn your own pizza Carnival!
+
+In order to participate, you need:
+• Game update version 5.5.3
+• Game data past Day 8 
+• Android, iOS, Amazon or Steam device above Android 6/ iOS 13 
+• Stable internet during gameplay 
+• Patience until Feb 13, 12AM local time to start the event! 
+
+Decoration Drop ends on February 19th, 11:59PM in your local timezone! 
+
+Version 5.3.3 Release Note:
+• New Carnival Decorations  (2/13 - 2/19)
+• New Golden Animal decorations (2/9 - 2/15)
+ 
+ Please email pizza@tapblaze.com for any issues!
+
+
+=== 68 2024-01-23 Valentine's Day: Happily Ever After Event (2/7 - 2/20) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5510784213114589696
+Happily Ever After Event (2/7 - 2/20)
+ 
+Join us for a very special Valentine's Day story. Enjoy the new quests and special decor as well!
+
+Here is a sneak peek:
+
+[*] 9 new and returning Valentine's Day characters!
+[*] New major story with Flora and Kevin!
+[*] 80+ New and returning Valentine's Day decorations!
+[*] New Star Rewards system for event rewards!
+[*] New cut-scenes!
+[*] New PNNs, quests, achievements and more!
+
+
+In order to participate, you need:
+
+[*] Game update version 5.5.0 (version update coming in 2 weeks!)
+[*] Game data past Day 8
+[*] Stable internet during gameplay 
+[*] Patience until Feb. 7th, 12AM local time to start the event! 
+
+
+Event ends on February 20, 11:59PM in your local timezone! 
+ 
+ Please email pizza@tapblaze.com for any issues!
+
+
+
+
+=== 69 2023-12-22 Steam Achievement Fixes/ Clarifications! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5410576585135209654
+Hello Steam Ovenists!
+
+A lot of players have been asking us to fix or check our achievements, so we went through each of them we were asked about, then tested and checked if they fully work. Two achievements were bugged so those were fixed as well!
+
+Please see here for fixes/ requirements/ clarifications on frequently asked achievements.
+
+Achievements We Looked Into:
+
+[*] "Pizza!" - Make 50 pizzas.  Achievable if player makes 50 pizzas accumulated from all game days played so far. 
+[*] "You're A Business!" - Earn $500.  Achievable if player earns at least $500 Pizza Funds in profit accumulated from all game days played so far. 
+[*] "Tip Top Shop" - Unlock all currently released upgrades.  Achievable if player unlocked every single upgrade in the 'Upgrades' tab from Chapters 1-5. 
+[*] "Toppings for Days" - Unlock all currently released toppings.  Achievable if player unlocked every topping in the 'Toppings' tab and Figs, Zucchini & Artichokes from Chapters 1-5. 
+[*] "You Tried" - Close shop on Day 1.  Hidden achievement. Achievable if player has gone bankrupt (Pizza Funds need to be a negative) on Day 1. Probably very hard to go bankrupt if any pizzas made. 
+[*] "Bear Buddy" - Befriend the bear hobo.  Hidden achievement. Achievable if player has fed pizza to the bear buddy hobo 6 times by Day 20. Unavailable if player didn't feed hobo or refused hobo even once before Day 20. 
+[*] "Consistent, Yet Intense" - Get a 5 star critic review.  Hidden achievement. 2 chances - one on Day 7 and another on Day 13 in Chapter 1. 
+Achievable if player has fed the TV personality critic a satisfactory pepperoni pizza scoring higher than 80% during chapter 1. Achievement given as soon as pizza is handed to the critic - no need to see reviews/ interview section. 
+[*] "Smells of Skunk" - Get a 1 star critic review.  Hidden achievement. 2 chances - one on Day 7 and another on Day 13 in Chapter 1. 
+Achievable if player has fed the TV personality critic an unsatisfactory pepperoni pizza scoring lower than 20% during chapter 1. Achievement given as soon as pizza is handed to the critic - no need to see reviews/ interview section.
+[*] "Have a Heart, Buddy" - Feed both hobos.  Hidden achievement. Achievable if player has fed at least 1 pizza to each of the two homeless men in Chapter 1. 
+Bear buddy hobo must be fed before reaching Day 20. Rufus Goldworthy hobo must be fed before the end of chapter 1. 
+Both homeless men come back just once if the player has refused them pizza at any time. Unavailable if player fed only one hobo or didn't feed any hobos. 
+[*] [BUGGED] "Good Service" - Fixed with 5.3.2. Serve 8 customers in one day.  Achievable if player serves at least 8 customers (not counting refunds) in a single game day. 
+[*] [BUGGED] "Za" - Fixed with 5.3.2. Make 25 blank pizzas.  Hidden achievement. Achievable if player served at least 25 "blank" pizzas - meaning flatbread made of just dough with nothing on it - accumulated from all game days played so far. Achievement does not exist as a MyPad achievement, just as a hidden Steam achievement. 
+[*] "The Saucemaker" - Help the daters.  Hidden achievement. Achievable if player successfully, without refund, makes all 4 unique "dating" orders that appear randomly  as a regular order. This one takes longer as it relies on luck of random order generation.
+Orders:
+"Onion pizza, please. I'm going on a date."
+"I need an onion and anchovy pizza to ruin this date."
+"I need an onion and anchovy pizza to make this date memorable."
+"I need a pineapple pizza to see which side of the debate my date is on."
+ 
+[*] "Deep Dish Intimidation" - Ignore the Deep Dish Gang.  Hidden achievement. Achievable if player has refused all 3 pizza request from the robber in Chapter 2. Unavailable if player didn't reject all times during Chapter 2. 
+Any other encounters with the robber outside of Chapter 2 are not counted. Interactions with the Robber as Flash in Chapter 5 does not count. 
+
+
+We hope this guide helps to clear some misunderstandings and confusions! Thank you :)
+
+=== 70 2023-12-12 Winter Festival [Dec 21 - Jan 3] https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5395938616813723754
+Winter Festival (12/21-1/3)
+ 
+The North Pole Express is in town! Get ready to make pizzas for Jingles the Elf and his winter friends this holiday season!
+ 
+ Here's a sneak peek:
+ • Brand new holiday animal friends!
+ • New winter orders, return of Jingles and new story!
+ • New Animal Hearts Poll feature!
+ • 50+ Winter themed decorations!
+ • 4 NEW Animated decors with the 'Jolly Holiday Set' premium bundle!
+ 
+ Ver. 5.3.0 Release Note: Winter Festival (12/21-1/3)
+
+New:
+• Limited time animal characters, decorations and story! (12/21-1/3)
+• New holiday orders + animal orders! (12/21-1/3)
+• New exclusive event rewards! (12/21-1/3)
+• Limited time animated premium decorations! (12/21-1/3)
+
+Other:
+• Crash issues, translation fixes and optimization
+ 
+ Please email pizza@tapblaze.com for any issues!
+
+
+
+=== 71 2023-12-11 Wooden Decorations Are Back For Winter! [Dec 12-18] https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5395938616810149777
+🪵Wooden Decors Are Back!!🪵
+[Dec 12 - 18, 2023]
+
+Wooden decorations return December 12th to 18th, 11:59PM local time. Make your kitchen elegant and natural!
+
+Requirments:
+🌲 Version 5.2.4 (Steam 5.2.4) or higher
+🌲 An android, iOS, Steam or Amazon device 
+🌲 (if mobile) System version above iOS 13/ Android 5
+🌲 Stable internet
+🌲 Game data past Day 3
+
+Show off your kitchen style to our team! What should be the next kitchen style to release?🍕
+
+
+
+
+=== 72 2023-11-21 Nominate Good Pizza, Great Pizza for 'Sit Back and Relax'! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5382426458970776076
+Nominate Good Pizza, Great Pizza for 'Sit Back and Relax'
+
+Steam Award Nomination for this year has opened! Out of all 11 categories, it would be our pizza dream-come-true moment to win the crown for 'Sit Back and Relax'!
+
+From our Early Access in 2018 to now, Good Pizza, Great Pizza has been ever evolving with continued updates to the game, new seasonal events and new features! Let's show Steam what Ovenists are made of and celebrate the end of the year with a bang!
+
+Thank you for sticking by our game and development team like perfectly baked cheese on top of saucy dough. We have been working on something for Steam to release in the near future :) Stay tuned!
+
+
+
+
+
+=== 73 2023-11-13 Pumpkin Pizza Palooza: 11/14-11/27! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5302486388013680568
+Pumpkin Pizza Palooza: 11/14-11/27!
+ 
+ Spread some kindness this season and help Jack O'Lanter promote his pumpkin patch on Pizzagram!
+ 
+ Here's a sneak peek:
+ • Brand new autumn decorations!
+ • New limited time pumpkin topping!
+ • New story with new orders!
+ • New and returning characters!
+ • 4 Animated decors with the 'Pumpkin Delight Set' premium DLC
+ • 2022 autumn decorations with ""Rustic Retreat Set"" and ""Countryside Charm Set"" DLC
+
+
+
+
+ Ver. 5.2.0 Release Note: Pumpkin Pizza Palooza (11/14-11/27)
+ 
+
+ New:
+ Limited time decorations and story! (11/14-11/27)
+ Limited time pumpkin topping! (11/14-11/27)
+ Limited time new and returning characters! (11/14-11/27)
+ New autumn orders! (11/14-11/27)
+ **Pumpkin topping will disappear after the event ends on 11/27/23. It is not available to obtain as a permanent ingredient.
+
+ Improved:
+ Crash issues, translation fixes and optimization
+ Steam achievement sync error
+ 
+
+ Please email pizza@tapblaze.com for any issues!
+
+
+
+
+=== 74 2023-10-27 ⭐Go For The Gold!⭐ [Nov 3 - 9] https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5229301621581342249
+Gold Decoration Drop: 11/3 - 11/9!
+
+Check out the shop for our special gilded decorations, now available for a limited time.
+
+Here's a sneak peek:
+🏅 NEW vase, chandelier, tables, wall and tip jar! 
+🏅 Returning past gold decorations!
+🏅 Full gold shop set!
+🏅 Full gold kitchen set!
+
+Requirements:
+🌟 Event update version (TBA next week)
+🌟 Stable internet
+🌟 Game data past Day 3
+
+Please email pizza@tapblaze.com for any issues!
+Come by to drip in GOLD 😤💖
+
+
+
+
+=== 75 2023-10-10 Monster Mash: Halloween Event 10/19 - 11/1! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5220292521199708874
+Monster Mash: Halloween Event 10/19 - 11/1!
+
+It’s time to sink your teeth into our Halloween event! Dracula’s Monster Mash is here, and he’s going to need an ovenist to make sure his guests have a bloody good time!
+
+Here's a sneak peek:
+
+[*] Brand new decorations!
+[*] Access to Dracula's castle!
+[*] Returning story with new orders!
+[*] Special Halloween characters!
+[*] 4 Animated decors with the 'Spooky Bite Set' premium DLC
+[*] 2022 Halloween decorations with "Mysterious Antiques Set" and "Bewitched Garden Set" DLC
+
+
+Ver. 5.1.0 Release Note: Monster Mash Event (10/19 - 11/1)
+
+New:
+
+[*] Limited time decorations and story! (10/19 - 11/1)
+[*] Limited time Dracula's Castle entry! (10/19 - 11/1)
+[*] Limited time new characters! (10/19 - 11/1)
+[*] New Halloween orders! (10/19 - 11/1)
+
+
+Bug Fix:
+
+[*] Crash issues, translation fixes and optimization
+[*] Steam achievement sync error
+
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+
+
+
+=== 76 2023-09-11 CHAPTER 5 COMING SEPT 14TH! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5159491482924483342
+CHAPTER 5 IS (almost) HERE! 
+
+
+
+Version 5.0.0 Release Notes: Chapter 5
+
+Hello Ovenists!
+
+Ready to venture to a new chapter and solve the mystery across the street?
+Chapter 5 is releasing in just a few days, so hold tight!
+
+
+
+New:
+
+[*] Chapter 5
+ - new story, characters, BGM, ingredients and decorations!
+[*] 4 new scenes to explore!
+[*] New Collection app!
+[*] New achievements and quests!
+[*] New garden ingredients and BakedIn friends!
+[*] Animated cutscenes!
+
+
+Bug Fix:
+
+[*] Crash issues, translation fixes and optimization
+
+
+Additional CH 5 decoration DLCs will also be live Sept.13, 2023!
+
+
+
+Please email the GPGP support team using the 'Help/Support' button in your settings for any issues - Please include a video of the issue and your TapBlaze ID!
+
+=== 77 2023-09-06 Version 1.28.0: Marble Kitchen Set! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5141476355680188130
+New! 🤍MARBLE Kitchen Decorations🤍 are coming on ver. 1.28.0!
+
+The drop happens from Sept 7th, 12AM to Sept 13th, 2023, 11:59PM in your local timezone.
+
+Version 1.28.0 Release Note
+New:
+
+[*] Marble Kitchen Decorations (9/7-13)
+✨️ topping bins, dough container, trashcan, cutter, pizza board, boxing board, cutting board, counter
+
+Improvements:
+
+[*] New merch pop up has been added with T-shirts, keychains and stickers!
+
+
+DROP REQUIREMENTS
+🤍 Version 4.28.0 (Steam 1.28.0)
+🤍 A Steam, Android, iOS or Amazon device above Android 5/ iOS 13
+🤍 Stable internet
+🤍 Game data past Day 3
+
+
+
+
+
+
+=== 78 2023-07-24 Chapter 5: COMING SOON Sept, 2023!! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5124584051985927132
+The announcement you've been waiting for..
+
+🎉🎉CHAPTER 5 is coming September 2023!🎉🎉
+
+TEASER: https://youtube.com/shorts/mL_7h5UiovI?feature=share
+For more info regarding new features, teasers, and specific dates, keep an eye on our socials 👀
+
+ TIKTOK: @goodpizzagame
+ INSTAGRAM: @goodpizzagame
+ REDDIT: https://www.reddit.com/r/GoodPizzaGreatPizza/
+ DISCORD: https://discord.gg/2YZD2WY3
+ FACEBOOK: https://www.facebook.com/goodpizzagreatpizza
+ TWITTER: @goodpizzagame
+
+Are you ready for your next challenge? 🍕❤️‍🔥
+
+
+
+
+
+
+
+
+=== 79 2023-07-05 Version 1.26.2: Bonfyre Fest Fix Is OUT NOW! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5124582150154262404
+Ver 1.26.1 Fix
+
+[*] Fixed minor plant harvest graphic issue - harvest stage skipping forward
+
+
+Ver 1.26.2 Fix
+
+[*] ✨️Garden tutorial/ entrance crash is fixed.
+[*] ✨️Korean translation crash issue has been fixed.
+[*] Auto activation for Gold Oven skin if player had Speedy Oven purchased before ver. 4.26.0 is now enabled.
+[*] Missing plant names for Ch1 plants have been added
+[*] Typos for Italian and Spanish fixed.
+
+
+=== 80 2023-06-30 🏖Bonfyre Fest🏖 Event: 7/6 - 7/19! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5124582150135982760
+Bonfyre Fest Event: 7/6 - 7/19!
+
+Steve has an annual beach bum blowout: Bonfyre Fest! It’s the biggest rager of the year for the surfing crowd and you're invited.. as a chef!
+
+Event begins 7/6, 12AM local time and ends 7/19, 11:59PM local time. Event version 1.26.0 starts upload this Monday, July 3rd, 2023 PDT.
+
+Here's a sneak peek:
+
+[*] Summer Event story and food truck!
+[*] Avocado and other new plants!
+[*] 20+ New decorations!
+[*] 5 Animated decors with the 'Summer Slice Set' DLC
+[*] Quest rewards!
+[*] 4th garden bed!
+
+
+Ver. 1.26.0 Release Note: 🏖Bonfyre Fest Event🏖 (7/6 - 7/19)
+
+New:
+🏖 Bonfyre Fest (7/6 - 7/19, 11:59PM local time) 
+- 2 new Hawaiian characters + Renewed summer story
+🏖 Garden available for players in chapters 1,2 and 3 during the event (7/6 - 7/19)
+🏖 Avocado plant/ topping returns
+- Players in ch. 1,2, or 3 must finish the event quests to have avocado seeds available when they reach chapter 4.
+- Players in chapter 4 or above must finish the event quests to have avocado seeds permanently available. 
+🏖 New plants: olive, onion and bell pepper (unrelated to event quests)
+- Players in ch. 1,2, or 3 can grow them, but any leftover seeds will disappear and convert to Pizza Funds at the end of the event unless player unlocks garden in chapter 4 during the event. 
+- Players in chapter 4 or above can keep the unused seeds and continue to use them.
+🏖 New permanent Green Thumb upgrade for chapter 4 and above - upgrade generates free fertilizer in return for plant harvest
+🏖 7 new shop decors, 7 new garden decors, 1 new oven decor, all previous summer decors return.
+🏖 5 animated premium item DLC: Soda Mascot, Pool Glass Tile, Teddy Baywatch, Splashy Cove, Tiki Bird Fence
+
+Improved:
+🛠️Achievements
+- Consistency progression error fixed
+- ZA Facts - clarified players must watch different Za Facts to increase achievement points
+🛠️CH 4 repeated PNN only shows once
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+
+
+
+=== 81 2023-06-13 Ver.1.25.1 Patch Is OUT NOW! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5129083846358537929
+Need a fix on ver 1.25.0? Here is Patch 1.25.1 with new contents and fixes!✨️🔨
+
+P.S. The Gold Decoration Re-run is still going strong until June 18, 11:59PM local time.
+
+✨️Ver. 1.25.1 Release Notes✨️
+
+NEW
+✨️ New Decor Category system - One big category splits into small categories!
+✨️ Pesto story available permanently - Pesto and Tomato twin brothers summer story from Summer Event 2020 is back!
+✨️ Jamison character - GPGP community’s Character Contest winner’s character
+- Jami has an introduction
+- 3 consecutive orders across 3 days + specialized reactions.
+- Returns as regular customer after special orders are achieved.
+✨️ Artist Hat added for all top 5 front runners from GPGP community Character Contest 2023!
+✨️ Gold Vase - added for Gold event (available 6/12 - 6/18)
+
+IMPROVEMENTS
+⭐️ Steam crash during game launch is fixed
+⭐️ Removed 1st tutorial cutter blocking players from advancing
+⭐️ Ad Tickets now available for iOS players
+⭐️ Achievement Workaholic now showing current login streak
+⭐️ Children’s Day garden tree image updated
+
+thank you!!
+
+
+
+=== 82 2023-06-13 🌼Gold Decoration Re-Run🌼 on ver. 1.25.0! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5129083846355344070
+🌼Gold Decoration Re-Run🌼 is coming on ver. 4.25.0 (Steam 1.25.0)!
+
+Re-run is happening from June 12, 12AM to June 18, 2023, 11:59PM in your local timezone.
+
+✨️Gold Decoration Re-run (6/12 - 6/18)✨️
+✨️ topping bins, dough container, trashcan, warmer, vase, pot, mypad skin, lucky cat, counter, floor, doorframe, register, cutter.
+
+REQUIREMENTS
+💛 Version 4.25.0 (Steam 1.25.0)
+💛 An Android, iOS or Amazon device above Android 5/ iOS 13
+💛 Stable internet
+💛 Game data past Day 3
+
+
+=== 83 2023-05-26 Ver. 1.25.0: 🚀 Little Ovenists Event! 🚀 (5/30 - 6/5)! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5151600576593150330
+Ver. 1.25.0: 🚀 Little Ovenists Event! 🚀!
+Ready to make your childhood dreams come true? The Little Ovenist event will leave people of all ages wishing to visit your shop!
+
+🚀This update brings:🚀
+
+New:
+
+[*] (5/30 - 6/5) Limited time quests and new decorations!
+[*] (5/30 - 6/5) More children visit your shop!
+[*] NEW DLC: Space Race Set
+
+
+Improvements:
+
+[*] Minor issues and optimizations, crash fixes.
+
+
+🌸REQUIREMENTS🌸
+
+[*] Version (Steam 1.25.0) (Starting upload 5/30 PDT)
+[*] Stable internet
+[*] Game data past Day 3
+[*] Patience until May 30th, 12AM local time!
+
+
+PLEASE NOTE: The event will not start until May 30th, 12AM even with the event version 1.25.0!
+Event ends June 5th, 2023, 11:59PM local time.
+
+
+
+
+=== 84 2023-05-03 Ver. 1.24.0: 🌷Mother's Day Event🌷 (5/10 - 5/23)! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5138087875077129904
+Ver. 1.24.0: 🌷Mother’s Day Event🌷!
+Ever wonder where Alicante got his personality from? Find out through playing the event story!
+
+💐This update brings:💐
+
+New:
+
+[*] Limited time Mother’s Day story, quest and new decorations (5/10 ~ 5/23)
+[*] NEW Timeline App (renewed Story App system)
+- Tracks progress of each chapter and new event stories.
+[*] NEW Reject Tickets (New, trial run feature only available as a reward from the event. Tickets will stay after event if not used)
+- Gives player ability to reject customer orders once ticket is used.
+- Access through down arrow button during dialogue
+[*] NEW DLCs
+- Mother's Day 2020. 2021. 2022. 2022 Garden and 2023 Premium
+
+
+Improvements:
+
+[*] Added camera spot to MyPad skins
+[*] MyPad wifi signal looks stronger
+[*] Day end neon sign animation improved
+[*] Oats causing BakedIn to be stuck issue fixed
+
+
+🌸REQUIREMENTS🌸
+
+[*] Version (Steam 1.24.0) (Starting upload 5/8 PDT)
+[*] Stable internet
+[*] Game data past Day 3
+[*] Patience until May 10th, 12AM local time!
+
+
+PLEASE NOTE: The event will not start until May 10th, 12AM even with the event version 1.24.0!
+Event ends May 23rd, 2023, 11:59PM local time.
+
+
+
+=== 85 2023-04-27 Surprise! Wooden Decorations Are Back 4/28 - 5/4! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5133583642651738536
+🪵 Surprise Wooden Decoration Drop!🪵 (4/28-5/4)
+
+Wooden decorations return April 28th - May 4th. Catch these rare kitchen decorations starting April 28, 12AM local time!
+
+Requirments:
+🌳 Steam game version 1.22.0 or higher
+🌳 Stable internet
+🌳 Game data past Day 3
+
+Please take note that the decoration re-run will not start until 12AM local time on April 28th even with version 4.22.0!
+
+
+
+
+=== 86 2023-04-20 Earth Day Decoration Drop! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5133583099796355970
+Earth Day Decorations Are HERE: April 20 - 26!
+
+
+
+Ver. 1.23.0: Earth Day Decoration Drop!
+
+Spreading pizza sauce and awareness on endangered species and sustainability! Event ends on April 26, 11:59PM local time.
+
+This update brings:
+
+[*] Limited time quest and new Earth Day decorations (4/20 - 4/26)
+[*] Limited time premium animated decoration release (4/20 - 4/26)
+[*] Past and premium decoration bundle DLCs for Earth Day!
+[*] DLCS: 2021, 2022, 2022 Garden and 2023 Premium sets!
+
+
+Bug Fix:
+Minor issues and optimizations, crash fixes.
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+
+
+
+
+
+
+=== 87 2023-03-29 Ver. 1.22.0: 🪺NEW Bunny Basket Event!🪺 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5143714207945325677
+Ver. 1.22.0: 🪺NEW Bunny Basket Event!🪺
+
+Feel the rush of an egg hunt while baking pizzas this April 4th, 12AM PDT!
+
+Oats seems to be having a big egg problem. Can you help her while keeping your title as a Master Ovenist?
+
+This update brings:
+🌸 Limited time Bunny Baskets event, quest and new decorations (4/4 - 4/17)
+🌸 NEW egg hunt feature in Oat’s home! (4/4 - 4/17)
+🌸 Fixed BakedIn crash issues
+🌸 Minor issues and optimizations, crash fixes.
+
+REQUIREMENTS
+🐰 Version 1.22.0 (Starting upload this weekend)
+🐰 Stable internet
+🐰 Game data past Day 3
+🐰 Patience until Apr.4th, 12AM PDT!
+
+PLEASE NOTE: The event will not start until April 4th, 12AM even with the event version 4.22.0!
+Event ends April 17th, 2023, 11:59PM local time.
+
+We'll see you at the hunt! 🏹🪺
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+
+=== 88 2023-03-14 An Exclusive Sneak Peek! 👀 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5125698536848177174
+
+Hint:  📘5️⃣
+
+=== 89 2023-03-13 New St.Patrick's Event Is Coming March 14th! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5070528810307670608
+Ver. 1.21.0: St.Patrick's Day Decorations Are Here!
+
+Ready to catch some lucky green charms? See what our leprechaun friends brought this year as your shop decorations!
+
+This update brings:
+• Limited time St.Patrick's Day decorations (3/15-3/21)
+• Past and premium St. Patrick's Day decoration DLCs (3/15-3/21)
+• Charming Topping Skin DLC!
+
+Other:
+Fixed minor bugs, localization and crash issues.
+
+Please email pizza@tapblaze.com for any issues!
+
+REQUIREMENTS
+- Version Steam 1.21.0
+- Stable internet
+- Game data past Day 3
+- Patience until Mar. 14, 5PM PST!
+
+PLEASE NOTE: The event will not start until March 14, 5PM PST even with the event version 1.21.0!
+
+Event ends March 21st, 2023, 11:59PM PST.
+Please press 'Contact' in-game for any issues!
+
+
+
+
+
+
+
+=== 90 2023-03-06 NEW Pizza Pass Event Is Coming! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5070528176578149506
+Our very first month-long 🎫 PizzaPass Event 🎫 starts on March 7th!
+
+Anyone past game day 3 is available to play, with optional, upgradable passes that enable more rewards and a faster event progression!
+
+The Event Includes:
+🎟 A new story!
+🎟 A new ingredient!
+🎟 New decorations!
+🎟 Many rewards!
+🎟 New Pizza Pass Event system!
+
+Pass Event System:
+• Any player past Day 3 can play the event. Normal pass is in blue, and player must finish the event to gain permanent truffle supply.
+• Purchasing a Chef Pass enables extra currency rewards, premium decorations, and permanent truffle supply + auto buddy immediately.
+• Purchasing a Pass Upgrade will grant any player +100 Pizza Badges to quickly level up and advance through the event, but do not come with Chef Pass rewards.
+• Purchasing a Master Pass DLC Bundle enables Chef Pass perks and +100 Pizza Badges (Pass Upgrade). It is a DLC bundle of: Chef Pass DLC and Pass Upgrade DLC.
+
+🍕REQUIREMENTS🍕
+🎟 Steam game version 1.20.0 (uploading Monday, March 6, 2023 PST)
+🎟 Stable internet during your play
+🎟 Game data past Day 3
+🎟 Patience until event begins on March 7, 5PM PST!
+
+PLEASE NOTE: Event will not begin until March 7, 5PM PST even with the event game version 1.20.0!
+Event is a month long and will end on April 6, 2023, 11:59PM PST.
+
+See you there! 👋
+
+
+
+=== 91 2023-02-24 Version 1.19.2: ZEN MODE is HERE! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5059268543361725626
+Ver 1.19.2(228): ZEN MODE!
+
+The promised and awaited "ZEN MODE" is now LIVE on Steam with version 1.19.2(228)!
+
+The mode INCLUDES:
+- Never-ending pizza making!
+- A point system: Each pizza is given a point from 0-100 depending on how perfect they are. 
+- High score: Your highest pizza score from all Zen Mode sessions are kept for you to beat! (and flaunt!)
+
+REQUIREMENTS:
+- Finish Day 22 to unlock Zen Mode in your title-screen!
+- You must be in Chapter 2 or higher to unlock Zen Mode. 
+- Download update version 1.19.2 (228) to access it.
+- Zen Mode is not an event and is a permanent, exclusive mode added to the Steam game.
+
+The mode EXCLUDES:
+- Happy Meter countdown
+- Day count
+- Spending pizza funds and gems for orders, oven and auto-complete (MegaByte)
+
+Ver 1.19.2(228): ZEN MODE Release Note:
+
+New;
+- Zen Mode (permanent!)
+
+Improvements:
+- Default tip jar always empty issue has been fixed.
+- Data loss from logging out of TapBlaze ID > Playing the game > saved guest data > close game has ben improved
+- BakedIn notification always showing issue has been fixed.
+- Links opening two browser pages have been fixed.
+
+Try out our new Steam exclusive Zen Mode now and post your best scores!
+
+
+
+
+=== 92 2023-02-17 Carnival Bug Fix Patch 1.19.1(223) Is LIVE! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5059268099241641898
+🐛 Bug Fix Patch 1.19.1(223) Is LIVE!🐛
+
+Please check your Steam library to manually download the update 1.19.1(223) for the following fixes.
+
+FIXED:
+🧁 Game crash bug: Game crashes when attempting to open it, gets stuck at the orange 'TapBlaze' screen, randomly quits in the beginning of the game
+- With the fix 1.19.1(223), game should launch smoothly without glitches, freezes or crashes.
+🧁 Event quest progression bug: Event quests appearing as 'completed' or progressed when player has not completed or started them, no rewards given for quests marked 'complete'
+- with the fix, affected players can claim previously "completed" quest rewards without redoing the quests.
+🧁 Lovely Bunny Tip Jar fix: equipping it didn't show the animation of tips increasing. 
+- With the fix, increasing tip animation shows
+🧁 Carnival Event Time fix: Carnival pop up in the game’s title screen said something impossible like "367 days left!"
+- It has been fixed to display the accurate time.
+
+The Carnival decoration release still ends at 2/21/2023, 11:59PM PST. Catch the decorations before they're gone!
+
+=== 93 2023-02-08 Ver. 1.19.0: Celebrate Love And The Maximal Life! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5036749277226549726
+Ver. 1.19.0: Celebrate Love And The Maximal Life!
+Valentine's Day Event and Carnival decoration drop are coming! 
+
+Kick off your February with the Valentine's Day event and finish with a grand Rio carnival BANG!
+
+💝Valentine’s Day Event💝 (2/8, 12AM to 2/14, 11:59PM local time):
+
+[*] Help prepare a proposal with Kevin!
+[*] New story in Story App, 10 new, 2023 Valentine's Day decorations:
+- Tiffany Glass Frame, Hanging Flower Vine, Mint Floral Wall, Berry Checkers, Floral Round Table, Table Bud Vase, Giant Tulip, Lovely Bunny Tip Jar, Terracotta Pot, Bucket of Flowers.
+[*] 5 purchasable DLCs (live Feb.8, 10AM PST):
+- Blooming Mascot - 2023 Valentine's mascot skin
+- Romantic Topping Skins - 2023 Valentine's topping skins
+- I Love Pizza Set - 2019 decor set
+- Pizza My Heart Set - 2020 decor set
+- Slice Of Valentine Set - 2021 decor set
+[*] Valentine's Event ENDS February 14, 11:59PM local time
+
+
+🪘Carnival Decoration Release 🪘(2/15, 12AM to 2/21, 11:59PM local time):
+
+[*] 10 new carnival decorations:
+- Festival Mural Wall, Carnival Confetti, Drum Table Set, Carnival Party Frame, Carnival Balloon Floats, Table Colorful Feathers, Samba Solo Stage, Carnival Stand Register, Extravagant Rio Case, Cupcake Carousel.
+[*] Decoration release ends February 21st, 11:59PM local time
+
+
+Ver. 1.19.0 Release Note: V-Day (2/8 - 2/14) & Carnival (2/15 - 2/21)
+
+New:
+
+[*] Limited time V-day story and quests (2/8 - 2/14)
+[*] Limited time V-day decorations (2/8 - 2/14)
+[*] Limited time Carnival decorations (2/15 - 2/21)
+[*] Limited time free pepperoni hearts (until 2/14, 11:59PM unless purchased through DLC)
+
+
+Bug Fix:
+
+[*] Fixed Alicante animation frame jumping issue during first game launch
+[*] Added back a few native achievements available: Za, Smells of Skunk, and Consistent Yet Intense
+[*] Crash fix Minor issues and optimization
+
+
+Please email pizza@tapblaze.com for any issues!
+
+5 DLCs Released Feb.8, 10AM PST:
+
+
+
+
+
+
+
+=== 94 2023-01-20 Gold Collection 2023: A New Year Of Golden Crusts! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5035621474415354244
+Happy Golden New Year! Shiny decorations are here! (1/20-1/27)
+
+Grab a slice of luck with the new golden decors! Adorn your restaurant with glistening gold items and see your shop prosper with the elegance of a Water Rabbit in 2023!
+
+This update brings:
+• A Golden Rabbit statue to help you thrive!
+• re-run of gold decorations!
+• 5 new additions to the golden decoration family!
+
+Ver. 1.17.0  Release Note: A Golden New Year (1/20-1/27)
+
+New:
+• Limited time gold decoration release (1/20-1/27)
+
+Bug Fix:
+• Crash fix
+• Minor issues and optimization
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+=== 95 2023-01-06 Goodbye Early Access! Good Pizza Launches Officially On Steam Jan. 6, 2023! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5035620387692863292
+Goodbye Early Access!
+Thank you for cooking with us through thick and thin! Good Pizza, Great Pizza Steam is finally having it's official launch today, January 6, 2023 2PM PST!
+Thanks to everyone's support, we are finally leaving Early Access on Steam and officially launching as a Steam PC game. 
+
+This means more exclusive features and gifts on steam as well as a few changes to the gameplay:
+
+[*]All Early Access players will receive a $7.99 value DLC pack "Cyber Pizzeria Set". This only includes players that have purchased the game before January 6th, 2023 PST! All other players will have the DLC available for purchase at its regular price.
+[*]We are also working on a multi-save slot feature and zen mode for Steam in 2023.
+[*]Upon launch, we will fully utilize data back up systems through the Steam server.
+- This means upon official launch, we are discontinuing the TapBlaze ID transfers and syncs to and from mobile, amazon, tablet devices as GPGP Steam will be established as it's own entity (Days, currencies, achievements, items and other data will not sync or transfer).
+- From January 6, 2023, players are no longer able to sync or transfer game data between mobile and Steam game.
+- From January 6, 2023, players signed in to TapBlaze ID with an email on Steam were given a new TapBlaze ID which has a copy of their email TBID game data but is linked with their Steam ID only. Email TBID sign in has been completely removed from all Steam games.
+- From January 10, 2023, manual transfer support by the GPGP Support Team has been discontinued.
+[*]If you have any issues regarding the discontinuation, please email us at pizza@tapblaze.com with a screenshot of both your Steam game settings screen with your TapBlaze ID signed in.
+
+
+It has been an eye-opening experience coming on Steam to say the least. Learning what it truly means to develop a PC game, receiving helpful feedback on the core game and interacting with the community, we were able to better mature as a game and as a company.  The current game and our team still has miles to go, but thank you for coming on the journey and supporting us!
+
+
+Steam exclusive Cyber Pizzeria Set is now available for $7.99!
+
+
+=== 96 2022-12-21 Winter Festival Event (12/21/2022 - 1/3/2023) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5000716037439894490
+Winter Festival Event (12/21/2022 - 1/3/2023)
+
+There is nothing better than baking for the holidays. Say goodbye to the burnt pies of the past and say hello to your jolly buddy, Jingles! He'll help fill your new year with gifts and golden crusts!
+
+Take a peek of this year's gifts:
+• Return of the most adorably chic Santa's helper!
+• 25+ fresh, festive decorations!
+• Collect scrumptious candy and get rewarded!
+
+Ver. 1.17.0  Release Note: Winter Festival Event (12/21/2022 - 1/3/2023)
+
+New:
+
+Limited time Winter Festival event (12/21/2022 - 1/3/2023)
+Limited time Winter Festival decorations (12/21/2022 - 1/3/2023)
+NEW premium animated decorations! (12/21/2022 - 1/3/2023)
+Promo Code.. Will be announced 12/22, 12PM PST on our socials!
+
+Bug Fix:
+Crash fix
+Minor issues and optimization
+
+Please email pizza@tapblaze.com for any issues!
+
+
+=== 97 2022-12-21 Winter 2022 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5000716037438070881
+Winter 2022 Event is now live!
+
+=== 98 2022-12-12 Wooden Decorations Re-Run! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4980448574124387450
+Version 1.16.0 Release Notes:  Wooden Kitchen!
+
+
+New:
+• Limited time 🪵Wooden Kitchen🪵 decorations (12/9 - 12/15)
+ 
+Bug Fix:
+• Minor issues and optimization
+ 
+🪵Wooden decoration re-run starts December 9, 10AM PST.🪵
+
+ 
+To see the items available for purchase, you MUST have:
+
+🌳A device above iOS 13/Android 5 (or Steam)
+
+🌳Stable internet during your play
+
+🌳Game version 4.16.0
+
+🌳Game data past day 6
+
+🌳Patience and kindness until the limited items are fully live (December 9, 10AM PST)
+
+Please take note that the decoration re-run will not start until 10AM PST on December 9th even with version 4.16.0!
+
+
+
+=== 99 2022-11-29 GPGP Is Launching Officially On Steam! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4979322040010969489
+The TapBlaze Team is happy to announce ‘Good Pizza, Great Pizza’ in its final stages of leaving Early Access and launching officially on Steam.
+
+With 2 weeks before our official launch, we would like to inform a few important changes coming to the platform on 12/16/2022:
+
+• Hassle-free TapBlaze ID creation:
+You no longer have to use your email to sign up for a TapBlaze ID server back up. The game should automatically give you a TapBlaze ID and save a back-up file on our servers if you are signed in to a Steam ID.
+
+• Separation from mobile/ tablet version of GPGP:
+Steam is launching as a separate entity upon official launch. Gearing more effort towards bringing more exclusive DLCs, better balancing and PC optimizations, all saves, syncs and transfers will be available across Steam ONLY.
+Please let our support team know if you would like a transfer of your approximate game progress from mobile to Steam (Steam to mobile) before 12/14/2022, 11:59PM PST.
+
+• MORE Steam exclusive content are coming:
+Just like the Steam exclusive Cyber Pizzeria DLC, we will be developing new exclusive changes on the PC version: more DLCs, different economic balancing, discount deals and new features are coming starting 2023.
+
+We hope to further continue our journey in the world of PC gaming. Please stay tuned for more exciting content and changes to come!
+Thank you for your support.
+
+-TapBlaze Team
+
+P.S. Cyber Pizzeria DLC is gifted free of charge to all our Early Access players in appreciation for your support in our most unstable times! It will be sold separately for all other players after our official launch on 12/16/2022 and IS EXCLUSIVE ONLY ON STEAM. Please check the requirements to receive the gift under the announcement images below.
+
+
+
+
+
+
+
+
+The Cyber Pizzeria Set is gifted free of charge to all Early Access players that meet the following conditions:
+- You have purchased or received a gift of a copy of our game before 12/16/2022.
+- You are signed in through Steam Cloud in Good Pizza Great Pizza game settings
+- Check the night shop under 'Early Access' tab to see them all. Decorations are exclusive to Steam game only and does not transfer to any other platform. 
+
+
+
+
+=== 100 2022-11-23 Thankful Hearts: Autumn Event 11/23 - 11/29! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4836332027653033012
+Thankful Hearts: Autumn Event 11/23 - 11/29!
+
+To last the coldest season of the year, many thankful hearts have gathered in your pizzeria to share warmth. Stop by with a cup of hot cocoa and lend an ear to their heartwarming stories.
+
+Here is a little sneak peek:
+• Customers requesting your help to show thanks!
+• 20+ New cozy yet classy fall decorations!
+• New PNN and Story app!
+• Collectible rewards!
+
+Ver. 1.15.0 Release Note: Autumn Event (11/23 - 11/29)
+New:
+• Limited time Autumn event (11/23 - 11/29)
+• Limited time Autumn decorations (11/23 - 11/29)
+• NEW premium animated decorations! (11/23 - 11/29)
+Bug Fix:
+• Crash fix, fixed goat steward's voice issue
+• Minor issues and optimization
+Please email pizza@tapblaze.com for any issues!
+
+
+NEW DLCs!
+
+
+
+
+
+=== 101 2022-10-31 Update Notes for Oct 31 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4706851091188629736
+Added DLC links in night menu.
+
+=== 102 2022-10-07 Monster Mash: Halloween Event 10/25 - 11/7! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4613399405944467112
+Monster Mash: Halloween Event 10/25 - 11/7!
+
+For the 4th year in a row, Dracula has summoned you to his castle again to sling some pies for his freaky friends. Will you be able to tame their monstrous appetites and make this the most shockingly supreme Halloween ever?
+
+Here is what you need to prepare for:
+• Terrifying bat teleportations to Dracula's castle
+• Some NEW creepy comerades!
+• NEW and animated fa-boo-lous decorations! (Premium availble through DLC)
+• Haunting Halloween fun-facts!
+• Regular customers dressed up for the occasion!
+
+Ver. 1.12.0 Release Note: Halloween Event (10/25 - 11/7)
+
+New:
+• Limited time Halloween event (10/25 - 11/7)
+• Limited time Halloween decorations (10/25 - 11/7)
+• DLC discounts of old decors and a new premium sale! (10/25 - 11/7)
+
+Bug Fix:
+• Minor issues and optimization
+• Crash issues at the beginning of the day
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+Here are some idea sketches of our new additions! Make sure to check out the final version during the event!
+
+
+
+
+
+
+
+=== 103 2022-10-01 SURPRISE 3-Day Event: (10/2-10/7)! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4588629064115954152
+SURPRISE 3-Day Event: (10/2-10/7)!
+
+It's an announcement you never knew you needed.. A 3-DAY OVENIST CHALLENGE is headed your way, FAST.
+
+Release Note Ver.
+
+New:
+• Limited time short 3-day event (10/2-10/7): You've got 3 tasks, 72 hours and no time to waste. GO!
+• Character talk bubble skins: Want to give your customers a little ~class~? Check out the new 'Talk Bubble Skin' decorations!
+• Secret code - check your settings screen and keep an eye on our socials.. a secret something is coming!
+
+Improved:
+• Minor bugs and translation issues
+
+Please press 'Contact' in-game for more details!
+
+
+=== 104 2022-08-26 Version 1.9.1.0 Release Notes: NEW Social Feature! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4514316500007249233
+Avatar System Is HERE!
+Look out for the new update 1.9.1.0 releasing this weekend!
+
+Version 1.9.1.0 Release Notes:
+
+New:
+
+[*] Finish Chapter 4 to access avatars, friends and more!
+[*] New Night Menu Category for Vase
+
+
+Other:
+
+[*] Bug fixes and other improvements
+
+
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+
+
+=== 105 2022-08-16 Grand Pi Event Starts Aug. 17, 12AM GMT! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4607764924169506218
+This mode contains an all new competitive leaderboard mode with new exclusive ingredients only found in the Grand Pi event!
+
+Complete the sessions to earn a special decoration item and take the title as one of the best Ovenists in your region! Event ends on August 30th, 11:59PM GMT timezone.
+
+Ver. 1.9.0.1 (152) Release Note: Grand Pi Tournament!
+
+New:
+
+[*]NEW Unlock bed 3 after ch 4!
+[*]Competitive event mode! (8/17-30)
+[*]3 new limited time ingredients!
+[*]Limited time reward decorations!
+
+
+Improved:
+
+[*]Minor translation issues
+[*]Daily quest UI
+
+
+Please email pizza@tapblaze.com for any issues!
+
+=== 106 2022-06-30 Summer Event 2022 improvements :) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4474904295756854813
+Thank you for your patience and support. This is our Summer Event 2022 improvement update.
+
+=== 107 2022-06-16 Summer Event: Bonfyre Fest (6/22/22 - 7/5/22) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6214419130139761633
+Bonfyre Fest Event: 6/22 - 7/5!
+
+Steve has an annual beach bum blowout: Bonfyre Fest! It’s the biggest rager of the year for the surfing crowd and you're invited.. as a chef!
+
+Here's a sneak peek:
+• Brand new Summer Event story!
+• 15 New decorations!
+• Quest rewards!
+
+Ver. 1.8.0.0 Release Note: Bonfyre Fest Event (6/22 - 7/5)
+
+New:
+Limited time decorations (6/22 - 7/5)
+Limited time story quests (6/22 - 7/5)
+Event quest rewards (6/22 - 7/5)
+
+Improved:
+TapBlaze ID sync
+In app purchase sync
+
+Please email pizza@tapblaze.com for any issues!
+
+
+=== 108 2022-06-10 Version 1.7.4 Update https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4480532686352457186
+Fixes for data saving and vase upgrade issue.
+
+=== 109 2022-05-04 Mother's Day Event: 5/4 - 5/27! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4348799082187808082
+Mother's Day Event: 5/4 - 5/27!
+
+Mother's Day is around the corner. Seems our rival is not having an easy time! Event has been extended to end at 5/27, 11:59PM local time!
+
+Here's a sneak peek:
+• Brand new Mother's Day story!
+• 15 New decorations!
+• Quest rewards!
+
+Ver. 1.8.0.0 Release Note: Mother's Day Event (5/4 - 5/27)
+
+New:
+Limited time decorations (5/4 - 5/27)
+Limited time story quests (5/4 - 5/27)
+Event quest rewards (5/4 - 5/27)
+NEW Reject customer feature
+
+Improved:
+TapBlaze ID sync
+In app purchase sync
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+=== 110 2022-04-19 Earth Day Event: 4/20 - 4/26! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5493837466498275664
+Earth Day Event: 4/20 - 4/26!
+
+No Earth, No Pizza! Ready to celebrate our planet and keep your pizzeria eco-friendly?
+
+Here's a sneak peek:
+• 10 New decorations!
+• Quest rewards!
+
+Ver. 1.7.1.0 Release Note: Earth Day Event (4/20 - 4/26)
+
+New:
+Limited time decorations (4/20 - 4/26)
+Event Quest Rewards! (4/20 - 4/26)
+
+Improved:
+Added missing recipe book translations
+Minor Indonesian and German translation issues
+
+Bug Fix:
+Crash issues
+
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+
+=== 111 2022-03-12 St. Patrick's Day Event: 3/15 - 3/21! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5631194088563800587
+St. Patrick's Day Event: 3/15 - 3/21!
+
+We’re not leprechauns, but we bring some goodies from the end of the rainbow!
+
+Are you the life of the pizza paddy?
+Here's a sneak peek:
+• 12 Lucky New decorations!
+• Quest rewards!
+
+Ver. 1.7.0.0 Release Note: St. Patrick's Day Event (3/15 - 3/21)
+
+Event starts 🔔March 15, 12AM local time🔔 and ends March 21, 11:59PM local time so don't forget to claim your rewards!
+
+NEW:
+
+* St. Patrick’s Day event
+- New game icon
+- 12 New decors
+- New and temporary clover-shape bell peppers
+- Event reward quest popup (with info popup)
+- New Spring theme BGM
+* Downloadable Leprechaun Pal DLC
+
+Bug Fix:
+* Crash/ lag when accessing 'Achievements' App on MyPad
+*Data Error! Message pop up removed for bugged players
+
+Improvements:
+*Register, counter decoration items rescaled
+*Minor Indonesian and Russian translation fixes
+*Improved calculations for vegetable pizza order success rate
+
+Irish all Ovenists a jolly St.Patrick's!
+Please email pizza@tapblaze.com for any issues!
+
+
+
+=== 112 2022-02-15 Valentines Day Event 2022 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6154735015630392431
+Valentines Day event is now live!
+
+=== 113 2022-02-09 Valentine's Day Event: 2/14 - 2/27! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4235075565597047592
+Valentine's Day Event: 2/14 - 2/27!
+
+Roses are red, pepperonis are too. Here's a story event, all for you!
+
+Ready to fall in love? Here's a romantic sneak peek:
+• Return of our cheesiest couple and their new story!
+• 8+ Lovely New decorations!
+• New PNN segments!
+• Kiss-worthy quest rewards!
+
+Ver. 1.6.7.0 Release Note: Valentine's Day Event (2/14 - 2/27)
+
+New:
+Limited time Valentine's Day Story (2/14 - 2/27)
+Limited time V-day decorations (2/14 - 2/27)
+Event Quest Rewards! (2/14 - 2/27)
+
+Bug Fix:
+Ad bug fix
+Minor translation issues and optimization
+
+Please email pizza@tapblaze.com for any issues!
+
+
+=== 114 2021-12-22 Winter Festival https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4224938027296596594
+Winter Festival: Winter Event 12/22 - 1/4!
+
+Pizza is your express ticket to the “Nice” list! Santa is tired of the century-old cookies and milk. This year, try fresh hot pizzas for him and his helpers instead!
+
+Sneak peek into this year's pizza holiday:
+• Return of the most adorable Santa's helper in shades!
+• 20+ New festively frosty decorations!
+• New Story App progress!
+• Collectible daily rewards!
+• The biggest premium sale of the year!
+
+Ver. 1.6.5.0 Release Note: Winter Event (12/22 - 1/4)
+
+New:
+Limited time winter event (12/22 - 1/4)
+Limited time winter decorations (12/22 - 1/4)
+Daily winter rewards!
+
+Bug Fix:
+Crash fix
+Minor issues and optimization
+
+Please email pizza@tapblaze.com for any issues!
+
+
+
+=== 115 2021-11-23 Thankful Hearts Event! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4227187225811499366
+Thankful Hearts: Autumn Event 11/23 - 12/7!
+
+
+
+To last the coldest seasons of the year, thankful hearts have gathered in your pizzeria to share a bit of warmth. Come stop by with a hot cup of tea and lend an ear to their heartwarming stories.
+
+Here is a little sneak peek:
+• Returning characters and updates on their lives
+• New characters that need your pizza expertise!
+• 20+ New cozy yet classy fall decorations!
+• New PNN and Story app!
+• Collectible rewards!
+• A never-before-seen cameo..!
+
+Ver. 1.6.4.0 Release Note: Autumn Event (11/23 - 12/7)
+
+New:
+Limited time autumn event (11/23 - 12/7)
+Limited time autumn decorations (11/23 - 12/7)
+
+Bug Fix:
+Crash fix
+Minor issues and optimization
+
+Please email pizza@tapblaze.com for any issues!
+
+=== 116 2021-11-21 Autumn Event https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4227186657152886267
+It’s the time of year to give thanks for everything that’s important to you. Please enjoy a few stories that will help you get into the spirit of thankfulness!
+
+=== 117 2021-11-10 Gold Decors! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4186653626163248696
+Gold decor update is now live!
+
+=== 118 2021-10-26 Monster Mash: Halloween Event 10/25 - 11/7! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4103335143122137589
+Monster Mash: Halloween Event 10/25 - 11/7!
+
+
+
+Dracula has summoned you to his castle to make pizzas for his freaky friends. Will you be able to tame their monstrous appetites and make this the most shockingly satisfying Halloween ever?
+
+Here is what you need to prepare for:
+• Terrifying bat teleportations to Dracula's castle
+• Return of Drac's creepy comerades!
+• 20+ new fa-boo-lous decorations!
+• Haunting Halloween Fun-facts!
+• Regular customers dressed up for the occasion!
+• Collect delicious candy and earn reward each day you complete Monster Mash!
+
+Ver. 1.6.3.1 Release Note: Halloween Event (10/25 - 11/7)
+
+New:
+• Limited time Halloween event (10/25 - 11/7)
+• Limited time Halloween decorations (10/25 - 11/7)
+
+Bug Fix:
+• Fruity pig pizza bug
+• Achievements not stacking
+• Vending machine bug
+• Minor issues and optimization
+
+Please email pizza@tapblaze.com for any issues!
+
+=== 119 2021-10-25 Halloween Event 2021 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4103335143121006749
+Halloween Event Update
+
+=== 120 2021-09-10 Chapter 4 Has Arrived! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4020014731796719395
+Chapter 4: BDP Pizzeria! 
+
+
+
+Hello Ovenists!
+
+Some waited a month, some waited a year, others maybe longer...But chapter 4 is finally here!
+
+Thank you all for your pizza support and well wishes! For the past year and a half, our team has been working hard on a brand new chapter for the game. Chapter 4 is locked and loaded with improvements, new characters, a new feature, new ingredients and even a new language. Are you ready to embark on our spiciest chapter yet?
+
+
+
+Here is what you can expect in Chapter 4:
+
+[*] A world-famous pizza chain newly listed on the DoughJones, BDP Pizzeria!
+[*] New and familiar faces with a brand new story!
+[*] New plants to your improved garden!
+[*] More than 100 new orders and reactions!
+[*] Data based, statistically exact ‘Help!’ feature
+[*] New PNN and a very special segment!
+[*] New BGMs and character voices!
+[*] Upgraded recipe book!
+[*] Arabic localization!
+[*] Bug fixes and improvements!
+
+
+Version 1.6.0.0 Release Note
+
+New:
+
+[*] Chapter 4
+ - new story, characters, ingredients and decorations
+[*] New achievements
+[*] Permanent garden (with progression of chapter 4)
+
+
+Improvements:
+
+[*] Gardening mechanics
+[*] Additional SFX
+[*] Steam cloud now available with/without TapBlaze ID
+[*] Mobile <> Steam transfer available with TapBlaze ID
+
+
+Bug Fix:
+
+[*] Minor bug fix and optimization
+
+
+Here are some previews of what's to come in the chapter!
+
+New and Improved Garden!
+
+
+House Special Feature!
+
+
+Gadgets That May Be Worth The Gamble!
+
+
+Promotional Ads Feature For When Your Business Is In A Pinch!
+
+
+We hope you are enjoying the game and excited to meet our new chapter! Any feedback and bug reports are always welcome at pizza@tapblaze.com. Thank you again for supporting Good Pizza, Great Pizza!
+
+=== 121 2021-08-19 1.5.8.7 Update https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4022264629312029587
+Fixed Table Upgrade crash.
+
+=== 122 2021-08-11 1.5.8.6 Patch https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4040278393513063289
+* Fixed Gnome keep appearing issue.
+* Fixed lag for players on PC who have Arabic language selected.
+
+
+=== 123 2021-06-22 Steam Summer Sale (6/24 - 7/8) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4056035920074247165
+Hello future Ovenists!
+
+Ever wanted to play a pizzeria simulation game? Well, now you can experience ours for 35% off!
+
+
+
+Learn to manage, finance, cook and service our unique customers for a pizza and upgrade your shop! Also meet our special customers and listen to their stories for an exciting adventure!
+
+The Steam version has the following perks:
+
+[*] Best graphics available
+[*] No advertisements
+[*] Significantly different controls (mouse + hotkeys)
+[*] Easier to earn profit, but hardcore gameplay!
+
+
+What are you doing? Grab a slice of your Good Pizza, Great Pizza Steam now!
+
+=== 124 2021-06-17 Summer Event is coming NEXT WEEK! (6/25 - 7/8) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4056035920055756681
+Summer Event drops NEXT WEEK! (6/25 - 7/8)
+
+
+
+Would you let a gnome smell your pizza? 🍕
+
+SURPRISE OVENISTS!
+
+We are back with another event in just a week! And no, this is not chapter 4 - that's still coming this August!
+Are you ready to get your gardening game back on before hitting Chapter 4?
+
+🌞Well, our Summer Event is starting June 25th, 12:00AM local time with version 3.9.1!🌞
+
+To get under Gnomey's spell, please:
+• Be updated to version 1.5.8.1 once it arrives next week!
+• Play on stable internet!
+• Make sure you have enough storage!
+• Be on any mobile, Amazon or Steam device!
+
+Event, decoration and story drops exactly at 12AM June 25th, so don't miss out! 
+
+*Garden will be temporary for the event, but will return permanently with Chapter 4 :)
+
+=== 125 2021-05-06 Mother's Day Event and Decors https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4072920612502377632
+Limited time Mother's Day event and decorations (5/6 - 5/10)
+
+=== 126 2021-04-29 Mother's Day Event is Coming May 6th! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4074045878073529056
+Don't tell me you forgot.. Mother's Day is just around the corner!
+
+
+The Mother's Day story event and 8 new decorations are coming 5/6 - 5/10!
+
+Event will start exactly at 5/6, 12:00AM and end 5/10 11:59 PM!
+It is a limited time release, so make sure you experience it before it's gone![/I]
+
+To play the event:
+
+[*] Update to version 1.5.7.0 or higher
+[*] Play on stable internet
+[*] Be on Steam, iOS, Android or Amazon
+
+
+Make sure you get mom something nice this year :)
+Happy cooking!
+
+=== 127 2021-04-22 Earth Day Decorations Have Arrived! (limited time 4/21 - 4/25) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4074045244004658782
+Hello eco-friendly Ovenists!
+
+Pizza is a wonderful invention. We need to pass it on for generations to come!
+With these new decorations, having a sustainable pizzeria will be easy peasy.
+
+
+
+Version 1.5.6.8 Release Notes
+
+New:[/I]
+Limited time Earth Day decorations (4/21-4/25): There are 9 new, green decorations! 
+- Ceiling Vines
+- Fiddle Tree Rt
+- Fiddle Tree Lt
+- Honeycomb Case
+- Blooming Hedgehog
+- Pandan Leaf Box
+- Dark Wood Frame
+- Log Tables
+- Pancake Table Plant
+
+
+Bug Fix:[/I]
+Day 5 crash: Some players faced a Day 5 crash with update 1.5.6.6 - it has been fixed with 1.5.6.8
+
+Happy Earth Day!
+
+P.S. If you're recycling pizza boxes, only recycle the pieces that are not soaked in oil! if you recycle the entire box, it will go to the dumping grounds :'(
+
+=== 128 2021-03-15 St. Patrick's Day Decorations! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5556851879148433667
+Limited time St.Patrick's Day decorations (3/15 - 3/19) are here! Happy St. Patty's Day!
+
+
+Dia duit, Ovenists!
+Are you ready to grab some luck of the Irish?
+6 exclusive decorations are waiting for you this week!
+
+Version 1.5.6.0 Release Notes
+
+New:
+
+[*] Limited time St. Patrick's Day decorations (3/15-3/19): There are 6 lucky new decorations to avoid getting pinched!
+[*] Email data transfer (currently only available in Russia): Email data transfers are being tested in Russia! In order to transfer, you must make a Tapblaze ID with your email. Once the transfer is successful, we will open it to all countries!
+
+
+New:
+
+[*] Shorter Chapter 1: Chapter 1 has been shortened to 21 days instead of 31 in order to keep the story flow tighter! We will continue to work on other chapters as well through out the year.
+
+
+Bug Fix:
+
+[*] Decreased robber pop up rate: Update 3.8.0 triggered a bug where the robber would appear every day even with no repairable locks. It has been fixed with 3.8.1.
+[*] No sauce in kitchen: Update 3.8.0 triggered a bug where some players were unable to see the tomato sauce in their kitchen. It has been fixed with 3.8.1
+
+
+Happy St.Patrick's Day! With these green decorations, you are sure to avoid a pinch!
+
+=== 129 2020-12-15 Winter Festival Is Coming To Town! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3879252510647548348
+Happy Holiday Ovenists!
+
+
+
+We heard Alicante stumbling out the door to spread the holiday jeer alongside his favorite green friend with a resting grinch face, so we figured it was that time of the year again!  
+
+Ver. 1.5.3.0 Release Note: Winter Festival Event!
+
+Warm your holiday with gifts, pizza and a bit of holiday cheer!
+The Winter Festival is here!
+
+The Winter Festival starts December22st, 12:00AM and ends January 4, 11:59PM
+
+New:
+•Winter Festival Decors: Frosty new Winter Festival calls for cool, new decors! Grab them when the event starts ;)
+•New Visitor! Who is that smol softy behind those chic shades? Find out December 21st!
+•Wintermint Currency: Y'know, they say elves don't like cold hard cash.. but can they resist great wintry sweets?! Use them to your advantage!
+•Topping Confetti: Oh, come on. Are you going to tell us you don't like random toppings thrown at you in celebration of your earnings? Nonsense.
+
+Improvements:
+•Improvements on minor translation issues - TUR, RUS, GER
+•Oven Booster: Use your oven booster throughout the entire day!
+•Day 1-3 Tutorials: Better topping indicators and cutting tutorial
+
+Bug Fixes:
+•Pesto Order Issue: Customers will not order pesto if player does not have them from limited time Summer Event/ past bug
+•Water Eggplant: Inability to water eggplant in midst of Day 11 tutorial have been fixed
+•Minor bugs and order error fix
+
+Please email pizza@tapblaze.com with a screenshot of your in-game settings and any video/screenshot evidence for any grinchy issues!
+
+Last but not least, here is a little BTS straight from you-know-who's workshop!
+
+
+
+=== 130 2020-10-22 Monster Mash Halloween is Coming October 26th! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3895010671338623279
+Have you noticed the slight chill in the air? 
+
+Apparently Halloween falls on a full moon this year, with 2 extra hours to let the ghouls run wild! 
+
+...And yes. That means extra time at Dracula's castle to serve his guests and avoid being the main dish of his pizza party!!
+
+New:
+• Halloween Event (Oct 26 - Nov 8): The smell of your delicious pizzas have awakened the hungry spirits of Halloween! Will you successfully tame their tastes or be the one served?!
+• Castle Unlocked: You are invited as the main chef for Dracula's monstrous Halloween party! Take the bat teleportation to the castle!
+• Crescent Coin Exchange: Please visit the shop and explore all the coin exchange options! You can get pizza-funds, pizza coins or oven tickets!
+• New Limited Time Decor: Can't go trick-or-treating this year? We still got lots of treats prepared for you in our shop! Check out the 'Halloween' tab ;)
+
+Improvements:
+• Improvements on minor translation issues
+• Minor order improvements
+
+Bug Fixes:
+• Next Day Button: The missing next day button on the night shop has been fixed
+
+Future Fix:
+• ZaZoom Early Orders: ZaZoom orders will come an hour early on the days you are teleported to the castle. We are looking into the issue and will have a fix soon!
+
+Please keep in mind that the event will start ONLY once you get an invitation from Dracula at the end of the game day. You need to be have played at least 'til Day 3.
+
+And now, without further ado, here are Dracula's friends coming to meet you this year!! (Hint: look at their likes/dislikes carefully!)
+
+
+
+
+
+
+
+
+
+
+
+
+
+Finally, one extra treat for you this Halloween:
+
+
+
+Are you facing a doughy situation? Message us at pizza@tapblaze.com!
+Thank you and have a fang-tastic day!
+
+=== 131 2020-08-29 Seeds and Sauces: A Summer Special Event (finally!) https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3788045105529136045
+We apologize for the late delivery! Steam is a harder platform to change frequently and therefore in this event, we used our mobile version to bug test beforehand.
+
+ ..Well, you know how some pizzerias have a 30 minute delivery policy? Although at Alicante’s 30 minutes usually means your pizza isn’t coming, we had another idea. We will be giving away the ‘Wiggly Ear MyPad Skin’ free of charge in our next update! 
+Please consider the free Wiggly Ears as our token of apology and a great new beginning for more unique Steam-only features!
+
+New:
+* Summer Event (Aug 28 - Sept 22): Someone is going on a big vacay and leaving you in charge! Meanwhile, prepare for trouble cuz these new characters made it double!
+* Gardening Feature: A new area has been unlocked to explore! Till the soil and taste the fruits of your own labor!
+* New Limited Time Decor: Enjoy the beach vibes indoors this year!
+
+Improvements:
+* Garden tutorial: fixed minor details (drag, tap, etc) for smoother flow
+* Pesto orders: customers will specify which sauce and how many pizzas (If no specification, can use either sauce)
+* Stackable sauces: players must use one layer of sauce for a perfect score (Sauces are no longer mix/stackable for easy scores)
+* Minor translation improvements
+* Minor order improvements
+
+Bug Fixes:
+* Wrong Response Order: A few new orders had wrong reactions for the right toppings
+* Chapter 3/ Day Restart: Some users had their game crash when using the secret powder from Chapter 3 or had to restart the day(accept quest again) after the garden tutorial.
+* Decor Reset: Some players were unable to equip their decor items instead of default items
+* ‘No cut’ order bug fix: Some customers asked pizza to be ‘uncut’ but had wrong response
+* Minor bugs and order error fix
+
+Please keep in mind that the event will start ONLY if you finish the garden tutorial, meaning the garden and the storyline will only be appear once you can enter the garden.
+
+Facing another doughy situation? Please email pizza@tapblaze.com anytime for help! Have a slice day!
+
+
+=== 132 2020-05-08 Mother's Day Event https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3110243214557400220
+Hello Master Ovenists! Are you busy googling ‘mother’s day gifts’ like we are? 
+
+To a mother, one of the greatest gifts in life are said to be her children! What can be better than spending precious quality time with her bundle of joy? … If she can reach him, that is.
+
+This coming Mother’s Day, be prepared to cook a Mother’s Day miracle for a certain someone! 
+
+A very special LIMITED TIME EVENT is scheduled to start May 8th, 12:00AM PST! 
+
+If you have any issues, please don’t hesitate to ask us at pizza@tapblaze.com!
+
+Thank you for cooking with us!
+
+
+=== 133 2020-04-23 Pizza Update 1.4 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3112493747266092642
+Hello Master Ovenists!
+
+Thank you for the long wait! The GPGP restaurant services are here to help repair and renovate your shop!
+
+It’s been a while since our last update on Steam, but we definitely haven’t forgot you guys! Thank you for continuing to cook with us! We are hard at work at creating something special for our Steam Ovenists this year, as well as improving the overall game, adding mini-events, and prepping for a Chapter 4. Please stay tuned, and we promise to bring more flavors for you to taste!
+
+Version 1.4.0.5 is available now for all players!
+
+Bug Fixes
+
+[*] Achievements: The game should have no problems unlocking any of the achievements now.(Finally!) If you had any past achievements that didn’t unlock, please check your ‘Achievements’ app in the MyPad, and click on the yellow ‘Sync’ button on your top-right corner to have them unlocked!
+[*] Crashes: We have fixed the game crashes for Asian languages on Windows. The game should run smoothly for all languages across all platforms now!
+[*] Game Launch: We fixed the launch bug for our Window Players. The game should now launch in under a minute across all platforms!
+[*] Minor order changes and error fixes
+
+
+New
+
+[*] If you buy an item from the shop at night, the delivery man will drop it off in the morning! 
+[*] Receipt items will appear one by one, instead of popping up altogether. (Kind of like a real printing receipt)
+
+
+Improvements
+
+[*] The rent will be collected every 3 days from now! Even if you trash a couple pizzas or sleep through an entire day, you have 2 more days to make $30! (First rent collected in Day 4)
+[*] Smushed the cheese and pepperoni pizza tutorial to Day 1. Alicante will now give you money to buy the tip jar! (He is some sort of weird philanthropist!)[*]  Landlord is introduced on Day 3, along with the oven mechanic from Owen’s Ovens. (Have an oven, and the first booster is on us!)
+
+
+If you still see the same bugs or any new issues, please let us know at our DISCORD Server for the fastest reply, or make a discussion thread in our social media! You could also press ‘Contact’ in your game settings to reach us!
+
+Thank you, and happy cooking!
+
+=== 134 2019-09-07 Pizza Update 1.2 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2413289226963333842
+Happy to announce Chapter 3 is now availabe for Steam players! After releasing Chapter 3 on mobile and fixing related bugs, the game is now ready for Steam. Here are some of the key features of this update:
+
+
+[*] Chapter 3 with new story, delivery app, characters and PNN content.
+[*] PizzaCon, the world’s largest pizza conference!
+[*] A new rival to challenge your pizza cooking skills!
+[*] Turkish localization.
+[*] Bug fixes and improvements!
+
+
+Thank you all for supporting us and we are currently working on even bigger features for Good Pizza, Great Pizza.
+
+=== 135 2019-06-07 Pizza Update 1.1.0.7 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2411028931141981450
+Fixed an issue affecting some Windows PC players that caused the game to crash upon start. Currently working on Chapter 3 for Steam!
+
+=== 136 2019-05-14 Chapter 3 Status https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2405396896227596783
+For the past 6 months we been working on Chapter 3 along with supporting the live game. Happy to announce that Chapter 3 is ready and we are internally testing. Before we can fully release, we are localizing the new chapter, which will take a few weeks. Please stay tuned! Here is what you can expect in Chapter 3:
+
+
+[*] PizzaCon, the world’s largest pizza conference!
+[*] ZaZoom delivery app!
+[*] Dozens of new characters!
+[*] A new rival to challenge your pizza cooking skills!
+[*] New PNN content!
+[*] Bug fixes and improvements!
+
+
+https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/32745905/78aba6372742cbe179dbfbae07d2f2540a6f7b58.jpg
+
+https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/32745905/956423be405f27c62d7f163938227a7c33cbf599.jpg
+
+https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/32745905/be496699b8fcdbc92df7b81619ae188d0c571406.jpg
+
+Good Pizza, Great Pizza!
+
+=== 137 2019-04-03 Pizza Update 1.1.0.6 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2508976515641315969
+We been working on Chapter 3 and more game features for Good Pizza, Great Pizza. This update will help us get ready for releasing Chapter 3. This update also includes the following:
+
+[*] Indonesian language support
+[*] Polish language support
+[*] Ability to speed up customer dialog by clicking on the screen
+[*] Improvements and bug fixes!
+
+We hope you are all enjoying the game and thank you for supporting us during Early Access!
+
+=== 138 2019-02-01 Pizza Update 1.1.0 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2462808987396408793
+Good Pizza, Great Pizza is ready for Lunar New Year! Please update the game to see the new Chinese and Korean New Year decorations. This update also includes the following:
+
+[*] Traditional Chinese language support
+[*] Improvements and bug fixes!
+
+We hope you are all enjoying the game and thank you for supporting us during Early Access!
+
+=== 139 2018-12-21 Pizza Update 1.0.8 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2417769111286038083
+Happy Holidays! Good Pizza, Great Pizza is ready for the winter season! Please update the game to participate in the Winter Festival event. This update also includes the following:
+
+[*] Added Character Collection.
+[*] Added Quest System.
+[*] Added some more orders.
+[*] On/off functions for most upgrade options.
+[*] Improvements and bug fixes!
+
+Also Steam Trading Cards are now active!
+
+We hope you are all enjoying the game and thank you for supporting us during Early Access!
+
+
+=== 140 2018-09-16 Pizza Update 1.0.6 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2454914931411172537
+We been hard preparing the game for bigger features. This update features the following:
+
+[*] An “eggcellent” surprise.
+[*] Keyboard shortcuts for toppings; please use 0-9.
+[*] Plenty of bug fixes.
+
+We hope you are all enjoying the game and thank you for supporting us during Early Access!
+
+=== 141 2018-07-19 Pizza Update 1.0.5 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2412125660634719504
+Thank you all for your patience on updates for the game. This update features the following:
+
+[*] Cloud save
+[*] Mouse movement trap fix for players with multiple monitors
+[*] Fixed "You Tried" acheivement bug
+
+We hope you are all enjoying the game and thank you for supporting us during Early Access!
+
+=== 142 2018-06-30 Pizza Update 1.0.3 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2499943313661908909
+Thank you for the bug reports, feature requests, and reviews for Good Pizza, Great Pizza. This update fixes the following issues:
+
+[*] Screen tearing issue which also allows us to re-enable 60 FPS! 
+[*] Resetting of game to Day 1 if updating to Chapter 2 version of the game
+[*] Achievement not working correctly
+[*] Wrong buttons position if Chapter 2 is unlocked
+
+If you experience any bugs or have any feedback, please let us know in the Steam Community discussions. Thank you for your support!
+
+=== 143 2018-06-19 Pizza Update 1.0.2 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2842216343278844499
+Hi Steam Community!
+
+We been working hard to provide weekly updates to our players. For this week’s update, the main fixes and features are:
+
+[*] Added in Chapter 2 with Steam specific balance
+[*] Fixed bug preventing some special characters from appearing
+[*] Improved pizza rating system
+
+If you experience any bugs or have any feedback, please let us know in the Steam Community discussions. Thank you for your support!
+
+=== 144 2018-06-11 Feedback Update 1.0.1 https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2431262152950337799
+Hi Steam Community, thank you for purchasing our game, providing feedback and for writing amazing reviews! We just released the 1.0.1 update with the following fixes and features:
+
+[*] Reduced screen tearing issue; we are working on a full fix for this. If screen tearing is still noticeable, please try running the game in windowed mode.
+[*] Fixed slice buddy guide not appearing in the correct position.
+[*] Removed Google Play buttons and popups that were appearing.
+[*] Kitchen can now be navigated with mouse scroll.
+
+We are working on adding Chapter 2 into the Steam version, fixing bugs and adding new features. Please continue to provide feedback!
+
+=== 145 2018-06-05 Early Access https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2396358622015871717
+We just released on Early Access! We will be gathering player feedback and making updates during Early Access to improve the Steam version of the game. Thank you!
+

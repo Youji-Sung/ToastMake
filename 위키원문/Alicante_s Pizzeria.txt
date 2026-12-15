@@ -1,0 +1,79 @@
+TITLE: Alicante's Pizzeria
+TS: 2026-09-22T22:39:25Z
+{{stub}}
+{{spoiler}}
+{{Location
+ | image         = <gallery>
+ Alicante Pizzeria CH1.png|Old
+ Alicante Pizzeria CH5.png|New
+ </gallery>
+ | imagecaption  = 
+ | othernames    = 
+ | type          = Restaurant
+ | location      = Across the street from your pizzeria (Chapter 1)
+ | owner         = [[Alicante]]
+ | area          =
+ | chapter       =
+* [[Chapter 1]] (old location)
+* [[Chapter 5]] (new location)
+}}
+'''Alicante's Pizzeria''' is the name of [[Alicante]]'s restaurant. It first appeared in [[Chapter 1]], situated across your own pizzeria. After the end of Chapter 1, Alicante moved to a new location, which can be visited through the [[Collection app]] in [[Chapter 5]]. However, prior to Chapter 5, you can see his new pizzeria in a [[PNN]] [[Pizza News Network/Broadcasts|broadcast]].
+
+==Appearance==
+=== Old location ===
+Alicante's old pizzeria featured a simple red building with a red and white scalloped awning. Several large windows sit under the awning with two glass doors, framed by red, vertical supports. A large sign reading "Pizza Alicante" featuring Alicante's face is attached to the store front. Two garbage cans sit on either side of the building. 
+
+=== New location ===
+Alicante's new pizzeria is an outdoor dining area, bordered by black stanchions and blue velvet ropes. A wooden pepperoni pizza slice-shaped arrow points towards the entrance which features a wooden sign with Alicante's face. In the restaurant area, there is a pizza stand in the middle where Alicante's workspace is with string lights hanging around it. A stone pathway leads to two wooden platforms on either side where there are several black round metal tables with small round stools and yellow parasols over the tables. 
+
+The stand is red and yellow with a striped red-and-white awning and a black wheel on the bottom right. Behind the stand, there is a black metal oven with a tall chimney and stack of cardboard boxes with a few of pieces of paper falling out on the left side and pizza boxes on the right side. There are several signs placed at the stand: the restaurant's "logo" on the roof, a "no bear" sign attached on the left roof support pole, and the menu under the roof. On the counter, there are topping bins, a golden ballerina figurine inside a glass container, a pizza on a wooden board, and a warmer with two pizzas in it. Several bottles of condiments and a picture of Alicante and his mother, [[Valentina]], sit on top of the warmer. A metal table is attached to the front of the stand with a metal stool in front of it. 
+
+==History==
+At the end of chapter 1, Alicante is driven out of business by the [[Buddy|homeless man]] after bears suddenly show up at his pizzeria and ransack it. If you did not help the homeless man, Alicante will sell his pizzeria at the end of Chapter 1. 
+
+==Treasures==
+You can find "treasures" in Alicante's new restaurant on the Collection app.
+{| class="article-table"
+! Image
+! Name
+! Description
+|-
+| [[File:Collection Treasure Photo with Valentina.png|80x60px|Photo with Valentina|center]]
+| Photo with Valentina
+| It looks like [[Alicante]] has always been a [[Valentina|momma]]'s boy!
+|-
+| [[File:Collection Treasure Daughter's Dance Trophy.png|80x60px|Daughter's Dance Trophy|center]]
+| Daughter's Dance Trophy
+| Aww! His [[Allie|daughter]]'s dance team must have won this trophy with Alicante's help.
+|-
+| [[File:Collection Treasure No Bear Sign.png|80x60px|No Bear Sign|center]]
+| No Bear Sign
+| It'd be nice if Alicante could get along with the bears... I doubt it'll ever happen.
+|-
+| [[File:Collection Treasure Self-Affirmation Note 1.png|80x60px|Self-Affirmation Note 1|center]]
+| Self-Affirmation Note 1
+| Don't Let The Bears Get To You!
+|-
+| [[File:Collection Treasure Self-Affirmation Note 2.png|80x60px|Self-Affirmation Note 2|center]]
+| Self-Affirmation Note 2
+| You're The Best Master Ovenist
+|-
+| [[File:Collection Treasure Self-Affirmation Note 3.png|80x60px|Self-Affirmation Note 3|center]]
+| Self-Affirmation Note 3
+| Your Mustache Looks Great Today!
+|-
+| [[File:Collection Treasure Self-Affirmation Note 4.png|80x60px|Self-Affirmation Note 4|center]]
+| Self-Affirmation Note 4
+| Your Pizza Belongs <3
+|}
+
+==Related achievements==
+{{Related achievements}}
+
+==Gallery==
+<gallery>
+PNN Broadcasts Alicante Pizza Stand.png|Alicante's stand featured in a PNN broadcasts
+</gallery>
+[[Category:Chapter 1]]
+[[Category:Chapter 5]]
+[[Category:Chapter 5 locations]]

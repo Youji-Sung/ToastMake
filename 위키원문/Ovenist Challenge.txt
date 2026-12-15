@@ -1,0 +1,60 @@
+TITLE: Ovenist Challenge
+TS: 2025-09-03T13:22:54Z
+The '''Ovenist Challenge''' was a challenge event, similar to the [[Chapter 4 Release Event]], which was available from October 1 (12:00 AM) to October 7, 2022 (11:59 PM) local time. However, the challenge could only be played for three days.<ref>[https://twitter.com/goodpizzagame/status/1575921883991535617?s=20&t=8ZU0aWxUMYhgXvJ-AEcCOA Ovenist Challenge promo (Twitter)]</ref> This event is available in version 4.11.0<ref>[https://twitter.com/goodpizzagame/status/1575921887443439616?s=20&t=8ZU0aWxUMYhgXvJ-AEcCOA Version 4.11.0 Release note (Twitter)]</ref>
+
+==Activities==
+In this event, you were challenged to:
+*Login to the game for 3 real-life days
+*Serve 60 pizzas
+*Put 1,800 pieces of toppings on pizzas
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Achieved?">
+{| class="article-table"
+! Level
+! Login 1 day
+! Serve 12 pizzas
+! Put 360 toppings
+|-
+| 1 || {{$|1|PG}} || {{$|8}} || {{$|1|PG}}
+|-
+| 2 || {{$|2|PG}} || {{$|3|OT}} || {{$|16}}
+|-
+| 3 || {{$|3|PG}} || {{$|2|PG}} || {{$|2|PG}}
+|-
+| 4 || - || {{$|16}} || {{$|5|OT}}
+|-
+| 5 || - || {{$|6|OT}} || {{$|3|PG}}
+|-
+| 6 || - || {{$|3|PG}} || {{$|30}}
+|-
+| '''Grand Prize''' || {{Icon|Currency Tip-Jar.png}} +50% tips for 2 hours || {{Icon|Decorations Antique Ceiling Lights.png}} Antique Ceiling Lights || {{Icon|Decorations Pizza Pole.png}} Pizza Pole
+|}</table-progress-tracking>
+
+== Decorations ==
+<table-progress-tracking table-id="2" unique-column-index="2" header-label="Collected?">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Antique Ceiling Lights.png|80x60px|center|Antique Ceiling Lights]]
+|Antique Ceiling Lights
+|Serve 60 pizzas
+|Free
+|-
+|[[File:Decorations Pizza Pole.png|80x60px|center|Pizza Pole]]
+|Pizza Pole
+|Put 1,800 pieces of toppings
+|Free
+|}</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+Ovenist Challenge introduction.png|Starting the event
+Ovenist Challenge ui.png|Event start UI
+</gallery>
+
+== References ==
+<references />
+[[Category:Events]]
+[[Category:2022 events]]

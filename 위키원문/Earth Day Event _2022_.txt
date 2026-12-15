@@ -1,0 +1,181 @@
+TITLE: Earth Day Event (2022)
+TS: 2025-09-04T21:46:30Z
+The '''2022 Earth Day Event''' was an [[event]] available from April 20 (12:00 AM) until April 26, 2022 (11:59 PM) local time.<ref name="earth2022">[https://twitter.com/goodpizzagame/status/1514382407809478660 Earth Day 2022 promotion (Twitter)]</ref> The event was released in version 4.6.0.
+
+== Gameplay ==
+=== Plot ===
+The [[Surfer]] explained their local surf spot had been overrun by tourists, so him and his friends wanted to surf at another beach that had better waves, although it was littered with garbage and in need of cleaning up. Since they didn't have enough money for both the cleaning supplies and pizza, you gave them either no discount, a 50% discount, or three pizzas for free.
+
+The Surfer returned the following day and said the beach was looking better than ever thanks to your help. He mentioned they found some crumpled bills and spare change during the clean up and either gave you {{$|50}} or a few [[Pizza Gem]]s as thanks.
+
+=== Event activities ===
+There were three activities you could do in the event: spend {{$|200}}, play 4 game days, and serve 20 pizzas.
+{| class="article-table"
+! Level
+! Spend {{$|200}}
+! Play 4 Game Days
+! Make 20 Pizzas
+|-
+| 1 || {{$|1|OT}} || {{$|1|OT}} || {{$|1|OT}}
+|-
+| 2 || {{$|20}} || {{$|20}} || {{$|20}}
+|-
+| 3 || {{$|5|PG}} || {{$|5|PG}} || {{$|5|PG}}
+|-
+| 4 || {{$|50}} || {{$|50}} || {{$|50}}
+|-
+| 5 || {{$|75}} || {{$|75}} || {{$|75}}
+|-
+| 6 || {{$|10|PG}} || {{$|10|PG}} || {{$|10|PG}}
+|-
+| '''Grand Prize''' || [[File:Currency Tip-Jar.png|25px]] +50% tips for 24 hours || {{$|20|PG}} || {{Icon|Decorations Starfish Clock.png}} '''Starfish Clock'''
+|}
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Fiddle Tree Left.png|80x60px|center|Fiddle Tree Left]]
+|Fiddle Tree Left
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Fiddle Tree Right.png|80x60px|center|Fiddle Tree Right]]
+|Fiddle Tree Right
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Ceiling Vines.png|80x60px|center|Ceiling Vines]]
+|Ceiling Vines
+| 
+| {{$|350}}
+|-
+|[[File:Decorations Under the Sea Sticker.png|80x60px|center|Under the Sea Sticker]]
+|Under the Sea Sticker
+| 
+| {{$|120}}
+|-
+|[[File:Decorations Starfish Clock.png|80x60px|center|Starfish Clock]]
+|Starfish Clock
+| Make 120 pizzas
+| Free
+|-
+|[[File:Decorations Blue Algae Wall.png|80x60px|center|Blue Algae Wall]]
+|Blue Algae Wall
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Sea Blue Carpet.png|80x60px|center|Sea Blue Carpet]]
+|Sea Blue Carpet
+| 
+| {{$|200}}
+|-
+|[[File:Decorations Pandan Leaf Box.png|80x60px|center|Pandan Leaf Box]]
+|Pandan Leaf Box
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Love Earth Box.png|80x60px|center|Love Earth Box]]
+|Love Earth Box
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Log Tables.png|80x60px|center|Log Tables]]
+|Log Tables
+| 
+| {{$|120}}
+|-
+|[[File:Decorations Pancake Plant.png|80x60px|center|Pancake Plant]]
+|Pancake Plant
+| 
+| {{$|4|PG}}
+|-
+|[[File:Decorations Table Seaweed Plant.png|80x60px|center|Table Seaweed Plant]]
+|Table Seaweed Plant
+| 
+| {{$|4|PG}}
+|-
+|[[File:Decorations Octopus Open.png|80x60px|center|Octopus Open]]
+|Octopus Open
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Baby Blue Counter.png|80x60px|center|Baby Blue Counter]]
+|Baby Blue Counter
+| 
+| {{$|500}}
+|-
+|[[File:Decorations Blooming Hedgehog.png|80x60px|center|Blooming Hedgehog]]
+|Blooming Hedgehog
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Fishy Coral Planter.png|80x60px|center|Fishy Coral Planter]]
+|Fishy Coral Planter
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Honeycomb.png|80x60px|center|Honeycomb]]
+|Honeycomb
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Crabby Case.png|80x60px|center|Crabby Case]]
+|Crabby Case
+| In-app purchase
+| US$0.99
+|-
+|[[File:Decorations Dark Wood Frame.png|80x60px|center|Dark Wood Frame]]
+|Dark Wood Frame
+| 
+| {{$|250}}
+|-
+|[[File:Decorations Edging Conches.png|80x60px|center|Edging Conches]]
+|Edging Conches
+| Unlock the [[Garden]]
+| {{$|50}}
+|-
+|[[File:Decorations Sea Rocks.png|80x60px|center|Sea Rocks]]
+|Sea Rocks
+| Unlock the [[Garden]]
+| {{$|25|PG}}
+|-
+|[[File:Decorations Glitter Whale Statue.png|80x60px|center|Glitter Whale Statue]]
+|Glitter Whale Statue
+| Unlock the [[Garden]]
+| {{$|25|PG}}
+|-
+|[[File:Decorations Orange Coral Reef.png|80x60px|center|Orange Coral Reef]]
+|Orange Coral Reef
+| Unlock the [[Garden]]
+| {{$|25|PG}}
+|-
+|[[File:Decorations Sea Turtle Rug.png|80x60px|center|Sea Turtle Rug]]
+|Sea Turtle Rug
+| Unlock the [[Garden]]
+| {{$|200}}
+|-
+|[[File:Decorations Starfish Pathway.png|80x60px|center|Starfish Pathway]]
+|Starfish Pathway
+| Unlock the [[Garden]]
+| {{$|200}}
+|}
+</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+Earth Day 2022 event start.jpg|Event announcement
+Earth Day 2022 event ui.jpg|Event activities list
+Earth Day 2022 event decorations.jpg|New Earth Day decorations
+Earth Day 2022 Surfer meeting.jpg|Meeting the [[Surfer]]
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:Earth Day]]
+[[Category:2022 events]]

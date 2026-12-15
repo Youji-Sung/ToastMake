@@ -1,0 +1,342 @@
+TITLE: Upgrades
+TS: 2026-11-24T01:15:18Z
+{{stub}}
+'''Upgrades''' can improve the ease and speed of serving customers, increase customer spawn rate, and add additional gameplay. [[Ingredients|Ingredient]] upgrades can only be purchased once the ingredient has been unlocked or [[:Category:Chapters|chapter]] has been completed.
+
+Steam pricing is being compiled. If a price is missing, the entry will be blank. If the item is not included in the Steam version, the price will be listed as N/A.
+__TOC__
+
+==Shop==
+{| class="Sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |
+=== Description ===
+! scope="col" |Available
+! scope="col" |Mobile Cost
+! scope="col" |Steam Cost
+|-
+|[[File:Upgrades_Tables.png|80x60px|center|Tables]]
+|'''Tables'''
+|Increases customer spawn rate
+|Chapter 1
+|{{$|20}}
+|{{$|20}}
+|-
+|[[File:Upgrades_DaylightSavings.png|80x60px|center|Daylight Savings]]
+|'''Daylight Savings'''
+|Longer days
+|Chapter 1
+|{{$|250}}
+|{{$|250}}
+|-
+|[[File:Upgrades_HappyFolks.png|80x60px|center|Happy Folks]]
+|'''Happy Folks'''
+|Slow happy meter +5% pizza accuracy
+|Chapter 1
+|{{$|250}}
+|{{$|250}}
+|-
+|[[File:Upgrades_Undo.png|80x60px|center|Undo]]
+|'''Undo'''
+|Removes the last topping you placed
+|Chapter 1
+|{{$|100}}
+|Unavailable
+|-
+|[[File:Upgrades_ToppingGuide.png|80x60px|center|Topping Guide]]
+|'''Topping Guide'''
+|Always show the topping guide
+|Chapter 1
+|{{$|125}}
+|{{$|125}}
+|-
+|[[File:Upgrades_SpeedyOven.png|80x60px|center|Speedy Oven]]
+|'''Speedy Oven'''
+|Cooks pizza faster
+|Chapter 1
+|{{$|250}}
+|{{$|250}}
+|-
+|[[File:Upgrades_HireMascot.png|80x60px|center|Hire Mascot]]
+|'''Hire Mascot'''
+|Dances outside to promote business
+|Chapter 1
+|{{$|250}}
+|{{$|250}}
+|-
+|[[File:Ingredients_Sauce.png|80x60px|center|Hire Sauce Buddy]]
+|'''Hire Sauce Buddy'''
+|Adds [[:Category:Sauces|sauce]] to pizza
+|Chapter 1
+|{{$|25|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Cheese.png|80x60px|center|Hire Cheese Buddy]]
+|'''Hire Cheese Buddy'''
+|Adds [[cheese]] to pizza
+|Chapter 1
+|{{$|25|PG}}
+|{{$|500}}
+|-
+|[[File:Upgrades_HireCutter.png|80x60px|center|Hire Cutter]]
+|'''Hire Cutter'''
+|Auto cuts the pizza
+|Chapter 1
+|{{$|25|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Pepperoni.png|80x60px|center|Hire Pepperoni Buddy]]
+|'''Hire Pepperoni Buddy'''
+|Adds [[pepperoni]] to pizza
+|Chapter 1
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Sausage.png|80x60px|center|Hire Sausage Buddy]]
+|'''Hire Sausage Buddy'''
+|Adds [[sausage]] to pizza
+|Chapter 1
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Mushroom.png|80x60px|center|Hire Mushroom Buddy]]
+|'''Hire Mushroom Buddy'''
+|Adds [[mushroom]] to pizza
+|Chapter 1
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Olive.png|80x60px|center|Hire Olive Buddy]]
+|'''Hire Olive Buddy'''
+|Adds [[olive]] to pizza
+|Chapter 1
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Onion.png|80x60px|center|Hire Onion Buddy]]
+|'''Hire Onion Buddy'''
+|Adds [[onion]] to pizza
+|Chapter 1
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Bell-Pepper.png|80x60px|center|Hire Bell Pepper Buddy]]
+|'''Hire Bell Pepper Buddy'''
+|Adds [[Bell Pepper|bell pepper]] to pizza
+| Chapter 1
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Eggplant.png|80x60px|center|Hire Eggplant Buddy]]
+|'''Hire Eggplant Buddy'''
+|Adds [[eggplant]] to pizza
+|Chapter 1
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Upgrades_WideCounter.png|80x60px|center|Wide Counter]]
+|'''Wide Counter'''
+|Extra counter space for more toppings
+|Chapter 2
+|Free
+|Free
+|-
+|[[File:Ingredients_Bacon.png|80x60px|center|Hire Bacon Buddy]]
+| '''Hire Bacon Buddy'''
+|Adds [[bacon]] to pizza
+|Chapter 2
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Pineapple.png|80x60px|center|Hire Pineapple Buddy]]
+|'''Hire Pineapple Buddy'''
+|Adds [[pineapple]] to pizza
+|Chapter 2
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Anchovy.png|80x60px|center|Hire Anchovy Buddy]]
+|'''Hire Anchovy Buddy'''
+| Adds [[anchovy]] to pizza
+|Chapter 2
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Ham.png|80x60px|center|Hire Ham Buddy]]
+|'''Hire Ham Buddy'''
+|Adds [[ham]] to pizza
+|Chapter 2
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Basil.png|80x60px|center|Hire Basil Buddy]]
+|'''Hire Basil Buddy'''
+|Adds [[basil]] to pizza
+|Chapter 2
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Upgrades_PizzaWarmer.png|80x60px|center|Pizza Warmer]]
+|'''Pizza Warmer'''
+|Start your delivery business now
+|Chapter 3
+|Free
+|Free
+|-
+|[[File:Ingredients_Shrimp.png|80x60px|center|Hire Shrimp Buddy]]
+|'''Hire Shrimp Buddy'''
+|Adds [[shrimp]] to pizza
+|Chapter 3<ref name="post-chapter">Unlocks after completing the chapter.</ref>
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Corn.png|80x60px|center|Hire Corn Buddy]]
+|'''Hire Corn Buddy'''
+|Adds [[corn]] to pizza
+|Chapter 3<ref name="post-chapter" />
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Chicken.png|80x60px|center|Hire Chicken Buddy]]
+|'''Hire Chicken Buddy'''
+|Adds [[chicken]] to pizza
+|Chapter 3<ref name="post-chapter" />
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Garlic.png|80x60px|center|Hire Garlic Buddy]]
+| '''Hire Garlic Buddy'''
+|Adds [[garlic]] to pizza
+|Chapter 4<ref name="post-chapter" />
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Sliced Tomato.png|80x60px|center|Hire Sliced Tomato Buddy]]
+|'''Hire Sliced Tomato Buddy'''
+|Adds [[Sliced Tomato|sliced tomatoes]] to pizza
+|Chapter 4<ref name="post-chapter" />
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients_Jalapeno.png|80x60px|center|Hire Jalapeno Buddy]]
+|'''Hire Jalapeno Buddy'''
+|Adds [[jalapeno]]s to pizza
+|Chapter 4<ref name="post-chapter" />
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Upgrades Stacked Counter.png|80x60px|center|Stacked Counter]]
+|'''Stacked Counter'''
+|Extra vertical counter space for more toppings!
+|Own 18 Toppings or more
+|Free
+|Free
+|-
+|[[File:Decorations Default Vase.png|80x60px|center|Vase]]
+|'''[[Vase]]'''
+|Connect with your customers by sending flowers!
+|Chapter 2
+| {{$|500}}
+| {{$|500}}
+|-
+|rowspan="3"|[[File:Ingredients Truffle.png|80x60px|center|Hire Truffle Buddy]]
+|rowspan="3"|'''Hire Truffle Buddy'''
+|rowspan="3"|Adds [[truffle]]s to pizza
+|rowspan="3"|
+* Reach Level 8 in the Pizza Pass in [[Pizza Pass - Season 1|Season 1]]
+* Buy in [[Pizza Pass - Season 2|Season 2]]/[[Pizza Pass - Season 3|3]]
+|Free
+|?
+|-
+|{{$|600|PPT2}} (Season 2)
+|?
+|-
+|{{$|600|PPT3}} (Season 3)
+|?
+|-
+|[[File:Ingredients Avocado.png|80x60px|center|Hire Avocado Buddy]]
+|'''Hire Avocado Buddy'''
+|Adds [[avocado]] to pizza
+|
+* Obtain the Avocado License by completing Night 3 in [[Bonfyre Fest (2023)]]
+* Get 42 stars in [[Bonfyre Fest (2025)|Bonfyre Fest (2024)]]/[[Bonfyre Fest (2025)|(2025)]]
+* Get 55 stars in [[Bonfyre Fest (2026)]]
+|{{$|40|PG}}
+|{{$|40|PG}}
+|-
+|[[File:Ingredients Fig.png|80x60px|center|Hire Fig Buddy]]
+|'''Hire Fig Buddy'''
+|Adds [[fig]]s to pizza
+|Chapter 5<ref name="post-chapter" />
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients Zucchini.png|80x60px|center|Hire Zucchini Buddy]]
+|'''Hire Zucchini Buddy'''
+|Adds [[zucchini]] to pizza
+|Chapter 5<ref name="post-chapter" />
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|[[File:Ingredients Artichoke.png|80x60px|center|Hire Artichoke Buddy]]
+|'''Hire Artichoke Buddy'''
+|Adds [[artichoke]] to pizza
+|Chapter 5<ref name="post-chapter" />
+|{{$|40|PG}}
+|{{$|500}}
+|-
+|rowspan="2" |[[File:Ingredients Duck.png|80x60px|center|Hire Duck Buddy]]
+|rowspan="2" |'''Hire Duck Buddy'''
+|rowspan="2" |Adds [[duck]] to pizza
+|rowspan="2" |
+* Reach Level 5 in the Chef Pass in [[Pizza Pass - Season 2]]
+* Buy in [[Pizza Pass - Season 3|Season 3]]
+|Free (Season 2)
+| ?
+|-
+|{{$|600|PPT3}} (Season 3)
+| ?
+|-
+|[[File:Ingredients Peach.PNG|80x60px|center|Hire Peach Buddy]]
+|'''Hire Peach Buddy'''
+|Adds [[peach]] to pizza
+|Buy in [[Pizza Pass - Season 3]]
+|{{$|600|PPT3}}
+|?
+|-
+|[[File:Ingredients Apple.png|center|80x60px]]
+|'''Hire Apple Buddy'''
+|Adds [[apple]] to pizza
+|Buy in [[Pizza Pass - Season 4]]
+|{{$|600|PPT4}}
+|?
+|-
+|[[File:Ingredients Scallop.png|center|80x60px]]
+|'''Hire Scallop Buddy'''
+|Adds [[scallop]] to pizza
+|Buy in [[Pizza Pass - Season 5]]
+|{{$|600|PPT5}}
+|{{$|600|PPT5}}
+|-
+|[[File:Ingredients Pumpkin.png|80x60px|center|Hire Pumpkin Buddy]]
+|'''Hire Pumpkin Buddy'''
+|Adds [[pumpkin]] to pizza
+|Obtain the Pumpkin License by completing the [[Feast of Friendship (2026)|2026 Autumn event]].
+|{{$|40|PG}}
+|{{$|500}}
+|}
+
+==Garden==
+{{Main|Garden#Upgrades}}
+In version 4.8.6, upgrades for the [[Garden]] were introduced to the game, allowing you to buy more garden beds and yield more toppings per harvest.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Notes and references ==
+<references />
+
+[[Category:Upgrades]]
+[[id:Peningkatan]]
+[[pl:Ulepszenia]]

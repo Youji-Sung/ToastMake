@@ -1,0 +1,437 @@
+TITLE: Pizza Pass - Season 2
+TS: 2025-04-05T18:00:09Z
+The '''Second Season''' of the '''Pizza Pass Event''' was an [[event]] available from May 23 (12:00 AM, local time) to June 19, 2024 (11:59 PM, local time). It was available in version 5.11.0.<ref>[https://x.com/goodpizzagame/status/1791123168448393500 Pizza Pass Event S2 announcement (Twitter)]</ref><ref>[https://x.com/goodpizzagame/status/1791123171799703688 Pizza Pass Event S2 requirements (Twitter)]</ref> If you missed getting [[Truffle]] from the [[Pizza Pass - Season 1|first Pizza Pass event]], you had a chance to purchase it in the [[#Pass Shop|Pass Shop]] this season.<ref>[https://x.com/goodpizzagame/status/1791123176321167822 Additional notes on Pizza Pass S2 (Twitter)]</ref>
+
+== Story ==
+=== Premise ===
+[[Parker McDough]] invited you to join Pizzarama, a pizzaiolo-mascot competition where all participants received a special new topping: [[Duck]].
+
+=== Plot ===
+After partnering up with Parker, you began to serve Duck pizzas at your pizzeria. Though many talented teams were competing, only a select few would make it to the finals.
+
+Not long after entering the competition, internationally renowned pizza mascot [[Claire Cadenza]] visited you, though your first meeting didn't go well after she began belittling Parker's mascot skills out of jealousy. Parker, however, later shared that Claire is actually one of his idols and wanted to invite her to the restaurant to ask her for advice. You had to be honest with him and explain that Claire doesn't really like him because of his seemingly undeserved popularity. Thinking the whole thing ridiculous, Parker decided to invite Claire anyway, hoping to bond over pizza.
+
+Parker ended up asking Claire for advice, but she refused to give away any of her mascot secrets. Despite the rejection, Parker still wanted to be friends with her, saying Claire was hardly seen in any of the pizza mascot hangouts and seemed lonely.
+
+[[Pizzagram]] influencer [[Kimmy Slice]], who visited you early in the competition, became inspired by all the dancing mascots across the city and decided to take a dance class. However, things didn't go as planned and she nearly gave up, but Parker persuaded her to keep trying.
+
+During Round 3 of the competition, Claire congratulated you and Parker for making it so far, though it was more of a backhanded compliment. Not long after, a young boy named [[Isaac]] appeared at the shop, visibly excited to be at the pizzeria where Parker mascots. He said Parker was his idol and it is his dream to become a pizza mascot like him one day.
+
+Round 4 marked the long-awaited Pizzarama finals, with you and Parker facing off against Claire Cadenza. Parker invited his grandfather, [[Clyde McDough|Clyde]], who was one of the first pizza mascots in the city, to help with his dance routine.
+
+After weeks of grueling practice and pizza baking, you and Parker were announced as the winners of Pizzarama. While Parker did his celebratory dance, Claire came by to congratulate you both on the win, saying she'd see you at the next Pizzarama. Grandpa Clyde also said his congratulations to you and Parker. Kimmy Slice and Isaac stopped by to celebrate too, with Isaac mentioning that Kimmy would help him establish a Parker McDough fan club.
+
+== Gameplay ==
+=== Pizza Pass ===
+In this event, you had to gain as many Pass Points ({{$||PPP}}) as possible by completing quests (Daily, Weekly, and Pass Quests) to increase your Pizza Pass level and get rewards, such as Pass Tokens ({{$||PPT2}}) to use in the [[#Pass Shop|Pass Shop]]. You could jump to higher levels using gems, which cost {{$|20|PG}} a level. The Chef Pass, purchasable with actual money, boosted your progress and unlocked milestones with exclusive rewards.
+
+{| class="fandom-table article-table"
+!Level
+!Points
+!Rewards
+!Chef Pass Rewards
+|-
+|0
+|{{$|0|PPP}}
+|Duck topping unlocked (temporary)
+|
+*Duck topping unlocked (permanent)
+*Duck Notes skin
+|-
+|1
+|{{$|100|PPP}}
+|{{$|40|PPT2}}
+|{{$|80|PPT2}}
+|-
+|2
+|{{$|100|PPP}}
+|{{$|50}}
+|{{$|150}}
+|-
+|3
+|{{$|100|PPP}}
+|{{$|2|AT}}
+|{{$|6|AT}}
+|-
+|4
+|{{$|100|PPP}}
+|{{$|40|PPT2}}
+|{{$|80|PPT2}}
+|-
+|5
+|{{$|100|PPP}}
+|{{$|5|PG}}
+|
+*{{$|10|PG}}
+*Duck Buddy Upgrade
+|-
+|6
+|{{$|100|PPP}}
+|{{$|50|PPT2}}
+|{{$|100|PPT2}}
+|-
+|7
+|{{$|100|PPP}}
+|{{$|80}}
+|{{$|240}}
+|-
+|8
+|{{$|100|PPP}}
+|{{$|3|AT}}
+|{{$|9|AT}}
+|-
+|9
+|{{$|100|PPP}}
+|{{$|50|PPT2}}
+|{{$|100|PPT2}}
+|-
+|10
+|{{$|100|PPP}}
+|Rubber Duck Mascot (temporary)
+|
+*Rubber Duck Mascot (permanent)
+*Saucy Skips dance move
+|-
+|11
+|{{$|100|PPP}}
+|{{$|60|PPT2}}
+|{{$|120|PPT2}}
+|-
+|12
+|{{$|100|PPP}}
+|{{$|100}}
+|{{$|300}}
+|-
+|13
+|{{$|100|PPP}}
+|{{$|3|AT}}
+|{{$|9|AT}}
+|-
+|14
+|{{$|100|PPP}}
+|{{$|60|PPT2}}
+|{{$|120|PPT2}}
+|-
+|15
+|{{$|100|PPP}}
+|{{$|10|PG}}
+|
+*{{$|20|PG}}
+*{{Icon|Decorations Disco Lights.png}} Disco Lights
+|-
+|16
+|{{$|100|PPP}}
+|{{$|80|PPT2}}
+|{{$|160|PPT2}}
+|-
+|17
+|{{$|100|PPP}}
+|{{$|100}}
+|{{$|300}}
+|-
+|18
+|{{$|100|PPP}}
+|{{$|5|AT}}
+|{{$|15|AT}}
+|-
+|19
+|{{$|100|PPP}}
+|{{$|80|PPT2}}
+|{{$|160|PPT2}}
+|-
+|20
+|{{$|100|PPP}}
+|{{$|15|PG}}
+|
+*{{$|30|PG}}
+*Moonwalk dance move
+|-
+|21
+|{{$|100|PPP}}
+|{{$|120|PPT2}}
+|{{$|240|PPT2}}
+|-
+|22
+|{{$|100|PPP}}
+|{{$|200}}
+|{{$|600}}
+|-
+|23
+|{{$|100|PPP}}
+|{{$|5|AT}}
+|{{$|15|AT}}
+|-
+|24
+|{{$|100|PPP}}
+|{{$|120|PPT2}}
+|{{$|240|PPT2}}
+|-
+|25
+|{{$|100|PPP}}
+|Duck topping (permanent)
+|
+*Topping Twirl dance move
+*{{Icon|Decorations LED Dance Floor.png}} LED Dance Floor
+|-
+|Post 25
+|{{$|100|PPP}}
+|colspan=2|{{$|30|PPT2}}
+|}
+
+=== Daily Quests ===
+{{main|Quest app}}
+In Pizza Pass events, [[Quest app|Daily Quests]] allow you to earn {{$||PPP}}. Unlike in Season 1, watching ads no longer doubled {{$||PPP}} rewards (i.e. only Pizza Gems or Pizza Funds can get doubled).
+
+=== Weekly Quests ===
+You could also win even more {{$||PPP}} by completing quests that refreshed weekly. Examples are in the table below.
+{| class="article-table"
+! Image
+! Description
+! Reward
+|-
+| [[File:Quest Finish Weekly Story.png|80px]]
+| Finish 1 weekly Pizza Pass Story
+| {{$|75|PPP}}
+|-
+| [[File:Quest Play Days.png|80px]]
+| Play 20 in-game days
+| {{$|75|PPP}}
+|-
+| [[File:Quest Send Stars.png|80px]]
+| Send 20 stars to friends in BakedIn
+| {{$|75|PPP}}
+|-
+| [[File:Quest Finish Quests.png|80px]]
+| Finish 25 daily quests.
+| {{$|75|PPP}}
+|}
+
+=== Pass Quests ===
+Pass quests lasted the entire event and were the same for every player.
+{| class="article-table"
+! Image
+! Description
+! Reward
+|-
+| [[File:Quest Serve Duck Pizza.png|80px]]
+| Seerve 100 perfect duck pizzas.
+| {{$|150|PPP}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use oven booster 50 times
+| {{$|100|PPP}}
+|-
+| [[File:Quest Make Profits in A Row.png|80px]]
+| Make a {{$|100}} profit for 10 game days in a row
+| {{$|100|PPP}}
+|-
+| [[File:Quest Make Profit.png|80px]]
+| Make a {{$|2500}} profit
+| {{$|100|PPP}}
+|-
+| [[File:Quest No Refunds in A Row.png|80px]]
+| Do not give refunds for 40 game days in a row
+| {{$|125|PPP}}
+|-
+| [[File:Quest Serve Customers in A Row.png|80px]]
+| Serve 20 happy customers in a row
+| {{$|125|PPP}}
+|}
+
+== Pass Shop ==
+===Decorations===
+{| class="sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Techno Register.png|80x60px|center|Techno Register]]
+|Techno Register
+|
+|{{$|240|PPT2}}
+|-
+|[[File:Decorations Media Shelf.png|80x60px|center|Media Shelf]]
+|Media Shelf
+|
+|{{$|120|PPT2}}
+|-
+|[[File:Decorations Bean Bag Table Set.png|80x60px|center|Bean Bag Table Set]]
+|Bean Bag Table Set
+|
+|{{$|150|PPT2}}
+|-
+|[[File:Decorations Table CD Display.png|80x60px|center|Table CD Display]]
+|Table CD Display
+|
+|{{$|70|PPT2}}
+|-
+|[[File:Decorations Vinyl Gallery.png|80x60px|center|Vinyl Gallery]]
+|Vinyl Gallery
+|
+|{{$|110|PPT2}}
+|-
+|[[File:Decorations Retro TV.png|80x60px|center|Retro TV]]
+|Retro TV
+|
+|{{$|220|PPT2}}
+|-
+|[[File:Decorations Music Notes Neon.png|80x60px|center|Music Notes Neon]]
+|Music Notes Neon
+|
+|{{$|90|PPT2}}
+|-
+|[[File:Decorations Dance Party Machine.png|80x60px|center|Dance Party Machine]]
+|Dance Party Machine
+|
+|{{$|280|PPT2}}
+|-
+|[[File:Decorations Vinyl Storage.png|80x60px|center|Vinyl Storage]]
+|Vinyl Storage
+|
+|{{$|120|PPT2}}
+|-
+|[[File:Decorations Disco Lights.png|80x60px|center|Disco Lights]]
+|Disco Lights
+|Reach Level 15 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations LED Dance Floor.png|80x60px|center|LED Dance Floor]]
+|LED Dance Floor
+|Reach Level 25 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations Opulent Pot.png|80x60px|center|Lavish Table Set]]
+|Opulent Pot
+|
+|{{$|400|PPT2}}
+|-
+|[[File:Decorations Luxurious Chandelier.png|80x60px|center|Lavish Table Set]]
+|Luxurious Chandelier
+|
+|{{$|240|PPT2}}
+|-
+|[[File:Decorations Lavish Table Set.png|80x60px|center|Lavish Table Set]]
+|Lavish Table Set
+|
+|{{$|280|PPT2}}
+|-
+|[[File:Decorations Classic Telephone.png|80x60px|center|Classic Telephone]]
+|Classic Telephone
+|
+|{{$|480|PPT2}}
+|}
+
+===Toppings===
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! scope="col" |Cost
+|-
+|[[File:Ingredients Truffle-Box.png|80x60px|center|Truffle]]
+|Truffle
+|{{$|450|PPT2}}
+|-
+|[[File:Ingredients Truffle.png|80x60px|center|Hire Truffle Buddy]]
+|Hire Truffle Buddy
+|{{$|600|PPT2}}
+|}
+
+===Avatar customizations===
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! scope="col" |Cost
+|-
+| [[File:BakedIn Avatar Accessories Multi Green Piercings.png|80x60px|center|Multiple Green Piercings]]
+| Multiple Green Piercings
+| {{$|75|PPT2}}
+|-
+| [[File:BakedIn Avatar Accessories Green and Yellow Necklaces.png|80x60px|center|Green and Yellow Necklaces]]
+| Green and Yellow Necklaces
+| {{$|75|PPT2}}
+|-
+| [[File:BakedIn Avatar Clothes Purple T-Shirt Overalls.png|80x60px|center|Purple T-shirt with yellow sleeve under half-undone overalls]]
+| Purple T-shirt with yellow sleeve under half-undone overalls
+| {{$|100|PPT2}}
+|-
+| [[File:BakedIn Avatar Hair Braids Pigtails.png|80x60px|center|Braids with pigtails]]
+| Braids with pigtails
+| {{$|100|PPT2}}
+|-
+| [[File:BakedIn Avatar Accessories Red Sunglasses.png|80x60px|center|Red Sunglasses]]
+| Red sunglasses
+| {{$|100|PPT2}}
+|-
+| [[File:BakedIn Avatar Clothes Leather Jacket.png|80x60px|center|Leather Jacket]]
+| Leather Jacket
+| {{$|200|PPT2}}
+|-
+| [[File:BakedIn Avatar Clothes Dark Gray Suit Vest and Tie.png|80x60px|center|Dark gray suit with gray vest and yellow tie]]
+| Dark gray suit with gray vest and yellow tie
+| {{$|200|PPT2}}
+|-
+| [[File:BakedIn Avatar Hair Lhort Wavy Bangs.png|80x60px|center|Long and wavy with bangs]]
+| Long and wavy with bangs
+| {{$|200|PPT2}}
+|}
+
+===Resources===
+{| class="article-table sortable"
+|-
+! scope="col" | Item
+! class="unsortable" scope="col" |Limit
+! scope="col" |Cost
+|-
+|{{$|10}}
+| -
+|{{$|6|PPT2}}
+|-
+|{{$|20}}
+|20
+|{{$|10|PPT2}}
+|-
+|{{$|3|PG}}
+|5
+|{{$|30|PPT2}}
+|}
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Pizza Pass S2 Parker in pizzeria.png|[[Parker McDough]] calling you
+Pizza Pass S2 Kimmy Slice in pizzeria.png|[[Kimmy Slice]] excited for you and Parker in Pizzarama
+Pizza Pass S2 Claire in pizzeria.png|[[Claire Cadenza]]'s first appearance
+Pizza Pass S2 Jack McIntyre in pizzeria.png|[[Jack McIntyre]]'s visiting your pizzeria before asking for a pizza
+Pizza Pass S2 Isaac in pizzeria.png|[[Isaac]] happy to eat at your pizzeria
+Pizza Pass S2 Parker and Isaac meet.png|Isaac meets Parker for the first time
+Pizza Pass S2 Parker introduces Clyde.png|Parker introduces you to his grandfather, [[Clyde McDough]]
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Pizza Pass S2 promo.png|The event's announcement
+Pizza Pass S2 intro.png|The event's introduction
+Pizza Pass S2 game start screen.png|The game's start screen during the event
+Pizza Pass S2 deco promo.png|Promo for event decorations
+Pizza Pass S2 Story app.png|The Pizza Pass event in the [[Story app]]
+Pizza Pass S2 Story app2.png|Week 1 of the event in the [[Story app]]
+Pizza Pass S2 Pizza Pass Level 0.png|The Pizza Pass at level 0
+Pizza Pass S2 Weekly Quests.png|New weekly quests to win Pizza Pass Points
+Pizza Pass S2 Pass Quests.png|Pass Quests
+Pizza Pass S2 Pass Shop.png|The Pass Shop, where you can spend Pizza Pass Tokens
+Pizza Pass S2 almost over.png|Announcement that the event is almost over
+Pizza Pass S2 ending.png|The event's ending
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:Pizza Pass]]
+[[Category:2024 events]]

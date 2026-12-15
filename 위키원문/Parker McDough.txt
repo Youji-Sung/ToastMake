@@ -1,0 +1,222 @@
+TITLE: Parker McDough
+TS: 2026-11-25T22:27:29Z
+{{Character
+| title = Parker McDough
+| image = Character Profile Pizzeria Mascot no costume.png
+| caption = Parker without his costume
+| nicknames =
+| species = Human
+| birthday = March 31<ref>[https://x.com/goodpizzagame/status/1906730322001088988 Parker's birthday announcement (Twitter)]</ref>
+| gender = Male
+| relationships = [[Clyde McDough]] (grandfather)
+| likes =
+| dislikes =
+| affiliation = Your pizzeria
+| occupation = Pizzeria mascot
+| allies =
+| enemies = 
+| appearances = * Starting [[Chapter 1]] (player determined)
+* [[Pizza News Network|PNN]] (mentioned)
+* [[Pumpkin Pizza Palooza]]
+* [[Pizza Pass - Season 2]]
+* Pumpkin Harvest ([[Pumpkin Harvest (2024)|2024]],  [[Pumpkin Harvest (2025)|2025]])
+* [[Feast of Friendship (2026)]]
+* [[10th Year Anniversary]]
+* [[Pizza City Festival (2026)]]
+|height=182&nbsp;cm{{Ref|Artbook|44}}
+}}
+The '''Pizzeria Mascot''' is a [[:Category:Characters|character]] unlocked after buying the '''Hire Mascot''' [[Upgrades|upgrade]], which will have him dance outside your pizzeria. Once hired, you cannot deactivate this upgrade. He made his first appearance without his costume in [[Pumpkin Pizza Palooza]]. In the [[Pizza Pass - Season 2|second season of Pizza Pass]], his name was revealed to be '''Parker McDough'''.
+
+== Appearance ==
+Parker is a tall man with fair skin and brown hair. He usually wears a pizza costume, with five pieces of pepperoni and a hole where his face can be seen. He also wears orange shoes with his mascot costumes. During certain events, there are in-app purchases that you can buy to change his costume.
+
+Without his costume, he is shown to have a round head and small eyes, eyebrows, and nose. He wears a teal collared shirt with rolled up sleeves and an orange t-shirt featuring a slice of pepperoni pizza underneath. He also wears dark gray trousers.<ref>[https://twitter.com/goodpizzagame/status/1727140646153232517 GPGP Steam Autumn Sale promo (Twitter)]</ref>
+
+=== Costumes ===
+{{main|Decorations}}
+During certain events, additional mascot costumes are available as in-app purchases.
+
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Shark Mascot.png|80x60px|center|Shark Mascot]]
+|Shark Mascot
+|Starting [[Bonfyre Fest (2022)]], becomes permanently available in shop
+|US$2.99
+|-
+|[[File:Decorations Blooming Mascot.png|80x60px|center|Blooming Mascot]]
+|Blooming Mascot
+|Valentine's Day Event ([[Valentine's Day Event (2023)|2023]], [[Valentine's Day Event (2024)|2024]])
+|US$2.99
+|-
+|[[File:Decorations Big Globe Mascot.png|80x60px|center|Big Globe Mascot]]
+|Big Globe Mascot
+|Earth Day Event ([[Earth Day Event (2023)|2023]], [[Earth Day Event (2024)|2024]])
+|US$2.99
+|-
+|[[File:Decorations Soda Mascot.png|80x60px|center|Soda Mascot]]
+|Soda Mascot
+|Starting [[Bonfyre Fest (2023)]], becomes permanently available in shop
+|US$2.99
+|-
+|[[File:Decorations Pumpkin Mascot.png|80x60px|center|Pumpkin Mascot]]
+|Pumpkin Mascot
+|[[Pumpkin Pizza Palooza]], Pumpkin Harvest ([[Pumpkin Harvest (2024)|2024]],  [[Pumpkin Harvest (2025)|2025]])
+|US$2.99
+|-
+|[[File:Decorations Carnival Peacock Mascot.png|80x60px|center|Carnival Peacock Mascot]]
+|Carnival Peacock Mascot
+|Carnival decoration drop (2024)
+|US$2.99
+|-
+|[[File:Decorations Bunny Mascot.png|80x60px|center|Bunny Mascot]]
+|Bunny Mascot
+|[[Bunny Basket (2024)]]
+|US$2.99
+|-
+|[[File:Decorations Rubber Duck Mascot.png|80x60px|center|Rubber Duck Mascot]]
+|Rubber Duck Mascot
+|[[Pizza Pass - Season 2]] 
+* Reach level 10 in Pizza Pass. Free unlock is temporary. Permanent unlock requires '''Chef Pass'''
+|Free
+|-
+|[[File:Decorations_Dog_Mascot.png|80x60px|center|Dog Mascot]]
+|Dog Mascot
+|Pet-Themed Kitchen Decoration Drop
+|US$2.99
+|-
+|[[File:Decorations_Cat_Mascot.png|alt=Cat Mascot|center|60x60px]]
+|Cat Mascot
+|Pet-Themed Kitchen Decoration Drop
+|US$2.99
+|-
+|[[File:Decorations Lucky Clover Mascot.png|80x60px|center|Lucky Clover Mascot]]
+|Lucky Clover Mascot
+|[[St. Patrick's Day Event (2025)]]
+|US$2.99
+|-
+|[[File:Decorations Peach Mascot.png|center|60x60px]]
+|Peach Mascot
+|[[Pizza Pass - Season 3]] 
+* Reach level 10 in Pizza Pass. Permanent unlock requires '''Chef Pass'''
+|Free
+|-
+|[[File:Decorations Pineapple Mascot.png|80x60px|center|Pineapple Mascot]]
+|Pineapple Mascot
+|Summer Event
+|US$2.99
+|-
+|[[File:Decorations Forest Elf Mascot.png|80x60px|center|Forest Elf Mascot]]
+|Forest Elf
+|[[Little Ovenists Event (2025)|Little Ovenist's Day (2025)]]
+|US2.99
+|-
+|[[File:Decorations Apple Mascot.png|80x60px|center|Apple Mascot]]
+|Apple Mascot
+|[[Pizza Pass - Season 4|Pizza Pass Season 4]] 
+* Reach Level 10 in Pizza Pass. '''Chef Pass''' required
+|Free
+|-
+|[[File:Decorations Rare Mascot.png|80x60px|center|Rare Mascot]]
+|Rare Mascot
+|Rare Decorations Item Drop
+|US$2.99
+|-
+|[[File:Decorations Ghost Witch Mascot.png|80x60px|center|Rare Mascot]]
+|Ghost Witch Mascot
+|[[Monster Mash (2025)]]
+|US$2.99
+|-
+|[[File:Decorations Clown Mascot.png|80x60px|center|Clown Mascot]]
+|Clown Mascot
+|Fan designed mascot contest<ref>[https://x.com/goodpizzagame/status/1997698004858421488?s=20 Fan Mascot contest results (x, formerly Twitter)]</ref>
+|{{$|60|PG}}
+|-
+|[[File:Decorations Otter Mascot.png|80x60px|center|Otter Mascot]]
+|Otter Mascot
+|[[Pizza Pass - Season 5]] 
+* Reach level 10 in Pizza Pass. Requires '''Chef Pass'''
+|Free
+|-
+|[[File:Decorations Basketball Mascot.png|80x60px|center|Basketball Mascot]]
+|Basketball Mascot
+|Basketball item drop
+|US$2.99
+|-
+|[[File:Decorations Dragon Hunter Mascot.png|80x60px|center|Dragon Hunter Mascot]]
+|Dragon Hunter Mascot
+|[[Oven and Orcs (2026)]]
+|US$2.99
+|-
+|[[File:Decorations Oven and Orcs Mascot.png|80x60px|center|Oven and Orcs Mascot]]
+|Oven and Orcs Mascot
+|[[Oven and Orcs (2026)]]
+|US$2.99
+|-
+|[[File:Decorations Turkey Mascot.png|80x60px|center|Oven and Orcs Mascot]]
+|Turkey Mascot
+|[[Feast of Friendship (2026)]]
+|US$2.99
+|-
+|[[File:Decorations Bear Mascot.png|center|80x60px|Bear Mascot]]
+|Bear Mascot
+|[[Feast of Friendship (2026)]]
+|US$2.99
+|}
+
+=== Dance Moves ===
+In Pizza Pass Season 2, additional dance moves could be unlocked for the '''Rubber Duck Mascot''' costume.
+<table-progress-tracking table-id="2" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Dance Saucy Skips.png|80x60px|center|Saucy Skips]]
+|Saucy Skips
+|Reach level 10 in Pizza Pass. ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Dance Moonwalk.png|80x60px|center|Moonwalk]]
+|Moonwalk
+|Reach level 20 in Pizza Pass. ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Dance Topping Twirl.png|80x60px|center|Topping Twirl]]
+|Topping Twirl
+|Reach level 25 in Pizza Pass. ('''Chef Pass''' required)
+|Free
+|}
+</table-progress-tracking>
+== Personality==
+Parker is shown to have a positive attitude, like in [[Pumpkin Pizza Palooza]], where he compliments you and [[Jack O'Lanter]]. This is even more visible in [[Pizza Pass - Season 2|the second season]] of Pizza Pass, where, even when you tell him that [[Claire Cadenza]] is not a good person, he still tries to befriend her, thinking that pizza will get them to converse together.
+
+== Plot ==
+=== Pumpkin Pizza Palooza, Pumpkin Harvest (2024) ===
+{{Main|Pumpkin Pizza Palooza|Pumpkin Harvest (2024)}}
+After seeing many customers order pizzas with [[pumpkin]]s, Parker enters your pizzeria as a customer for the first time to buy a pumpkin pizza.
+
+At the end of the event, he comes to compliment you and [[Jack O'Lanter]], before you invite him to the Thanksgiving Dinner. He accepts your invitation and becomes one of the dinner guests.
+
+=== Pizza Pass - Season 2 ===
+{{Main|Pizza Pass - Season 2}}
+Parker asks you to team up with him for Pizzarama, a competition to find the best pizzeria-mascot duo in the city.
+
+=== 10th Year Anniversary ===
+{{Main|10th Year Anniversary}}
+Parker asks for your help at Havarti Park to gather as many people to dance with him for the Greenfield Gala.
+
+== Gallery ==
+<gallery spacing="small">
+Pumpkin Pizza Palooza 2023 Mascot in pizzeria.png|Your pizzeria's mascot, without his costume, complimenting you and [[Jack O'Lanter]]
+Character Pizza Mascot on PNN.jpg|The mascot featured on [[Pizza News Network]].
+Pizza Pass S2 Story app.png|The mascot's name in the [[Pizza Pass - Season 2]] [[Story app]] blurb
+</gallery>
+
+== References ==
+<references/>
+[[Category:Event characters]]

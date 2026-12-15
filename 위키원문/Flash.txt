@@ -1,0 +1,61 @@
+TITLE: Flash
+TS: 2026-10-06T04:37:02Z
+{{Character
+| title = Flash
+| image = 
+<gallery>
+Character Profile Flash.png|Default
+Character Profile Flash OnO.png|Oven & Orcs
+</gallery>
+| species = Human
+| birthday = January 11
+| height = 5'8" (173&nbsp;cm)
+| gender = Male
+| relationships = 
+| likes =
+| dislikes =
+| affiliation = [[Deep Dish Gang]] (formerly)
+| occupation = Unemployed
+| allies =
+| enemies = 
+| appearances = * [[Chapter 5]]
+* [[Pizza City Festival (2026)]]
+* [[Oven and Orcs (2026)]]
+}}
+
+{{Quote|If I'm guilty, show me the evidence. I'll prove you've got the wrong person!}}
+
+'''Flash''' is a major character in [[Chapter 5]]. Formerly a [[Deep Dish Gang]] member, you can call him for help to investigate possible suspects through the [[Collection app]].
+
+== Appearance ==
+Flash is a man with medium skin tone. The Collection app shows that he is 5'8" (173&nbsp;cm). He has medium-length brown hair and thick eyebrows, small eyes, and a large round nose. He wears a black hoodie with the hood pulled over a gray cap and a gray t-shirt.
+
+== Personality ==
+Flash formerly was part of a gang and occasionally robbed the protagonist's pizza shop. However, in chapter five, he changes his ways after being accused of stealing the dough and turns his attention into helping the protagonist. You can ask him about different contestants and he'll dig up information about them and report back to you in a few days. He shows an interest in music, going to Cheesella, the game's version of Coachella and giving the protagonist a music poster at the end of Chapter 5.
+
+== History ==
+
+== Plot ==
+Flash is brought to your pizzeria for you to question the day after you show [[Nasir]] the lockpick found in the [[ZArena]] Artifact Room. While Flash does admit the lockpick is his and that he was paid to keep tabs on the ZArena, he proves that he is innocent by showing you he and his friends were at a Cheesella concert during the time of the theft. After his name is cleared, Flash offers to help you gather intel on the other suspects.
+
+Once you discover [[Cicero Burrata|Cicero]] is the culprit, Flash confesses that it was her who paid him to watch over the ZArena. Though she used his lockpick, she made sure to steal the Dough while Flash was out of town to keep him from being implicated.
+
+After the investigation is over, Flash will give you the '''Cheesella Poster''' if you asked for his help gathering intel.
+
+=== Oven and Orcs (2026) ===
+Flash joins you as a guild member posing as a Rogue to complete quests.
+
+== Abilities ==
+You can ask Flash for information regarding the suspects by calling him to your pizzeria from the Collection app and submitting a suspect's photo to him. Once he begins his investigation, you will not be able to call him again for a few days until he returns with his findings.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Trivia ==
+* Flash's birthday is on International Thank You day<ref>[https://x.com/goodpizzagame/status/1878110202093855149?s=19 Flash's Birthday Announcement (X)]</ref>
+
+== References ==
+<References/>
+
+[[Category:Chapter 5 characters]]
+[[pt-br: Flash]]

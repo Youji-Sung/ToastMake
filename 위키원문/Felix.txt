@@ -1,0 +1,42 @@
+TITLE: Felix
+TS: 2026-12-11T19:20:48Z
+{{Character
+| title = Felix
+| image = Character Profile Felix.png
+| caption =
+| nicknames =
+| species = Arctic fox
+| birthday = 
+| gender = Male
+| relationships =
+| likes = *Pizzas with meat toppings
+| dislikes = *The Holiday season
+| affiliation =
+| occupation =
+| allies =
+| enemies =
+| appearances = Winter Festival ([[Winter Festival (2023)|2023]], [[Winter Festival (2024)|2024]], [[Winter Festival (2025)|2025]], [[Winter Festival (2026)|2026]])
+}}
+'''Felix''' is an Arctic fox who first appears in [[Winter Festival (2023)]]. You need to unlock [[Sausage]] in order for him to visit.
+
+== Appearance ==
+Felix is an anthropomorphic beige Arctic fox, with some parts of his body having a pale brown color: a part of his head, the tips of his ears and tail, and his paws. He has large eyes and thick, white eyebrows. The lower part of his muzzle is also white.
+
+He wears a red sweater featuring a yellow star, with a white fluffy collar, and green colored sleeves. Parts of the sleeves are dark green near his "hand" paws and parts of them are light green further away, with both colors separated by a wavy beige line. The sleeves are decorated with red and orange spheres, to resemble ornaments on a Christmas tree.
+
+== Plot ==
+Felix first visited your pizzeria unhappy, stating his feeling about the itchy sweater that [[Holly]] made for him. Whenever he visited, he would always tell you that he does not like the Holiday season. However, a thumbnail for a [[Pizza News Network|PNN]] [[Pizza News Network/Broadcasts|broadcast]] shows him having fun running down a hill alongside [[Winston]].
+
+If you gave him {{$|45|HE}} in [[Winter Festival (2023)]], he would give you a poster featuring him. If you give him {{$|45|HE}} in [[Winter Festival (2024)]], he will give you table accessories of him.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Felix Thanks 01.png|Felix saying thank you 1
+Felix Thanks 02.png|Felix saying thank you 2
+</gallery>
+
+[[Category:Event characters]]
+[[Category:Christmas]]

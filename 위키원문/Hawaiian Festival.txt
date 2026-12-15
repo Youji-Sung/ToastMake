@@ -1,0 +1,30 @@
+TITLE: Hawaiian Festival
+TS: 2026-07-25T21:31:03Z
+{{stub}}
+{{Chapter event
+| image = Chapter 2 Events Hawaiian Festival.png
+| occurs = [[Chapter 2]], Days 40-42
+| requires =
+* [[Bacon]]
+* [[Pineapple]]
+* [[Wheat Dough]]
+* [[Ham]]
+| prev = [[Pineapple Festival]]
+| next = [[PizzaCon]]
+}}
+The '''Hawaiian Festival''' is a [[:Category:Chapter events|chapter event]] in [[Chapter 2]]. It is the final chapter event of Chapter 2 and will happen immediately after the end of [[Pineapple Festival]].
+
+In this festival, customers are more likely to order pizza with fruit ([[Olive]], [[Bell Pepper]], and [[Pineapple]]) and pork ([[Pepperoni]], [[Sausage]], [[Bacon]], and [[Ham]]) toppings. You must also complete the [[Stewards of Sacred Ingredients|Final Steward]]'s [[List of orders#Final Steward|trial]] at the beginning of the festival and [[List of orders#Peppertiti|Peppertiti]]'s at the end.
+
+== Theme ==
+[[File:Chapter 2 Events Hawaiian Festival decor.jpg|right|200px]]
+Yellow and pink streamers are set up on the ceiling and a poster, depicting a pig as a hula dancer on a beach, is taped to the storefront window.
+
+== See also ==
+* [[Anchovy Festival]]
+* [[Basil Festival]]
+* [[Pork Festival]]
+* [[Wheat Festival]]
+* [[Pineapple Festival]]
+
+[[Category:Chapter events]]

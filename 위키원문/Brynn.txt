@@ -1,0 +1,21 @@
+TITLE: Brynn
+TS: 2026-09-02T00:28:55Z
+{{Stub}}
+{{Character
+|title=Brynn
+|image=Character Profile Brynn OnO.png|Oven & Orcs
+|species=human
+|gender=female
+|appearances=
+* [[Oven and Orcs (2026)]]
+}}
+
+'''Brynn''' is a special character who first appears as a guild member in the Oven & Orcs event. 
+
+== Appearance ==
+Brynn has long, wavy red and blue hair. She wears a suit of white armor and a gold headpiece with wings. She carries on a sword in her left hand.
+
+== Plot ==
+=== [[Oven and Orcs (2026)]] ===
+Brynn joins you as a guild member posing as a Paladin to complete quests.
+[[Category:Event characters]]

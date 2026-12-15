@@ -1,0 +1,47 @@
+TITLE: Team ZA
+TS: 2025-03-09T03:12:40Z
+{{Character
+| title = Team ZA
+| image = <gallery>
+Character Profile Team ZA.png|Team
+Character Profile Team ZA Captain.png|Captain
+</gallery>
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = 
+| likes = [[Pepperoni|Pepperoni Pizza]]
+| dislikes =
+| affiliation = 
+| occupation = Sports
+| allies =
+| enemies = 
+| appearances = [[Chapter 3]]
+| height = 
+}}
+'''Team ZA''' is Pizza City's local baseball team. They show up at the pizzeria to order pies for their team.
+
+== Appearance ==
+There are only 3 members that the player can see clearly. The one in the center is the captain, who has an average height, a big nose, and brown skin with his arms crossed. The member at the left is a tall man with a ginger colored beard, moustache and hair. The member at the right is a tall man with a big head, a small nose, black hair, and a serious look. 
+
+Everyone wears a white shirt and a blue cap with the word "ZA" on it.
+
+== Plot ==
+One day during [[Chapter 3]], the Captain of the Team ZA comes to tell the player that if they win, they will come at night very hungry. When the day has finished they will come to celebrate the win and order 5 pepperoni pizzas.
+
+== Gallery ==
+<gallery hideaddbutton="true" spacing="small">
+Team ZA Introduction.png|The first encounter with the captain of Team ZA
+Team Za Winning.png|Team ZA announcing their win!
+Team ZA Order.png|Team ZA ordering 5 pepperoni pizzas.
+</gallery>
+
+== Trivia ==
+* They were originally from [[Chapter 1]] but were removed until they were added to [[Chapter 3]] with new dialogue.
+* They were the first customers in the game to order 5 pizzas.
+* Their outfits are based on the uniforms of the Dodgers baseball team from Los Angeles, California, where the [[TapBlaze]] team is based at.
+
+[[Category:Minor characters]]
+[[Category:Groups and organizations]]

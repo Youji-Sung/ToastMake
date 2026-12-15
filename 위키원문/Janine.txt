@@ -1,0 +1,31 @@
+TITLE: Janine
+TS: 2025-06-13T17:31:36Z
+{{Character
+| title = Janine
+| image = Character Profile Landlord.png
+| species = Human
+| gender = Female
+| occupation = Landlord
+| appearances = [[Chapter 2]]
+}}
+{{Quote|Make sure to have enough to pay!}}
+'''Janine'''{{Ref|Artbook|64}} is a landlord and a [[:Category:Minor characters|minor character]] that first appears in [[Chapter 2]] who introduces herself as the owner of the building.
+
+== Appearance ==
+She has a medium-dark skin tone and slightly wavy, dark brown hair that is styled neatly away from her face. She wears a light gray suit jacket with a white dress shirt underneath.
+
+== Plot ==
+In Chapter 2, she informs you that your [[Profit|rent]] has been leased by [[Pie Chart app|Pie Chart]]. Customers will leave reviews based on the pizzas they receive, which will in turn affect the amount you must pay for rent. The higher your rating on Pie Chart, the lower your rent will be.
+
+== Gallery ==
+<gallery spacing="small">
+Character Landlord meeting.jpg|First meeting in [[Chapter 2]]
+</gallery>
+
+== Trivia ==
+* In a previous version of the game, the Landlord appeared in [[Chapter 1]] on Day 3 for players to explain the cost of rent and when it was due.
+
+==References==
+<references/>
+
+[[Category:Minor characters]]

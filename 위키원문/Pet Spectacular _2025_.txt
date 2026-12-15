@@ -1,0 +1,485 @@
+TITLE: Pet Spectacular (2025)
+TS: 2025-08-14T11:51:14Z
+The '''Pet Spectacular Event''' is an [[event]] available from July 31 (12:00 AM, local time) until August 13, 2025 (11:59 PM, local time). It is available in version 5.33.0.<ref name="petspectacular2025">[https://x.com/goodpizzagame/status/1948399157766394233 Pet Spectacular 2025 Event promo (Twitter)]</ref>
+
+== Event activities ==
+
+There are three activities available during the span of the event: serve 30 happy customers with 70% happy meter or higher, use 4 Oven Boosts, and complete 4 Quests.
+{| class="article-table"
+!Level
+!Serve 30 Happy Customers
+!Use 4 Oven Boosts
+!Complete 4 Quests
+|-
+|1||{{$|2|OT}}||{{$|2|OT}}||{{$|2|OT}}
+|-
+|2||{{$|50}}||{{$|50}}||{{$|50}}
+|-
+|3||{{$|3|PG}}||{{$|3|PG}}||{{$|3|PG}}
+|-
+|4||{{$|70}}||{{$|70}}||{{$|70}}
+|-
+|5||colspan="3" style="text-align:center;"|{{Icon|Decorations Best Furriends Box.png}} '''Best Furriends Box'''
+|-
+|6||{{$|4|PT}}||{{$|4|PT}}||{{$|4|PT}}
+|-
+|7||{{$|5|PG}}||{{$|5|PG}}||{{$|5|PG}}
+|-
+|8||{{$|90}}||{{$|90}}||{{$|90}}
+|-
+|9||{{$|8|PG}}||{{$|8|PG}}||{{$|8|PG}}
+|-
+|10||colspan="3" style="text-align:center;"|{{Icon|Decorations Furry Friends Sign.png}} '''Furry Friends Sign'''
+|}
+
+
+== List of orders ==
+{{main|List of orders#Pet Spectacular (2025)}}
+
+== Decorations ==
+
+=== New Items ===
+
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Play Mat Floor.png|center|80x60px|Play Mat Floor]]
+|Play Mat Floor
+|
+|{{$|700}}
+|-
+|[[File:Decorations_Yellow Stripes.png|center|80x60px|Yellow Stripes]]
+|Yellow Stripes
+|
+|{{$|500}}
+|-
+|[[File:Decorations_Whiskers Tip Jar.png|center|80x60px|Whiskers Tip Jar]]
+|Whiskers Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Kitty Vase.png|center|80x60px|Kitty Vase]]
+|Kitty Vase
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Pet Tapestry.png|center|80x60px|Pet Tapestry]]
+|Pet Tapestry
+|
+|{{$|280}}
+|-
+|[[File:Decorations_Yarn Balls.png|center|80x60px|Yarn Balls]]
+|Yarn Balls
+|
+|{{$|400}}
+|-
+|[[File:Decorations_Paw Print Curtains.png|center|80x60px|Paw Print Curtains]]
+|Paw Print Curtains
+|
+|{{$|440}}
+|-
+|[[File:Decorations_Feline Funhouse.png|center|80x60px|Feline Funhouse]]
+|Feline Funhouse
+|
+|{{$|720}}
+|-
+|[[File:Decorations_Dog Table Set.png|center|80x60px|Dog Table Set]]
+|Dog Table Set
+|
+|{{$|800}}
+|-
+|[[File:Decorations_Pink Paw Counter.png|center|80x60px|Pink Paw Counter]]
+|Pink Paw Counter
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Best Furriends Box.png|center|80x60px|Best Furriends Box]]
+|Best Furriends Box
+|Reach level 5 in all event activities
+|Free
+|-
+|[[File:Decorations_White Cockatoo.png|center|80x60px|White Cockatoo]]
+|White Cockatoo
+|
+|US$0.99
+|-
+|[[File:Decorations_Puppy MyPad.png|center|80x60px|Puppy MyPad]]
+|Puppy MyPad
+|
+|US$0.99
+|-
+|[[File:Decorations_Pet Pattern Toaster.png|center|80x60px|Pet Pattern Toaster]]
+|Pet Pattern Toaster
+|
+|US$1.99
+|-
+|[[File:Decorations_Lovebird Awning.png|center|80x60px|Lovebird Awning]]
+|Lovebird Awning
+|Exterior
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Pet Refreshments.png|center|80x60px|Pet Refreshments]]
+|Pet Refreshments
+|Exterior
+|{{$|600}}
+|-
+|[[File:Decorations_Paw Mat.png|center|80x60px|Paw Mat]]
+|Paw Mat
+|Exterior
+|{{$|640}}
+|-
+|[[File:Decorations_Pet Housing.png|center|80x60px|Pet Housing]]
+|Pet Housing
+|Exterior
+|{{$|2400}}
+|-
+|[[File:Decorations_Paw Table Set.png|center|80x60px|Paw Table Set]]
+|Paw Table Set
+|Exterior
+|{{$|3200}}
+|-
+|[[File:Decorations_Pet Shop Frame.png|center|80x60px|Pet Shop Frame]]
+|Pet Shop Frame
+|Exterior
+|{{$|5000}}
+|-
+|[[File:Decorations_Dog Air Balloon.png|center|80x60px|Dog Air Balloon]]
+|Dog Air Balloon
+|Exterior
+|US$0.99
+|-
+|[[File:Decorations_Cha-Cha-Cats.png|center|80x60px|Cha-Cha-Cats]]
+|Cha-Cha-Cats
+|Exterior
+|US$1.99
+|-
+|[[File:Decorations_Furry Friends Sign.png|center|80x60px|Furry Friends Sign]]
+|Furry Friends Sign
+|Exterior
+Reach level 10 in all event activities
+|Free
+|-
+|[[File:Decorations_Best Friends Set.png|center|80x60px|Best Friends Set]]
+|Best Friends Set
+|
+|US$6.99
+|}
+
+=== New Kitchen Items ===
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Spotted Dough Bin.png|center|80x60px|Spotted Dough Bin]]
+|Spotted Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Puppy Pizza Cutter.png|center|80x60px|Puppy Pizza Cutter]]
+|Puppy Pizza Cutter
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Spotted Topping Bin.png|center|80x60px|Spotted Topping Bin]]
+|Spotted Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Puppy Paw Ladle.png|center|80x60px|Puppy Paw Ladle]]
+|Puppy Paw Ladle
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Puppy Board.png|center|80x60px|Puppy Board]]
+|Puppy Board
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Puppy Warmer.png|center|80x60px|Puppy Warmer]]
+|Puppy Warmer
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Puppy Oven.png|center|80x60px|Puppy Oven]]
+|Puppy Oven
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Brown Prep Table.png|center|80x60px|Brown Prep Table]]
+|Brown Prep Table
+|
+|{{$|500}}
+|-
+|[[File:Decorations_Spotted Garbage Can.png|center|80x60px|Spotted Garbage Can]]
+|Spotted Garbage Can
+|
+|{{$|500}}
+|-
+|[[File:Decorations_Bone Boxing Table.png|center|80x60px|Bone Boxing Table]]
+|Bone Boxing Table
+|
+|{{$|500}}
+|-
+|[[File:Decorations Puppy Cutting Table.png|center|80x60px|Puppy Cutting Table]]
+|Puppy Cutting Table
+|
+|{{$|500}}
+|-
+|[[File:Decorations_Puppy Kitchen Set.png|center|80x60px|Puppy Kitchen Set]]
+|Puppy Kitchen Set
+|
+|US$14.99
+|}
+
+=== Returning Items ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Availability
+! scope="col" |Cost
+|-
+|[[File:Decorations_Paw_Lights.png|center|60x60px|Paw Lights]]
+|Paw Lights ''(Customizable)''
+|
+|{{$|680}}
+|-
+|[[File:Decorations_Paw_Print_Floor.png|center|80x80px|Paw Print Floor]]
+|Paw Print Floor
+|
+|{{$|420}}
+|-
+|[[File:Decorations_Fence_Wall.png|center|60x60px|Fence Wall]]
+|Fence Wall
+|
+|{{$|540}}
+|-
+|[[File:Decorations_Cat_Mug.png|center|80x80px|Cat Mug]]
+|Cat Mug
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations_Kitty_Tree.png|center|60x60px|Kitty Tree]]
+|Kitty Tree
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Kitty_Register.png|center|60x60px|Kitty Register]]
+|Kitty Register
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Playful_Paws_Sticker.png|center|60x60px|Playful Paws Sticker]]
+|Playful Paws Sticker
+|
+|{{$|320}}
+|-
+|[[File:Decorations_Pet_Balloons.png|center|60x60px|Pet Balloons]]
+|Pet Balloons
+|
+|{{$|380}}
+|-
+|[[File:Decorations_Pet-Friendly_Table_Set.png|center|80x80px|Pet-Friendly Table Set]]
+|Pet-Friendly Table Set
+|
+|{{$|610}}
+|-
+|[[File:Decorations_Feline_Frame.png|center|80x80px|Feline Frame]]
+|Feline Frame
+|
+|{{$|780}}
+|-
+|[[File:Decorations_Cat_Poster.png|center|60x60px|Cat Poster]]
+|Cat Poster ''(Customizable)''
+|
+|{{$|360}}
+|-
+|[[File:Decorations_Puppy_Pot.png|center|60x60px|Puppy Pot]]
+|Puppy Pot
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Kitty_MyPad.png|center|60x60px|Kitty MyPad]]
+|Kitty MyPad
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations_Stacked_Pets.png|center|60x60px|Stacked Pets]]
+|Stacked Pets
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations_Doggy_Headquarters.png|center|62x62px|Doggy Headquarters]]
+|Doggy Headquarters
+|In-app purchase, unlock the [[garden]]
+|US$1.99
+|-
+|[[File:Decorations_Mr._Whiskers.png|center|66x66px|Mr. Whiskers]]
+|Mr. Whiskers
+|In-app purchase, unlock the [[garden]]
+|US$1.99
+|-
+|[[File:Decorations_Pet_Party_Set.png|center|60x60px|Pet Party Set]]
+|Pet Party Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations_Cuddle_Rug.png|center|60x60px|Cuddle Rug]]
+|Cuddle Rug ''(Customizable)''
+|Unlock the [[garden]]
+|{{$|650}}
+|-
+|[[File:Decorations_Training_Poles.png|center|60x60px|Training Poles]]
+|Training Poles
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Pet_Playground.png|center|80x80px|Pet Playground]]
+|Pet Playground
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Curved_Bushes.png|center|80x80px|Curved Bushes]]
+|Curved Bushes
+|Unlock the [[garden]]
+|{{$|500}}
+|-
+|[[File:Decorations_Fruity_Pathway.png|center|60x60px|Fruity Pathway]]
+|Fruity Pathway
+|Unlock the [[garden]]
+|{{$|540}}
+|-
+|[[File:Decorations_Paw_Tile_Deck.png|center|80x80px|Paw Tile Deck]]
+|Paw Tile Deck
+|Unlock the [[garden]]
+|{{$|640}}
+|-
+|[[File:Decorations_Garland_Trees.png|center|60x60px|Garland Trees]]
+|Garland Trees
+|Unlock the [[garden]]
+|{{$|810}}
+|-
+|[[File:Decorations_Playpen_Fence.png|center|71x71px|Playpen Fence]]
+|Playpen Fence
+|Unlock the [[garden]]
+|{{$|960}}
+|}
+
+=== Returning Kitchen Items ===
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Tan_Dough_Bin.png|center|74x74px|Tan Dough Bin]]
+|Tan Dough Bin
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Tan_Topping_Bin.png|center|62x62px|Tan Topping Bin]]
+|Tan Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Paw_Pizza_Cutter.png|center|65x65px|Paw Pizza Cutter]]
+|Paw Pizza Cutter
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Paw_Ladle.png|center|60x60px|Paw Ladle]]
+|Paw Ladle
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Kitty_Board.png|center|60x60px|Kitty Board]]
+|Kitty Board
+|
+|{{$|40|PG}}
+|-
+|[[File:Decorations_Kitty_Warmer.png|center|60x60px|Kitty Warmer]]
+|Kitty Warmer
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations_Kitty_Oven.png|center|60x60px|Kitty Oven]]
+|Kitty Oven
+|
+|{{$|60|PG}}
+|-
+|[[File:Decorations_Cream_Prep_Table.png|center|60x60px|Cream Prep Table]]
+|Cream Prep Table
+|
+|{{$|1000}}
+|-
+|[[File:Decorations_Kitty_Garbage_Can.png|center|60x60px|Kitty Garbage Can]]
+|Kitty Garbage Can
+|
+|{{$|1000}}
+|-
+|[[File:Decorations_Paw_Print_Cutting_Table.png|center|60x60px|Paw Print Cutting Table]]
+|Paw Print Cutting Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Kitty_Boxing_Table.png|center|60x60px|Kitty Boxing Table]]
+|Kitty Boxing Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations_Kitty_Kitchenette_Set.png|center|60x60px|Kitty Kitchenette Set]]
+|Kitty Kitchenette Set
+|In-app purchase
+|US$9.99
+|-
+|[[File:Decorations_Feline_Fun_Set.png|center|60x60px|Feline Fun Set]]
+|Feline Fun Set
+|In-app purchase
+|US$4.99
+|}
+
+
+== Related achievement ==
+{{ACHTH|
+{{ACHTR|name=Pet Whisperer|description=Collect all rewards from the Pet Spectacular event|reward=1}}
+{{ACHTR|name=Meow Meow Meow|num=I|description=Activate 2 cat decorations|reward=1}}
+{{ACHTR|name=Meow Meow Meow|num=II|description=Activate 5 cat decorations|reward=1}}
+{{ACHTR|name=Meow Meow Meow|num=III|description=Activate 9 cat decorations|reward=1}}
+}}
+
+== Gallery ==
+
+=== Interface ===
+<gallery spacing ="small">
+File:Pet Spectacular 2025 promo.png|In-game announcement for the event
+File:Pet Spectacular 2025 intro.png|The event's introduction
+File:Pet Spectacular 2025 deco promo.png|Promo for pet-themed decoration
+File:Pet Spectacular 2025 dog kitchen promo.png|Promo for dog-themed kitchen decoration
+File:Pet Spectacular 2025 cat kitchen promo.png|Promo for cat-themed kitchen decoration
+File:Pet Spectacular 2025 game start screen.png|The game's start screen during the event
+File:Pet Spectacular 2025 ui uncompleted.png|The event's activity rewards, uncompleted
+File:Pet Spectacular 2025 ui uncompleted2.png
+File:Pet Spectacular 2025 ending.png|The event's ending
+</gallery>
+
+=== Pets ===
+<gallery spacing ="small">
+File:Character Profile Eggtart.jpg|Eggtart the cat with their owner
+File:Character Profile Pep Ollie Belle.png|Parakeets Pep, Ollie, and Belle perching on their owner
+File:Character Profile Nora.jpg|Nora the dog with their owner
+File:Character Profile Kisa.png|Kisa the cat in his owner's hand
+File:Character Profile Hannibal.png|Hannibal the snake around their owner's neck
+File:Character Profile Bubbles.png|Bubbles the goldfish with their owner
+File:Character Profile Samy.jpg|Samy the puppy with their owner, [[Ollie Gaden]]
+File:Character Profile Coco.png|Coco the guinea pig, eating while on their owner [[Mimi]]'s head
+File:Character Profile Mumu.png|Mumu the cat with their owner
+</gallery>
+
+== References ==
+<references />
+[[Category:Events]]
+[[Category:2025 events]]

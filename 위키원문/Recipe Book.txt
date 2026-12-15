@@ -1,0 +1,344 @@
+TITLE: Recipe Book
+TS: 2026-11-22T10:43:16Z
+{{About|the recipes listed in the Recipe Book located in the game menu|a full list of customer orders|List of orders}}
+
+The '''Recipe Book''' is a collection of basic recipes that unlock as you discover new recipes in the game. Pizzas that are made via the [[ZaZoom app]] on the [[MyPad]] also count towards unlocking new recipes.
+
+As additional [[ingredients]] are made available in the game, any recipes that do not have a fixed set of ingredients (i.e., "variable" recipes) will update automatically to include the new toppings. If you have purchased Topping Skins, the recipe images will reflect whichever custom skins you have currently selected in your game.
+__TOC__
+
+== Recipes ==
+=== Chapter recipes ===
+{| class="article-table sortable" style="width: 100%;"
+! class="unsortable" |Image
+! Recipe Name
+! Unlocked
+! class="unsortable" |Ingredients
+|-
+| [[File:Recipe Cheese.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Cheese'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese
+|-
+| [[File:Recipe Pepperoni.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Pepperoni'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Pepperoni
+|-
+| [[File:Recipe Sausage.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Sausage'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Sausage
+|-
+| [[File:Recipe Mushroom.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Mushroom'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Mushroom
+|-
+| [[File:Recipe Eggplant.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Eggplant'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Eggplant
+|-
+| [[File:Recipe Olive.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Olive'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Olive
+|-
+| [[File:Recipe Onion.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Onion'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Onion
+|-
+| [[File:Recipe Bell-Pepper.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Bell Pepper'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Bell Pepper
+|-
+| [[File:Recipe ClassicMeat.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Classic Meat'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Pepperoni + Sausage
+|-
+| [[File:Recipe Vegetarian.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Vegetarian'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Mushroom + Olive + Onion + Bell Pepper + Pineapple + Basil + Eggplant + Corn + Garlic + Sliced Tomato + Jalapeno + Avocado + Truffle + Fig + Zucchini + Artichoke + Peach + Apple
+|-
+| [[File:Recipe Vegan.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Vegan'''
+| style="text-align: center;" | [[Chapter 1]]
+| Tomato Sauce + Mushroom + Olive + Onion + Bell Pepper + Pineapple + Basil + Eggplant + Corn + Garlic + Sliced Tomato + Jalapeno + Avocado + Truffle + Fig + Zucchini + Artichoke + Peach + Apple
+|-
+| [[File:Recipe Supreme.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Supreme'''
+| style="text-align: center;" | [[Chapter 1]]
+| Sauce + Cheese + Pepperoni + Sausage + Mushroom + Olive + Onion + Bell Pepper
+|-
+| [[File:Recipe Bacon.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Bacon'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Bacon
+|-
+| [[File:Recipe Pineapple.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Pineapple'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Pineapple
+|-
+| [[File:Recipe Basil.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Basil'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Basil
+|-
+| [[File:Recipe Anchovy.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Anchovy'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Anchovy
+|-
+| [[File:Recipe Ham.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Ham'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Ham
+|-
+| [[File:Recipe Margherita.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Margherita'''
+| style="text-align: center;" | [[Chapter 2]]
+| Tomato Sauce + Cheese + Basil
+|-
+| [[File:Recipe MeatLovers.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Meat Lovers'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Pepperoni + Sausage + Bacon + Ham
+|-
+| [[File:Recipe GreenDream.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Green Dream'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Bell Pepper + Basil
+|-
+| [[File:Recipe SaltySailor.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Salty Sailor'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Olive + Anchovy
+|-
+| [[File:Recipe FruityPig.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Fruity Pig'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Pepperoni + Sausage + Olive + Bell Pepper + Bacon + Pineapple + Ham
+|-
+| [[File:Recipe StinkyPete.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Stinky Pete'''
+| style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Onion + Anchovy
+|-
+| [[File:Recipe Flammkuchen.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Flammkuchen'''
+| Style="text-align: center;" | [[Chapter 2]]
+| Cheese + Onion + Bacon
+|-
+| [[File:Recipe Hawaiian.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Hawaiian'''
+| Style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Pineapple + Ham
+|-
+| [[File:Recipe ClassicGreek.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Classic Greek'''
+| Style="text-align: center;" | [[Chapter 2]]
+| Sauce + Cheese + Olive + Onion + Bell Pepper + Basil
+|-
+| [[File:Recipe Pissaladiere.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Pissaladiere'''
+| Style="text-align: center;" | [[Chapter 2]]
+| Olive + Onion + Anchovy
+|-
+| [[File:Recipe Shrimp.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Shrimp'''
+| style="text-align: center;" | [[Chapter 3]]
+| Sauce + Cheese + Shrimp
+|-
+| [[File:Recipe Corn.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Corn'''
+| style="text-align: center;" | [[Chapter 3]]
+| Sauce + Cheese + Corn
+|-
+| [[File:Recipe Chicken.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Chicken'''
+| style="text-align: center;" | [[Chapter 3]]
+| Sauce + Cheese + Chicken
+|-
+|[[File:Recipe Paradise Pie.png|center|thumb|60x60px]]
+|'''Paradise Pie'''
+|[[Chapter 3]]
+|Sauce + Cheese + Bell Pepper + Pineapple + Shrimp
+|-
+| [[File:Recipe Garlic.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Garlic'''
+| style="text-align: center;" | [[Chapter 4]]
+| Sauce + Cheese + Garlic
+|-
+| [[File:Recipe Tomato.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Sliced Tomato'''
+| style="text-align: center;" | [[Chapter 4]]
+| Sauce + Cheese + Sliced Tomato
+|-
+| [[File:Recipe Jalapeno.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Jalapeno'''
+| style="text-align: center;" | [[Chapter 4]]
+| Sauce + Cheese + Jalapeno
+|-
+| [[File:Recipe Caprese.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Caprese'''
+| style="text-align: center;" | [[Chapter 4]]
+| Cheese + Basil + Sliced Tomato
+|-
+| [[File:Recipe Neapolitan.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Neapolitan'''
+| style="text-align: center;" | [[Chapter 4]]
+| Sauce + Cheese + Basil + Sliced Tomato
+|-
+| [[File:Recipe Puttanesca.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Puttanesca'''
+| style="text-align: center;" | [[Chapter 4]]
+| Sauce + Cheese + Olive + Anchovy + Garlic
+|-
+| [[File:Recipe Fig.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Figs'''
+| style="text-align: center;" | [[Chapter 5]]
+| Sauce + Cheese + Fig
+|-
+| [[File:Recipe Zucchini.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Zucchini'''
+| style="text-align: center;" | [[Chapter 5]]
+| Sauce + Cheese + Zucchini
+|-
+| [[File:Recipe Artichoke.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Artichoke'''
+| style="text-align: center;" | [[Chapter 5]]
+| Sauce + Cheese + Artichoke
+|-
+| [[File:Recipe Capricciosa.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Capricciosa'''
+| style="text-align: center;" | [[Chapter 5]]
+| Sauce + Cheese + Mushroom + Olive + Ham + Artichoke
+
+|}
+
+=== Missable recipes ===
+Some recipes are missable if their topping was not unlocked permanently, either by completing an event's story or purchasing it with real money. The table features progress tracking to help with keeping track of these.
+
+{| class="article-table sortable" style="width: 100%;"
+! class="unsortable" |Image
+! Recipe Name
+! Unlocked
+! class="unsortable" |Ingredients
+|-
+| [[File:Recipe Avocado.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Avocado'''
+| style="text-align: center;" | Bonfyre Fest ([[Bonfyre Fest (2023)|2023]], [[Bonfyre Fest (2024)|2024]], [[Bonfyre Fest (2025)|2025]], [[Bonfyre Fest (2026)|2026]])
+| Sauce + Cheese + Avocado
+|-
+| [[File:Recipe Truffle.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Truffle'''
+| style="text-align: center;" | [[Pizza Pass - Season 1]], [[Pizza Pass - Season 2]], [[Pizza Pass - Season 3]]
+| Sauce + Cheese + Truffle
+|-
+| [[File:Recipe Duck.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Duck'''
+| style="text-align: center;" | [[Pizza Pass - Season 2]], [[Pizza Pass - Season 3]]
+| Sauce + Cheese + Duck
+|-
+| [[File:Recipe Peach.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Peach'''
+| style="text-align: center;" | [[Pizza Pass - Season 3]]
+| Sauce + Cheese + Peach
+|-
+| [[File:Recipe Sunset Medley.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Sunset Medley'''
+| style="text-align: center;" | [[Pizza Pass - Season 3]]
+| Tomato Sauce + Cheese + Pineapple + Sliced Tomato + Peach
+|-
+|[[File:Recipe Apple.png|thumb|center|80x60px]]
+|style="text-align: center;" | '''Apple'''
+|style="text-align: center;" |[[Pizza Pass - Season 4]]
+|Sauce + Cheese + Apple
+|-
+|[[File:Recipe Apple Crisp.png|thumb|center|80x60px]]
+|style="text-align: center;" | '''Apple Crisp'''
+|style="text-align: center;" |[[Pizza Pass - Season 4]]
+|Pesto Sauce + Cheese + Onion + Chicken + Apple
+|-
+|[[File:Recipe Scallop.png|thumb|center|80x60px]]
+|style="text-align: center;" | '''Scallop'''
+|style="text-align: center;" |[[Pizza Pass - Season 5]]
+|Sauce + Cheese + Scallop
+|-
+|[[File:Recipe Coastal Classic.png|thumb|center|80x60px]]
+|style="text-align: center;" | '''Coastal Classic'''
+|style="text-align: center;" |[[Pizza Pass - Season 5]]
+|Sauce + Cheese + Basil + Shrimp + Scallop
+|-
+| [[File:Recipe Pumpkin.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Pumpkin'''
+| style="text-align: center;" | [[Pumpkin Pizza Palooza]], Pumpkin Harvest ([[Pumpkin Harvest (2024)|2024]], [[Pumpkin Harvest (2025)|2025]]), [[Feast of Friendship (2026)]]<ref group="note" name="fof26">Becomes missable in [[Feast of Friendship (2026)]]</ref>
+| Sauce + Cheese + Pumpkin
+|-
+| [[File:Recipe Jack's Special.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Jack's Special'''
+| style="text-align: center;" | [[Pumpkin Harvest (2024)]]<ref group="note" name="harvest24">Despite you being able to make the recipes in [[Pumpkin Pizza Palooza]], they only become available in the Recipe Book and the [[ZaZoom app]] in [[Pumpkin Harvest (2024)]]</ref><ref group="note" name="fof26"/>
+| Cheese + Pumpkin
+|-
+| [[File:Recipe Pumpkin Pep.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Pumpkin Pep'''
+| style="text-align: center;" | [[Pumpkin Harvest (2024)]]<ref group="note" name="harvest24"/><ref group="note" name="fof26"/>
+| Sauce + Cheese + Pepperoni + Pumpkin
+|-
+| [[File:Recipe Fruity Fall.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Fruity Fall'''
+| style="text-align: center;" | [[Pumpkin Harvest (2024)]]<ref group="note" name="harvest24"/><ref group="note" name="fof26"/>
+| Sauce + Cheese + Olive + Eggplant + Pumpkin
+|}
+
+=== Seasonal recipes ===
+Certain recipes are only available during an event. These recipes can also be ordered by customers through the [[ZaZoom app]].
+{| class="article-table sortable" style="width: 100%;"
+! class="unsortable" |Image
+! Recipe Name
+! Unlocked
+! class="unsortable" |Ingredients
+|-
+| [[File:Recipe Rose Petal.png|thumb|center|80x60px]]
+| style="text-align: center;" | '''Rose Petal'''
+| style="text-align: center;" | Valentine's Day Event ([[Valentine's Day Event (2024)|2024]], [[Valentine's Day Event (2024)|2025]])<ref group="note" name="vday25a">Despite you being able to make the recipes in [[Valentine's Day Event (2024)]], it only becomes available in the Recipe Book in [[Valentine's Day Event (2025)]].</ref><ref group="note" name="vday25b">You can only unlock this recipe in the wedding levels. However, it also becomes available in your main game recipe book once you've done so.</ref>
+| Sauce + Cheese + Rose Petal
+|}
+
+== Toppings ==
+{{Main|Ingredients}}
+
+The Toppings section is a guide for players and shows which of the following categories a topping belongs to:
+: {{TCI|Meat}} [[:Category:Meats|Meat]]
+: {{TCI|Seafood}} [[:Category:Seafood|Seafood]]
+: {{TCI|Fruit}} [[:Category:Fruits|Fruit]]
+: {{TCI|Vegetable}} [[:Category:Vegetables|Veggie]]
+: {{TCI|Fungus}} [[:Category:Fungi|Fungi]]
+: {{TCI|Spicy}} [[:Category:Spicy ingredients|Spicy]]
+: {{TCI|Stinky}} [[:Category:Stinky ingredients|Stinky]]
+: {{TCI|Red}} [[:Category:Red ingredients|Red]]
+: {{TCI|Green}} [[:Category:Green ingredients|Green]]
+: {{TCI|White}} [[:Category:White ingredients|White]]
+
+Toppings that have not yet been discovered by you will be grayed out.
+
+== House Special ==
+The ability to create a House Special recipe is unlocked in [[Chapter 4]] after completing a short tutorial from [[Alicante]], letting you create a custom pizza recipe using the ingredients you have unlocked so far in the game. The recipe can be edited at any time during gameplay through the Recipe Book menu. Creating a House Special earns you a 20% bonus on the amount a customer gives you for the order (hence a larger tip).
+
+== Trivia ==
+* The recipe book was introduced to the game in Version 3.1.0.
+* It was updated in version 4.0.0 to include two new sections: the Toppings section and the House Special section.
+
+== Notes ==
+<references group="note" />
+
+[[Category:Recipes]]
+[[id:Buku resep]]
+[[pl:Książka z przepisami]]
+[[fr:Livre de recettes]]

@@ -1,0 +1,36 @@
+TITLE: Albert Einstein
+TS: 2025-04-06T03:59:20Z
+{{Retired}}
+{{Character|title=Albert Einstein|image=Character Profile Albert Einstein.png|caption=|nicknames=|species=Human|age=|gender=Male|relationships=|likes=|dislikes=|affiliation=|occupation=|allies=|enemies=|appearances=* Any chapter (player determined)}}
+{{Quote|1=For my order you must solve this formula: E = mc2.}}
+'''Albert Einstein''' is a [[:Category:Picture Wall characters|special customer]] that appears under certain conditions. 
+
+== Conditions ==
+* Complete the [[Orders#Math Student|Math Student's orders]] (former requirement)
+
+== Appearance ==
+Albert Einstein has pale skin, messy white hair, and a mustache. He wears a teal sweater over a collared white shirt. 
+
+== Personality ==
+
+== History ==
+
+== Plot ==
+
+== Gallery ==
+<gallery spacing="small">
+Old picture wall retirement announcement.png|In-game announcement regarding the retirement of the current Picture Wall
+File:PictureWall Einstein.png
+File:EinsteinOrder1.jpg
+File:EinsteinOrder2.jpg
+File:EinsteinOrder3.jpg
+File:EinsteinOrderDetails.png
+</gallery>
+
+== Trivia ==
+* This character was retired on January 29, 2025 (see above gallery or the [[Picture Wall]] page for in-game announcement)
+
+[[Category:Picture Wall characters]]
+[[Category:Characters based on real-life figures]]
+[[pt-br: Albert Einstein]]
+[[Category:Deleted characters]]

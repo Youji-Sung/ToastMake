@@ -1,0 +1,617 @@
+// 시제품 화면. 버려도 되는 계층: 규칙·조리·정산은 core/에 있다.
+import { createRules, LABELS } from './core/rules.js';
+import { DATA_FILES } from './core/datafiles.js';
+import { DaySession, initialCarry } from './core/session.js';
+import { botDay } from './core/bot.js';
+import { Recorder, TABLES, toCsv } from './core/recorder.js';
+import { specText } from './core/format.js';
+import { installPointer } from './ui/pointer.js';
+
+const app = document.getElementById('app');
+const ov = document.getElementById('overlay');
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const won = (n) => `${Number(n).toLocaleString('ko-KR')}원`;
+const sec = (ms) => (ms / 1000).toFixed(1);
+
+let R = null;          // rules
+let S = null;          // 현재 DaySession
+let rec = null;        // 브라우저 세션 기록
+let sel = null;        // 탭-선택된 출처 {id, t}
+let modal = null;      // 조리 중 열린 창: notebook | dex | pause | confirmShort | confirmCancel
+let botRun = null;
+let lastSummary = null;
+const ui = { day: 1, assume: { priorHits: 'none', choice: 0, prevStars: 'none', perk: '', dirty: false, cash: null, shiftCount: 0 },
+  bot: { hand: 1, react: 0, ask: false, speed: 4 } };
+
+// ---------- 기록 저장 ----------
+const outbox = {};
+let logState = '대기';
+function sink(table, cols, arr) { (outbox[table] ||= { cols, rows: [] }).rows.push(arr); }
+async function flush() {
+  for (const [table, q] of Object.entries(outbox)) {
+    if (!q.rows.length) continue;
+    const rows = q.rows.splice(0);
+    try {
+      const res = await fetch('/log', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ table, header: q.cols, rows }), keepalive: true });
+      if (!res.ok) throw new Error(res.status);
+      const j = await res.json();
+      logState = `파일 저장: prototype/logs/${j.file}`;
+    } catch (e) {
+      q.rows.unshift(...rows);
+      logState = '서버에 저장하지 못함 → 정산 화면에서 CSV 내려받기';
+    }
+  }
+}
+setInterval(flush, 1500);
+function downloadCsv() {
+  for (const t of Object.keys(TABLES)) {
+    const blob = new Blob(['﻿' + toCsv(TABLES[t], rec.rows[t])], { type: 'text/csv' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `${rec.session}-${t}.csv`;
+    a.click();
+  }
+}
+
+// ---------- 시작 ----------
+async function boot() {
+  const data = {};
+  for (const n of DATA_FILES) data[n] = await (await fetch(`../data/${n}.json`, { cache: 'no-store' })).json();
+  const extra = await (await fetch('content-extra.json', { cache: 'no-store' })).json();
+  R = createRules(data, extra);
+  const id = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
+  rec = new Recorder({ session: id, mode: 'manual', sink });
+  installPointer({ onDrop, onTap, onCut, cutPending: (c) => toast('반대쪽 끝을 누르세요'), cutMiss: () => toast('칼을 가이드 반대쪽 끝 표적까지 그어요'), clearSelect: () => { sel = null; } });
+  document.addEventListener('visibilitychange', () => S?.setPaused('hidden', document.hidden));
+  requestAnimationFrame(frame);
+  showSelect();
+}
+boot().catch((e) => { app.innerHTML = `<div class="screen"><h2>자료를 읽지 못했습니다</h2><pre>${esc(e.stack || e)}</pre><p>python serve.py 로 실행했는지 확인하세요.</p></div>`; });
+
+function toast(msg) {
+  const d = document.createElement('div');
+  d.className = 'toast-msg'; d.textContent = msg;
+  document.body.appendChild(d);
+  setTimeout(() => d.remove(), 1400);
+}
+
+// ---------- 날짜 선택 ----------
+function dayLoad(day) {
+  const keys = [...R.visits(day)];
+  if (R.BOOK[day]) keys.push(R.BOOK[day].id);
+  let load = 0, products = 0;
+  for (const k of keys) for (const i of R.ORD[k].items) {
+    products++;
+    load += (i.toast !== '보통') + (i.pack !== '즉석') + (i.cut !== '통') + (i.label !== '무표') + (i.press ? 1 : 0) + i.steps.length + i.changes.length + (i.position !== '자유');
+  }
+  return { load, products, halls: R.visits(day).length };
+}
+
+function showSelect() {
+  S = null; ov.hidden = true; modal = null;
+  const loads = R.DAYS.map((d) => ({ d, ...dayLoad(d) }));
+  const top = [...loads].sort((a, b) => b.load - a.load).slice(0, 6).map((x) => x.d);
+  const a = ui.assume, B = R.B;
+  const prev = ui.day - 1;
+  const perkOpts = B.support[String(prev)] ? Object.entries(B.support[String(prev)]) : [];
+  app.innerHTML = `<div class="screen">
+    <h1>첫차 토스트 · 조리 시제품</h1>
+    <p class="muted">날짜를 고르고 시작합니다. 칸의 숫자: 홀 방문 / 제품 수(예약 포함) / 요구 수. 요구 수 상위 6일은 색으로 표시. 보라 '예'는 예약일.</p>
+    <div class="days">${loads.map((x) => `<div class="day ${x.d === ui.day ? 'sel' : ''} ${top.includes(x.d) ? 'heavy' : ''}" data-day="${x.d}">
+      <b>${x.d}</b>${R.CAL[x.d].chapter}장 ${R.BOOK[x.d] ? '<span class="bk">예</span>' : ''}${R.CAL[x.d].works ? ' 공사' : ''}<br>${x.halls}명 / ${x.products}개 / 요구 ${x.load}</div>`).join('')}</div>
+    <div class="row" style="align-items:flex-start;gap:16px">
+    <div class="panel"><h3>${ui.day}일 앞의 상태 가정</h3>
+      <div class="form">
+        <label>이전 방문 정답</label><select id="a-hits"><option value="none">없음(친분 혜택 0)</option><option value="all">모두 정답</option></select>
+        <label>단골 선택(회신)</label><select id="a-choice"><option value="0">첫째 선택(후원)</option><option value="1">둘째 선택(동네 방식)</option><option value="-1">선택 없음</option></select>
+        <label>전날 평균 별</label><select id="a-stars"><option value="none">할인 없음</option><option value="5">${B.starsCut} 이상(자리세 할인)</option></select>
+        <label>전날 마감 혜택</label><select id="a-perk"><option value="">없음</option>${perkOpts.map(([k, v]) => `<option value="${k}">${esc(R.data.voice.perks[k])} ${v}</option>`).join('')}</select>
+        <label>망 미수리</label><input type="checkbox" id="a-dirty" ${a.dirty ? 'checked' : ''}>
+        <label>시작 잔액</label><input id="a-cash" type="number" value="${a.cash ?? B.start}" style="width:110px">
+        <label>교대 성공 누적</label><input id="a-shift" type="number" value="${a.shiftCount}" style="width:70px">
+      </div>
+      <p class="muted">이야기 선택·상점·행사는 이번 범위 밖입니다. 회신은 위 선택으로 합성합니다.</p>
+    </div>
+    <div class="panel"><h3>시작</h3>
+      <button class="primary" id="go" style="font-size:18px">${ui.day}일 시작</button>
+      <p class="muted">기록: ${esc(logState)}<br>세션 ${esc(rec.session)}</p>
+    </div></div></div>`;
+  const setv = (id, v) => { document.getElementById(id).value = v; };
+  setv('a-hits', a.priorHits); setv('a-choice', String(a.choice)); setv('a-stars', a.prevStars);
+  if (perkOpts.some(([k]) => k === a.perk)) setv('a-perk', a.perk);
+  app.querySelectorAll('[data-day]').forEach((el) => el.onclick = () => { readAssume(); ui.day = +el.dataset.day; showSelect(); });
+  document.getElementById('go').onclick = () => { readAssume(); startDay(); };
+}
+function readAssume() {
+  const g = (id) => document.getElementById(id);
+  const a = ui.assume;
+  a.priorHits = g('a-hits').value; a.choice = +g('a-choice').value; a.prevStars = g('a-stars').value;
+  a.perk = g('a-perk').value; a.dirty = g('a-dirty').checked; a.cash = +g('a-cash').value; a.shiftCount = +g('a-shift').value;
+}
+
+function startDay(carry = null, house = null) {
+  const a = ui.assume, B = R.B;
+  const day = ui.day;
+  if (!carry) {
+    carry = initialCarry(R, day, {
+      priorHits: a.priorHits, choice: a.choice >= 0 ? a.choice : null, cash: a.cash,
+      prevStars: a.prevStars === 'none' ? null : B.starsCut, shiftCount: a.shiftCount,
+    });
+  }
+  const perk = {};
+  if (a.perk && B.support[String(day - 1)]?.[a.perk] !== undefined) perk[a.perk] = B.support[String(day - 1)][a.perk];
+  rec.mode = 'manual';
+  S = new DaySession(R, { day, carry, perk, dirty: a.dirty, recorder: rec, now: () => performance.now(), house });
+  S.on(onSessionEvent);
+  showMorning();
+}
+
+// ---------- 아침 ----------
+function showMorning() {
+  const day = S.day, cal = S.cal, V = R.data.voice, B = R.B;
+  const chStart = R.chapterStartDay(cal.chapter) === day;
+  const lessons = V.helpDays.map((d, i) => (d === day ? V.lesson[i] : null)).filter(Boolean);
+  const newIng = R.data.ingredients.filter((i) => i.day === day);
+  const newMenu = R.data.menus.filter((m) => m.day === day);
+  const tag = R.markedTag(day);
+  const bk = R.BOOK[day];
+  const fills = R.openFillings(day);
+  const prevNote = lastSummary && lastSummary.day === day - 1 ? `전날 결과: 정답 ${lastSummary.correct}/${lastSummary.halls} · ${esc(lastSummary.review)}` : day === 1 ? esc(V.firstReport) : '';
+  app.innerHTML = `<div class="screen">
+    <div class="row"><h2>${day}일 · ${cal.chapter}장${chStart ? ` 「${esc(V.chapter[cal.chapter - 1])}」` : ''}</h2><button id="back">날짜 선택</button></div>
+    ${day === 1 ? `<p class="panel">${esc(V.open)}</p>` : ''}
+    ${prevNote ? `<p class="muted">${prevNote}</p>` : ''}
+    <p class="panel"><b>솔잠결동 모닝콜</b> ${esc(cal.news)}</p>
+    ${cal.works ? `<p class="panel">🚧 ${esc(V.weather)} (배기 ${B.worksVent}초)</p>` : ''}
+    ${lessons.length ? `<div class="panel"><b>오늘의 안내</b><ol>${lessons.map((l) => `<li>${esc(l)}</li>`).join('')}</ol></div>` : ''}
+    ${newIng.length || newMenu.length ? `<p class="panel">새 재료: ${newIng.map((i) => `${esc(i.name)}(${esc(i.art)}, ${i.kind}${i.tags.length ? ', ' + i.tags.join('·') : ''})`).join(', ') || '없음'}<br>새 메뉴: ${newMenu.map((m) => `${m.id}(${R.ING[m.bread].name}: ${m.layers.map((l) => R.ING[l].name).join('→')})`).join(', ') || '없음'}</p>` : ''}
+    ${tag ? `<p class="panel">📈 오늘 '${esc(tag)}' 표지 유상 인출 ×${B.markup}: ${R.openIngs(day).filter((i) => R.ING[i].tags.includes(tag)).map((i) => `${R.ING[i].name} ${won(R.rnd(B.food[i]))} → ${won(R.rnd(B.food[i] * B.markup))}`).join(', ')}</p>` : ''}
+    ${bk ? `<p class="panel">🔔 예약 · ${esc(bk.name)}: “${esc(R.ORD[bk.id].request)}” — 첫 손님 수락 전에 받을지 정합니다. 조리 시작부터 ${R.pickupLimit()}초 안에 전달.</p>` : ''}
+    ${cal.shift ? `<p class="panel">🤝 교대 제안: ${esc(R.personName(R.ORD[cal.shift.order]))}의 주문을 ${esc(cal.shift.recipient)}에게. 현재 ${S.carry.shiftCount}/${B.shiftGoal}</p>` : ''}
+    <div class="panel"><b>공동 부엌 준비</b> (한 가지 속, ${B.prep}${S.perk.stock ? '+' + S.perk.stock : ''}단위 무료)
+      <select id="prep"><option value="">준비 안 함</option>${fills.map((i) => `<option value="${i}">${esc(R.ING[i].name)} (${won(B.food[i])})</option>`).join('')}</select></div>
+    ${S.houseEditable() ? houseEditor() : ''}
+    <div class="panel row" style="margin-top:10px">
+      <button class="primary" id="open" style="font-size:18px">문 열기</button>
+      <span style="width:30px"></span>
+      <b>자동 입력</b> 손 <input id="b-hand" type="number" step="0.5" value="${ui.bot.hand}" style="width:50px">초
+      반응 <input id="b-react" type="number" step="0.5" value="${ui.bot.react}" style="width:50px">초
+      <label><input type="checkbox" id="b-ask" ${ui.bot.ask ? 'checked' : ''}>되묻기</label>
+      <select id="b-speed"><option value="0">즉시</option><option value="1">보면서 ×1</option><option value="4">보면서 ×4</option></select>
+      <button id="bot">자동으로 하루 진행</button>
+    </div>
+    <p class="muted">기록: ${esc(logState)}</p></div>`;
+  document.getElementById('b-speed').value = String(ui.bot.speed);
+  document.getElementById('back').onclick = showSelect;
+  document.getElementById('prep').onchange = (e) => S.setPrep(e.target.value);
+  if (S.houseEditable()) bindHouse();
+  document.getElementById('open').onclick = () => { S.openDoor(); showService(); };
+  document.getElementById('bot').onclick = () => {
+    ui.bot.hand = +document.getElementById('b-hand').value; ui.bot.react = +document.getElementById('b-react').value;
+    ui.bot.ask = document.getElementById('b-ask').checked; ui.bot.speed = +document.getElementById('b-speed').value;
+    rec.mode = 'bot';
+    S.openDoor();
+    startBot();
+  };
+}
+
+function houseEditor() {
+  const day = S.day;
+  return `<div class="panel"><b>간판 ‘우리집’</b> (빵 한 종 + 속 1~${R.B.limit}개, 아래부터) 현재: ${esc(R.ING[S.house.bread].name)} | ${S.house.layers.map((l) => esc(R.ING[l].name)).join(' → ')}
+    <div class="row">빵 <select id="h-bread">${R.openBreads(day).map((b) => `<option value="${b}" ${b === S.house.bread ? 'selected' : ''}>${esc(R.ING[b].name)}</option>`).join('')}</select>
+    속 추가 ${R.openFillings(day).map((i) => `<button data-hadd="${i}">${esc(R.ING[i].name)}</button>`).join('')}
+    <button id="h-pop">맨 위 빼기</button></div></div>`;
+}
+function bindHouse() {
+  document.getElementById('h-bread').onchange = (e) => { S.setHouse({ ...S.house, bread: e.target.value }); showMorning(); };
+  app.querySelectorAll('[data-hadd]').forEach((b) => b.onclick = () => {
+    if (S.house.layers.length >= R.B.limit) return toast(`속은 ${R.B.limit}개까지`);
+    S.setHouse({ ...S.house, layers: [...S.house.layers, b.dataset.hadd] }); showMorning();
+  });
+  document.getElementById('h-pop').onclick = () => {
+    if (S.house.layers.length <= 1) return toast('속은 1개 이상');
+    S.setHouse({ ...S.house, layers: S.house.layers.slice(0, -1) }); showMorning();
+  };
+}
+
+// ---------- 자동 입력 ----------
+function startBot() {
+  const opt = { handMs: Math.round(ui.bot.hand * 1000), reactMs: Math.round(ui.bot.react * 1000), ask: ui.bot.ask };
+  const gen = botDay(S, opt);
+  if (!ui.bot.speed) {
+    for (let st = gen.next(); !st.done; st = gen.next()) if (st.value > 0) S.advance(st.value);
+    botRun = null;
+    showSettle();
+    return;
+  }
+  showService();
+  botRun = { gen };
+  const step = () => {
+    if (!botRun) return;
+    const st = gen.next();
+    if (st.done) { botRun = null; if (S.phase === 'settled') showSettle(); return; }
+    const w = st.value || 0;
+    const go = () => {
+      if (!botRun) return;
+      if (S.paused.size) { setTimeout(go, 100); return; }
+      S.advance(w); step();
+    };
+    setTimeout(go, w / ui.bot.speed);
+  };
+  step();
+}
+
+// ---------- 시계 ----------
+let lastT = performance.now(), acc = 0, dirty = true, lastRender = 0;
+function frame(t) {
+  const dt = Math.min(t - lastT, 250);
+  lastT = t;
+  if (S && S.phase === 'service' && !botRun) {
+    acc += dt;
+    const step = Math.floor(acc);
+    acc -= step;
+    S.advance(step);
+  }
+  if (S && S.phase === 'service' && document.getElementById('svc') && (dirty || t - lastRender > 100)) {
+    renderService(); dirty = false; lastRender = t;
+  }
+  requestAnimationFrame(frame);
+}
+
+function onSessionEvent(evt) {
+  dirty = true;
+  if (['job', 'result', 'booking', 'accept', 'ask'].includes(evt.type)) { sel = null; renderOverlay(); }
+  if (evt.type === 'settled' && !botRun) showSettle();
+}
+
+// ---------- 영업 화면 ----------
+function showService() {
+  app.innerHTML = `<div id="svc"><div id="topbar"></div><div id="left"></div><div id="work"></div><div id="bins"></div></div>`;
+  dirty = true;
+  renderService();
+  renderOverlay();
+}
+
+function stateClass(s) { return `st-${s}`; }
+
+function renderService() {
+  const s = S.state;
+  if (!s) return;
+  const job = s.job, k = s.kitchen, B = R.B;
+  // 상단
+  let clock = '';
+  if (s.phase === 'cooking' || s.phase === 'done') {
+    const e = s.elapsed / 1000;
+    if (job.type === 'hall') {
+      const th = R.thresholds(job.n, S.carry.hits[job.order.person] || 0, S.perk.time || 0, S.tools);
+      clock = `<span class="clock ${e > th.late ? 'over' : e > th.quick ? 'warn' : ''}">${e.toFixed(1)}초</span> 빠름 ≤${th.quick} · 지각 >${th.late}`;
+    } else {
+      const lim = R.pickupLimit(S.tools);
+      clock = `<span class="clock ${e > lim * 0.8 ? 'warn' : ''}">예약 ${e.toFixed(1)} / ${lim}초</span>`;
+    }
+  }
+  const jobsLeft = S.jobs.length - S.idx - 1;
+  document.getElementById('topbar').innerHTML = `<b>${S.day}일</b> <span>${s.no}번째 · ${job.type === 'booking' ? '예약 ' : ''}${esc(job.name)} (남은 순번 ${jobsLeft})</span>
+    ${clock} <span style="flex:1"></span>${S.paused.size ? '<b>⏸ 멈춤</b>' : ''} ${botRun ? '<b>🤖 자동 입력</b>' : ''}
+    <button data-btn="pause">일시정지</button>`;
+  // 왼쪽
+  const p = R.PEOPLE[job.order.person];
+  document.getElementById('left').innerHTML = `
+    <div class="who">${job.type === 'booking' ? '🔔 ' : ''}${esc(job.name)}</div>
+    ${p ? `<div class="muted">${esc(p.look)}</div>` : ''}
+    <div class="req">${job.echo ? `“${esc(job.echo)}”<br>` : ''}${esc(job.order.request)}${job.reply ? `<br>${esc(job.reply)}` : ''}</div>
+    ${s.asked ? `<div class="hint">단서: ${esc(job.order.hint)}</div>` : `<button data-btn="ask">되묻기 (+${B.ask}초${job.type === 'hall' ? ', 눈썰미 수당 없음' : ''})</button>`}
+    <div class="row"><button data-btn="notebook">수첩 ⏸</button><button data-btn="dex">도감 ⏸</button></div>
+    <div class="band">말이 없으면: ${esc(R.ING[R.extra.plainBread].name)} 두 장 · 네 면 보통 · 통째 · 즉석 · 무표 · 누르지 않음 · 손질 없음. 위치를 말하지 않으면 속 순서는 자유.</div>
+    <div class="muted">제품 ${job.n}개 · 대금 ${won(job.bill)}${s.shift === true ? ' · 교대 맡김' : ''}</div>
+    <div style="flex:1"></div>
+    ${s.phase === 'cooking' ? `<button class="primary" data-btn="deliver" style="font-size:17px">${job.type === 'booking' ? '예약 전달' : '건네기'}</button>
+    <button class="danger" data-btn="cancel">주문 취소</button>` : ''}`;
+  // 작업대
+  const W = document.getElementById('work');
+  if (!k) { W.innerHTML = `<div class="zone" style="grid-row:1/5;display:flex;align-items:center;justify-content:center;color:#ccc">${job.type === 'booking' ? '예약 대기 중: 다음 손님은 예약이 끝난 뒤에 받습니다' : '주문을 읽는 중'}</div>`; }
+  else {
+    const isSel = (id) => (sel && sel.id === id ? 'sel' : '');
+    const breadItem = (g, src, tapAttr) => {
+      const max = B.burn * 1.15 * 1000;
+      const down = g.faces[g.down], up = g.faces[1 - g.down];
+      const ds = R.breadFaceState(down / 1000), us = R.breadFaceState(up / 1000);
+      const fillCol = { 설익음: '#e8dcb5', 보통: '#e2b45a', 바삭: '#a8692a', 탐: '#111' }[ds];
+      return `<div class="item ${isSel(src)}" data-src="${src}" ${tapAttr}>
+        <b>${esc(R.ING[g.ing].name)}</b>${g.window ? ' ▢창' : ''}
+        <div>윗면 <span class="face ${stateClass(us)}">${us}</span></div>
+        <div class="gauge"><div class="fill" style="width:${Math.min(100, (down / max) * 100)}%;background:${fillCol}"></div>
+          ${[B.face, B.crisp, B.burn].map((m) => `<div class="mark" style="left:${(m * 1000 / max) * 100}%"></div>`).join('')}</div>
+        <div>굽는 면 <span class="face ${stateClass(ds)}">${ds}</span></div></div>`;
+    };
+    const panItem = (g, src, tapAttr) => {
+      const max = B.char * 1.15 * 1000, st = R.panState(g.heat / 1000);
+      const fillCol = { 설익음: '#e8c9c0', 알맞음: '#d9795f', 탐: '#111' }[st];
+      return `<div class="item pan ${isSel(src)}" data-src="${src}" ${tapAttr}><b>${esc(R.ING[g.ing].name)}</b>
+        <div class="gauge"><div class="fill" style="width:${Math.min(100, (g.heat / max) * 100)}%;background:${fillCol}"></div>
+        ${[B.pan, B.char].map((m) => `<div class="mark" style="left:${(m * 1000 / max) * 100}%"></div>`).join('')}</div>
+        <span class="face ${stateClass(st)}">${st}</span></div>`;
+    };
+    const slots = k.griddle.map((g, i) => `<div class="slot" data-drop="griddle:${i}">${!g ? '<span class="muted">빈 칸</span>'
+      : g.kind === 'bread' ? breadItem(g, `grid:${i}`, `data-tap="flip:${i}"`) + `<button data-btn="take:${i}">건지기</button>`
+        : panItem(g, `grid:${i}`, `data-tap="take:${i}"`)}</div>`).join('');
+    const prep = S.stepsOpen.has('창내기') ? `<div class="prepboard" data-drop="prep"><div class="ttl" style="font-size:12px;color:#fff">창내기 틀</div>${k.prep ? `<div class="item ${isSel('prep')}" data-src="prep"><b>${esc(R.ING[k.prep.ing].name)}</b> ▢창<br><span class="muted">철판으로</span></div>` : ''}</div>` : '';
+    const tray = k.tray.map((p) => `<div class="item ${p.kind} ${k.usable(p) ? '' : 'bad'} ${isSel('tray:' + p.uid)}" data-src="tray:${p.uid}">${partHtml(k, p)}</div>`).join('');
+    const asm = k.asm.map((st, i) => asmHtml(k, st, i, isSel)).join('');
+    const rack = k.rack.map((r, i) => r ? `<div class="bag ${isSel('rack:' + i)}" data-src="rack:${i}">💧 배기 ${sec(r.remain)}초<div class="ventbar" style="width:${(r.remain / r.total) * 100}%"></div><span class="muted">끌어서 회수</span></div>` : '<span class="muted">빈 망</span>').join('');
+    const bags = k.bags.map((b, i) => b ? `<div class="bag ${isSel('bag:' + i)}" data-src="bag:${i}" data-tap="label:${i}"><b>${b.pack === '도시락' ? '🍱 도시락' : '🛍 즉석'}</b> <span class="lb">${{ 무표: '무표', 시장: '시장○', 병원: '병원□' }[b.label]}</span><br>${esc(specText(R, b.spec))}</div>` : `<span class="muted">빈 봉투 칸</span>`).join('');
+    W.innerHTML = `
+      <div class="zone"><div class="ttl">철판 (빵: 탭=뒤집기 / 판 속: 탭=건지기 / 끌어서 트레이·조립 칸)</div><div class="griddle">${slots}${prep}</div></div>
+      <div class="zone"><div class="ttl">트레이 (${k.tray.length}/${k.trayCap})</div><div class="tray" data-drop="tray">${tray}</div></div>
+      <div class="zone" style="min-height:0;overflow:auto"><div class="ttl">조립 칸 (아랫빵 → 속 → 같은 빵으로 덮기)</div><div class="asmrow">${asm}</div></div>
+      <div class="bottomrow">
+        <div class="zone"><div class="ttl">식힘망 (도시락 ${sec(k.ventMs)}초)</div><div class="rack" data-drop="rack">${rack}</div></div>
+        <div class="zone"><div class="ttl">완성품 봉투 (탭=라벨 바꾸기)</div><div class="bags" data-drop="bags">${bags}</div></div>
+        <div class="zone"><div class="ttl">폐기</div><div class="trash" data-drop="trash">🗑</div></div>
+      </div>`;
+  }
+  // 재료함
+  const day = S.day;
+  const tag = R.markedTag(day);
+  document.getElementById('bins').innerHTML = R.openIngs(day).map((i) => {
+    const g = R.ING[i];
+    const mk = tag && g.tags.includes(tag);
+    const free = S.free?.[i] || 0;
+    const cost = R.rnd(B.food[i] * (mk ? B.markup : 1));
+    return `<div class="bin k-${g.kind} ${mk ? 'mk' : ''} ${sel && sel.id === 'bin:' + i ? 'sel' : ''}" data-src="bin:${i}"><b>${esc(g.name)}</b> <span class="tg2">${g.kind}</span><br>
+      <span class="tg2">${esc(g.art)}${g.tags.length ? ' · ' + g.tags.join('·') : ''}</span><br>${free ? `무료 ${free}` : won(cost)}</div>`;
+  }).join('');
+}
+
+function partHtml(k, p) {
+  if (p.kind === 'bread') return `<b>${esc(R.ING[p.ing].name)}</b>${p.window ? '▢창' : ''} ${p.faces.map((f) => `<span class="face ${stateClass(R.breadFaceState(f / 1000))}">${R.breadFaceState(f / 1000)}</span>`).join('')}`;
+  if (p.kind === 'pan') return `<b>${esc(R.ING[p.ing].name)}</b> <span class="face ${stateClass(R.panState(p.heat / 1000))}">${R.panState(p.heat / 1000)}</span>`;
+  return `<b>${esc(R.ING[p.ing].name)}</b>`;
+}
+
+function asmHtml(k, st, i, isSel) {
+  if (!st) return `<div class="asm" data-drop="asm:${i}"><span class="muted">조립 ${i + 1}: 아랫빵을 놓으세요</span></div>`;
+  const ly = (p, br) => `<div class="ly ${br ? 'br' : ''}">${partHtml(k, p)}</div>`;
+  const stack = [ly(st.bottom, true), ...st.layers.map((p) => ly(p)), ...(st.top ? [ly(st.top, true)] : [])].join('');
+  const status = [st.steps.includes('귀떼기') ? '귀 뗌' : '', st.pressed ? '눌림' : '', st.cut !== '통' ? st.cut + ' 자름' : '', st.steps.includes('따로싸기') ? '따로 쌈' : ''].filter(Boolean).join(' · ');
+  const tools = [];
+  if (!st.covered) tools.push(`<button data-btn="unstack:${i}">맨 위 되돌리기</button>`);
+  else {
+    if (S.stepsOpen.has('귀떼기')) tools.push(`<button data-btn="trim:${i}" ${st.steps.includes('귀떼기') || st.pressed || st.cut !== '통' ? 'disabled' : ''}>귀떼기</button>`);
+    tools.push(`<button data-btn="press:${i}" ${st.pressed || st.cut !== '통' ? 'disabled' : ''}>누르기</button>`);
+    if (S.stepsOpen.has('따로싸기')) tools.push(`<button data-btn="wrap:${i}" ${st.cut === '통' || st.steps.includes('따로싸기') ? 'disabled' : ''}>따로싸기</button>`);
+    if (st.cut === '통') tools.push(cutPad(i));
+  }
+  return `<div class="asm" data-drop="asm:${i}"><div class="stackwrap">
+    ${st.covered ? `<div class="prodhandle ${isSel('prod:' + i)}" data-src="prod:${i}">토스트 ${i + 1} ✋ 봉투·식힘망으로</div>` : `<div class="muted" style="color:#eee">조립 ${i + 1}</div>`}
+    <div class="stack">${stack}</div>${status ? `<div style="font-size:12px">${status}</div>` : ''}</div>
+    <div class="tools">${tools.join('')}</div></div>`;
+}
+
+const CUT_POS = { T: [50, 6], B: [50, 94], TL: [6, 6], BR: [94, 94], TR: [94, 6], BL: [6, 94] };
+function cutPad(i) {
+  const tg = Object.entries(CUT_POS).map(([n, [x, y]]) => `<div class="tg" data-cut="${i}:${n}" style="left:${x}%;top:${y}%"></div>`).join('');
+  return `<div class="cutpad" title="가이드 끝에서 반대쪽 끝까지 긋기"><svg viewBox="0 0 100 100" preserveAspectRatio="none">
+    <line x1="50" y1="6" x2="50" y2="94" stroke="#8a4a10" stroke-dasharray="5,4" stroke-width="2"/>
+    <line x1="6" y1="6" x2="94" y2="94" stroke="#8a4a10" stroke-dasharray="5,4" stroke-width="2"/>
+    <line x1="94" y1="6" x2="6" y2="94" stroke="#8a4a10" stroke-dasharray="2,5" stroke-width="1"/></svg>${tg}</div>`;
+}
+
+// ---------- 입력 처리 ----------
+const parseSrc = (id) => {
+  const [t, v] = id.split(':');
+  if (t === 'bin') return { type: 'bin', ing: v };
+  if (t === 'prep') return { type: 'prep' };
+  if (t === 'tray') return { type: 'tray', uid: +v };
+  return { type: t, slot: +v };
+};
+const parseDst = (id) => {
+  const [a, v] = id.split(':');
+  return v === undefined ? { area: a } : { area: a, slot: +v };
+};
+const busy = () => !S || S.phase !== 'service' || botRun || modal || !ov.hidden;
+
+function report(res) { if (res && !res.ok && res.err) toast(res.err); dirty = true; }
+
+function onDrop(srcId, dstId, meta) {
+  if (busy()) return;
+  if (!dstId) { report({ ok: false, err: '놓을 곳이 아니에요' }); return; }
+  report(S.route(parseSrc(srcId), parseDst(dstId), meta));
+  sel = null;
+}
+
+function onTap(el, meta) {
+  if (!S || S.phase !== 'service' || botRun) return;
+  const btn = el.closest('[data-btn]');
+  if (btn) return handleBtn(btn.dataset.btn, meta);
+  if (busy()) return;
+  const tap = el.closest('[data-tap]');
+  if (tap) {
+    const [op, v] = tap.dataset.tap.split(':');
+    const name = { flip: '뒤집기', take: '건지기', label: '라벨' }[op];
+    sel = null;
+    return report(S.tap(name, +v, meta));
+  }
+  const src = el.closest('[data-src]');
+  if (src) {
+    const id = src.dataset.src;
+    sel = sel && sel.id === id ? null : { id, t: performance.now() };
+    dirty = true;
+    return;
+  }
+  const drop = el.closest('[data-drop]');
+  if (drop && sel) {
+    const m = { input: meta.input + '-tap', dragMs: Math.round(performance.now() - sel.t) };
+    const s0 = sel; sel = null;
+    report(S.route(parseSrc(s0.id), parseDst(drop.dataset.drop), m));
+  }
+}
+
+function onCut(a, b, meta) {
+  if (busy()) return;
+  const [ia, pa] = a.split(':'), [ib, pb] = b.split(':');
+  if (ia !== ib) return;
+  const pair = [pa, pb].sort().join('-');
+  const dir = { 'B-T': '세로', 'BR-TL': '사선', 'BL-TR': '사선' }[pair];
+  if (!dir) return toast('가이드 한쪽 끝에서 반대쪽 끝까지 그어요');
+  report(S.tap('자르기:' + dir, +ia, meta));
+}
+
+function handleBtn(b, meta) {
+  const [op, v] = b.split(':');
+  if (op === 'pause') { openModal('pause'); return; }
+  if (busy()) return;
+  const s = S.state;
+  switch (op) {
+    case 'ask': S.ask(meta); dirty = true; break;
+    case 'notebook': openModal('notebook'); break;
+    case 'dex': openModal('dex'); break;
+    case 'deliver': {
+      const r = S.deliver(false, meta);
+      if (r.needConfirm) openModal('confirmShort', r);
+      break;
+    }
+    case 'cancel': openModal('confirmCancel'); break;
+    case 'take': report(S.tap('건지기', +v, meta)); break;
+    case 'unstack': report(S.tap('되돌리기', +v, meta)); break;
+    case 'trim': report(S.tap('귀떼기', +v, meta)); break;
+    case 'press': report(S.tap('누르기', +v, meta)); break;
+    case 'wrap': report(S.tap('따로싸기', +v, meta)); break;
+    default: break;
+  }
+  void s;
+}
+
+// ---------- 창 ----------
+function openModal(kind, arg) {
+  modal = kind;
+  S.setPaused('modal', true);
+  renderOverlay(arg);
+}
+function closeModal() {
+  modal = null;
+  S.setPaused('modal', false);
+  renderOverlay();
+}
+
+function recallHtml(ids, depth = 0) {
+  if (!ids.length || depth > 4) return '';
+  return `<ul>${ids.map((id) => { const o = R.ORD[id]; return `<li>${o.day}일 · ${esc(R.personName(o))}: “${esc(o.request)}”${recallHtml(o.recall, depth + 1)}</li>`; }).join('')}</ul>`;
+}
+
+function renderOverlay(arg) {
+  if (!S || S.phase !== 'service') { ov.hidden = true; return; }
+  const s = S.state, job = s.job, B = R.B, V = R.data.voice;
+  let html = '';
+  const btns = [];
+  if (modal === 'pause') {
+    html = `<h2>⏸ 일시정지</h2><p>철판·시계·예약 기한이 모두 멈췄습니다.</p>`;
+    btns.push(['계속', closeModal, 'primary'], ['이 날 그만두고 날짜 선택', () => { modal = null; botRun = null; showSelect(); }]);
+  } else if (modal === 'notebook') {
+    const past = R.data.orders.filter((o) => o.person === job.order.person && o.day < S.day);
+    html = `<h2>수첩 ⏸</h2><h3>이 주문이 가리키는 말</h3>${recallHtml(job.order.recall) || '<p class="muted">없음</p>'}
+      <h3>${esc(job.name)}의 지난 방문</h3>${past.length ? `<ul>${past.map((o) => `<li>${o.day}일: “${esc(o.request)}”</li>`).join('')}</ul>` : '<p class="muted">처음 온 손님</p>'}`;
+    btns.push(['닫기', closeModal, 'primary']);
+  } else if (modal === 'dex') {
+    html = `<h2>도감 ⏸</h2><h3>재료</h3><p>${R.openIngs(S.day).map((i) => { const g = R.ING[i]; return `<b>${esc(g.name)}</b>(${esc(g.art)}, ${g.kind}${g.tags.length ? ', ' + g.tags.join('·') : ''})`; }).join(' · ')}</p>
+      <h3>메뉴 (아래 → 위)</h3><p>${R.openMenus(S.day).map((m) => `<b>${m}</b> ${esc(R.ING[R.MEN[m].bread].name)}: ${R.MEN[m].layers.map((l) => esc(R.ING[l].name)).join('→') || '속 없음'}`).join('<br>')}</p>
+      ${S.houseEditable() ? `<p><b>우리집</b> ${esc(R.ING[S.house.bread].name)}: ${S.house.layers.map((l) => esc(R.ING[l].name)).join('→')}</p>` : ''}
+      <h3>굽기</h3><p>빵 면: ${B.face}초 미만 설익음 · ${B.crisp}초 미만 보통 · ${B.burn}초 미만 바삭 · 이후 탐. 판 속: ${B.pan}~${B.char}초.</p>`;
+    btns.push(['닫기', closeModal, 'primary']);
+  } else if (modal === 'confirmShort') {
+    html = `<h2>봉투가 ${arg.have}개입니다</h2><p>주문은 ${arg.want}개입니다. 이대로 건네면 오답으로 확정됩니다.</p>`;
+    btns.push(['그래도 건네기', () => { modal = null; S.setPaused('modal', false); S.deliver(true, { input: 'confirm' }); }, 'danger'], ['돌아가기', closeModal, 'primary']);
+  } else if (modal === 'confirmCancel') {
+    html = `<h2>주문을 취소할까요?</h2><p>대금 ${won(job.bill)}을 환불하고, 쓴 재료비는 돌아오지 않습니다.</p>`;
+    btns.push(['취소 확정', () => { modal = null; S.setPaused('modal', false); S.cancel({ input: 'confirm' }); }, 'danger'], ['돌아가기', closeModal, 'primary']);
+  } else if (s.phase === 'reading') {
+    const p = R.PEOPLE[job.order.person];
+    const visitNo = R.data.orders.filter((o) => o.person === job.order.person && o.day <= S.day).length;
+    const shift = S.isShiftOrder() ? S.cal.shift : null;
+    html = `<h2>${esc(job.name)}</h2><p class="muted">${p ? esc(p.look) : ''} · ${visitNo <= 1 ? '처음 온 손님' : visitNo + '번째 방문'}</p>
+      ${job.echo ? `<p>“${esc(job.echo)}”</p>` : ''}<p class="req" style="font-size:17px">${esc(job.order.request)}${job.reply ? `<br>${esc(job.reply)}` : ''}</p>
+      ${job.order.recall.length ? `<details><summary>수첩: 이 주문이 가리키는 말</summary>${recallHtml(job.order.recall)}</details>` : ''}
+      <p>${s.asked ? `<span class="hint">단서: ${esc(job.order.hint)}</span>` : `<button id="ov-ask">되묻기 (+${B.ask}초, 눈썰미 수당 없음)</button>`} 제품 ${job.n}개 · ${won(job.bill)}</p>
+      ${S.needsBookingDecision() ? `<div class="panel">🔔 <b>예약 · ${esc(S.bookingJob.name)}</b>: “${esc(S.bookingJob.order.request)}”<br>제품 ${S.bookingJob.n}개 · ${won(S.bookingJob.bill)} + 수당 ${won(B.pickupPay)} · 첫 손님 다음 차례, 조리 시작부터 ${R.pickupLimit()}초.<br>
+        <button id="bk-yes" class="primary">예약 수락</button> <button id="bk-no">지나보내기</button></div>` : S.bookingDecision === 'accepted' && S.idx === 0 ? '<p class="muted">예약 수락함: 이 손님 다음에 예약을 만듭니다.</p>' : ''}
+      ${shift ? `<div class="panel">🤝 교대 제안: 이 주문을 <b>${esc(shift.recipient)}</b>에게 맡길까요? 맡기면 팁 전체가 포장비가 되고, 정답이면 교대 기록 한 칸. 현재 ${S.carry.shiftCount}/${B.shiftGoal}.<br>
+        <label><input type="radio" name="sh" value="1" checked> 교대 맡기</label> <label><input type="radio" name="sh" value="0"> 직접 수령</label></div>` : ''}`;
+    btns.push(['수락하고 조리 시작', () => {
+      const r = S.accept({ shift: !!document.querySelector('input[name=sh]:checked')?.value && document.querySelector('input[name=sh]:checked').value === '1' }, { input: 'click' });
+      if (!r.ok) toast(r.err);
+    }, 'primary']);
+  } else if (s.phase === 'bookingWait') {
+    html = `<h2>🔔 예약 · ${esc(job.name)}</h2><p class="req" style="font-size:17px">${esc(job.order.request)}</p>
+      <p>${s.asked ? `<span class="hint">단서: ${esc(job.order.hint)}</span>` : `<button id="ov-ask">되묻기 (시작하면 +${B.ask}초)</button>`} 제품 ${job.n}개</p>
+      <p>‘예약 조리 시작’을 누르면 ${R.pickupLimit()}초 기한이 흐릅니다. 예약이 끝날 때까지 다음 손님은 받지 않습니다.</p>
+      ${S.cal.works ? `<p class="muted">${esc(V.weather)}</p>` : ''}`;
+    btns.push(['예약 조리 시작', () => S.startBooking({ input: 'click' }), 'primary'], ['예약 취소(환불)', () => S.cancel({ input: 'click' }), 'danger']);
+  } else if (s.phase === 'done') {
+    const r = s.result;
+    const good = r.kind === '정답';
+    const extraLine = r.shiftLine ? `<p>🤝 ${esc(r.shiftLine)}</p>` : '';
+    const rows = [['대금', job.bill], ['팁', r.tip], ['단골 팁', r.memberTip], ['눈썰미 수당', r.insight], ['예약 수당', r.pickupPay], ['환불', -r.refund], ['이 주문 재료비', -s.drawCost]].filter(([, v]) => v);
+    const lim = job.type === 'hall' ? `빠름 ≤${r.quick}초 · 지각 >${r.late}초` : `기한 ${r.limit}초`;
+    html = `<h2 class="${good ? 'ok' : 'ng'}">${r.kind}${r.timing ? ' · ' + r.timing : ''}</h2>
+      <p>걸린 시간 ${sec(s.elapsed)}초 (${lim})${s.asked ? ' · 되묻기 사용' : ''}${r.stars !== null ? ` · 별 ${r.stars}` : ''}</p>
+      ${r.line ? `<p class="req">${esc(r.line)}</p>` : ''}${r.faultText && r.kind !== '취소' ? `<p class="ng">${esc(r.faultText)}</p>` : ''}${extraLine}
+      ${s.submitted && s.submitted.length ? `<details><summary>내 단면</summary><ul>${s.submitted.map((g) => `<li>${esc(specText(R, g))}</li>`).join('')}</ul></details>` : ''}
+      <table class="led">${rows.map(([n, v]) => `<tr><td>${n}</td><td>${won(v)}</td></tr>`).join('')}</table>
+      <p class="muted">폐기 ${r.discarded}단위 · 남은 물품 ${r.unused}단위는 버립니다.</p>`;
+    const last = S.idx >= S.jobs.length - 1;
+    btns.push([last ? '마감하고 정산' : '다음 손님', () => S.next(), 'primary']);
+  } else {
+    ov.hidden = true; return;
+  }
+  if (botRun && !modal) { ov.hidden = true; return; }
+  ov.innerHTML = `<div class="card">${html}<div class="row" style="margin-top:12px" id="ov-btns"></div></div>`;
+  const box = document.getElementById('ov-btns');
+  for (const [label, fn, cls] of btns) {
+    const b = document.createElement('button');
+    b.textContent = label; if (cls) b.className = cls;
+    b.onclick = fn;
+    box.appendChild(b);
+  }
+  document.getElementById('ov-ask')?.addEventListener('click', () => { S.ask({ input: 'click' }); renderOverlay(); });
+  document.getElementById('bk-yes')?.addEventListener('click', () => S.decideBooking(true, { input: 'click' }));
+  document.getElementById('bk-no')?.addEventListener('click', () => S.decideBooking(false, { input: 'click' }));
+  ov.hidden = false;
+}
+
+// ---------- 정산 ----------
+function showSettle() {
+  ov.hidden = true; modal = null;
+  const m = S.summary;
+  lastSummary = m;
+  flush();
+  const rows = [['매출(수락한 대금)', m.revenue], ['팁', m.tips], ['눈썰미 수당', m.insight], ['예약 수당', m.pickupPay], ['환불', -m.refunds], ['재료 인출', -m.draws], ['자리세', -m.rent]];
+  const list = S.results.map((x) => `<tr><td>${x.job.type === 'booking' ? '🔔' : ''}${esc(x.job.name)} <span class="muted">${x.job.key}</span></td><td>${x.res.kind}</td><td>${x.res.timing}</td><td>${sec(x.elapsed)}초</td><td>${x.asked ? '되묻기' : ''}</td><td class="muted">${esc(x.res.faultText)}</td></tr>`).join('');
+  app.innerHTML = `<div class="screen"><h2>${m.day}일 정산</h2>
+    <div class="row" style="align-items:flex-start;gap:20px">
+    <div class="panel"><table class="led">${rows.map(([n, v]) => `<tr><td>${n}</td><td>${won(v)}</td></tr>`).join('')}
+      <tr><td><b>오늘 순익</b></td><td><b>${won(m.net)}</b></td></tr><tr><td>잔액</td><td>${won(m.cash)}</td></tr>
+      ${m.relief ? `<tr><td>긴급 운영비</td><td>${won(m.relief)}</td></tr>` : ''}</table>
+      ${m.relief ? `<p>${esc(R.data.voice.help)}</p>` : ''}</div>
+    <div class="panel">홀 정답 ${m.correct}/${m.halls} (빠름 ${m.quick} · 보통 ${m.normal} · 지각 ${m.late}) · 평균 별 ${m.avg?.toFixed(2) ?? '-'}<br>
+      예약: ${m.booking === 'none' ? '없음' : m.booking === 'accepted' ? '수락 · ' + m.bookingResult : '거절'}<br>
+      하루 실제 ${m.dayReal.toFixed(0)}초 (영업 ${m.serviceReal.toFixed(0)}초) · 조리 게임 시간 ${m.gameS.toFixed(0)}초<br>
+      <p class="req">${esc(m.review)}</p></div></div>
+    <table class="led" style="margin:10px 0">${list}</table>
+    <div class="row"><button class="primary" id="next" ${m.day >= Math.max(...R.DAYS) ? 'disabled' : ''}>다음 날 계속 (${m.day + 1}일)</button>
+      <button id="sel">날짜 선택</button><button id="dl">CSV 내려받기</button></div>
+    <p class="muted" id="logst">기록: ${esc(logState)}</p></div>`;
+  setTimeout(() => { const el = document.getElementById('logst'); if (el) el.textContent = '기록: ' + logState; }, 1200);
+  document.getElementById('sel').onclick = showSelect;
+  document.getElementById('dl').onclick = downloadCsv;
+  document.getElementById('next').onclick = () => {
+    const carry = S.carryOut, house = S.house;
+    ui.day = m.day + 1;
+    ui.assume.perk = '';
+    startDay(carry, house);
+  };
+}
+
+void LABELS;
+
+// 디버그·UI 자동 시험용 읽기 핸들
+window.__proto = { get S() { return S; }, get R() { return R; }, get rec() { return rec; }, flush };

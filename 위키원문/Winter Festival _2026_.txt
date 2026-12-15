@@ -1,0 +1,469 @@
+TITLE: Winter Festival (2026)
+TS: 2026-12-11T20:33:33Z
+'''Winter Festival''' is the name of the [[Events|event]] for Christmas, beginning on December 17, 2025 (12:00 AM, local time) until December 30, 2026 (11:59 PM, local time). This event was available in version 5.63.0 or higher, past in-game day 8.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/s/BeyTUjU5RL Event announcement (Reddit)]</ref>
+
+== Plot ==
+[[Jingles|Jingles the Elf]] arrives to your pizzeria and states your pizza reputation has reach the North Pole. [[Winter Festival (2024)#Arctic Friends|Friends]] of his will be visiting your pizzeria to sample your creations. However, his friends are picky and you must have their topping(s) of choice available before they will visit. Jingles also introduces you to '''Wintermints''' {{$||WM}}. This allows you to translate the language of his arctic friends.
+
+== Event activities ==
+
+=== Overview ===
+[[Kimmy Slice]] visits your pizzeria and informs you that she hopes to meet all the friends that Jingles brought for Christmas and to share hearts {{$||HE}}. She reiterates that the friends that will arrive will only visit if you have their specific topping(s) available. The friends visit in a random order, but are:
+
+* [[Winston]] - [[Bell Pepper]]
+* [[Felix]] - [[Sausage]]
+* [[Albert]] - [[Eggplant]]
+* [[Mama and Little Capy]] - [[Olive]]
+* [[Gull Brothers]] - None
+* [[Chester]] - [[Mushroom]]
+* [[Alpine]] - [[Pepperoni]]
+
+You can give hearts to the Arctic Friends to earn a gift from them and also increase their global vote. Once a friend receives 45 hearts, you will earn the special gift they have to offer at the end of the in-game day. 
+
+=== Hearts ===
+Hearts {{$||HE}} are given to each animal to show them love. There is no limit to number of hearts you can give to a particular friend, but you earn a special gift from the friend after giving them {{$|45|HE}}.
+
+Hearts are also used in the global vote for the most-loved character. The global heart count refreshes every 30 minutes. The winner will be announced at a later date.
+
+The maximum number of hearts that can be given during the day is {{$|1,000|HE}}. The day renews at 12:00 AM local time.
+
+==== Earning ====
+Hearts can be earned by completing missions, watching ads, or using pizza gems {{$||PG}}. Every 6 hours, Jingle's will visit to give you time-limited challenges. Complete the challenges in the time allotted to earn additional hearts.
+
+==== Mission and challenges ====
+You earn hearts by doing missions:
+
+* Serve 8 perfect pizzas
+* Serve 5 happy customers.
+
+Each real-life day allows you to earn {{$|3|HE}} per mission for the first 12 missions. Afterwards, you can only earn {{$|1|HE}} per mission.
+
+Every 6 real-life hours, Jingles will come with a challenge with a time limit. Complete the challenge within the time limit and Jingles will give you the number of hearts he promises. You can double the reward by paying {{$|2|PG}}. If you fail a challenge, you can extend the time limit for 15 minutes by watching an ad or paying {{$|1|PG}} or give it up. Consecutive failures require you to pay more gems if you wish to keep extending the time.
+
+=== Quests ===
+{| class="article-table"
+!Level
+!Play 3 In-Game Days
+!Give 24 Hearts
+!Finish 4 Quests
+|-
+|1
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|2
+|{{$|3|OT}}
+|{{$|3|OT}}
+|{{$|3|OT}}
+|-
+|3
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|4
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|5
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Gift Wrapped Snowman.png}} '''Gift Wrapped Snowman'''
+|-
+|6
+|{{$|100}}
+|{{$|100}}
+|{{$|100}}
+|-
+|7
+|{{$|2|PT}}
+|{{$|2|PT}}
+|{{$|2|PT}}
+|-
+|8
+|{{$|100}}
+|{{$|100}}
+|{{$|100}}
+|-
+|9
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|10
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Placeholder.png}} '''Placeholder'''
+|-
+|11
+|{{$|150}}
+|{{$|150}}
+|{{$|150}}
+|-
+|12
+|{{$|3|PT}}
+|{{$|3|PT}}
+|{{$|3|PT}}
+|-
+|13
+|{{$|200}}
+|{{$|200}}
+|{{$|200}}
+|-
+|14
+|{{$|10|PG}}
+|{{$|10|PG}}
+|{{$|10|PG}}
+|-
+|15
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Placeholder.png}} '''Placeholder'''
+|}
+
+== List of orders ==
+{{Main|List of orders}}
+
+== Decorations ==
+{{Main|Decorations}}
+=== Kitchen items ===
+These items were available one week prior to the main event from December 10 in version 5.62.0.<ref>[https://www.instagram.com/reel/DgVTo0tPxwI/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA== Kitchen decor announcement (Instagram)]</ref>
+
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Jubilant Pizza Board.png|center|60x60px|Jubilant Pizza Board]]
+|Jubilant Pizza Board
+|
+|{{$|40|PG}}
+|-
+|[[File:Decorations Jubilant Prep Table.png|center|60x60px|Jubilant Prep Table]]
+|Jubilant Prep Table
+|
+|{{$|1,000}}
+|-
+|[[File:Decorations Jubilant Cutting Table.png|center|60x60px|Jubilant Cutting Table]]
+|Jubilant Cutting Table
+|
+|{{$|1,500}}
+|-
+|[[File:Decorations Jubilant Boxing Table.png|center|60x60px|Jubilant Boxing Table]]
+|Jubilant Boxing Table
+|
+|{{$|1,500}}
+|-
+|[[File:Decorations Jubilant Dough Bin.png|center|60x60px|Jubilant Dough Bin]]
+|Jubilant Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Jubilant Topping Bin.png|center|60x60px|Jubilant Topping Bin]]
+|Jubilant Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Jubilant Ladle.png|center|60x60px|Jubilant Ladle]]
+|Jubilant Ladle
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Jubilant Pizza Cutter.png|center|60x60px|Jubilant Pizza Cutter]]
+|Jubilant Pizza Cutter
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Jubilant Oven.png|center|60x60px|Jubilant Oven]]
+|Jubilant Oven
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations Jubilant Warmer.png|center|60x60px|Jubilant Warmer]]
+|Jubilant Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|55|PG}}
+|-
+|[[File:Decorations Jubilant Garbage Can.png|center|60x60px|Jubilant Garbage Can]]
+|Jubilant Garbage Can
+|
+|{{$|1,200}}
+|-
+|[[File:Decorations Jubilant Culinary Set.png|center|60x60px|Jubilant Culinary Set]]
+|Jubilant Culinary Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Jubilant Kitchen Set.png|center|60x60px|Jubilant Kitchen Set]]
+|Jubilant Kitchen Set
+|In-app purchase
+|US$9.99
+|-
+|}
+
+=== Interior/Exterior/Garden ===
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Information
+! scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Frosted Case.png|center|80x60px|Frosted Case]]
+|Frosted Case
+|[[Winter Festival (2026)|Event]] reward
+|Interior
+|Free
+|-
+|[[File:Decorations Cozy Surprise Teddy.png|center|80x60px|Cozy Surprise Teddy]]
+|Cozy Surprise Teddy
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Gingerfriend Vase.png|center|80x60px|Gingerfriend Vase]]
+|Gingerfriend Vase
+|
+|Interior
+|Free
+|-
+|[[File:Decorations Ginger House Register.png|center|80x60px|Ginger House Register]]
+|Ginger House Register
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Polar Tip Jar.png|center|80x60px|Polar Tip Jar]]
+|Polar Tip Jar
+|[[Winter Festival (2026)|Event]] reward
+|Interior
+|Free
+|-
+|[[File:Decorations Wafer Counter.png|center|80x60px|Wafer Counter]]
+|Wafer Counter
+|
+|Interior
+|{{$|$1080}}
+|-
+|[[File:Decorations Decked Out Pine.png|center|80x60px|Decked Out Pine]]
+|Decked Out Pine
+|
+|Interior
+|{{$|24|PG}}
+|-
+|[[File:Decorations Gift Wrapped Snowman.png|center|80x60px|Gift Wrapped Snowman]]
+|Gift Wrapped Snowman
+|[[Winter Festival (2026)|Event]] reward
+|Interior
+|Free
+|-
+|[[File:Decorations Nutcracker's Steed.png|center|80x60px|Nutcracker's Steed]]
+|Nutcracker's Steed
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Holly Jolly Lights.png|center|80x60px|Holly Jolly Lights]]
+|Holly Jolly Lights
+|
+|Interior
+|{{$|800}}
+|-
+|[[File:Decorations Garland and Stockings.png|center|80x60px|Garland and Stockings]]
+|Garland and Stockings
+|
+|Interior
+|Free
+|-
+|[[File:Decorations Shortbread Wall.png|center|80x60px|Shortbread Wall]]
+|Shortbread Wall
+|
+|Interior
+|{{$|560}}
+|-
+|[[File:Decorations Gingerbread Floor.png|center|80x60px|Gingerbread Floor]]
+|Gingerbread Floor
+|
+|Interior
+|{{$|640}}
+|-
+|[[File:Decorations Evergreen Frame.png|center|80x60px|Evergreen Frame]]
+|Evergreen Frame
+|
+|Interior
+|{{$|1200}}
+|-
+|[[File:Decorations Balsam Neon.png|center|80x60px|Balsam Neon]]
+|Balsam Neon
+|
+|Interior
+|{{$|280}}
+|-
+|[[File:Decorations Frosted Curtains.png|center|80x60px|Frosted Curtains]]
+|Frosted Curtains
+|
+|Interior
+|{{$|320}}
+|-
+|[[File:Decorations Peppermint Table Set.png|center|80x60px|Peppermint Table Set]]
+|Peppermint Table Set
+|
+|Interior
+|{{$|1000}}
+|-
+|[[File:Decorations Sweet Delight Candles.png|center|80x60px|Sweet Delight Candles]]
+|Sweet Delight Candles
+|
+|Interior
+|{{$|6|PG}}
+|-
+|[[File:Decorations Snow Bear Friends.png|center|80x60px|Snow Bear Friends]]
+|Snow-Bear Friends
+|In-app purchase
+|Garden
+|US$1.99
+|-
+|[[File:Decorations Balsam Trees.png|center|80x60px|Balsam Trees]]
+|Balsam Trees
+|
+|Garden
+|{{$|30|PG}}
+|-
+|[[File:Decorations Icy Way Pool.png|center|80x60px|Icy Way Pool]]
+|Icy Way Pool
+|In-app purchase
+|Garden
+|US$1.99
+|-
+|[[File:Decorations Shortbread Fence.png|center|80x60px|Shortbread Fence]]
+|Shortbread Fence
+|
+|Garden
+|{{$|1000}}
+|-
+|[[File:Decorations Sugar Delight Edging.png|center|80x60px|Sugary Delight Edging]]
+|Sugary Delight Edging
+|
+|Garden
+|{{$|480}}
+|-
+|[[File:Decorations Albert Edging.png|center|80x60px|Albert Edging]]
+|Albert Edging
+|
+* 
+Reach Max Hearts with [[Albert]]
+|Garden
+|Free
+|-
+|[[File:Decorations Alpine Edging.png|center|80x60px|Alpine Edging]]
+|Alpine Edging
+|
+* 
+Reach Max Hearts with Alpine
+|Garden
+|Free
+|-
+|[[File:Decorations Capy Edging.png|center|80x60px|Capy Edging]]
+|Capy Edging
+|
+* 
+Reach Max Hearts with [[Mama and Little Capy]]
+|Garden
+|Free
+|-
+|[[File:Decorations Chester Edging.png|center|80x60px|Chester Edging]]
+|Chester Edging
+|
+* 
+Reach Max Hearts with [[Chester]]
+|Garden
+|Free
+|-
+|[[File:Decorations Felix Edging.png|center|80x60px|Felix Edging]]
+|Felix Edging
+|
+* 
+Reach Max Hearts with [[Felix]]
+|Garden
+|Free
+|-
+|[[File:Decorations Gull Brothers Edging.png|center|80x60px|Gull Brothers Edging]]
+|Gull Brothers Edging
+|
+* 
+Reach Max Hearts with [[Gull Brothers]]
+|Garden
+|Free
+|-
+|[[File:Decorations Winston Edging.png|center|80x60px|Winston Edging]]
+|Winston Edging
+|
+* 
+Reach Max Hearts with [[Winston]]
+|Garden
+|Free
+|-
+|[[File:Decorations Sugar Cookie Pathway.png|center|80x60px|Sugar Cookie Pathway]]
+|Sugar Cookie Pathway
+|
+|Garden
+|{{$|480}}
+|-
+|[[File:Decorations Fresh Snow Deck.png|center|80x60px|Fresh Snow Deck]]
+|Fresh Snow Deck
+|
+|Garden
+|{{$|600}}
+|-
+|[[File:Decorations Gingerfriend Angels.png|center|80x60px|Gingerfriend Angels]]
+|Gingerfriend Angels
+|
+|Garden
+|{{$|30|PG}}
+|-
+|[[File:Decorations Frosted Garden Bed.png|center|80x60px|Frosted Garden Bed]]
+|Frosted Garden Bed
+|
+|Garden
+|{{$|680}}
+|-
+|[[File:Decorations Jolly Red Rug.png|center|80x60px|Jolly Red Rug]]
+|Jolly Red Rug
+|
+|Garden
+|{{$|440}}
+|-
+|[[File:Decorations Placeholder Set.png|center|80x60px|Placeholder Set]]
+|Placeholder Set
+|In-app purchase
+|Set
+|US$7.99
+|-
+|[[File:Decorations Jolly Topping Skins.png|center|80x60px|Jolly Topping Skins]]
+|Jolly Topping Skins
+|In-app purchase
+|Toppings
+|US$3.99
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Interface ===
+=== Arctic Friends ===
+<gallery spacing="small" navigation="true" position="center" captionalign="center" bordersize="none">
+File:Character Profile Jingles.png|[[Jingles]]
+File:Character Profile Pippin.png|[[Pippin]]
+File:Character Profile Winston.png|[[Winston]]
+File:Character Profile Felix.png|[[Felix]]
+File:Character Profile Albert.png|[[Albert]]
+File:Character Profile Mama and Little Capy.png|[[Mama and Little Capy]]
+File:Character Profile Gull Brothers.png|[[Gull Brothers]]
+File:Character Profile Chester.png|[[Chester]]
+File:Character Profile Holly.png|[[Holly]]
+File:Character Profile Alpine.png|[[Alpine]]
+</gallery>
+
+== References ==
+[[Category:2026 events]]
+[[Category:Christmas]]
+[[Category:Events]]

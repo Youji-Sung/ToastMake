@@ -1,0 +1,50 @@
+TITLE: Marilyn Monroe
+TS: 2025-04-06T03:59:43Z
+{{Retired}}
+{{Character
+| title = Marilyn Monroe
+| image = Character Profile Marilyn Monroe.png
+| caption =
+| nicknames =
+| species = Human
+| age =
+| gender = Female
+| relationships =
+| likes =
+| dislikes =
+| affiliation =
+| occupation = Actress • model • singer
+| allies =
+| enemies =
+| appearances = * Any chapter (player determined)
+| based on = [[Wikipedia:Marilyn Monroe|Marilyn Monroe]]
+}}
+{{Quote|Watching my favorite shows while eating pizza is splendid.}}
+'''Marilyn Monroe''' is a [[:Category:Picture Wall characters|special customer]] that appears under a certain condition. She is based on the real celebrity actress of the same name
+
+== Condition ==
+*Purchase the '''T.V.''' [[Decorations|decoration]] and display it.
+
+==Appearance==
+
+==Personality ==
+
+==History==
+
+
+==Quotes==
+*"I'm just a small girl in a big world looking for something to eat. Can I get a vegan pizza?"
+*"That's delicious! Give a girl the right pizza, and she can conquer the world!"
+
+==Gallery==
+<gallery spacing="small">
+Old picture wall retirement announcement.png|In-game announcement regarding the retirement of the current Picture Wall
+PictureWall MarilynMonroe.png
+</gallery>
+
+== Trivia ==
+* This character was retired on January 29, 2025 (see above gallery or the [[Picture Wall]] page for in-game announcement)
+
+[[Category:Picture Wall characters]]
+[[Category:Characters based on real-life figures]]
+[[Category:Deleted characters]]

@@ -1,0 +1,212 @@
+TITLE: Ingredients/Cost and profit
+TS: 2026-11-19T22:26:52Z
+This page details the cost versus selling price of each ingredient and the resulting profit.
+
+==Usage==
+*'''Item''': Name of the ingredient/topping
+*'''Cost/piece''': Cost of 1 piece of the ingredient/topping
+*'''Cost/pie''': Cost of 18 pieces (the standard amount used per pizza)
+*'''Market/pie''': Price charged to the customer per pizza
+*'''Gross margin''': Percentage of the shop's remaining profit after deducting the cost (calculated by dividing "Profit" by "Market/pie")
+*'''Profit''': Shop's profit made per pizza
+
+==Ingredients==
+===Shop===
+{| class="article-table no-wrap sortable" style="text-align: center;"
+!Item
+!Cost/piece
+!Cost/pie
+!Market/pie
+!Gross margin
+!Profit
+|-
+| [[Dough]] || {{$|2.00}} || {{$|2.00}} || {{$|5.00}} || 60% || {{$|3.00}}
+|-
+| [[Wheat Dough]] || {{$|2.00}} || {{$|2.00}} || {{$|5.00}} || 60% || {{$|3.00}}
+|-
+| [[Tomato Sauce]] || {{$|0.30}} || {{$|0.60}} || {{$|1.00}} || 40% || {{$|0.40}}
+|-
+| [[Pesto Sauce]] || {{$|0.30}} || {{$|0.60}} || {{$|1.00}} || 40% || {{$|0.40}}
+|-
+| [[Cheese]] || {{$|0.31}} || {{$|0.62}} || {{$|1.00}} || 38% || {{$|0.38}}
+|-
+| [[Pepperoni]] || {{$|0.16}} || {{$|2.88}} || {{$|3.00}} || 4% || {{$|0.12}}
+|-
+| [[Sausage]] || {{$|0.16}} || {{$|2.88}} || {{$|3.00}} || 4% || {{$|0.12}}
+|-
+| [[Mushroom]] || {{$|0.08}} || {{$|1.44}} || {{$|1.60}} || 10% || {{$|0.16}}
+|-
+| [[Olive]] || {{$|0.08}} || {{$|1.44}} || {{$|1.60}} || 10% || {{$|0.16}}
+|-
+| [[Onion]] || {{$|0.08}} || {{$|1.44}} || {{$|1.60}} || 10% || {{$|0.16}}
+|-
+| [[Bell Pepper]] || {{$|0.09}} || {{$|1.62}} || {{$|1.80}} || 10% || {{$|0.18}}
+|-
+| [[Bacon]] || {{$|0.11}} || {{$|1.98}} || {{$|2.20}} || 10% || {{$|0.22}}
+|-
+| [[Pineapple]] || {{$|0.07}} || {{$|1.26}} || {{$|1.50}} || 16% || {{$|0.24}}
+|-
+| [[Anchovy]] || {{$|0.16}} || {{$|2.88}} || {{$|3.20}} || 10% || {{$|0.32}}
+|-
+| [[Ham]] || {{$|0.14}} || {{$|2.52}} || {{$|2.80}} || 10% || {{$|0.28}}
+|-
+| [[Basil]] || {{$|0.05}} || {{$|0.90}} || {{$|1.20}} || 25% || {{$|0.30}}
+|-
+| [[Eggplant]] || {{$|0.07}} || {{$|1.26}} || {{$|1.30}} || 3% || {{$|0.04}}
+|-
+| [[Shrimp]] || {{$|0.18}} || {{$|3.24}} || {{$|3.60}} || 10% || {{$|0.36}}
+|-
+| [[Corn]] || {{$|0.04}} || {{$|0.72}} || {{$|1.00}} || 28% || {{$|0.28}}
+|-
+| [[Chicken]] || {{$|0.12}} || {{$|2.16}} || {{$|2.40}} || 10% || {{$|0.24}}
+|-
+| [[Garlic]] || {{$|0.18}} || {{$|3.24}} || {{$|3.60}} || 10% || {{$|0.36}}
+|-
+| [[Sliced Tomato]] || {{$|0.16}} || {{$|2.88}} || {{$|3.20}} || 10% || {{$|0.32}}
+|-
+| [[Jalapeno]] || {{$|0.20}} || {{$|3.60}} || {{$|4.00}} || 10% || {{$|0.40}}
+|-
+| [[Truffle]] || {{$|0.27}} || {{$|4.86}} || {{$|5.40}} || 10% || {{$|0.54}}
+|-
+| [[Duck]] || {{$|0.27}} || {{$|4.86}} || {{$|5.40}} || 10% || {{$|0.54}}
+|-
+|[[Peach]]
+|{{$|0.27}}
+|{{$|4.86}}
+|{{$|5.40}}
+|10%
+|{{$|0.54}}
+|-
+|[[Apple]]
+|{{$|0.27}}
+|{{$|4.86}}
+|{{$|5.40}}
+|10%
+|{{$|0.54}}
+|-
+|[[Scallop]]
+|{{$|0.27}}
+|{{$|4.86}}
+|{{$|5.40}}
+|10%
+|{{$|0.54}}
+|}
+
+===Garden===
+Toppings grown and harvested in your [[Garden]] or from the counter Plant Pot have a substantially lower cost as topping seeds yield multiple pieces (i.e., 50 pieces for Regular seeds and 60 pieces for Refined seeds). Compared to purchasing toppings from the Shop, gross margins for Garden toppings increase by around 20% on average. As of version 5.35.0, each harvested plant gives a randomized amount of toppings rather than a consistent 50 or 60. Refined seeds will always produce at least 60, but normal seeds can produce amounts below 50.
+
+''Note: Some values were rounded for readability. To calculate "Cost/piece", use the Seed price listed under "[[Garden#Buying seeds|Buying seeds]]" on the Garden page and divide it either by 50 or 60 (for Regular or Refined seeds, respectively).''
+
+<div class="mw-customtoggle-shopBase mw-customtoggle-gardenDiff">(Click here to toggle the difference between base Shop and Garden values)</div>
+<div class="mw-collapsible" id="mw-customcollapsible-shopBase">
+<div class="mw-collapsible-content">
+{| class="article-table no-wrap sortable" style="text-align: center;"
+!Item
+!Cost/piece
+!Cost/pie
+!Market/pie
+!Gross margin
+!Profit
+|-
+|[[Olive]] || {{$|0.05–0.06}} || {{$|0.90–1.08}} || {{$|1.60}} || 33–44% || {{$|0.52–0.70}}
+|-
+|[[Onion]] || {{$|0.05–0.06}} || {{$|0.90–1.08}} || {{$|1.60}} || 33–44% || {{$|0.52–0.70}}
+|-
+|[[Bell Pepper]] || {{$|0.06–0.07}} || {{$|1.05–1.26}} || {{$|1.80}} || 30–42% || {{$|0.54–0.75}}
+|-
+|[[Basil]] || {{$|0.02–0.03}} || {{$|0.45–0.54}} || {{$|1.20}} || 55–63% || {{$|0.66–0.75}}
+|-
+|[[Eggplant]] || {{$|0.04–0.05}} || {{$|0.75–0.90}} || {{$|1.30}} || 30–42% || {{$|0.40–0.55}}
+|-
+|[[Garlic]] || {{$|0.12–0.14}} || {{$|2.10–2.52}} || {{$|3.60}} || 30–42% || {{$|1.08–1.50}}
+|-
+|[[Sliced Tomato]] || {{$|0.10–0.12}} || {{$|1.80–2.16}} || {{$|3.20}} || 33–44% || {{$|1.04–1.40}}
+|-
+|[[Jalapeno]] || {{$|0.13–0.16}} || {{$|2.40–2.88}} || {{$|4.00}} || 28–40% || {{$|1.12–1.60}}
+|-
+|[[Avocado]] || {{$|0.07–0.09}} || {{$|1.35–1.62}} || {{$|4.50}} || 64–70% || {{$|2.88–3.15}}
+|-
+|[[Fig]] || {{$|0.14–0.17}} || {{$|2.55–3.06}} || {{$|4.20}} || 27–39% || {{$|1.14–1.65}}
+|-
+|[[Zucchini]] || {{$|0.13–0.15}} || {{$|2.25–2.70}} || {{$|3.90}} || 31–42% || {{$|1.20–1.65}}
+|-
+|[[Artichoke]] || {{$|0.18–0.21}} || {{$|3.15–3.78}} || {{$|5.00}} || 24–37% || {{$|1.22–1.85}}
+|-
+|[[Peach]]
+|{{$|0.19–0.23}}
+|{{$|3.45–4.14}}
+|{{$|5.40}}
+|24–37%
+|{{$|1.26–1.95}}
+|-
+|[[Apple]]
+|{{$|0.19–0.23}}
+|{{$|3.45–4.14}}
+|{{$|5.40}}
+|24–37%
+|{{$|1.26–1.95}}
+|-
+|[[Pumpkin]]
+|{{$|0.14–0.17}}
+|{{$|2.55-3.06}}
+|{{$|4.00}}
+|24–36%
+|{{$|0.94-1.45}}
+|}
+</div></div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-gardenDiff">
+<div class="mw-collapsible-content">
+{| class="article-table no-wrap sortable" style="text-align: center;"
+!Item
+!Cost/piece
+!Cost/pie
+!Market/pie
+!Gross margin
+!Profit
+|-
+|[[Olive]] || -{{$|0.02–0.03}} || -{{$|0.36–0.54}} || {{$|1.60}} || +23–34% || +{{$|0.36–0.54}}
+|-
+|[[Onion]] || -{{$|0.02–0.03}} || -{{$|0.36–0.54}} || {{$|1.60}} || +23–34% || +{{$|0.36–0.54}}
+|-
+|[[Bell Pepper]] || -{{$|0.02–0.03}} || -{{$|0.36–0.57}} || {{$|1.80}} || +20–32% || +{{$|0.36–0.57}}
+|-
+|[[Basil]] || -{{$|0.02–0.03}} || -{{$|0.36–0.45}} || {{$|1.20}} || +30–38% || +{{$|0.36–0.45}}
+|-
+|[[Eggplant]] || -{{$|0.02–0.03}} || -{{$|0.36–0.51}} || {{$|1.30}} || +27–39% || +{{$|0.36–0.51}}
+|-
+|[[Garlic]] || -{{$|0.04–0.06}} || -{{$|0.72–1.14}} || {{$|3.60}} || +20–32% || +{{$|0.72–1.14}}
+|-
+|[[Sliced Tomato]] || -{{$|0.04–0.06}} || -{{$|0.72–1.08}} || {{$|3.20}} || +23–34% || +{{$|0.72–1.08}}
+|-
+|[[Jalapeno]] || -{{$|0.04–0.07}} || -{{$|0.72–1.20}} || {{$|4.00}} || +18–30% || +{{$|0.72–1.20}}
+|-
+|[[Peach]]
+| -{{$|0.07–0.11}}
+| -{{$|1.26–1.95}}
+|{{$|5.40}}
+| +25–36%
+|{{$|+1.26–1.95}}
+|-
+|[[Apple]]
+| -{{$|0.07–0.11}}
+| -{{$|1.26–1.95}}
+|{{$|5.40}}
+| +25–36%
+|{{$|+1.26–1.95}}
+|-
+|[[Pumpkin]]
+| -{{$|0.05–0.08}}
+| -{{$|0.94-1.45}}
+|{{$|4.00}}
+| +23%-36%
+| +{{$|0.94-1.45}}
+|}
+</div></div>
+
+==See also==
+*[[Profit]]
+
+[[Category:Ingredients]]
+[[Category:Game mechanics]]
+[[fr:Ingrédients/Coûts et bénéfices]]

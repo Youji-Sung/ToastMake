@@ -1,0 +1,62 @@
+TITLE: Jack O'Lanter
+TS: 2026-11-20T13:40:28Z
+{{Character
+| title = Jack O'Lanter
+| image = Character Profile Jack O'Lanter.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = 
+| likes =
+| dislikes =
+| affiliation = 
+| occupation = Farmer
+| allies =
+| enemies = 
+| appearances = * [[Chapter 3]]
+* [[Chapter 4]]
+* [[Pumpkin Pizza Palooza]]
+*Pumpkin Harvest ([[Pumpkin Harvest (2024)|2024]], [[Pumpkin Harvest (2025)|2025]])
+*[[Feast of Friendship (2026)]]
+*[[w:c:Good Coffee, Great Coffee|Good Coffee, Great Coffee]]
+}}
+'''Jack O'Lanter''' is a character introduced in the main game in [[Chapter 3]] as a side character. He then makes another minor appearance in [[Chapter 4]]. He also appears as a main character in the [[Pumpkin Pizza Palooza]].
+
+== Appearance ==
+Jack is a man of average build and medium skin tone. He has small eyes, thick eyebrows, and a round nose. He has short brown hair and a short Hollywoodian beard. Over his head he wears a beige gardening hat. He has on a plaid orange shirt beneath a blue apron, a pair of dark brown pants, and black shoes.<ref>[https://twitter.com/goodpizzagame/status/1727140646153232517 GPGP Steam Autumn Sale promo (Twitter)]</ref>
+
+== Plot ==
+=== Chapter 3 ===
+Jack visits your pizzeria to order a pizza with all your produce. The next day, [[Corn]] and [[Chicken]] are unlocked for you.
+
+=== Chapter 4 ===
+Jack visits your pizzeria again on Chapter 4. After saying that you are in need of [[Jalapeno]]s, he tasks you with harvesting 12 plants in the [[Garden]]. Complete his task and Jalapenos and its seeds will be unlocked.
+
+=== Pumpkin Pizza Palooza ===
+Jack first visits your pizzeria when he is told by the [[Plant Lady]] that you need some [[Pumpkin]]s for your pizzas, immediately after which he gives you the topping. The next night, he visits again asking if you have sold any pumpkin, only to find out that you haven't. Hearing that makes the farmer feel sad, but he suggested an idea to collaborate.
+
+After reaching top ten on Pizzagram, Jack gets interviewed by [[Pizza News Network|PNN]], giving you a shoutout on his interview.
+
+As you reach the top trend on Pizzagram, Jack suggests that you invite your friends over for a Thanksgiving dinner. On the day of the dinner, he then orders the three Pumpkin Specials (Jack's Special,<ref group="note" name="ppp-jacksspecial">Cheese + Pumpkin</ref> Pumpkin Pep,<ref group="note" name="ppp-pumpkinpep">Sauce + Cheese + Pepperoni + Pumpkin</ref> and Fruity Fall<ref group="note" name="ppp-fruityfall">Sauce + Cheese + Olive + Eggplant + Pumpkin</ref>) and everyone has dinner together.
+
+== Gallery ==
+<gallery spacing="small">
+File:Character Jack O'Lanter Chapter 4 BDP.jpg|Jack gets bought out by [[Big Data Pizza]] in [[Chapter 4]].
+File:Pumpkin Pizza Palooza 2023 Jack O'Lanter in pizzeria.png|Introducing himself in [[Pumpkin Pizza Palooza]].
+File:Jack O'lanter promoting Pumpkin harvest.png|Jack promoting [[Pumpkin Harvest (2025)]] in [https://good-coffee-great-coffee.fandom.com/wiki/Good_Coffee,_Great_Coffee_Wiki Good Coffee, Great Coffee]
+File:Eleanor and Jack sitting in pizzeria.png|Jack and [[Eleanor Greenfield]] sitting in your pizzeria
+</gallery>
+
+== Trivia ==
+*Jack O'Lanter's name is a pun on "Jack-o'-lantern," which is a carved lantern, typically made from a pumpkin.
+
+== List of orders ==
+<references group="note"/>
+
+== References ==
+<references/>
+[[Category:Event characters]]
+[[Category:Chapter 3 characters]]
+[[Category:Chapter 4 characters]]

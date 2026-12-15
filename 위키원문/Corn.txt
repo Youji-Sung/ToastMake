@@ -1,0 +1,66 @@
+TITLE: Corn
+TS: 2026-05-07T20:10:26Z
+{{Ingredient
+| title = Corn
+| image = <gallery>
+Ingredients Corn.png|Default
+Ingredients Skins Corn Blossom.png|Skin 1
+Ingredients Skins Wheat Corn.png|Skin 2
+Ingredients Skins Corn Crown.png|Skin 3
+Ingredients Skins Moon Corn.png|Skin 4
+Ingredients Skins Flourishing Corn.png|Skin 5
+Ingredients Corn-Box.png|Box
+Recipe Corn.png|Recipe
+</gallery>
+| name = Corn
+| type = Vegetable
+| unlocked = [[Chapter 3]]
+| cost_to_unlock = {{$|150}}
+| value = {{$|1.00}}/pizza
+| cost = {{$|0.72}}/pizza
+| previous = [[Shrimp]]
+| next = [[Chicken]]
+}}
+'''Corn''' is a [[:Category:Vegetables|vegetable]] [[Ingredients|ingredient]] unlocked in [[Chapter 3]]. It is the thirteenth topping available in the game and the second topping unlocked in Chapter 3. Corn is also classified as a grain along with [[Wheat Dough]].
+
+== Acquisition ==
+Corn, along with [[Chicken]], becomes available one in-game day after you complete the [[Jack O'Lanter|Farmer]]'s [[List of orders#Farmer|order]] on Day 81 (or Day 10 of [[Chapter 3]]).
+
+== Upgrade ==
+The '''Corn Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Corn Blossom.png|80x60px|center|Corn Blossom]] || Corn Blossom || [[Valentine's Day Event (2023)]] - '''Romantic Topping Skins''' || [[Pepperoni]], [[Shrimp]]
+|-
+| [[File:Ingredients Skins Wheat Corn.png|80x60px|center|Wheat Corn]] || Wheat Corn || [[Pumpkin Harvest (2024)]] - '''Autumn Topping Skins''' || [[Sausage]], [[Artichoke]]
+|-
+| [[File:Ingredients Skins Corn Crown.png|center|60x60px|Corn Crown]]
+|Corn Crown
+|[[Little Ovenists Event (2025)]] - '''Fantasy Topping Skins'''
+|[[Onion]], [[Eggplant]]
+|-
+| [[File:Ingredients Skins Moon Corn.png|center|60x60px|Moon Corn]]
+|Moon corn
+|[[Women's Day Mini Event (2026)]] - '''Dreamy Topping Skins'''
+|[[Artichoke]], [[Olive]]
+|-
+| [[File:Ingredients Skins Flourishing Corn.png|center|60x60px|Flourishing Corn]]
+|Flourishing Corn
+|[[Made with Love (2026)]] - '''Full Bloom Topping Skins'''
+|[[Artichoke]], [[Jalapeno]]
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Vegetables]]
+[[Category:Chapter 3 ingredients]]
+[[fr:Maïs]]
+[[id:Jagung]]

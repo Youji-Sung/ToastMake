@@ -1,0 +1,29 @@
+TITLE: Tofu
+TS: 2025-04-06T02:09:20Z
+{{Ingredient
+| title = Tofu
+| image = <gallery>
+Ingredients Tofu-Box.png|Box
+Recipe Tofu.png|Recipe
+</gallery>
+| name = Tofu
+| type = Other
+| unlocked = [[Grand Pi]]
+| cost_to_unlock = Free
+| previous = [[Potato]]
+| next = [[Truffle]]
+}}
+'''Tofu''' is a temporary [[Ingredients|ingredient]] that was introduced in the [[Grand Pi]] [[event]]. It is the twenty-second topping available in the game.
+
+==Acquisition==
+Tofu becomes available as a topping in Day 2 of Grand Pi and can only be used in the Grand Pi event mode.
+
+==Trivia==
+*The only time you get to use [[Pork Belly]], [[Potato]], and Tofu outside of the [[Grand Pi]] event is in [[Dr. Michael Keh]]'s kitchen in [[Chapter 5]].
+
+{{Navbox ingredients}}
+
+[[Category:Grand Pi]]
+[[Category:Temporary ingredients]]
+[[Category:Other ingredients]]
+[[fr:Tofu]]

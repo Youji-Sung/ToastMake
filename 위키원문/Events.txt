@@ -1,0 +1,379 @@
+TITLE: Events
+TS: 2026-12-01T20:26:58Z
+'''Events''', also called '''special events''', are available for a limited time and celebrate upcoming holidays or seasons with [[Story app|stories]] and new [[Decorations]].
+
+== Events ==
+
+=== 2018 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+| [[Halloween (2018)|Halloween]] || ? || ? || ?
+|}
+
+=== 2019 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+| [[Halloween (2019)|Halloween]] || ? || ? || ?
+|-
+|[[Christmas (2019)|Christmas]]
+|?
+|?
+|?
+|}
+
+=== 2020 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+| [[Valentine's Day Event (2020)|Valentine's Day]] || ? || ? || ?
+|-
+|[[Mother's Day Event (2020)|Mother's Day]]
+|May 2020
+|?
+|?
+|-
+|[[Summer Event (2020)|Summer]]
+|August 20, 2020
+|September 22, 2020
+|3.25.1
+|-
+|[[Monster Mash (2020)|Monster Mash]] (Halloween)
+|October 26, 2020
+|November 7, 2020
+|3.5.0.
+|-
+|[[Winter Festival (2020)|Winter Festival]] (Christmas)
+|December 21, 2020
+|January 4, 2021
+|3.58
+|}
+
+=== 2021 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+| [[Valentine's Day Event (2021)|Valentine's Day]] ||February 12, 2021 ||February 24, 2021. || ?
+|-
+|[[Mother's Day Event (2021)|Mother's Day]]
+|?
+|?
+|?
+|-
+|[[Chapter 4 Release Event]]
+|September 24, 2021
+|October 7, 2021
+|4.0.1
+|-
+|[[Monster Mash (2021)|Monster Mash]] (Halloween)
+|October 25, 2021
+|November 7, 2021
+|4.0.3
+|-
+|[[Thankful Hearts (2021)|Thankful Hearts]] (Thanksgiving)
+|November 23, 2021
+|December 6, 2021
+|4.1.0
+|-
+|[[Winter Festival (2021)|Winter Festival]] (Christmas)
+|December 22, 2021
+|January 4, 2022
+|4.2.0
+|}
+
+=== 2022 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+| [[Lunar New Year Event (2022)|Lunar New Year]] || January 31, 2022 || February 13, 2022 || 4.3.0
+|-
+|[[Valentine's Day Event (2022)|Valentine's Day]]
+|February 14, 2022
+|February 27, 2022
+|4.4.0
+|-
+|[[St. Patrick's Day Event (2022)|St. Patrick's Day]]
+|March 15, 2022
+|March 21, 2022
+|4.5.0
+|-
+|[[Earth Day Event (2022)|Earth Day]]
+|April 20, 2022
+|April 26, 2022
+|4.6.0
+|-
+|[[Mother's Day Event (2022)|Mother's Day]]
+|May 4, 2022
+|May 27, 2022
+|4.7.0
+|-
+|[[Bonfyre Fest (2022)|Bonfyre Fest]] (Summer)
+|June 22, 2022
+|July 10, 2022
+|4.8.0
+|-
+|[[Monster Mash (2022)|Monster Mash]] (Halloween)
+|October 25, 2022 
+|November 7, 2022
+|4.13.0
+|-
+|[[Thankful Hearts (2022)|Thankful Hearts]] (Thanksgiving)
+|November 23, 2022
+|November 29, 2022
+|4.15.0
+|-
+|[[Winter Festival (2022)|Winter Festival]] (Christmas)
+|December 21, 2022
+|January 3, 2023
+|4.17.0
+|}
+
+=== 2023 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+| [[Valentine's Day Event (2023)|Valentine's Day Event]] || February 8, 2023 || February 14, 2023 || 4.19.0
+|-
+| [[Pizza Pass - Season 1]] || March 8, 2023 || April 6, 2023 || 4.20.0
+|-
+| [[St. Patrick's Day Event (2023)|St. Patrick's Day Event]] || March 15, 2023 || March 21, 2023 || 4.21.0
+|-
+| [[Bunny Basket (2023)|Bunny Basket]] (Spring Event) || April 4, 2023 || April 17, 2023 || 4.22.0
+|-
+| [[Earth Day Event (2023)|Earth Day Event]] || April 20, 2023 || April 26, 2023 || 4.23.0
+|-
+| [[Mother's Day Event (2023)|Mother's Day Event]] || May 10, 2023 || May 23, 2023 || 4.24.0
+|-
+| [[Little Ovenists Event (2023)|Little Ovenists Event]] (Children's Day) || May 30, 2023 || June 5, 2023 || 4.25.0
+|-
+| [[Bonfyre Fest (2023)|Bonfyre Fest]] (Summer) || July 6, 2023 || July 19, 2023 || 4.26.0
+|-
+| [[Monster Mash (2023)|Monster Mash]] (Halloween) || October 19, 2023 || November 1, 2023 || 5.1.0
+|-
+| [[Pumpkin Pizza Palooza]] (Autumn Event) || November 14, 2023 || November 27, 2023 || 5.2.0
+|-
+| [[Winter Festival (2023)|Winter Festival]] (Christmas) || December 21, 2023 || January 3, 2024 || 5.3.0
+|}
+
+=== 2024 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+| [[New Beginnings Mini Event]] (New Year's Day) || January 18, 2024 || January 24, 2024 || 5.4.0
+|-
+| [[Valentine's Day Event (2024)|Happily Ever After]] (Valentine's Day) || February 7, 2024 || February 20, 2024 || 5.5.0
+|-
+| [[Women's Day Mini Event (2024)|Women's Day Mini Event]] || March 5, 2024 || March 11, 2024 || 5.6.0
+|-
+| [[St. Patrick's Day Event (2024)|St. Patrick's Day]] || March 13, 2024 || March 19, 2024 || 5.7.0
+|-
+| [[Bunny Basket (2024)|Bunny Basket]] (Spring Event) || March 26, 2024 || April 8, 2024 || 5.8.0
+|-
+| [[Earth Day Event (2024)|Earth Day Mini Event]] || April 17, 2024 || April 23, 2024 || 5.9.0
+|-
+| [[Floral Appreciation]] (Mother's Day) || May 7, 2024 || May 20, 2024 || 5.10.0
+|-
+| [[Pizza Pass - Season 2]] || May 23, 2024 || June 19, 2024 || 5.11.0
+|-
+| [[Little Ovenists Event (2024)|Little Ovenists Event]] (Children's Day) || May 29, 2024 || June 11, 2024 || 5.12.0
+|-
+| [[Bonfyre Fest (2024)|Bonfyre Fest]] (Summer Event) || July 2, 2024 || July 15, 2024 || 5.14.0
+|-
+| [[Pet Spectacular (2024)|Pet Spectacular]] || September 12, 2024 || September 18, 2024 || 5.15.0
+|-
+| [[Monster Mash (2024)|Monster Mash]] (Halloween) || October 18, 2024 || October 31, 2024 || 5.16.0
+|-
+| [[Pumpkin Harvest (2024)|Pumpkin Harvest]] (Autumn Event) || November 7, 2024 || November 20, 2024 || 5.17.0
+|-
+| [[10th Year Anniversary]] || November 22, 2024 || December 12, 2024 || 5.18.0
+|-
+| [[Winter Festival (2024)|Winter Festival]] (Christmas) || December 16, 2024 || December 29, 2024 || 5.19.0
+|}
+
+=== 2025 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+| [[Valentine's Day Event (2025)|Happily Ever After]] (Valentine's Day) || February 6, 2025 || February 19, 2025 || 5.22.2
+|-
+| [[Carnival Event (2025)|Carnival Event]] || February 25, 2025 || March 10, 2025 || 5.23.0
+|-
+| [[Women's Day Mini Event (2025)|International Women's Day Mini Event]] || March 4, 2025 || March 10, 2025 || 5.24.0
+|-
+| [[St. Patrick's Day Event (2025)|St. Patrick's Day]] || March 13, 2025 || March 26, 2025 || 5.25.0
+|-
+| [[Pizza Pass - Season 3]] || April 3, 2025 || April 30, 2025 || 5.26.0
+|-
+| [[Floral Appreciation (2025)|Floral Appreciation]] (Mother's Day) || May 8, 2025 || May 21, 2025 || 5.29.0
+|-
+| [[Little Ovenists Event (2025)|Little Ovenists Event]] (Children's Day) || May 28, 2025 || June 10, 2025 || 5.30.0
+|-
+| [[Bonfyre Fest (2025)|Bonfyre Fest]] (Summer Event) || July 3, 2025 || July 23, 2025 || 5.32.0
+|-
+|[[Pet Spectacular (2025)|Pet Spectacular]]
+|July 31, 2025
+|August 13, 2025
+|5.33.0
+|-
+|[[Pizza Pass - Season 4]]
+|August 21, 2025 
+|September 17, 2025
+|5.34.0
+|-
+|[[Monster Mash (2025)|Monster Mash]] (Halloween)
+|October 16, 2025
+|October 31, 2025
+|5.37.0
+|-
+|[[Pumpkin Harvest (2025)|Pumpkin Harvest]] (Autumn)
+|November 18, 2025
+|December 1, 2025
+|5.39.0
+|-
+|[[Winter Festival (2025)|Winter Festival]] (Christmas)
+|December 16, 2025
+|December 29, 2025
+|5.41.0
+|}
+
+=== 2026 ===
+{| class="article-table sortable"
+! Event
+! Start
+! End
+! Version
+|-
+|rowspan="2"|[[Daily Quest Rush (2026)|Daily Quest Rush]]
+|January 13, 2026
+|January 26, 2026
+|5.43.0
+|-
+|June 16, 2026
+|June 29, 2026
+|5.51.2
+|-
+|[[Valentine's Day Event (2026)|Baked with Love]] (Valentine's Day)
+|February 3, 2026
+|February 16, 2026
+|5.45.0
+|-
+|[[Women's Day Mini Event (2026)|International Women's Day Mini Event]]
+|February 24, 2026
+|March 11, 2026
+|5.46.0
+|-
+|[[Pizza City Festival (2026)|Pizza City Festival]]
+|March 12, 2026
+|March 25, 2026
+|5.47.0
+|-
+|[[Pizza Pass - Season 5]]
+|April 1, 2026
+|May 1, 2026
+|5.48.0
+|-
+|[[Made with Love (2026)|Made with Love]] (Mother's Day)
+|May 6, 2026 
+|May 19, 2026
+|5.50.0
+|-
+|[[Little Ovenists Event (2026)|Little Ovenists Event]] (Children's Day)
+|June 1, 2026
+|June 14, 2026
+|5.51.0
+|-
+|[[Bonfyre Fest (2026)|Bonfyre Fest]] (Summer event)
+|July 22, 2026
+|August 4, 2026
+|5.54.0
+|-
+|[[Pet Spectacular (2026)|Pet Spectacular]]
+|August 12, 2026
+|August 25, 2026
+|5.55.0
+|-
+|[[Oven and Orcs (2026)|Oven and Orcs]]
+|August 27, 2026
+|September 9, 2026
+|5.56.0
+|-
+|[[Pizza Party (2026)|Pizza Party]]
+|September 22, 2026
+|October 5, 2026
+|5.57.0
+|-
+|[[Monster Mash (2026)|Monster Mash]] (Halloween)
+|October 15, 2026
+|October 31, 2026
+|5.59.0
+|-
+|[[Feast of Friendship (2026)|Feast of Friendship]] (Autumn)
+|November 18, 2026
+|December 1, 2026
+|5.60.0
+|-
+|[[Winter Festival (2026)|Winter Festival]] (Christmas)
+|December 17, 2026
+|December 20, 2026
+|5.63.0
+|}
+
+== Item drops ==
+{{see also|Decorations#Events and item drops}}Listed below are decoration drops that do not have events associated with them:
+
+=== Recurring item drops ===
+Decorations bought during events or item drops are permanently added to your decorations
+
+* Gold Decorations (2021, 2022, 2023, 2024, 2025, 2026)
+* Valentine's Day kitchen items (2026)
+* Wooden Kitchen Items (2022, 2023, 2024)
+* Marble Kitchen Items (2023, 2024, 2025, 2026)
+* Marquina Marble Kitchen Items (2024, 2025, 2026)
+* Crystal Kitchen Items (2024, 2025, 2026)
+* Pet-themed Kitchen Items (2024, 2025)
+* Picnic Decor Mashup (2025)
+* Rares (2025, 2026)
+* Halloween Kitchen Items (2025)
+* Autumn Kitchen items (2025)
+* Christmas Kitchen Set (2025)
+* Basketball (2026)
+
+=== Retired items ===
+Events listed here either did not return the following year or were officially retired. Decorations acquired during these events will stay in your inventory.
+* Lunar New Year (2019, 2021, 2022)
+* St. Patrick's Day (2021, 2026)
+* Carnival (2023, 2024, 2026)
+* Our Deepest Thanks (2023)
+* Meadow Decor Mashup (2024)
+* Earth Day (2025, 2026)
+* Spring/Bunny Basket (2025, 2026)
+* Bonfyre Fest (2020, 2021, 2022)
+* Autumn (2021, 2022)
+
+[[Category:Events]]
+[[fr:Événements]]

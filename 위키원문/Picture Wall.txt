@@ -1,0 +1,62 @@
+TITLE: Picture Wall
+TS: 2025-04-06T01:13:30Z
+The '''Picture Wall''' is a collection that can be completed by serving special characters who stop by the pizzeria. It is not related or required to advance the main storyline of any of the chapters. Some special characters require you to purchase certain [[ingredients]], [[upgrades]], or decoration items before they show up, while others will appear randomly. Serving characters the correct [[List of orders#Picture Wall|orders]] will add them to the Picture Wall, which can be accessed in the game menu. As of version 5.22.1., the current Picture Wall is being retired and its roster of characters will be changed to a different one.
+
+== Characters ==
+===Current===
+''To be added.''
+
+===Retired===
+{| class="article-table"
+! Image
+! Name
+! Conditions
+|-
+| [[File:PictureWall Einstein.png|80x60px|Einstein|center]]
+| [[Albert Einstein]]
+|
+* Complete the [[Ollie Gaden|Math Student]]'s [[List of orders#Math Student|orders]]
+|-
+| [[File:PictureWall CaptainSparrow.png|80x60px|Captain Sparrow|center]]
+| [[Captain Sparrow]]
+|
+* Unlock [[Olive]]
+|-
+| [[File:PictureWall EdgarAllenPoe.png|80x60px|Edgar Allan Poe|center]]
+| [[Edgar Allan Poe]]
+|
+* Purchase the '''Tables''' [[Upgrades|upgrade]]
+* In-game weather must be rainy
+|-
+| [[File:PictureWall ElonMusk.png|80x60px|Elon Musk|center]]
+| [[Elon Musk]]
+|
+* Purchase the '''Speedy Oven''' [[Upgrades|upgrade]]
+* Use the Oven Booster at least one time on the '''Speedy Oven'''
+* Unlock [[Bell Pepper]]
+* Unlock [[Basil]]
+|-
+| [[File:PictureWall Elvis.png|80x60px|Elvis Presley|center]]
+| [[Elvis Presley]]
+|
+* Purchase the '''Jukebox''' [[Decorations|decoration]] and display it
+* Unlock [[Bacon]]
+|-
+| [[File:PictureWall MarilynMonroe.png|80x60px|Marilyn Monroe|center]]
+| [[Marilyn Monroe]]
+|
+* Purchase the '''T.V.''' [[Decorations|decoration]] and display it
+|-
+| [[File:PictureWall Mozart.png|80x60px|Wolfgang Amadeus Mozart|center]]
+| [[Wolfgang Amadeus Mozart]]
+|
+* Mute all in-game sounds in the Settings menu
+* Remove the '''Jukebox''' [[Decorations|decoration]] if it is displayed
+|}
+
+== Gallery ==
+<gallery>
+Old picture wall retirement announcement.png|In-game announcement regarding the retirement of the current Picture Wall
+</gallery>
+
+[[Category:Characters]]

@@ -1,0 +1,38 @@
+TITLE: "O" Festival
+TS: 2025-10-26T20:45:44Z
+{{Outdated}}
+{{Chapter event
+| image = Chapter 1 Events O Festival.png
+| occurs = [[Chapter 1]], Day 19
+| requires = [[Olive]]<br>
+[[Onion]]
+| prev = [[Mushroom Ceremony]]
+| next = [[Anchovy Festival]]
+}}
+The '''"O" Festival''' is a [[:Category:Chapter events|chapter event]] that occurs on Day 19 of [[Chapter 1]]. It is the last of four topping festivals scheduled to appear in the chapter.
+
+In the "O" Festival, customers are more likely to order pizzas containing [[Olive]] and [[Onion]].
+
+== Acquisition ==
+It is triggered automatically on Day 19.
+
+== Preparation ==
+It is recommended that players purchase Olive, which can be unlocked for {{$|50}} on Night 8, and Onion, which can be unlocked for {{$|70}} on Night 11.
+
+== Theme ==
+[[File:Chapter 1 Events O Festival decor.jpg|right|200px]]
+Pink and purple streamers will be set up and a poster depicting an onion and two olives will be taped to the storefront window.{{-}}
+
+== Appearances ==
+=== In [[PNN]] ===
+: "Today’s weather is warm and sunny - perfect for camping out for the 'O' Festival."
+
+=== In dialogue ===
+Alicante:
+: "It’s still raining in my store.. Raining Olives and onions! Just in time for the “O” festival. Haha!"
+
+== See also ==
+* [[National Half Day]]
+* [[Supreme Day]]
+* [[Mushroom Ceremony]]
+[[Category:Chapter events]]

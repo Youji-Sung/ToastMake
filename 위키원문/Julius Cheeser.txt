@@ -1,0 +1,60 @@
+TITLE: Julius Cheeser
+TS: 2025-06-13T17:15:32Z
+{{Character
+| title = Julius Cheeser
+| image = <gallery>
+Character Profile Julius Cheeser Statue.png|Statue
+Character Profile Julius Cheeser Ghost.png|Ghost
+</gallery>
+| caption =
+| nicknames =
+| species = * Human (formerly)
+* Ghost
+| birthday = 
+| gender = Male
+| relationships = 
+| likes = 
+| dislikes =
+| affiliation = 
+| occupation = Romano Emperor (formerly)
+| allies =
+| enemies = Marinar Burrata
+| appearances = [[Chapter 5]] (as a ghost)
+}}
+'''Julius Cheeser''' is the main antagonist of [[Chapter 5]]. He was a Romano dictator who wanted to control the entire pizza industry and infused a piece of dough with his mind, willing his legacy to continue even after his death.
+
+== Appearance ==
+As depicted by his statue in the main room of the [[ZArena]], Cheeser was a man of mesomorphic build (i.e., he had a big chest area with a smaller stomach area). He had thick, wavy hair and around his head was a laurel wreath. He had small eyes, thick eyebrows, a large nose, and sunken cheeks.
+
+He wore a suit of armor with a cheese pizza resembling the Sun, complete with its rays, at its center. He wore a cape over the armor, covering his left side, and on his right shoulder were pteruges. A metal bracelet was worn around each arm. He also wore some pteruge skirt and a pair of boots to cover his feet.
+
+The movie poster merchandise shows that Cheeser had fair skin and brown hair and eyebrows. The merch also shows him wearing a golden laurel wreath, a golden-colored armor with brown collar and a red cape, attached to the armor with a golden button.<ref>[https://twitter.com/goodpizzagame/status/1706751646372708491 Chapter 5 merch promo (Twitter)]</ref>
+
+As a ghost, he is seen as a transparent specter with an eerie turquoise fire surrounding him.
+
+== History ==
+Cheeser was a Romano dictator who believed that only cheese pizzas without toppings should exist. He owned a pizzeria called "The Trifecta," which embodied his pizza purity beliefs. According to a magazine article found in [[Cicero Burrata|Cicero]]'s [[Burrata Pizzeria|shop]], her ancestor Marinar Burrata tried to stop Cheeser and betrayed him, which led to Burrata's exile.
+
+To ensure his legacy continued, Cheeser forged the Ancient Dough in the fires of Mount Yeast, infusing it with his mind so that any who ate it would succumb to his control.<ref name="lotr">This is likely a reference to a famous quote from the 2001 film ''Lord of the Rings'', based on J.R.R. Tolkien's fantasy series of the same name: "In the land of Mordor, in the fires of Mount Doom, the Dark Lord Sauron forged in secret a Master Ring to control all others. And into this Ring he poured his cruelty, his malice and his will to dominate all life. One Ring to rule them all..."</ref> Centuries later, the Dough was uncovered by Cicero and [[Octavia Bell]] in the ruins of Pomperonii, with the latter taking credit for the discovery and leading to their falling out. Although Cicero tried to stop her, Octavia ended up eating a piece of the raw Dough, causing her to be partially under Cheeser's control.
+
+== Plot ==
+{{See also|Walkthrough:Chapter 5}}
+Cheeser has Octavia establish the ZArena, where Ovenists compete to win Cheeser's Ancient Dough. However, you eventually find out from Cicero that the competition is just a ruse for Cheeser to find an Ovenist worthy of hosting his mind.
+
+After completing the Stone Tablet, you must defeat Cheeser by freezing the Dough according to the illustrations on the Tablet. Once the Dough is prepared and frozen a final time, Cheeser is defeated and loses his control over Octavia. Failing to defeat him results in you losing and Cheeser taking control of the pizza industry. You will need to repeat the day you made the mistake in preparing the Dough until it is made properly.
+
+== Gallery ==
+<gallery hideaddbutton="true" captionalign="center" spacing="small" orientation="landscape" widths="150">
+Cheeser taking over Octavia.png|Julius Cheeser's spirit, seen taking over [[Octavia Bell]]'s body
+</gallery>
+
+== Trivia ==
+*Julius Cheeser is dogmatic on the idea that the only topping that belonged on pizza is cheese, striking down anyone that believes otherwise in his time.
+*Julius Cheeser's name is a pun on the name of an actual Roman dictator, Julius Caesar.<ref>[[Wikipedia:Julius Caesar|Julius Caesar]] at Wikipedia</ref>
+**The name of the people whom he ruled, the Romano, comes from the name of the Italian cheese Pecorino Romano.<ref>[[Wikipedia:Pecorino Romano|Pecorino Romano]] at Wikipedia</ref>
+
+== Notes and references ==
+<references/>
+
+[[Category:Chapter 5 characters]]
+[[pt-br: Júlio Quéijar]]

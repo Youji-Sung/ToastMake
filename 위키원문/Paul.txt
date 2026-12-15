@@ -1,0 +1,35 @@
+TITLE: Paul
+TS: 2025-10-17T13:26:00Z
+{{Stub}}
+{{Character
+| title = Paul
+| image = Character Profile Lacey's Father.png
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = * Unnamed wife
+* [[Lacey]] (daughter)
+| likes = * Pizza
+* [[Sliced Tomato]]
+| dislikes = Spicy food
+| occupation =
+| appearances = Random
+}}
+'''Paul'''{{Ref|Artbook|63}} is a regular [[:Category:Characters|character]] that appears randomly at the pizzeria. He and his wife have a daughter named [[Lacey]].
+
+== Appearance ==
+
+== Personality ==
+
+== Gallery ==
+<gallery>
+File:Lacey and Paul Father's Day.png|Lacey, his daughter, and Paul on Father's Day
+</gallery>
+
+== Trivia ==
+* His relation to [[Lacey]] was revealed in a special 2024 Father's Day update that was released during [[Pizza Pass - Season 2]].
+
+==References==
+<references/>
+[[Category:Regular characters]]

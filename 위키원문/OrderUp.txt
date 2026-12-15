@@ -1,0 +1,7 @@
+TITLE: OrderUp
+TS: 2025-10-26T11:51:38Z
+{{About|the OrderUp app temporarily located on the [[MyPad]] during [[Chapter 3]]}}
+
+The '''OrderUp app''' is an app that can be found on the [[MyPad]]. Its purpose is to let you see your placement on the leaderboard for a competition in [[Walkthrough:Chapter 3|Chapter 3]], known as '''PizzaCon International PizzaPalooza'''.
+[[Category:MyPad apps]]
+[[Category:Game mechanics]]

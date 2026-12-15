@@ -1,0 +1,506 @@
+TITLE: Quest app
+TS: 2026-05-20T04:58:49Z
+{{Stub}}
+{{App
+|title = Quest app
+|image = Quest app-icon.png
+|location = [[MyPad]]
+|features = Ability to earn [[Currency#Pizza Funds|Pizza Funds]] and [[Currency#Pizza Gems|Pizza Gems]] by completing daily tasks
+|unlocked = [[Chapter 1]]
+}}
+The '''Quest app''' is one of {{Count}} available apps for the [[MyPad]]. It provides 4 daily tasks you can complete for [[Currency|Pizza Funds]], with a fifth one giving {{$|1|PG}} for completing the other 4 quests. Rewards can also be doubled by watching ads.
+
+== Acquisition ==
+After receiving and unlocking the MyPad on Day 3 of [[Chapter 1]], you will have access to the Quest app. It is the only app apart from the [[Achievement app|Achievement]] and [[Story app|Story]] apps that is made immediately available after receiving the MyPad.
+
+== List of quests ==
+
+=== Mobile Version===
+The below list is for the '''mobile''' version of the game.
+{| class="article-table"
+! Image
+! Description
+! Reward
+|-
+| [[File:Currency Tip-Jar.png|80px]]
+| Earn {{$|20}} in tips
+| {{$|5}}
+|-
+| [[File:Currency Tip-Jar.png|80px]]
+| Earn {{$|50}} in tips
+| {{$|10}}
+|-
+| [[File:Quest Serve Pizza.png|80px]]
+| Serve 8 of any pizzas
+| {{$|10}}
+|-
+| [[File:Quest Serve Pizza.png|80px]]
+| Serve 12 of any pizzas
+| {{$|20}}
+|-
+| [[File:Quest Serve Pizza.png|80px]]
+| Serve 15 pizzas
+| {{$|10}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use the Oven Booster 2 times
+| {{$|5}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use the Oven Booster 3 times
+| {{$|20}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use the Oven Booster 5 times
+| {{$|10}}
+|-
+| [[File:Quest Take Photo.png|80px]]
+| Take photo of your store 1 time
+| {{$|10}}
+|-
+| [[File:Quest Play Days.png|80px]]
+| Play 2 in-game days
+| {{$|10}}
+|-
+| [[File:Quest Play Days.png|80px]]
+| Play 3 in-game days
+| {{$|1|PG}}
+|-
+| [[File:Quest Play Days.png|80px]]
+| Play 5 in-game days
+| {{$|20}}
+|-
+| [[File:Quest Make Cuts.png|80px]]
+| Make 20 cuts
+| {{$|5}}
+|-
+| [[File:Quest Make Cuts.png|80px]]
+| Make 25 cuts
+| {{$|10}}
+|-
+| [[File:Quest Make Cuts.png|80px]]
+| Make 30 cuts
+| {{$|10}}
+|-
+| [[File:Quest Make Cuts.png|80px]]
+| Make 50 cuts
+| {{$|10}}
+|-
+| [[File:Quest Make Perfect Pizza.png|80px]]
+| Make 3 perfect pizzas
+| {{$|10}}
+|-
+| [[File:Quest Make Perfect Pizza.png|80px]]
+| Make 10 perfect pizzas
+| {{$|20}}
+|-
+| [[File:Quest Water Counter Plant.png|80px]]
+| Water counter plant 2 times
+| {{$|5}}
+|-
+| [[File:Quest Water Counter Plant.png|80px]]
+| Water counter plant 5 times
+| {{$|?}}
+|-
+| [[File:Quest Bake Pizza.png|80px]]
+| Bake 6 pizzas
+| {{$|10}}
+|-
+| [[File:Quest Login to Game.png|80px]]
+| Log in to the game
+| {{$|5}}
+|-
+| [[File:Quest Keep Customer Happy.png|80px]]
+| Keep 8 orders above 50 percent happiness
+| {{$|20}}
+|-
+| [[File:Quest Keep Customer Happy.png|80px]]
+| Keep 5 orders above 70 percent happiness
+| {{$|5}}
+|-
+| [[File:Quest Keep Customer Happy.png|80px]]
+| Keep 12 orders above 70 percent happiness
+| {{$|10}}
+|-
+| [[File:Quest Serve Pizza Cheese.png|80px]]
+| Serve 8 pizzas with cheese
+| {{$|5}}
+|-
+| [[File:Quest Serve Pizza Cheese.png|80px]]
+| Serve 20 pizzas with cheese
+| {{$|10}}
+|-
+| [[File:Quest Serve Pizza Sauce.png|80px]]
+| Serve 8 pizzas with sauce
+| {{$|8}}
+|-
+| [[File:Quest Serve Pizza Sauce.png|80px]]
+| Serve 20 pizzas with sauce
+| {{$|10}}
+|-
+| [[File:Quest Put Vegetable Topping.png|80px]]
+| Put 50 vegetable toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Vegetable Topping.png|80px]]
+| Put 80 vegetable toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Fruit Topping.png|80px]]
+| Put 40 fruit toppings on pizzas
+| {{$|5}}
+|-
+| [[File:Quest Put Fruit Topping.png|80px]]
+| Put 50 fruit toppings on pizzas
+| {{$|5}}
+|-
+| [[File:Quest Put Fruit Topping.png|80px]]
+| Put 90 fruit toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Fruit Topping.png|80px]]
+| Put 120 fruit toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Meat Topping.png|80px]]
+| Put 50 meat toppings on pizzas
+| {{$|5}}
+|-
+| [[File:Quest Put Meat Topping.png|80px]]
+| Put 120 meat toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Seafood Topping.png|80px]]
+| Put 90 seafood toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Seafood Topping.png|80px]]
+| Put 120 seafood toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Serve Customers.png|80px]]
+| Serve 8 customers
+| {{$|5}}
+|-
+| [[File:Quest Serve Customers.png|80px]]
+| Serve 10 customers
+| {{$|10}}
+|-
+| [[File:Quest Plant Seeds.png|80px]]
+| Plant 4 seeds in garden
+| {{$|5}}
+|-
+| [[File:Quest Plant Seeds.png|80px]]
+| Plant 6 seeds in garden
+| {{$|10}}
+|-
+| [[File:Quest Plant Seeds.png|80px]]
+| Plant 8 seeds in garden
+| {{$|5}}
+|-
+| [[File:Quest Plant Seeds.png|80px]]
+| Plant 20 seeds in garden
+| {{$|10}}
+|-
+| [[File:Quest Fertilize Plants.png|80px]]
+| Fertilize 2 times in garden
+| {{$|10}}
+|-
+| [[File:Quest ZaZoom Delivery.png|80px]]
+| Make 2 ZaZoom deliveries
+| {{$|5}}
+|-
+| [[File:Quest ZaZoom Delivery.png|80px]]
+| Make 8 ZaZoom deliveries
+| {{$|10}}
+|-
+| [[File:Quest Redecorate Pizzeria.png|80px]]
+| Redecorate your pizzeria 1 time
+| {{$|5}}
+|-
+| [[File:Quest Make Profit One Day.png|80px]]
+| Make a {{$|50}} profit for 1 game day
+| {{$|10}}
+|-
+| [[File:Quest Do Not Throw Pizza.png|80px]]
+| Do not throw away pizza for 1 game day
+| {{$|10}}
+|-
+| [[File:Quest Send Stars.png|80px]]
+| Send 5 stars to friends in BakedIn
+| {{$|10}}
+|-
+| [[File:Quest Watch Ads.png|80px]]
+| Watch 3 ads
+| {{$|1|PG}}
+|-
+| [[File:Quest Finish Quests.png|80px]]
+| Finish 4 quests
+| {{$|1|PG}}
+|-
+| [[File:Quest Don't Ask What.png|80px]]
+| Do not ask "What?" for 1 game day
+| {{$|20}}
+|-
+| [[File:Quest Earn Pizza Funds.png|80px]]
+| Earn {{$|80}}
+| {{$|10}}
+|-
+| [[File:Quest No Refunds One Day.png|80px]]
+| Finish 1 game day without refund
+| {{$|20}}
+|}
+
+=== Steam Version===
+The below list is for the '''Steam''' version of the game.
+{| class="article-table"
+! Image
+! Description
+! Reward
+|-
+<!--
+| [[File:Currency Tip-Jar.png|80px]]
+| Earn {{$|20}} in tips
+| {{$|5}}
+|-
+| [[File:Currency Tip-Jar.png|80px]]
+| Earn {{$|50}} in tips
+| {{$|10}}
+|-
+| [[File:Quest Serve Pizza.png|80px]]
+| Serve 8 of any pizzas
+| {{$|10}}
+|-
+| [[File:Quest Serve Pizza.png|80px]]
+| Serve 12 of any pizzas
+| {{$|20}}
+|-
+| [[File:Quest Serve Pizza.png|80px]]
+| Serve 15 pizzas
+| {{$|10}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use the Oven Booster 2 times
+| {{$|5}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use the Oven Booster 3 times
+| {{$|20}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use the Oven Booster 5 times
+| {{$|10}}
+|-
+| [[File:Quest Take Photo.png|80px]]
+| Take photo of your store 1 time
+| {{$|10}}
+|-
+| [[File:Quest Play Days.png|80px]]
+| Play 2 in-game days
+| {{$|10}}
+|-
+-->
+| [[File:Quest Play Days.png|80px]]
+| Play 3 in-game days
+| {{$|4|PG}}
+|-
+<!--
+| [[File:Quest Play Days.png|80px]]
+| Play 5 in-game days
+| {{$|20}}
+|-
+| [[File:Quest Make Cuts.png|80px]]
+| Make 20 cuts
+| {{$|5}}
+|-
+| [[File:Quest Make Cuts.png|80px]]
+| Make 25 cuts
+| {{$|10}}
+|-
+| [[File:Quest Make Cuts.png|80px]]
+| Make 30 cuts
+| {{$|10}}
+|-
+| [[File:Quest Make Cuts.png|80px]]
+| Make 50 cuts
+| {{$|10}}
+|-
+| [[File:Quest Make Perfect Pizza.png|80px]]
+| Make 3 perfect pizzas
+| {{$|10}}
+|-
+| [[File:Quest Make Perfect Pizza.png|80px]]
+| Make 10 perfect pizzas
+| {{$|20}}
+|-
+| [[File:Quest Water Counter Plant.png|80px]]
+| Water counter plant 2 times
+| {{$|5}}
+|-
+-->
+| [[File:Quest Water Counter Plant.png|80px]]
+| Water counter plant 3 times
+| {{$|1|PG}}
+|-
+<!--
+| [[File:Quest Water Counter Plant.png|80px]]
+| Water counter plant 5 times
+| {{$|?}}
+|-
+| [[File:Quest Bake Pizza.png|80px]]
+| Bake 6 pizzas
+| {{$|10}}
+|-
+| [[File:Quest Login to Game.png|80px]]
+| Log in to the game
+| {{$|5}}
+|-
+| [[File:Quest Keep Customer Happy.png|80px]]
+| Keep 8 orders above 50 percent happiness
+| {{$|20}}
+|-
+| [[File:Quest Keep Customer Happy.png|80px]]
+| Keep 5 orders above 70 percent happiness
+| {{$|5}}
+|-
+| [[File:Quest Keep Customer Happy.png|80px]]
+| Keep 12 orders above 70 percent happiness
+| {{$|10}}
+|-
+| [[File:Quest Serve Pizza Cheese.png|80px]]
+| Serve 8 pizzas with cheese
+| {{$|5}}
+|-
+| [[File:Quest Serve Pizza Cheese.png|80px]]
+| Serve 20 pizzas with cheese
+| {{$|10}}
+|-
+| [[File:Quest Serve Pizza Sauce.png|80px]]
+| Serve 8 pizzas with sauce
+| {{$|8}}
+|-
+| [[File:Quest Serve Pizza Sauce.png|80px]]
+| Serve 20 pizzas with sauce
+| {{$|10}}
+|-
+| [[File:Quest Put Vegetable Topping.png|80px]]
+| Put 50 vegetable toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Vegetable Topping.png|80px]]
+| Put 80 vegetable toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Fruit Topping.png|80px]]
+| Put 40 fruit toppings on pizzas
+| {{$|5}}
+|-
+| [[File:Quest Put Fruit Topping.png|80px]]
+| Put 50 fruit toppings on pizzas
+| {{$|5}}
+|-
+-->
+| [[File:Quest Put Fruit Topping.png|80px]]
+| Put 90 fruit toppings on pizzas
+| {{$|1|PG}}
+|-
+<!--
+| [[File:Quest Put Fruit Topping.png|80px]]
+| Put 120 fruit toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Meat Topping.png|80px]]
+| Put 50 meat toppings on pizzas
+| {{$|5}}
+|-
+| [[File:Quest Put Meat Topping.png|80px]]
+| Put 120 meat toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Seafood Topping.png|80px]]
+| Put 80 seafood toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Put Seafood Topping.png|80px]]
+| Put 120 seafood toppings on pizzas
+| {{$|10}}
+|-
+| [[File:Quest Serve Customers.png|80px]]
+| Serve 8 customers
+| {{$|5}}
+|-
+-->
+| [[File:Quest Serve Customers.png|80px]]
+| Serve 10 customers
+| {{$|1|PG}}
+|-
+<!--
+| [[File:Quest Plant Seeds.png|80px]]
+| Plant 4 seeds in garden
+| {{$|5}}
+|-
+| [[File:Quest Plant Seeds.png|80px]]
+| Plant 6 seeds in garden
+| {{$|10}}
+|-
+| [[File:Quest Plant Seeds.png|80px]]
+| Plant 8 seeds in garden
+| {{$|5}}
+|-
+| [[File:Quest Plant Seeds.png|80px]]
+| Plant 20 seeds in garden
+| {{$|10}}
+|-
+| [[File:Quest Fertilize Plants.png|80px]]
+| Fertilize 2 times in garden
+| {{$|10}}
+|-
+| [[File:Quest ZaZoom Delivery.png|80px]]
+| Make 2 ZaZoom deliveries
+| {{$|5}}
+|-
+| [[File:Quest ZaZoom Delivery.png|80px]]
+| Make 8 ZaZoom deliveries
+| {{$|10}}
+|-
+| [[File:Quest Redecorate Pizzeria.png|80px]]
+| Redecorate your pizzeria 1 time
+| {{$|5}}
+|-
+| [[File:Quest Make Profit One Day.png|80px]]
+| Make a {{$|50}} profit for 1 game day
+| {{$|10}}
+|-
+| [[File:Quest Do Not Throw Pizza.png|80px]]
+| Do not throw away pizza for 1 game day
+| {{$|10}}
+|-
+| [[File:Quest Send Stars.png|80px]]
+| Send 5 stars to friends in BakedIn
+| {{$|10}}
+|-
+| [[File:Quest Watch Ads.png|80px]]
+| Watch 3 ads
+| {{$|1|PG}}
+|-
+| [[File:Quest Finish Quests.png|80px]]
+| Finish 4 quests
+| {{$|1|PG}}
+|-
+| [[File:Quest Don't Ask What.png|80px]]
+| Do not ask "What?" for 1 game day
+| {{$|20}}
+|-
+| [[File:Quest Earn Pizza Funds.png|80px]]
+| Earn {{$|80}}
+| {{$|10}}
+|-
+-->
+| [[File:Quest No Refunds One Day.png|80px]]
+| Finish 1 game day without refund
+| {{$|3|PG}}
+|}
+
+== Trivia ==
+* Prior to Version 4.9.0., players received a single quest per real-life day and a new one would only appear once the current quest was completed.
+[[Category:Game mechanics]]

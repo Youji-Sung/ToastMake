@@ -1,0 +1,71 @@
+TITLE: Avocado
+TS: 2026-07-21T21:06:22Z
+{{Ingredient
+| title = Avocado
+| image = <gallery>
+Ingredients Avocado.png|Single
+Ingredients Skins Plumeria Avocados.png|Skin 1
+Ingredients Skins Lilypad Avocado.png|Skin 2
+Ingredients Avocado-Box.png|Box
+Recipe Avocado.png|Recipe
+</gallery>
+| name = Avocado
+| other_names = *Green fruit that's squishy
+*Lime wedges
+*Sea turtles
+*Soft fruit
+*Soft green fruit
+*Surfboard
+| type = Fruit
+| type2 = Green
+| unlocked = Bonfyre Fest ([[Bonfyre Fest (2022)|2022]], [[Bonfyre Fest (2023)|2023]], [[Bonfyre Fest (2024)|2024]], [[Bonfyre Fest (2025)|2025]], [[Bonfyre Fest (2026)|2026]])
+| cost_to_unlock = Free
+| value = {{$|4.50}}/pizza
+| cost = Free (via [[garden]]ing)
+| previous = [[Jalapeno]]
+| next = [[Chili Bean Sauce]]
+}}
+'''Avocado''' is a missable [[:Category:Fruits|fruit]] [[Ingredients|ingredient]] that was introduced in the [[Bonfyre Fest (2022)|2022 Summer]] [[event]]. It is the nineteenth topping available in the game.
+
+==Acquisition==
+Avocado was first mentioned by [[Steve]] in the Bonfyre Fest and then given by [[Plant Lady]] as seeds the day after completing her request during the event. In the [[Bonfyre Fest (2022)|2022 Bonfyre Fest]], Avocado took 15 minutes to grow in the [[Garden]], yielding 18 pieces per plant. However, they now take 6 hours to grow, yielding 50 pieces per plant (60 if you buy the Refined Avocado Seeds upgrade).
+
+Avocado was only available during the 2022 Bonfyre Fest and no longer became available after the event was over. It then became available again in update 4.8.7., though not as seeds. You could only use Avocado until your stock was depleted.
+
+As of version 4.26.0 (mobile; 1.26.0 on Steam), Avocado could become a permanent topping if you finished the [[Bonfyre Fest (2023)|2023 Bonfyre Fest]] event.<ref>[https://twitter.com/goodpizzagame/status/1674468464243646464 GPGP Version 4.26.0 features (Twitter)]</ref> By completing Night 3 (unlocked July 8, 2023), you could obtain an Avocado license, which allows you to grow Avocado all year round and unlock its autobuddy upgrade.
+
+Avocados become available to obtain again in version 5.14.0,<ref>[https://x.com/goodpizzagame/status/1802906611163205660 Bonfyre Fest 2024 requirements (Twitter)]</ref> where you can obtain an Avocado license by collecting 42 stars in the Bonfyre Fest levels if you don't have it yet.
+
+== Upgrade ==
+The '''Avocado Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|40|PG}}<ref>This is currently the only Steam Autobuddy that cost Pizza Gems instead of Pizza Funds.</ref>
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Plumeria Avocados.png|80x60px|center|Plumeria Avocados]]
+| Plumeria Avocados
+| [[Bonfyre Fest (2024)]] - '''Tropical Topping Skins'''
+| [[Sausage]], [[Mushroom]]
+|-
+| [[File:Ingredients Skins Lilypad Avocado.png|80x60px|center|Lilypad Avocado]]
+| Lilypad Avocado
+| [[Bonfyre Fest (2026)]] - '''Beach Day Skins'''
+| [[Mushroom]], [[Shrimp]]
+|}
+
+==Trivia==
+*Avocado is the second ingredient in the game to be introduced during a [[Event|limited-time event]], the other being [[Pesto Sauce]].
+
+==References==
+<references/>
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Garden]]
+[[Category:Green ingredients]]
+[[Category:Missable ingredients]]
+[[fr:Avocat]]

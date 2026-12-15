@@ -1,0 +1,22 @@
+TITLE: Minnie
+TS: 2026-09-02T00:25:30Z
+{{Stub}}
+{{Character
+|title=Minnie
+|image=Character Profile Minnie OnO.png|Oven & Orcs
+|species=human
+|gender=female
+|appearances=
+* [[Oven and Orcs (2026)]]
+}}
+
+'''Minnie''' is a special character who first appears as a guild member in the Oven & Orcs event. 
+
+== Appearance ==
+Minnie has tan skin with long, brown hair and freckles across her cheeks. She wears jewelry adorning her forehead and gold hoop earrings. She wears a long, light green robe with a gold and purple collar. She holds a magical staff in her left hand and a book in her right hand. 
+
+== Plot ==
+
+=== [[Oven and Orcs (2026)]] ===
+Minnie joins you as a guild member posing as a Paladin to complete quests.
+[[Category:Event characters]]

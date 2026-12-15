@@ -1,0 +1,29 @@
+TITLE: Summer Event (2020)
+TS: 2025-04-02T21:14:04Z
+{{stub}}
+The '''Summer Event''' in 2020 was available from August 20<ref name="summer2020promo">[https://twitter.com/goodpizzagame/status/1290429801426112514?s=20 Summer Event 2020 promotion (Twitter)]</ref> to September 22, 2020.<ref name="summer2020end">[https://twitter.com/goodpizzagame/status/1305653175349698560 Summer Event 2020 end announcement (Twitter)]</ref>
+
+== Gameplay ==
+
+=== Seeds and Sauces ===
+A man in a green shirt visited your pizzeria, asking for a cheese pizza with pesto sauce. After being given the pizza, the man left the pizzeria, saying that he'd tell everyone how good the pizza was. The next day, his twin brother (who wore a red shirt) came in, stating his disagreement. He came again into the pizzeria trying to prove that [[Tomato Sauce]] belonged on pizza by counting how many pizzas used which sauce in a span of three days, saying that the more often a certain sauce is ordered made that sauce the better one. 
+
+A few days had passed, the man in red was back, saying that he'd lost count before coming back the next day with a new challenge: the more toppings used with a certain sauce made that sauce the better one. After the challenge was over, the twin wearing green visited the pizzeria upset, before leaving. Seeing this made the other twin feel bad, so he decided to make things right. The twins then went back the next day into the pizzeria, saying that they were sorry, before ordering a pizza with both [[Pesto Sauce|Pesto]] and Tomato Sauce.
+
+Finishing the storyline during the event rewarded you with a '''Cactus Pot''',<ref name="summer2020gameplay1">[https://www.youtube.com/watch?v=AP73yo_9LBc GameGenix AJ's video on Summer Event 2020 titled "SUMMER SPECIAL EVENT : Seeds And Sauces Story - Good Pizza Great Pizza" (YouTube)]</ref> while finishing the story after version 4.25.1. gives you {{$|100}} instead.
+
+=== Gardening ===
+The [[Garden|community garden]] was introduced by [[Plant Lady]], who showed you how to play the garden mechanic of the event. Here, you could grow a plant in a garden bed and earn crops which could be used as either toppings or sauces.
+
+In order to get crops, you had to first plant seeds in an empty garden bed. You then had to water the plant and wait for it to grow. You could speed up the process using fertilizers. When a plant was fully grown, you could harvest it. Harvesting Tomatoes gave you free Tomato Sauce, [[Basil]] gave free Pesto, and [[Eggplant]] gave free Eggplants.<ref name="summer2020gameplay1"/>
+
+== Decorations ==
+
+== Related achievements ==
+
+== Trivia ==
+*The story to this event ("Seeds and Sauces") is permanently available in the game as of version 4.25.1 on mobile (1.25.1 on Steam).<ref>[https://twitter.com/goodpizzagame/status/1668723865369956354?s=20 GPGP Version 4.25.1 release notes (Twitter)]</ref>
+*The Garden mechanic of the game returns permanently into the game in [[Chapter 4]] in version 4.0.0.
+
+== References ==
+<references/>

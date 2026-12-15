@@ -1,0 +1,56 @@
+TITLE: Chapter 3
+TS: 2026-07-25T21:39:32Z
+{{About|the third chapter in ''Good Pizza, Great Pizza''|a walkthrough of this chapter|Walkthrough:Chapter 3}}
+
+{{Chapter
+| title = Chapter 3
+| image = Chapter 3.png
+| start = Day 45+ (varies)
+| end = Day 72+ (varies)
+| previous = [[Chapter 2]]
+| next = [[Chapter 4]]
+}}
+'''Chapter 3: PizzaCon Competition''' invites you to [[PizzaCon]], a pizza convention for anyone passionate about pizza. Award-winning chef [[Dr. Michael Keh]] is participating in this year's PizzaPalooza, where the grand prize is the Platinum Pie award.
+
+== Prerequisites ==
+Chapter 3 is triggered after players have completed all the trials in [[Chapter 2]] for the [[Stewards of Sacred Ingredients]] and [[Peppertiti]].
+
+== Appearances ==
+=== Main characters ===
+* [[Dr. Michael Keh]]
+* [[Plant Lady|Eleanor Greenfield]]
+
+=== Other characters ===
+* [[Steve]]
+* [[Jack O'Lanter]]
+* [[Veggie Man|Burt Baker]]
+* [[Dr. Andrew Price]]
+* [[Michael]]
+
+=== Groups and organizations ===
+* [[OrderUp]]
+* [[PizzaCon]]
+* [[ZaZoom app|ZaZoom]]
+
+== List of unlocks ==
+=== [[Ingredients]] ===
+* [[Shrimp]]
+* [[Corn]]
+* [[Chicken]]
+
+=== Items ===
+* ''ZaZoom'' app (located on the [[MyPad]])
+* Palooza Flag
+* Palooza Trophy
+
+=== [[Upgrades]] ===
+* Pizza Warmer
+* Stacked Counter (after buying [[Shrimp]])
+[[Category:Chapters]]
+
+== See also ==
+* [[Walkthrough:Chapter 3]]
+[[Category:Chapters]]
+[[Category:Chapter 3]]
+[[pl:Rozdział 3]]
+[[pt-br: Capítulo 3]]

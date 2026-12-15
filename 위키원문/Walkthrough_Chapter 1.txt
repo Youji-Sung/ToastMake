@@ -1,0 +1,101 @@
+TITLE: Walkthrough:Chapter 1
+TS: 2025-09-17T14:10:11Z
+<!--
+Note: Walkthroughs are not meant to go into detail about the story. Do not include story details unless mentioning them leads to a reward, achievement, or specific ending. Story details can instead be included in the appropriate sections of character pages.
+-->
+{{WNAV||Walkthrough:Chapter 2}}
+
+This is a walkthrough for [[Chapter 1]] in ''[[Good Pizza, Great Pizza]]''.
+
+In this chapter, the story begins after you open up a new pizzeria in the city. You will meet [[Alicante]], the main antagonist and owner of the rival pizzeria across the street, [[Buddy]], [[Eleanor Greenfield]], [[Rufus Goldworthy]] and [[Veggie Man]]. 
+
+New [[ingredients]] introduced at the beginning are [[Dough]], [[Tomato Sauce]], [[Cheese]], [[Pepperoni]], and [[Eggplant]], all of which can be unlocked for free. The remaining chapter ingredients, [[Sausage]], [[Mushroom]], [[Olive]], [[Onion]] and [[Bell Pepper]], must be purchased with [[Currency|Pizza Funds]].
+
+New items introduced in this chapter are the [[MyPad]].
+
+== Main story ==
+=== Festivals ===
+There are four topping festivals scheduled in this chapter which will appear every 5 in-game days starting on Day 4. With each festival, there is a higher chance of customers ordering pizzas with certain toppings.
+* [[National Half Day]] (Day 4): Use the free ingredients unlocked on Day 1.
+* [[Sausage Festival]] (Day 9): Purchase [[Sausage]] for {{$|20}} after Day 3.
+* [[Mushroom Ceremony]] (Day 14): Purchase [[Mushroom]] for {{$|35}} after Day 5.
+* [["O" Festival]] (Day 19): Purchase [[Olive]] for {{$|50}} after Day 8 and [[Onion]] for {{$|70}} after Day 11.
+
+=== Defeating Alicante ===
+A homeless man named [[Buddy]] will arrive on Day 3 asking for food:
+
+{{quote|Please.. I'm very hungry..}}
+
+Buddy has no order preferences, so you can make him any pizza you want. If you're looking to save some cash, a simple flatbread sliced into 6 pieces works fine.
+
+Buddy will visit you 6 times throughout the chapter:
+* Help him and the other homeless character, [[Rufus Goldworthy]], at least once to complete the '''Have a Heart, Buddy''' achievement for {{$|1|PG}}
+* Help him each time he visits and you'll defeat [[Alicante]] on Day 21. You'll also receive a {{$|100}} reward from him and complete the '''Bear Buddy''' [[List of achievements|achievement]] for {{$|1|PG}}.
+
+Please note that the homeless man will not return in Chapter 2 unless you get his help in defeating Alicante.
+
+== Side stories ==
+=== Unlocking Eggplant ===
+To unlock Eggplant, accept the offer from [[Eleanor Greenfield]] when she visits the pizzeria on Day 4:
+
+{{quote|I don't have any money, but I'll give you a special gift in exchange for a pizza on the house.}}
+
+Make her any pizza and she'll give you a potted plant. Water it every day for 4 days and on Day 8 she will return to the pizzeria again and unlock '''Eggplant''' in the kitchen. Make her an eggplant pizza,<ref name="eggplant-pizza">Sauce + Cheese + Eggplant</ref> a cheese pizza with Eggplant on it.
+
+Eggplant has a gauge that depletes over time. To replenish its stock, it'll need to be watered daily and harvested when the fruit is ready to pick.
+
+=== Helping Rufus Goldworthy ===
+On Day 6, another homeless man named [[Rufus Goldworthy]] will come to the pizzeria:
+
+{{quote|My life is a mess right now, and I don't have money to feed myself.. Could you help me?}}
+
+Just like Buddy, you can make him any pizza you want.
+
+He visits 2 times throughout the chapter:
+* Help him and [[Buddy]] at least once to complete the '''Have a Heart, Buddy''' achievement.
+* Help him every time he comes to the shop and you'll receive a {{$|50}} reward from him near the end of the chapter.
+
+Please note that Rufus Goldworthy will still show up in Chapter 2 even if you do not help him in this chapter.
+
+=== Lacey ===
+On Day 9, [[Lacey]] will visit the pizzeria, holding a five dollar bill and asking if she can have a pizza despite not having enough money. Accept, make her the cheese pizza she requests, and she will show up the next day with {{$|20}} that she says her mother told her to give you.
+
+=== Veggie Man ===
+On Days 9, 13 and 18, [[Veggie Man]] will visit the pizzeria:
+
+{{quote|Can I get a vegetarian pizza, please?}}
+
+To get the final {{$|50}} bonus from him on Day 18, you'll need to accept his request each time he visits and make him a vegetarian pizza,<ref name="vegetarian">Sauce + Cheese + Mushroom + Olive + Onion + Bell Pepper + Eggplant</ref> a cheese pizza with any non-meat toppings you have.
+
+== Conclusion ==
+Day 21 marks the end of the chapter, with [[Chapter 2]] triggering on Day 22. You can still progress to Chapter 2 even if you haven't purchased all the Chapter 1 ingredients or defeated Alicante.
+
+=== Alicante's Poster ===
+There is an exclusive decoration that cannot be purchased later in the game, obtained by not buying every Chapter 1 ingredient before the chapter ends. On Day 23, Alicante will offer to give you the missing ingredient or ingredients for free in exchange for you putting up a poster of him on your window, with the option to refuse, and again on Day 24 if you previously refused, where it becomes mandatory to progress. Accept, and you will obtain Alicante's Poster, which cannot be removed for the duration of Chapter 2.
+
+At the start of Chapter 3, [[Dr. Price]] will show up offering to remove the poster in exchange for {{$|5|PG}}. You can accept then, or refuse and buy the Window Wash from the Repairs section of the shop later for the same price. This does not delete Alicante's Poster, but instead makes it toggleable like a normal decoration.
+
+== Rewards ==
+* {{$|20}} from Lacey (Day 10)
+* {{$|50}} from Rufus Goldworthy (Day 17)
+* {{$|50}} from Veggie Man (Day 18)
+* {{$|100}} from Buddy (Day 21)
+
+== Related achievements ==
+* Bear Buddy - {{$|1|PG}}
+* Have a Heart, Buddy - {{$|1|PG}}
+* Toppings for Days I - {{$|1|PG}}
+* Toppings for Days II - {{$|1|PG}}
+
+== List of orders ==
+{{Main|List of orders}}
+<references />
+
+== See also ==
+{{Guide list}}
+
+{{WNAV||Walkthrough:Chapter 2}}
+
+[[Category:Walkthroughs]]
+[[Category:Chapter 1]]
+[[pt-br: Tutorial:Capítulo 1]]

@@ -1,0 +1,67 @@
+TITLE: Fig
+TS: 2026-09-01T23:43:36Z
+{{Ingredient
+| title = Fig
+| image = <gallery>
+Ingredients Fig.png|Default
+Ingredients Skins Popsicle Fig.png|Skin 1
+Ingredients Skins Sweetheart Figs.png|Skin 2
+Ingredients Skins Potion Figs.png|Skin 3
+Ingredients Fig-Box.png|Box
+Recipe Fig.png|Recipe
+</gallery>
+| name = Fig
+| type = Fruit
+| unlocked = [[Chapter 5]]
+| cost_to_unlock = Free
+| value = {{$|4.20}}/pizza
+| cost = Free (via [[garden]]ing)
+| previous = [[Truffle]]
+| next = [[Zucchini]]
+}}
+'''Fig''' is the first [[:Category:Fruits|fruit]] [[Ingredients|ingredient]] unlocked in [[Chapter 5]]. It is the twenty-fourth topping in the game.
+
+== Acquisition ==
+Figs are first mentioned by [[Octavia Bell]] inside the [[ZArena]], regarding her first challenge, where all four ZArena competitors must cook 75 pizzas containing this topping as fast as possible. She gives you 5 Fig Seeds to start and then [[Plant Lady]], hearing about the challenge, gives you 250 pieces.
+
+Upon obtaining Figs, you also obtain the Fig License, which allows you to keep planting them permanently.
+
+== Upgrade ==
+The '''Fig Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="fandom-table article-table"
+!Image
+!Name
+!Initial release
+!Also included
+|-
+|[[File:Ingredients Skins Popsicle Fig.png|80x60px|center|Popsicle Fig]]
+|Popsicle Fig
+|[[Bonfyre Fest (2025)]] - '''Sunny Topping Skins'''
+|[[Bell Pepper]], [[Pineapple]]
+|-
+|[[File:Ingredients Skins Sweetheart Figs.png|center|80x60px|Sweetheart Figs]]
+|Sweetheart Figs
+|[[Valentine's Day Event (2026)]] - '''Cupid's Topping Skins'''
+|[[Bacon]] , [[Sliced Tomato]]
+|-
+|[[File:Ingredients Skins Potion Figs.png|center|80x60px|Potion Figs.png]]
+|Potion Figs
+|[[Oven and Orcs (2026)]] - '''Dungeon Fighter Topping Skins'''
+|[[Sliced Tomato]], [[Zucchini]]
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Trivia ==
+*Figs, [[Zucchini]], and [[Artichoke]] are the only toppings not from events that can only be obtained by gardening.
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Chapter 5 ingredients]]
+[[fr:Figue]]

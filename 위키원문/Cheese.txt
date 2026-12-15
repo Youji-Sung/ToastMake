@@ -1,0 +1,40 @@
+TITLE: Cheese
+TS: 2025-04-05T19:02:30Z
+{{Ingredient
+| title = Cheese
+| image = Ingredients Cheese-Box.png
+| name = Cheese
+| other_names = *Chee
+*Chizzy
+*Lactose
+| type = Cheese
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = Free
+| value = {{$|1.00}}/pizza
+| cost = {{$|0.60}}/pizza
+| previous = [[Tomato Sauce]]
+| next = [[Pepperoni]]
+}}
+'''Cheese''' is a [[:Category:Cheeses|Cheese]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]].
+
+== Acquisition ==
+Cheese is available on Day 1 for free following the tutorial.
+
+== Pricing ==
+* Costs {{$|0.60}} per pizza.
+* Sells for {{$|1}} per pizza.
+
+== Upgrade ==
+The '''Cheese Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|25|PG}}
+* Steam: {{$|250}}
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Cheeses]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Fromage]]
+[[pt-br: Queijo]]

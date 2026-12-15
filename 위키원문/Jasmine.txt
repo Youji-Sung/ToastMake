@@ -1,0 +1,58 @@
+TITLE: Jasmine
+TS: 2026-06-02T21:04:56Z
+{{stub}}
+{{Character
+| title = Jasmine
+| image = <gallery>
+Character Profile Jasmine.png|Default
+Character Profile Jasmine Valentine's Day.png|Valentine's Day
+Character Profile Jasmine Children's Day.png|Children's Day
+</gallery>
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Female
+| relationships = *[[Bruce]] (father)
+*[[Flora]] (older sister)
+*[[Anne]] (mother-in-law)
+*[[Donny]] (father-in-law)
+*[[Kevin]] (brother-in-law)
+| likes =
+| dislikes =
+| affiliation = [[Wheatfield Elementary School]]
+| occupation = Teacher
+| allies =
+| enemies = 
+| appearances = * Valentine's Day Event ([[Valentine's Day Event (2024)|2024]], [[Valentine's Day Event (2025)|2025]], [[Valentine's Day Event (2026)|2026]])
+* Little Ovenists Event ([[Little Ovenists Event (2025)|2025]], [[Little Ovenists Event (2026)|2026]])
+| height =
+}}
+'''Jasmine''' is [[Flora]]'s younger sister, who first appeared in [[Valentine's Day Event (2024)]]. She is also the maid of honor in [[Kevin]]'s and Flora's wedding.<ref>[https://twitter.com/goodpizzagame/status/1752769562272059574/ Jasmine's character reveal announcement (Twitter)]</ref>
+
+== Appearance ==
+Jasmine is a woman of short height and light skin tone. She has a round face, small eyes, a small nose, and black eyebrows. She has short, black hair with bangs over her forehead. She wears a pink dress and a necklace, featuring a white jasmine.
+
+== Plot ==
+=== Valentine's Day Event (2024–2025) ===
+{{Main|Valentine's Day Event (2024)|Valentine's Day Event (2025)}}
+Jasmine first appeared in Level 4 of the wedding level, feeling nervous and freaking out.
+
+===Little Ovenists Event (2025-2026)===
+{{Main|Little Ovenists Event (2025)|Little Ovenists Event (2026)}}
+Jasmine chaperoned a field trip to [[Doughland Park]], where the children could collect candy for prizes. In exchange for helping find the hidden sweets all around Mozza Kingdom, Jasmine said you could keep whatever prizes they managed to get since the children only wanted the candy.
+
+=== Valentine's Day Event (2026) ===
+{{Main|Valentine's Day Event (2026)}}
+Jasmine is pushed by her sister, Flora, to find a partner during the party. At the end of the event, it is revealed that she met someone she liked, but their identity was not revealed.
+
+== Gallery ==
+<gallery spacing="small">
+File:Valentine's Day 2024 Jasmine in venue.png|Jasmine's appearance in [[Kevin]]'s and [[Flora]]'s wedding venue
+File:Jasmine and father.png|Jasmine and her father
+</gallery>
+
+== References ==
+<references />
+[[Category:Event characters]]
+[[Category:Valentine's Day]]

@@ -1,0 +1,729 @@
+TITLE: Winter Festival (2023)
+TS: 2025-01-19T06:02:14Z
+'''Winter Festival''' is the name of the event for Christmas 2023, beginning on December 21, 2023 (12:00 AM, local time) and ending on January 3, 2024 (11:59 PM, local time). This event was available in version 5.3.0.<ref>[https://twitter.com/goodpizzagame/status/1732519490922143842 Winter Festival 2023 promotion (Twitter)]</ref><ref>[https://twitter.com/goodpizzagame/status/1732519492750827937 Winter Festival 2023 requirements (Twitter)]</ref>
+
+The final event gift, '''Holly's Box''', was chosen based on players' votes for their favorite character in the event and released in version 5.4.0.<ref>[https://twitter.com/goodpizzagame/status/1743346705188188455 Winter Festival 2023 final winter prize (Twitter)]</ref>
+
+== Plot ==
+[[Jingles]] arrives in Pizza City once again, bringing other animal friends to your pizzeria. You are to serve them their orders while they spend their time on the city.
+
+=== Animal friends and hearts===
+Jingles visits our pizzeria back and informs us that he brought new Christmas friends with whom to share hearts. So our mission would be to fill the 8 new animal friends with hearts, the maximum of wich would be 45 hearts with each new Jingles Challenge we could complete it. If we complete it, each animal will give us a poster of themselves, at the end of event after having given it to them, their Pepperoni Holly pizza will give us a box of pizza with their portrait as Jingles promised us.
+
+=== Requirements ===
+In this event, seven new animal friends will come to your pizzeria and order from you. Each animal has their own required topping before they can visit your pizzeria.
+*[[Albert|Albert the Singing Seal]]: [[Eggplant]]
+*[[Felix|Felix the Arctic Fox]], [[Holly|Holly the Snowy Owl]]: [[Sausage]]
+*The [[Gull Brothers]]: None
+*[[Mama and Little Capy]], [[Pippin|Pippin the Penguin]]: [[Olive]]
+*[[Winston|Winston the Reindeer]]: [[Bell Pepper]]
+
+=== Hearts ===
+You can give hearts ({{$||HE}}) to each of the animals. Each animal has three heart levels and you need to give a total of {{$|45|HE}} for max heart level. At max heart level, the animal will give you a gift at the end of the in-game day and you can still continue giving more hearts to them. How many hearts given to an animal will determine their place in your personal or the global popularity rankings. You can also earn more hearts by watching an ad or paying with Pizza Gems and you can give a maximum of {{$|1,000|HE}} per real-life day.
+
+=== Missions and challenges ===
+You earn hearts by doing missions: serve 8 perfect pizzas and serve 5 happy customers. Each real-life day allows you to earn {{$|3|HE}} per mission for the first 12 missions. Afterwards, you can only earn {{$|1|HE}} per mission.
+
+Every 6 real-life hours, Jingles will come with a challenge with a time limit. Complete the challenge within the time limit and Jingles will give you the number of hearts he promises. You can double the reward by paying {{$|2|PG}}. If you fail a challenge, you can extend the time limit for 15 minutes by watching an ad or paying {{$|1|PG}} or give it up. Consecutive failures require you to pay more gems if you wish to keep extending the time.
+
+== List of orders ==
+{{Main|List of orders#Winter Festival 2023}}
+
+== Event activities ==
+There are three types of activities you can do during the event: play 3 in-game days, give 25 Hearts, and finish 4 Quests. Every activity has 15 levels, which you can skip to a higher one using gems.
+{| class="article-table"
+!Level
+!Play 3 In-Game Days
+!Give 25 Hearts
+!Finish 4 Quests
+|-
+|1
+|{{$|20}}
+|{{$|20}}
+|{{$|20}}
+|-
+|2
+|{{$|1|OT}}
+|{{$|1|OT}}
+|{{$|1|OT}}
+|-
+|3
+|{{$|25}}
+|{{$|25}}
+|{{$|25}}
+|-
+|4
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|5
+|colspan=3; style="text-align:center"|{{Icon|Decorations Holiday Spirit Lamp.png}} '''Holiday Spirit Lamp'''
+|-
+|6
+|{{$|40}}
+|{{$|40}}
+|{{$|40}}
+|-
+|7
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|8
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|9
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|10
+|colspan=3; style="text-align:center"|{{Icon|Decorations Dazzling Doughnut Vase.png}} '''Dazzling Doughnut Vase'''
+|-
+|11
+|{{$|75}}
+|{{$|75}}
+|{{$|75}}
+|-
+|12
+|{{$|3|OT}}
+|{{$|3|OT}}
+|{{$|3|OT}}
+|-
+|13
+|{{$|90}}
+|{{$|90}}
+|{{$|90}}
+|-
+|14
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+| 15
+|colspan=3; style="text-align:center"|{{Icon|Decorations Ski Lift Register.png}} '''Ski Lift Register'''
+|}
+
+== Decorations ==
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Winter Garland White.png|80x60px|center|Winter Garland White]]
+|Winter Garland White
+|
+|{{$|50}}
+|-
+|[[File:Decorations White Wreath.png|80x60px|center|White Wreath]]
+|White Wreath
+|
+|{{$|80}}
+|-
+|[[File:Decorations Ball Ornament.png|80x60px|center|Ball Ornament]]
+|Ball Ornament
+|
+|{{$|40}}
+|-
+|[[File:Decorations String Lights.png|80x60px|center|String Lights]]
+|String Lights
+|
+|{{$|50}}
+|-
+|[[File:Decorations Winter Garland.png|80x60px|center|Winter Garland]]
+|Winter Garland
+|
+|{{$|50}} 
+|-
+|[[File:Decorations Neon Snowflakes.png|80x60px|center|Neon Snowflakes]]
+|Neon Snowflakes
+|
+|{{$|75}}
+|-
+|[[File:Decorations Wreath.png|80x60px|center|Wreath]]
+|Wreath
+|
+|{{$|80}}
+|-
+|[[File:Decorations Colored Ball Ornament.png|80x60px|center|Colored Ball Ornament]]
+|Colored Ball Ornament
+|
+|{{$|40}}
+|-
+|[[File:Decorations Colored String Lights.png|80x60px|center|Colored String Lights]]
+|Colored String Lights
+|
+|{{$|50}}
+|-
+|[[File:Decorations Snowman Poster.png|80x60px|center|Snowman Poster]]
+|Snowman Poster
+|
+|{{$|50}}
+|-
+|[[File:Decorations Table Snowmen.png|80x60px|center|Table Snowmen]]
+|Table Snowmen
+|
+|{{$|50}}
+|-
+|[[File:Decorations Modern Register.png|80x60px|center|Modern Register]]
+|Modern Register
+|
+|{{$|500}}
+|-
+|[[File:Decorations Snowy Tree.png|80x60px|center|Snowy Tree]]
+|Snowy Tree
+|
+|{{$|200}}
+|-
+|[[File:Decorations Evergreen Tree.png|80x60px|center|Evergreen Tree]]
+|Evergreen Tree
+|
+|{{$|200}} 
+|-
+|[[File:Decorations White Counter.png|80x60px|center|White Counter]]
+|White Counter
+|
+|{{$|500}}
+|-
+|[[File:Decorations Deer Bud White.png|80x60px|center|Deer Bud White]]
+|Deer Bud White
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Deer Bud.png|80x60px|center|Deer Bud]]
+|Deer Bud
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations White Round.png|80x60px|center|White Round]]
+|White Round
+|
+|{{$|250}}
+|-
+|[[File:Decorations White Carpet.png|80x60px|center|White Carpet]]
+|White Carpet
+|
+|{{$|100}}
+|-
+|[[File:Decorations Plain Red.png|80x60px|center|Plain Red]]
+|Plain Red
+|
+|{{$|100}}
+|-
+|[[File:Decorations Golden Star Tree.png|80x60px|center|Golden Star Tree]]
+|Golden Star Tree
+|
+|{{$|250}}
+|-
+|[[File:Decorations Log Cabin.png|80x60px|center|Log Cabin]]
+|Log Cabin
+|
+|{{$|120}}
+|-
+|[[File:Decorations Neon Gift Box.png|80x60px|center|Neon Gift Box]]
+|Neon Gift Box
+|
+|{{$|100}}
+|-
+|[[File:Decorations Ye Olde Candle.png|80x60px|center|Ye Olde Candle]]
+|Ye Olde Candle
+|
+|{{$|80}}
+|-
+|[[File:Decorations Festive Lamppost.png|80x60px|center|Festive Lamppost]]
+|Festive Lamppost
+|
+|{{$|80}}
+|-
+|[[File:Decorations Red Cloth.png|80x60px|center|Red Cloth]]
+|Red Cloth
+|
+|{{$|80}}
+|-
+|[[File:Decorations Festive Table.png|80x60px|center|Festive Table]]
+|Festive Table
+|
+|{{$|200}}
+|-
+|[[File:Decorations Frosty Windows.png|80x60px|center|Frosty Windows]]
+| Frosty Windows
+|
+|{{$|250}}
+|-
+|[[File:Decorations Patchwork Deer Mount.png|80x60px|center|Patchwork Deer Mount]]
+|Patchwork Deer Mount
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Patchwork Bear Mount.png|80x60px|center|Patchwork Bear Mount]]
+|Patchwork Bear Mount
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Grandfather Clock.png|80x60px|center|Grandfather Clock]]
+|Grandfather Clock
+|
+|{{$|300}}
+|-
+|[[File:Decorations Festive Fireplace.png|80x60px|center|Festive Fireplace]]
+|Festive Fireplace
+|
+|{{$|300}}
+|-
+|[[File:Decorations Nutcracker.png|80x60px|center|Nutcracker]]
+|Nutcracker
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Dark Green Wood.png|80x60px|center|Dark Green Wood]]
+|Dark Green Wood
+|
+|{{$|140}}
+|-
+|[[File:Decorations Holiday Balloons.png|80x60px|center|Holiday Balloons]]
+|Holiday Balloons
+|
+|{{$|100}}
+|-
+|[[File:Decorations Table Stocking Stuffers.png|80x60px|center|Table Stocking Stuffers]]
+|Table Stocking Stuffers
+|
+|{{$|4|PG}}
+|-
+| [[File:Decorations Holiday Bell Tinsel.png|80x60px|center|Holiday Bell Tinsel]]
+|Holiday Bell Tinsel
+|
+|{{$|225}}
+|-
+|[[File:Decorations Reindeer Neon.png|80x60px|center|Reindeer Neon]]
+|Reindeer Neon
+|
+|{{$|165}}
+|-
+|[[File:Decorations Snowflakes Sticker.png|80x60px|center|Snowflakes Sticker]]
+|Snowflakes Sticker
+|
+|{{$|180}}
+|-
+|[[File:Decorations Holiday Gift Stack.png|80x60px|center|Holiday Gift Stack]]
+|Holiday Gift Stack
+|
+|{{$|200}}
+|-
+|[[File:Decorations Holiday Red Table Set.png|80x60px|center|Holiday Red Table Set]]
+|Holiday Red Table Set
+|
+|{{$|225}}
+|-
+|[[File:Decorations Holiday Log Frame.png|80x60px|center|Holiday Log Frame]]
+|Holiday Log Frame
+|
+|{{$|350}}
+|-
+|[[File:Decorations Frosty Tip Jar.png|80x60px|center|Frosty Tip Jar]]
+|Frosty Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Golden Brick Counter.png|80x60px|center|Golden Brick Counter]]
+|Golden Brick Counter
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Merry Machine 3000.png|80x60px|center|Merry Machine 3000]]
+|Merry Machine 3000
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Merry Buddy Poster.png|80x60px|center|Merry Buddy Poster]]
+| Merry Buddy Poster
+|
+|{{$|160}}
+|-
+|[[File:Decorations Mistletoe Box.png|80x60px|center|Mistletoe Box]]
+|Mistletoe Box
+|
+|{{$|240}}
+|-
+|[[File:Decorations Polar Present Case.png|80x60px|center|Polar Present Case]]
+| Polar Present Case
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Green Winter Wall.png|80x60px|center|Green Winter Wall]]
+|Green Winter Wall
+|
+|{{$|160}}
+|-
+|[[File:Decorations Log Cabin Floor.png|80x60px|center|Log Cabin Floor]]
+|Log Cabin Floor
+|
+|{{$|180}}
+|-
+|[[File:Decorations Window Stockings.png|80x60px|center|Window Stockings]]
+|Window Stockings
+|
+|{{$|150}}
+|-
+|[[File:Decorations Winter's Eve Neon.png|80x60px|center|Winter's Eve Neon]]
+|Winter's Eve Neon
+|
+|{{$|180}}
+|-
+|[[File:Decorations Jolly Helpers Table Set.png|center|60x60px|Jolly Helpers Table Set]]
+|Jolly Helpers Table Set
+|
+|{{$|280}}
+|-
+|[[File:Decorations Merry Table Candles.png|center|58x58px|Merry Table Candles]]
+|Merry Table Candles
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Frosty Reindeer Lights.png|center|58x58px|Frosty Reindeer Lights]]
+|Frosty Reindeer Lights
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Log Cabin Frame.png|center|58x58px|Log Cabin Frame]]
+|Log Cabin Frame
+|
+|{{$|500}}
+|-
+|[[File:Decorations Very Merry Tree.png|center|58x58px|Very Merry Tree]] 
+|Very Merry Tree
+|
+|{{$|300}}
+|-
+|[[File:Decorations Deer Bud Pink Blossom.png|center|80x60px|Deer Bud Pink Blossom]]
+|Deer Bud Pink Blossom ''(Rare)''
+|
+|{{$|2,500}}
+|-
+|[[File:Decorations Candied Nutcracker.png|center|80x60px|Candied Nutcracker]]
+|Candied Nutcracker ''(Rare)''
+|
+|{{$|2,500}}
+|-
+|[[File:Decorations Table Mini Trees.png|center|80x60px|Table Mini Trees]]
+|Table Mini Trees
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Festive Lounge Set.png|center|80x60px|Festive Lounge Set]]
+|Festive Lounge Set
+|
+|{{$|260}}
+|-
+|[[File:Decorations Twinkle Pot.png|center|80x60px|Twinkle Pot]]
+|Twinkle Pot
+|
+|{{$|320}}
+|-
+|[[File:Decorations Ceiling Starlight Garland.png|center|80x60px|Ceiling Starlight Garland]]
+|Ceiling Starlight Garland
+|
+|{{$|360}}
+|-
+|[[File:Decorations Cozy Confections Case.png|center|80x60px|Cozy Confections Case]]
+|Cozy Confections Case
+|
+|{{$|888}}
+|-
+|[[File:Decorations Snowflake Box.png|center|80x60px|Snowflake Box]]
+|Snowflake Box
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Pippin Poster.png|center|80x60px|Pippin Poster]]
+|Pippin Poster
+|Reach max hearts with Pippin
+| Free
+|-
+|[[File:Decorations Winston Poster.png|center|80x60px|Winston Poster]]
+|Winston Poster
+|Reach max hearts with Winston
+| Free
+|-
+|[[File:Decorations Felix Poster.png|center|80x60px|Felix Poster]]
+|Felix Poster
+|Reach max hearts with Felix
+| Free
+|-
+|[[File:Decorations Holly Poster.png|center|80x60px|Holly Poster]]
+|Holly Poster
+|Reach max hearts with Holly
+| Free
+|-
+|[[File:Decorations Albert Poster.png|center|80x60px|Albert Poster]]
+|Albert Poster
+|Reach max hearts with Albert
+| Free
+|-
+|[[File:Decorations Capy Poster.png|center|80x60px|Capy Poster]]
+|Capy Poster
+|Reach max hearts with Mama and Little Capy
+| Free
+|-
+|[[File:Decorations Gull Brothers Poster.png|center|80x60px|Gull Brothers Poster]]
+|Gull Brothers Poster
+|Reach max hearts with the Gull Brothers
+| Free
+|-
+|[[File:Decorations Snowy Snowman.png|80x60px|center|Snowy Snowman]]
+|Snowy Snowman 
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations North Pole Express.png|80x60px|center|North Pole Express]]
+|North Pole Express
+| In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Jingle Jam Jesters.png|80x60px|center|Jingle Jam Jesters]]
+|Jingle Jam Jesters
+| In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Ginger's Cocoa Delight.png|80x60px|center|Ginger's Cocoa Delight]]
+|Ginger's Cocoa Delight
+| In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Jingle Topping Skins.png|80x60px|center|Jingles' Topping Skins]]
+|Jingles' Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Frosty Topping Skins.png|80x60px|center|Frosty Topping Skins]]
+|Frosty Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Cheerful Helpers Set.png|80x60px|center|Cheerful Helpers Set]]
+|Cheerful Helpers Set
+|In-app purchase 
+|US$3.99
+|-
+|[[File:Decorations Festive Bundle.png|80x60px|center|Festive Set]]
+|Festive Set
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Winter Holidays Set.png|80x60px|center|Winter Holidays Set]]
+|Winter Holiday Set
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Jolly Holiday Set.png|80x60px|center|Jolly Holiday Set]]
+|Jolly Holiday Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Mrs. Claus' Clock.png|80x60px|center|Mrs. Claus' Clock]]
+|Mrs. Claus' Clock
+|Use the gift code '''MRSCLAUSZA'''<ref group="note" name="giftcode1">Expires December 17, 2023</ref><ref name="giftcode2">[https://twitter.com/goodpizzagame/status/1729031362097901896 The new Mrs. Claus' Clock gift code (Twitter)]</ref><ref name="giftcode3">[https://twitter.com/goodpizzagame/status/1729031365054824959 Requirements for and the expiry date of the new gift code]</ref>
+| Free
+|-
+|[[File:Decorations Jolly Red Stocking.png|80x60px|center|Jolly Red Stocking]]
+|Jolly Red Stocking
+|Play one full game day<ref group="note" name="stocking1">Available December 14, 2023-January 3, 2024 (local time)</ref><ref name="stocking2">[https://twitter.com/goodpizzagame/status/1735096856613703700 Requirements for getting the Jolly Red Stocking (Twitter)]</ref>
+| Free 
+|-
+|[[File:Decorations Holiday Spirit Lamp.png|center|80x60px|Holiday Spirit Lamp]]
+|Holiday Spirit Lamp
+|Play 15 in-game Days, give 125 Hearts, and finish 20 Quests in the Winter Festival event
+| Free
+|-
+|[[File:Decorations Dazzling Doughnut Vase.png|center|80x60px|Dazzling Doughnut Vase]]
+|Dazzling Doughnut Vase
+|Play 30 in-game Days, give 250 Hearts, and finish 40 Quests in the Winter Festival event
+| Free
+|-
+|[[File:Decorations Ski Lift Register.png|center|80x60px|Ski Lift Register]]
+|Ski Lift Register
+|Play 45 in-game Days, give 375 Hearts, and finish 60 Quests in the Winter Festival event
+| Free
+|-
+|[[File:Decorations Holly's Box.png|center|80x60px|Holly's Box]]
+|Holly's Box
+|Vote at least once during the event (available in version 5.4.0)
+| Free
+|-
+|[[File:Decorations Edging Gift Boxes.png|80x60px|center|Edging Gift Boxes]]
+|Edging Gift Boxes 
+|Unlock the [[garden]]
+|{{$|50}}
+|-
+|[[File:Decorations Festive Red Edging.png|80x60px|center|Festive Red Edging]]
+|Festive Red Edging
+| Unlock the [[garden]]
+|{{$|80}}
+|-
+|[[File:Decorations Cozy Checkered Rug.png|80x60px|center|Cozy Checkered Rug]]
+|Cozy Checkered Rug
+|Unlock the [[garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Snowy Twisted Trees.png|80x60px|center|Snowy Twisted Trees]]
+|Snowy Twisted Trees
+|Unlock the [[garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Glitter Reindeer Figure.png|80x60px|center|Glitter Reindeer Figure]]
+|Glitter Reindeer Figure
+| Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Snowy Bushes.png|80x60px|center|Snowy Bushes]]
+|Snowy Bushes
+|Unlock the [[garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Elegant Iron Fence.png|80x60px|center|Elegant Iron Fence]]
+|Elegant Iron Fence
+|Unlock the [[garden]]
+| {{$|250}}
+|-
+|[[File:Decorations Sleigh Bell Fence.png|80x60px|center|Sleigh Bell Fence]]
+|Sleigh Bell Fence
+|In-app purchase and unlock the [[garden]]
+|US$0.99
+|-
+|[[File:Decorations Peppermint Gift Pipe.png|80x60px|center|Peppermint Gift Pipe]]
+|Peppermint Gift Pipe 
+|In-app purchase and unlock the [[garden]] 
+|US$1.99
+|-
+|[[File:Decorations Sugarplum Surprises.png|80x60px|center|Sugarplum Surprises]]
+|Sugarplum Surprises
+|In-app purchase and unlock the [[garden]] 
+|US$1.99
+|-
+|[[File:Decorations Cozy Kitty Corner.png|80x60px|center|Cozy Kitty Corner]]
+|Cozy Kitty Corner
+|In-app purchase and unlock the [[garden]] 
+|US$1.99
+|-
+|[[File:Decorations Tinsel Transporter Edging.png|80x60px|center|Tinsel Transporter Edging]]
+|Tinsel Transporter Edging 
+|Unlock the [[garden]]
+|{{$|85}}
+|-
+|[[File:Decorations Cranberry Rug.png|80x60px|center|Cranberry Rug]]
+|Cranberry Rug
+|Unlock the [[garden]]
+| {{$|120}}
+|-
+|[[File:Decorations Gift Wrapper's Tools.png|80x60px|center|Gift Wrapper's Tools]]
+| Gift Wrapper's Tools
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Naughty Or Nice Elves.png|80x60px|center|Naughty Or Nice Elves]]
+|Naughty Or Nice Elves
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Hot Chocolate Deck.png|80x60px|center|Hot Chocolate Deck]]
+|Hot Chocolate Deck
+|Unlock the [[garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Santa's Gifts.png|80x60px|center|Santa's Gifts]]
+|Santa's Gifts
+|Unlock the [[garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Holiday Greetings Pathway.png|80x60px|center|Holiday Greetings Pathway]]
+| Holiday Greetings Pathway
+|Unlock the [[garden]] 
+|{{$|250}}
+|-
+|[[File:Decorations Garden String Lights.png|80x60px|center|Garden String Lights]]
+|Garden String Lights
+|Unlock the [[garden]]
+|{{$|160}}
+|-
+|[[File:Decorations Snowman Rug.png|80x60px|center|Snowman Rug]]
+|Snowman Rug
+|Unlock the [[garden]]
+|{{$|240}}
+|-
+|[[File:Decorations Jolly Snow Squad.png|80x60px|center|Jolly Snow Squad]]
+|Jolly Snow Squad
+|Unlock the [[garden]]
+|{{$|260}}
+|-
+|[[File:Decorations Frosty Footpath.png|80x60px|center|Frosty Footpath]]
+|Frosty Footpath
+|Unlock the [[garden]]
+|{{$|275}}
+|-
+|[[File:Decorations Merry Meadow Trees.png|80x60px|center|Merry Meadow Trees]]
+|Merry Meadow Trees
+|Unlock the [[garden]]
+|{{$|340}}
+|-
+|[[File:Decorations Gingerbread Fence.png|80x60px|center|Gingerbread Fence]]
+|Gingerbread Fence
+|Unlock the [[garden]]
+|{{$|460}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Winter Festival 2023 Jingles in Pizzeria.png|[[Jingles]] visiting your pizzeria once again
+Winter Festival 2023 Kimmy Slice in Pizzeria.png|[[Kimmy Slice]] looking forward to meet the animal friends
+Winter Festival 2023 Albert in Pizzeria.png|[[Albert]] the singing seal's first visit in your pizzeria
+Winter Festival 2023 Capybaras in Pizzeria.png|The [[Mama and Little Capy|Capy family]]'s first visit in your pizzeria
+Winter Festival 2023 Felix in Pizzeria.png|[[Felix]] the Arctic fox's first visit in your pizzeria
+Winter Festival 2023 Gull Bros in Pizzeria.png|The [[Gull Brothers]]' first visit in your pizzeria
+Winter Festival 2023 Holly in Pizzeria.png|[[Holly]] the snowy owl's first visit in your pizzeria
+Winter Festival 2023 Pippin in Pizzeria.png|[[Pippin]] the penguin's first visit in your pizzeria
+Winter Festival 2023 Winston in Pizzeria.png|[[Winston]] the reindeer's first visit in your pizzeria
+Winter Festival 2023 Animals goodbye.png|Jingles and the other animal friends about to leave Pizza City
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Winter Festival 2023 intro.png|The event's introduction
+Winter Festival 2023 game start screen.png|The game's start screen during the event's period
+Winter Festival 2023 Decos promo.png|Promotion for Christmas- and Winter-themed decorations
+Winter Festival 2023 ui uncompleted.png
+Winter Festival 2023 Story app.png|The event on the [[Story app]]
+Winter Festival 2023 Personal rankings.png|The interface for giving Hearts to the animals (personal ranking)
+Winter Festival 2023 Global rankings.png|Global Heart rankings for the animals
+Winter Festival 2023 Jingles' challenge.png|Jingles giving you a challenge
+Winter Festival 2023 Challenge complete.png|Completing a challenge
+Winter Festival 2023 Challenge fail.png|Failing a challenge
+Winter Festival 2023 Winter besties Albert.png|Reaching max hearts with Albert
+Winter Festival 2023 Albert gift.png|Albert giving you a gift after reaching max hearts with him
+Winter Festival 2023 ending.png|The event's ending
+Winter Festival 2023 final gift.jpg|Final event gift based on players' votes (available in version 5.4.0)
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Winter Festival 2023 costumed customer.png|A mother and a baby wearing Christmas hats
+Winter Festival 2023 pizzeria.png|The outside of your pizzeria (through the window) during the event
+Winter Festival 2023 garden.png|Your [[garden]] during the event
+</gallery>
+
+== Notes ==
+<references group="note" />
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2023 events]]
+[[Category:Christmas]]

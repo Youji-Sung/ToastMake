@@ -1,0 +1,27 @@
+TITLE: Pesto Sauce
+TS: 2025-04-05T19:04:32Z
+{{stub}}
+{{Ingredient
+| title = Pesto Sauce
+| image = Pesto Sauce.png
+| name = Pesto Sauce
+| other_names = *Green sauce
+| type = Sauce
+| unlocked = [[Chapter 2]]
+| cost_to_unlock = {{$|100}}
+| value = {{$|1.00}}/pizza
+| cost = {{$|0.60}}/pizza
+| previous = [[Wheat Dough]]
+| next = [[Bacon]]
+}}
+'''Pesto Sauce''', or simply '''Pesto''', is an [[ingredient]] that was introduced during the [[Seeds and Sauces]] [[event]] and later made available to all players in [[Chapter 2]].
+
+== Acquisition ==
+Pesto becomes available for {{$|100}} on Night 28, one day after meeting the [[Stewards of Sacred Ingredients]].
+
+{{Navbox ingredients}}
+
+[[Category:Sauces]]
+[[Category:Green ingredients]]
+[[Category:Chapter 2 ingredients]]
+[[fr:Sauce pesto]]

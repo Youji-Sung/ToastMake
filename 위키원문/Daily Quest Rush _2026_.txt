@@ -1,0 +1,70 @@
+TITLE: Daily Quest Rush (2026)
+TS: 2026-06-17T18:58:45Z
+'''Daily Quest Rush''' was an [[Events|event]] available from January 13 until January 26, 2026 and June 16 until June 29, 2026 . It was available in version 5.43.0<ref>[https://x.com/goodpizzagame/status/2009295127773163572?s=20 Event announcement (x, formerly Twitter)]</ref> and 5.51.2 for iOS/Android.
+
+== Event activities ==
+Each real life day at 12am local time, the game will give three extra daily quests in addition to the default [[Quest app|quests]] for the player to complete in order to earn extra pizza funds ({{$}}).
+{| class="article-table"
+!Image
+!Description
+!Reward
+|-
+|[[File:Quest Login to Game.png|center|60x60px]]
+|Login to the game
+|{{$|50}}
+|-
+|[[File:Quest Keep Customer Happy.png|center|60x60px]]
+|Keep 16 orders above 50 percent happiness
+|{{$|50}}
+|-
+|[[File:Quest Make Perfect Pizza.png|center|60x60px]]
+|Make 20 perfect pizzas. 
+|{{$|50}}
+|-
+|[[File:Quest Serve Pizza.png|center|60x60px]]
+|Serve 40 pizzas
+|{{$|50}}
+|-
+|[[File:Quest Don't Ask What.png|center|60x60px]]
+|Do not ask "What?" for 3 game days
+|{{$|50}}
+|-
+|[[File:Quest Use Oven Booster.png|center|60x60px]]
+|Use oven booster 6 times
+|{{$|50}}
+|-
+|[[File:Quest Serve Customers.png|center|63x63px]]
+|Serve 25 customers
+|{{$|50}}
+|-
+|[[File:Quest ZaZoom Delivery.png|center|63x63px]]
+|Make 20 ZaZoom deliveries
+|{{$|50}}
+|-
+|[[File:Quest ZaZoom Delivery.png|center|63x63px]]
+|Make 50 ZaZoom deliveries
+|{{$|50}}
+|-
+|[[File:Quest Make Profit One Day.png|center|60x60px]]
+|Make a 50 Pizza Fund profit for 3 game days
+|{{$|50}}
+|-
+|[[File:Quest Do Not Throw Pizza.png|center|60x60px]]
+|Do not throw away pizzas for 3 game days
+|{{$|50}}
+|-
+|[[File:Quest No Refunds One Day.png|center|60x60px]]
+|Finish 3 game days without refund
+|{{$|50}}
+|}
+
+== Gallery ==
+<gallery spacing="small">
+File:Daily Quest Rush 2026 intro.png|Event intro
+File:Daily Quest Rush 2026 quest screen.png|Additional quests 
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Events]]

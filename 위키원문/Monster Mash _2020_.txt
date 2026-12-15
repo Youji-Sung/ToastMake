@@ -1,0 +1,153 @@
+TITLE: Monster Mash (2020)
+TS: 2025-10-10T23:55:22Z
+{{Quote|[[Dracula]] has summoned you to his castle to make  pizzas for his freaky friends. Will you be able to tame their monstrous appetites and make this the most shockingly satisfying Halloween ever?}}
+'''Monster Mash''' was the name for the 2020 [[Halloween]] [[event]]. It was available through the [[Story app]] from October 26, 2020<ref name="promo">[https://twitter.com/goodpizzagame/status/1319079725357125632?s=20 Monster Mash 2020 promotion (Twitter)]</ref> until November 7, 2020.<ref name="end-date">[https://twitter.com/goodpizzagame/status/1324150235044614145?s=20 Monster Mash 2020 ending notice (Twitter)]</ref>
+
+The event was released in Version 3.5.0.<ref name="promo" />
+
+== Plot ==
+After smelling the delicious aroma of freshly baked pizzas from your restaurant, Dracula stopped by and invited you to his castle to make pizzas for him and his friends.
+
+== Gameplay ==
+At the end of each in-game day, you were whisked away to [[Dracula's Castle]] where you made orders for [[Dracula]]'s friends. While the event was active, each game day ended at 8:00 PM.
+
+Each night, you were tasked with serving two Halloween customers. The event was accessible for 10 nights, and you could play 2 nights maximum per real-life day. If all four Halloween customers were given the correct orders, you were rewarded {{$|30|CC}}, which could be used toward [[decorations]]. At the end of the event, you were rewarded with the '''Nightmare Box''' pizza box.
+
+== List of orders ==
+{{Main|List of orders#Halloween Event 2020-2021}}
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Otiose Ghost.png|80x60px|center|Otiose Ghost]]
+|Otiose Ghost
+|
+|{{$|150}}
+|-
+|[[File:Decorations Skeleton Open.png|80x60px|center|Skeleton Open]]
+|Skeleton Open
+|
+|{{$|250}}
+|-
+|[[File:Decorations Gothic Table.png|80x60px|center|Gothic]]
+|Gothic
+|
+|{{$|120}}
+|-
+|[[File:Decorations Table Pumpkins.png|80x60px|center|Table Pumpkins]]
+|Table Pumpkins
+|
+|{{$|50}}
+|-
+|[[File:Decorations Gothic Candles.png|80x60px|center|Gothic Candles]]
+|Gothic Candles
+|
+|{{$|25|PC}}
+|-
+|[[File:Decorations Dark Frame.png|80x60px|center|Dark Frame]]
+|Dark Frame
+|
+|{{$|25}}
+|-
+|[[File:Decorations Hanging Bats.png|80x60px|center|Hanging Bats]]
+|Hanging Bats
+|
+|{{$|50}}
+|-
+|[[File:Decorations Library.png|80x60px|center|Library]]
+|Library
+|
+|{{$|1,031}}
+|-
+|[[File:Decorations Gothic Chandelier.png|80x60px|center|Gothic Chandelier]]
+|Gothic Chandelier
+|
+|{{$|120|PC}}
+|-
+|[[File:Decorations Dia de los Muertos Poster.png|80x60px|center|Dia de los Muertos Poster]]
+|Dia de los Muertos Poster
+|
+|{{$|30}}
+|-
+|[[File:Decorations Wall Photos.png|80x60px|center|Wall Photos]]
+|Wall Photos
+|
+|{{$|120|PC}}
+|-
+|[[File:Decorations Halloween Stripes.png|80x60px|center|Halloween Stripes]]
+|Halloween Stripes
+|
+|{{$|50}}
+|-
+|[[File:Decorations Gothic Walls.png|80x60px|center|Gothic Walls]]
+|Gothic Walls
+|
+|{{$|70}}
+|-
+|[[File:Decorations Gothic Checkers.png|80x60px|center|Gothic Checkers]]
+|Gothic Checkers
+|
+|{{$|50}}
+|-
+|[[File:Decorations Halloween Stickers.png|80x60px|center|Halloween Stickers]]
+|Halloween Stickers
+|
+|{{$|100|CC}}
+|-
+|[[File:Decorations Neon Brain.png|80x60px|center|Neon Brain]]
+|Neon Brain
+|
+|{{$|80|CC}}
+|-
+|[[File:Decorations Pumpkin Pot.png|80x60px|center|Pumpkin Pot]]
+|Pumpkin Pot
+|
+|{{$|140|CC}}
+|-
+|[[File:Decorations Vintage Register.png|80x60px|center|Vintage Register]]
+|Vintage Register
+|
+|{{$|180|CC}}
+|-
+|[[File:Decorations Eye Pad.png|80x60px|center|Eye Pad]]
+|Eye Pad
+|
+|US$0.99
+|-
+|[[File:Decorations Mysterious Cat Clock.png|80x60px|center|Mysterious Cat Clock]]
+|Mysterious Cat Clock
+|
+|US$0.99
+|-
+|[[File:Decorations Lazy Bone Bud.png|80x60px|center|Lazy Bone Bud]]
+|Lazy Bone Bud
+|
+|US$0.99
+|-
+|[[File:Decorations Nightmare Box.png|80x60px|center|Nightmare Box]]
+|Nightmare Box
+|Complete the event
+|Free
+|}
+</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+Monster Mash 2020 decor.jpg|Event announcement
+Monster Mash 2020 reward.jpg|"Nightmare Box" reward
+Monster Mash 2020 Dracula start.jpg|[[Dracula]] asks you to make pizzas for him and his friends
+Monster Mash 2020 Dracula end.jpg|[[Dracula]]'s dialogue if you bought all the event decorations
+</gallery>
+
+== References ==
+<references />
+
+[[Category:Events]]
+[[Category:Halloween]]
+[[Category:2020 events]]

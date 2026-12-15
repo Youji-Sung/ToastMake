@@ -1,0 +1,57 @@
+TITLE: Jack McIntyre
+TS: 2025-07-04T19:19:01Z
+{{Stub}}
+{{About|the food critic who first appears in [[Chapter 1]]|the food critic from [[Pizza Pass - Season 1]]|Garland}}
+{{Character
+| title = Jack McIntyre
+| image = Character Profile Jack McIntyre.png
+| caption =
+| nicknames =
+| species = Human
+| age =
+| gender = Male
+| relationships =
+| likes =
+| dislikes =
+| affiliation = [[Pizza News Network]]
+| occupation = Food critic
+| allies =
+| enemies =
+| appearances = * [[Chapter 1]]
+* [[Mother's Day Event]]
+* [[Pizza Pass - Season 2]]
+*[[Bonfyre Fest (2025)]]
+}}
+{{Quote|Hi there, I'm Jack McIntyre from [[Pizza News Network|PNN]].}}
+'''Jack McIntyre''' is a [[:Category:Characters|character]] that first appears in [[Chapter 1]]. He also made a brief appearance in the [[Mother's Day Event (2020)|2020]] and [[Mother's Day Event (2021)|2021 Mother's Day]] [[event]]s. He works as a food critic for [[Pizza News Network]] (PNN).
+
+== Appearance ==
+McIntyre has short dark hair, a long face, large ears, and a large nose. He wears a dark suit jacket with gold buttons over a white collared shirt and a red tie.
+
+== Personality ==
+
+== Plot ==
+=== [[Chapter 1]] ===
+In Chapter 1, McIntyre visits your pizzeria twice to try the pizza. The day following his visit, he will show up for a segment on PNN and rate your pizza on a scale from 1 to 5.
+
+=== [[Mother's Day Event]] ===
+During the Mother's Day Event, you had the option of purchasing a PNN segment for [[Alicante]] in an attempt to reunite him with [[Valentina|his estranged mother]]. McIntyre thought you did a very kind thing for your friend and came to the pizzeria in person just to shake your hand.
+
+=== [[Pizza Pass - Season 2]] ===
+{{Main|Pizza Pass - Season 2}}
+McIntyre visited every pizzeria, whose owner and mascot compete in the Pizzarama, including yours. He ordered a pizza with [[duck]] on it to see how it tastes.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Character Jack McIntyre critic.jpg|McIntyre visits your shop to critique the pizza.
+Character Jack McIntyre Mother's Day.jpg|McIntyre greets you during the [[Mother's Day Event]].
+Pizza Pass S2 Jack McIntyre in pizzeria.png|McIntyre visits your pizzeria before ordering a [[Duck]] pizza from you.
+</gallery>
+
+== Trivia ==
+* McIntyre's name was not revealed in the game until the Mother's Day Event.
+[[Category:Chapter 1 characters]]
+[[Category:Event characters]]

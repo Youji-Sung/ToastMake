@@ -1,0 +1,375 @@
+TITLE: Little Ovenists Event (2026)
+TS: 2026-11-21T00:57:49Z
+The '''Little Ovenists Event''' is an [[event]] available from June 1 (12:00 AM, local time) until June 14, 2026 (11:59 PM, local time). It is available in version 5.51.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1tddh8v/little_ovenists_wonderland_kitchen_drops_525/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Event announcement (Reddit)]</ref>
+
+== Event activities ==
+
+=== Event quests ===
+{| class="article-table"
+!Level
+!Obtain 30 Candy
+!Use 4 Oven Boosts
+!Finish 4 Quests
+|-
+|1
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|2
+|{{$|30}}
+|{{$|30}}
+|{{$|30}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|5
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Sunlight Window.png}} '''Sunlight Window'''
+|-
+|6
+|{{$|5|OT}}
+|{{$|5|OT}}
+|{{$|5|OT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|75}}
+|{{$|75}}
+|{{$|75}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+| colspan="3" style="text-align:center;" |{{Icon|Decorations Looking Glass Case.png}} '''Looking Glass Case'''
+|}
+
+=== Scavenger hunt ===
+You can visit [[Doughland Park]], where you will need to find a certain number of {{$||CD}} with a specific pattern in each level.
+
+Every real-life day, you receive 3 free entries to Doughland Park; if all 3 entries are used up, you can either watch an ad for the next two times or pay a number of gems to play again. The cost of gems doubles with each try. There is a limit of {{$|50|CD}} that can be collected on one single real-life day.
+
+There are 3 different difficulties; easy (find {{$|5|CD}} in 25 seconds), medium (find {{$|8|CD}} in 25 seconds), and hard (find {{$|10|CD}} in 25 seconds). Medium and Hard levels will have additional challenges and distractions (e.g. reduced time).  The candy positions and challenges are randomly generated and therefore will differ for players.
+
+If you fail, you can either watch an ad or pay a gem for extra time or leave and come back to Doughland Park. Regardless of your victory, the candy that you manage to find will get counted on the daily {{$||CD}} count.
+
+== List of orders ==
+{{Main|List of orders#Little Ovenists Event (2026)}}
+
+== Decorations ==
+{{Main|Decorations}}
+
+=== New items ===
+
+==== Kitchen decor ====
+{{Main|Decorations#Kitchen items|Decorations/Events}}
+These items were available one week prior to the main event from May 25–June 14, 2026.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Wonderland_Pizza Board.png|center|60x60px|Wonderland Pizza Board]]
+|Wonderland Pizza Board
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Wonderland_Prep_Table.png|center|60x60px|Wonderland Prep Table]]
+|Wonderland Prep Table
+|
+|{{$|1000|}}
+|-
+|[[File:Decorations_Wonderland_Cutting_Table.png|center|60x60px|Wonderland Cutting Table]]
+|Wonderland Cutting Table
+|
+|{{$|1500|}}
+|-
+|[[File:Decorations_Wonderland_Boxing_Table.png|center|60x60px|Wonderland Boxing Table]]
+|Wonderland Boxing Table
+|
+|{{$|1500|}}
+|-
+|[[File:Decorations_Wonderland_Dough_Bin.png|center|60x60px|Wonderland Dough Bin]]
+|Wonderland Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Wonderland_Topping_Bin.png|center|60x60px|Wonderland Topping Bin]]
+|Wonderland Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Wonderland_Ladle.png|center|60x60px|Wonderland Ladle]]
+|Wonderland Ladle
+|
+|{{$|2000|}}
+|-
+|[[File:Decorations_Wonderland_Pizza_Cutter.png|center|60x60px|Wonderland Pizza Cutter]]
+|Wonderland Pizza Cutter
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Wonderland_Oven.png|center|60x60px|Wonderland Oven]]
+|Wonderland Oven
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations_Wonderland_Warmer.png|center|60x60px|Wonderland Warmer]]
+|Wonderland Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|50|PG}}
+|-
+|[[File:Decorations_Wonderland_Garbage_Can.png|center|60x60px|Wonderland Garbage Can]]
+|Wonderland Garbage Can
+|
+|{{$|1200|}}
+|-
+|[[File:Decorations_Peculiar Culinary Set.png|center|60x60px|Peculiar Culinary Set]]
+|Peculiar Culinary Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Curioser Topping Skins.png|center|80x80px|Curioser Topping Skins]]
+|Curioser Topping Skins
+|In-app purchase
+|US$3.99
+|}
+
+==== Interior ====
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Cost
+|-
+|[[File:Decorations Rose Vine Wall.png|80x60px|center|Rose Vine Wall]]
+|Rose Vine Wall
+|
+|{{$|720}}
+|-
+|[[File:Decorations Looking Glass Case.png|80x60px|center|Looking Glass Case]]
+|Looking Glass Case
+|
+* Find 300 candies
+* Use Oven Boost 40 times
+* Complete 40 daily [[Quest app|quests]]
+|Free
+|-
+|[[File:Decorations Sunlight Window.png|80x60px|center|Sunlight Window]]
+|Sunlight Window
+|
+* Find 150 candies
+* Use Oven Boost 20 times
+* Complete 20 daily [[Quest app|quests]]
+|Free
+|-
+|[[File:Decorations Tea Party Cups.png|80x60px|center|Tea Party Cups]]
+|Tea Party Cups
+|
+|{{$|9|PG}}
+|-
+|[[File:Decorations Late Rabbit Tip Jar.png|80x60px|center|Late Rabbit Tip Jar]]
+|Late Rabbit Tip Jar
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Wooden Staircase.png|80x60px|center|Wooden Staircase]]
+|Wooden Staircase
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Toadstool Pot.png|80x60px|center|Toadstool Pot]]
+|Toadstool Pot
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Enchanted Petal Lights.png|80x60px|center|Enchanted Petal Lights]]
+|Enchanted Petal Lights
+|
+|{{$|24|PG}}
+|-
+|[[File:Decorations Knight Of Spades.png|80x60px|center|Knight Of Spades]]
+|Knight Of Spades
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Half Painted Tree.png|80x60px|center|Half Painted Tree]]
+|Half Painted Tree
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Curious Little Garden.png|80x60px|center|Curious Little Garden]]
+|Curious Little Garden
+|
+|{{$|550}}
+|-
+|[[File:Decorations Door To Wonderland.png|80x60px|center|Door To Wonderland]]
+|Door To Wonderland
+|
+|{{$|620}}
+|-
+|[[File:Decorations Tea Table Set.png|80x60px|center|Tea Table Set]]
+|Tea Table Set
+|
+|{{$|1200}}
+|-
+|[[File:Decorations Enchanted Forest Counter.png|80x60px|center|Enchanted Forest Counter]]
+|Enchanted Forest Counter
+|
+|{{$|1300}}
+|-
+|[[File:Decorations Fungi Forest Frame.png|80x60px|center|Fungi Forest Frame]]
+|Fungi Forest Frame
+|
+|{{$|1450}}
+|-
+|[[File:Decorations Top Hat Rabbit Register.png|80x60px|center|Top Hat Rabbit Register]]
+|Top Hat Rabbit Register
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Tea Party Pour.png|80x60px|center|Tea Party Pour]]
+|Tea Party Pour
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Whimsical Party Set.png|center|87x87px|Whimsical Party Set]]
+|Whimsical Party Set
+|In-app purchase
+|US$5.99
+|}
+
+==== Exterior ====
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+!Cost
+|-
+|[[File:Decorations Mouse Tea Pot.png|80x60px|center|Mouse Tea Pot]]
+|Mouse Tea Pot
+|{{$|8|PG}}
+|-
+|[[File:Decorations Blushing Flower Lamp.png|80x60px|center|Blushing Flower Lamp]]
+|Blushing Flower Lamp
+|{{$|45|PG}}
+|-
+|[[File:Decorations Checkered Mat.png|80x60px|center|Checkered Mat]]
+|Checkered Mat
+|{{$|600}}
+|-
+|[[File:Decorations Storybook Swing.png|80x60px|center|Storybook Swing]]
+|Storybook Swing
+|{{$|1920}}
+|-
+|[[File:Decorations Rose Garden Fence.png|80x60px|center|Rose Garden Fence]]
+|Rose Garden Fence
+|{{$|2700}}
+|-
+|}
+
+==== Garden ====
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+!Information
+!Cost
+|-
+|[[File:Decorations Red Queen's Throne.png|80x60px|center|Red Queen's Throne]]
+|Red Queen's Throne
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Heart Rose Trees.png|80x60px|center|Heart Rose Trees]]
+|Heart Rose Trees
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Daydream Rug.png|80x60px|center|Daydream Rug]]
+|Daydream Rug
+|
+|{{$|500}}
+|-
+|[[File:Decorations Wonderland Pathway.png|80x60px|center|Wonderland Pathway]]
+|Wonderland Pathway
+|
+|{{$|550}}
+|-
+|[[File:Decorations Enchanted Garden Flowers.png|80x60px|center|Enchanted Garden Flowers]]
+|Enchanted Garden Flowers
+|
+|{{$|550}}
+|-
+|[[File:Decorations Suited Edging.png|80x60px|center|Suited Edging]]
+|Suited Edging
+|
+|{{$|580}}
+|-
+|[[File:Decorations Checkered Card Deck.png|80x60px|center|Checkered Card Deck]]
+|Checkered Card Deck
+|
+|{{$|810}}
+|-
+|[[File:Decorations Royal Rose Fence.png|80x60px|center|Royal Rose Fence]]
+|Royal Rose Fence
+|
+|{{$|1210}}
+|-
+|[[File:Decorations Enchanted Garden Door.png|80x60px|center|Enchanted Garden Door]]
+|Enchanted Garden Door
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Royal Trumpet Bunny.png|80x60px|center|Royal Trumpet Bunny]]
+|Royal Trumpet Bunny
+|In-app purchase
+|US$1.99
+|-
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+=== Story ===
+<gallery spacing="small">
+File:Little Ovenists Event 2026 Jasmine.png|[[Jasmine]] greeting you
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+File:Little Ovenists Event 2026 game start screen.png|Event UI (uncompleted)
+File:Little Ovenists Event 2026 UI1.png|Event UI (uncompleted)
+File:Little Ovenists Event 2026 Difficulty.png|Difficulty selection of the Candy Hunt mode
+File:Little Ovenists Event 2025 Doughland Park Candy Hunt.png|Candy Hunt mode interface
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+File:Little Ovenists Event 2026 Wonderland Kitchen promo.png|Announcement for the Wonderland kitchen item drop
+File:Little Ovenists Event 2026 promo.png|Announcement for the event
+File:Little Ovenists Event 2026 Intro.png|Event intro
+File:Little Ovenists Event 2026 Ending.png|Event's ending
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:2026 events]]
+[[Category:Children's Day]]

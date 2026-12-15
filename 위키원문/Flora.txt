@@ -1,0 +1,80 @@
+TITLE: Flora
+TS: 2026-03-16T19:04:36Z
+{{Stub}}
+{{Needs image}}
+{{Character
+| title = Flora
+| image = Character Profile Flora.png
+| caption =
+| nicknames =
+| species = Human
+| gender = Female
+| relationships = * [[Bruce]] (father)
+* [[Jasmine]] (younger sister)
+* [[Donny]] (father-in-law)
+* [[Anne]] (mother-in-law)
+* [[Kevin]] (husband)
+| affiliation = [[Wheatfield Elementary School]]
+| occupation = Science Teacher
+| allies =
+| enemies =
+| appearances = * [[:Category:Valentine's Day|Valentine's Day]]
+* [[Pizza City Festival (2026)]]
+* [[Mother's Day Event (2022)]] (mentioned)
+* [[Floral Appreciation (2024)]] (mentioned only in [[Pizza News Network|PNN]] [[Pizza News Network/Broadcasts|broadcast]])
+* [[Little Ovenists Event (2025)]] (mentioned)
+}}
+{{Quote|My usual please!}}
+'''Flora''' is a [[:Category:Event characters|character]] who first appeared in the [[Valentine's Day (2020)|2020 Valentine's Day Event]]. She appeared again in the rerelease of the same event in [[Valentine's Day Event (2021)|2021]] and [[Valentine's Day Event (2022)|its sequel]] in 2022. As of the [[Valentine's Day Event (2024)|2024 Valentine's Day event]], she is [[Kevin]]'s wife.
+
+== Appearance ==
+Flora has a fair skin tone with dark-colored hair. She wears a pink blouse with butterfly sleeves, purple belt, and a white skirt. Her necklace has a purple pendant of her favorite flower, the pansy.
+
+== Personality ==
+
+== History ==
+Flora visited Kevin's plant nursery every week to buy pansies, which is where they first met.
+
+== Plot ==
+=== Valentine's Day Event (2020–2021) ===
+{{Main|Valentine's Day Event (2020)|Valentine's Day Event (2021)}}
+During the event, Flora visited your pizzeria to order a pepperoni pizza, mentioning it is the only kind she orders. Her orders for her next few visits were slightly different than normal, and she eventually realized there was a secret admirer behind it all. To test them, she made her own pizza riddle for them to figure out.
+
+After receiving the correct pizza for her riddle, she agreed to go on a date with her secret admirer, Kevin. Later, the new couple showed up to the pizzeria and thanked you for your help.
+
+=== Valentine's Day Event (2022) ===
+{{Main|Valentine's Day Event (2022)}}
+In the event, Flora visited the pizzeria and ordered a pizza for her and Kevin to share. Unbeknown to her, Flora's boyfriend, Kevin, had set the whole thing up in hopes of finding out if Flora was ready to take the next step in their relationship.
+
+On Valentine's Day, Flora came to the restaurant to find it beautifully decorated. Kevin gave her a pizza box with her favorite pepperoni pizza inside and a ring in the middle, and asked Flora to marry him. She said yes, and the happy couple thanked you for your help.
+
+=== Mother's Day Event (2022) ===
+{{Main|Mother's Day Event (2022)}}
+While offering the three rare flowers to you, Kevin mentioned that Flora had become his fiancée.
+
+=== Valentine's Day Event (2024) ===
+{{Main|Valentine's Day Event (2024)}}
+
+=== Mother's Day Event (2024) ===
+{{Main|Floral Appreciation (2024)}}
+On [[Pizza News Network|PNN]], Flora is reported to be on a special honeymoon with her husband Kevin.
+
+===Little Ovenists Event (2025)===
+{{Main|Little Ovenists Event (2025)}}
+She is mentioned by her sister, Jasmine, who said Flora was supposed to help chaperone the field trip to [[Doughland Park]] but was busy helping her students with a science fair.
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Flora and Bruce Father's Day.png|Flora with her father [[Bruce]] on the Father's Day special
+</gallery>
+
+== Trivia ==
+* Flora's favorite pizza is pepperoni pizza.
+* Pansies are her favorite flower.
+* Her favorite lunch spot is your pizzeria.
+* It was revealed during the [[10th Year Anniversary|10th Year Anniversary Event]] that Flora teaches science at Wheatfield Elementary.
+
+[[Category:Event characters]]

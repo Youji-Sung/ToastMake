@@ -1,0 +1,21 @@
+TITLE: Kaia
+TS: 2026-09-02T00:20:51Z
+{{Stub}}
+{{Character
+|title=Kaia
+|image=Character Profile Kaia OnO.png|Oven & Orcs
+|species=human
+|gender=female
+|appearances=
+* [[Oven and Orcs (2026)]]
+}}
+
+'''Kaia''' is a special character who first appears as a guild member in the Oven & Orcs event. 
+
+== Appearance ==
+Kaia has dark brown skin and long blonde hair that is braided down her right side. She wears a ruffled green one-shoulder cropped tank top and a large blue necklace and a tan skirt.
+
+== Plot ==
+=== [[Oven and Orcs (2026)]] ===
+Kaia joins you as a guild member posing as a Monk to complete quests.
+[[Category:Event characters]]

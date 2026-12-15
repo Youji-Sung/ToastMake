@@ -1,0 +1,44 @@
+TITLE: Lacey
+TS: 2026-08-12T10:38:07Z
+{{Stub}}
+{{Character
+| title = Lacey
+| image = <gallery>
+Character Profile Lacey.png|Default
+Character Profile Lacey Children's Day.png|Children's Day
+Character Profile Lacey Halloween.png|Halloween
+</gallery>
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Female
+| relationships = * [[Paul]] (father){{Ref|Artbook|63}}
+* Unnamed mother
+| likes = * Pizza
+* [[Sliced Tomato]]
+* [[Jalapeno]]
+| affiliation = [[Wheatfield Elementary School]]
+| occupation = Student
+| appearances =
+* [[Chapter 1]]
+* [[:Category:Halloween|Halloween events]]
+* Little Ovenists Event ([[Little Ovenists Event (2025)|2025]], [[Little Ovenists Event (2026)|2026]])
+}}
+'''Lacey''' is a [[:Category:Characters|character]] that appears in [[Chapter 1]] and randomly in [[:Category:Halloween|Halloween]] and Father's Day events.
+
+== Appearance ==
+Lacey has red hair tied in a pony tail and wears a teal shirt. From version 5.51.0, she was always seen holding a {{$|5}} bill in her left hand. As of version 5.55.0, she no longer seen with money in her hand.
+
+== Personality ==
+Lacey is very talkative unless she is eating pizza. 
+
+== Gallery ==
+<gallery>
+File:Lacey and Paul Father's Day.png|Lacey and her father on Father's Day
+</gallery>
+
+== Trivia ==
+* Her name and her father was revealed in a special 2024 Father's Day update that was released during [[Pizza Pass - Season 2]].
+
+==References==
+<references/>

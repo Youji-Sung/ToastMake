@@ -1,0 +1,42 @@
+TITLE: Charlotte Pie
+TS: 2025-09-21T09:53:15Z
+{{stub}}
+{{Character
+| title = Charlotte Pie
+| image = Character Profile Charlotte Pie.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Female
+| relationships =
+| likes =
+| dislikes =
+| affiliation = Apple Acres
+| occupation = Orchardist
+| allies =
+| enemies = 
+| appearances = [[Pizza Pass - Season 4]]
+| height = }}
+'''Charlotte Pie''' is an [[event]] [[:Category:Characters|character]] who first appeared in [[Pizza Pass - Season 4]]. She runs Apple Acres, an apple orchard on the other side of town.
+
+== Appearance ==
+Charlotte is a woman of average height with light skin tone. She has large eyes, a small nose, and rosy cheeks. She has a light green hair with bangs and long braids, extending to her waist. She wears a long dress, which has a red top half and white bottom half, frilly green and white collar, no sleeves, and a green skirt. After giving you Apples, she is always seen carrying a basket full of apples.
+
+== Plot ==
+=== Pizza Pass - Season 4 ===
+On the first night of the event, Charlotte told you that she would share some of her Apples, only to forget them. She then brought them the next day and the following day. Afterwards, she would occasionally give you some Apples until the event ends. Once you unlock the topping, she visited your pizzeria and gave you another 100 Apples. When the event ended, she gave you a last drop of 100 Apples, as things are slowing down at her orchard, and added you on [[BakedIn app|BakedIn]]. Whenever you conversed with her, you were given the option to be rude to her.
+
+== Gallery ==
+<gallery>
+File:Pizza Pass S4 Charlotte introduces herself.png|Charlotte Pie introducing herself
+File:Charlotte Magic apple.png|Charlotte mentioning an old lady offering her a magic apple
+File:Charlotte Shop.png|The inside of Charlotte's shop on BakedIn.
+</gallery>
+
+== Trivia ==
+*In one of your meetings with her, Charlotte mentions about encountering an old lady who insisted on giving her a magic apple. It is a reference to what happened in the fairy tale ''Snow White'', where the titular character was offered an apple by the story's villain, disguised as an old woman.<ref>[https://en.wikipedia.org/wiki/Snow_White ''Snow White'' (Wikipedia)]</ref>
+
+== References ==
+<references/>
+[[Category:Event characters]]

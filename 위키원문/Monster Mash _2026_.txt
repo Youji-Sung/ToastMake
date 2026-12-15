@@ -1,0 +1,696 @@
+TITLE: Monster Mash (2026)
+TS: 2026-11-21T00:58:25Z
+'''Monster Mash''' is the name of the 2026 Halloween [[event]] available from October 15 (12:00 AM, local time) until October 31, 2026 (11:59 PM, local time). It is available in version 5.39.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/s/WZUzK7n6Vn Event announcement (Reddit)]</ref>
+
+== Plot ==
+
+=== Plot summary ===
+[[Dracula]] is hosting his annual Monster Mash party at Castle Dracula with his monster friends and asks the Ovenist for help to make pizzas and keep his guests entertained. This year, the meat toppings are being catered by Mr. Todd's meats, [[Sweeney Todd]]'s company. In addition, he offered complimentary haircuts for all guests during the party. 
+
+However, during the party, many guests claim they have lost their possessions after the haircut. These guests include [[Van Helsing]], Dracula, [[Sir Harry Wolfhard]], and new guest, [[Maria|La Llorona]] (the Weeping Woman) Maria. You and Van Helsing suspect it is Sweeney Todd so you execute a plan to try and catch him. You ask [[Dr. Miguel McPizza|Dr. Miguel]] to request a haircut from Sweeney Todd while Dracula waits in disguise to catch him in the act, however Dracula scared Sweeney Todd too early and failed to catch him stealing.
+
+Another plan was made, this time with [[Oliver Gaden]], who was punished for [[Monster Mash (2025)|last year's]] ghost prank and forced to be a server for this year's party. He requests a haircut from Sweeney Todd. The moment he was about to steal something from Oliver's backpack, Van Helsing appears and catches him in the act, a few sheets of math homework in his hand. Sweeney Todd confesses his crime and returns all the items back to their owners. He reveals that he stole the items so he could give them to his daughter as a gift, but agrees with the guests that a gift should be from the heart. In the end, decides to gift her a topiary animal and a Fruity Pig pizza to share with his daughter. He gifts you a hairstyle as a token of gratitude. 
+
+=== Pizza News Network Broadcasts ===
+{{Main|Pizza News Network/Broadcasts}}
+
+== Gameplay ==
+=== Spooky Points ===
+{{$||SP}} Spooky Points function the same as {{$||HY}} Hype from [[Bonfyre Fest (2024)|Bonfyre Fest]]. They can be used to earn Spooky Rewards. Serve perfect pizzas to gain {{$||SP}}.
+
+To gain bonus {{$||SP}}:
+
+* Make perfect pizzas by placing all required toppings correctly.
+* Serve the correct pizza with customer happiness at 70% or higher.
+* Catch the ghosts in the kitchen (Each are worth {{$|20|SP}})
+
+{{$||SP}} Decrease as customers wait for their pizzas.
+
+If you run out of {{$||SP}}, the level ends and you'll need to spend more {{$||EE}} to retry.
+
+=== Boosters ===
+You can use boosters to help you in a level. There are four different boosters
+
+You can earn a booster by watching an advertisement or three by paying {{$|5|PG}}, except for the Autobuddy Helper boost, where you can only get with gems (one for {{$|4|PG}}, three for {{$|8|PG}}). Each boost only works in a level. Winning or losing the level will cause them to expire and you have to use or get more. '''Boosters will expire after event ends.'''
+
+{| class="article-table"
+!Image
+!Booster Name
+!Description
+|-
+|[[File:Booster Candy.png|center|80x60px|Candy Booster]]
+|Candy
+|Gain an additional {{$|50|SP}} per order.
+|-
+|[[File:Booster Magic Wand.png|center|80x60px|Magic Wand Booster]]
+|Magic Wand
+|Increase each customer's happiness  by 25%.
+|-
+|[[File:Booster Oven Accelerator.png|center|80x60px|Oven Accelerator Booster]]
+|Oven Accelerator
+|Grants faster oven speed for the level.
+|-
+|[[File:Booster Autobuddy Helper.png|center|80x60px|Autobuddy Helper Booster]]
+|Autobuddy Helper
+|Provides all autobuddies needed for the level.
+|}
+
+=== Castle Levels ===
+Each level requires a certain amount of {{$||EE}} Energy Elixir to start. {{$|1|EE}} is gained every 30 minutes, with a maximum of 50. Additional {{$||EE}} can be gained by spending {{$||PG}} Pizza Gems or watching ads.
+
+Each level has 3 missions to complete which will earn you up to three stars({{Icon|Star.png}}) that can be used to claim rewards from the Star Reward section. The missions are shown in the dialog box before you start a level, and can also be referred to while playing the level by clicking the {{Icon|Star.png}} icon at the bottom of the screen. If you leave the level before finishing, your progress will be lost. 
+
+Levels get more challenging the farther you progress, but boosters can be used to help you complete a level. Levels were unlocked in a staggered order as with last year's event.
+
+{|class="article-table"
+!Level
+!Available
+!Cost
+!Missions
+|-
+|1
+|October 15
+|{{$|12|EE}}
+|
+* Finish with {{$|400|SP}}
+* Do not throw away any pizza
+* Serve 1 perfect orders.
+|-
+|2
+|October 15
+|{{$|12|EE}}
+|
+* Finish with {{$|600|SP}}
+* Do not throw away any pizza
+* Serve 3 perfect pizza orders
+|-
+|Side Story 1
+|October 15
+|{{$|5|EE}}<br>Serve 3 perfect pizza in level 1
+|Finish the level.
+|-
+|3
+|October 15
+|{{$|15|EE}}
+|
+* Finish with {{$|500|SP}}
+* Do not throw away any pizza.
+* Keep 3 orders above 70% happiness
+|-
+|Side Story 2
+|October 15<br>Collect {{$|6|ST}}
+|{{$|5|EE}}
+|Finish the level.
+|-
+|4
+|October 15
+|{{$|15|EE}}
+|
+* Finish with {{$|900|SP}}
+* Finish under 04:00
+* Serve 4 perfect pizza orders
+|-
+|5
+|October 16
+|{{$|15|EE}}
+|
+* Finish with {{$|1000|SP}}
+* Catch 8 ghosts
+* Keep 3 orders above 70 percent happiness.
+|-
+|6
+|October 16
+|{{$|15|EE}}
+|
+* Finish with {{$|1000|SP}}
+* Do not ask "what?"
+* Serve 4 perfect pizza orders.
+|-
+|Side Story 3
+|October 16
+|{{$|5|EE}}<br>Serve 4 perfect pizza in level 5
+|Finish the level
+|-
+|Hard Level 1
+|October 16
+|{{$|10|EE}}
+|
+* Finish with {{$|1550|SP}}
+* Finish under 04:00.
+* Serve 5 perfect pizza orders.
+|-
+|7
+|October 16
+|{{$|18|EE}}
+|
+* Finish with {{$|1300|SP}}
+* Finish under 04:30.
+* Keep 4 orders above 70 percent happiness.
+|-
+|8
+|October 16
+|{{$|18|EE}}
+|
+* Finish with {{$|1050|SP}}
+* Catch 10 ghosts.
+* Do not ask "what?"
+|-
+|Side Story 4
+|October 16
+|{{$|5|EE}}<br>Collect {{$|20|ST}}
+|Finish the level
+|-
+|9
+|October 17
+|{{$|18|EE}}
+|
+* Finish with {{$|1050|SP}}
+* Finish under 03:00.
+* Serve 4 perfect pizza orders.
+|-
+|Hard Level 2
+|October 17
+|{{$|10|EE}}
+|
+* Finish with {{$|1600|SP}}
+* Finish under 05:00.
+* Serve 6 perfect pizza orders.
+|-
+|10
+|October 17
+|{{$|21|EE}}
+|
+* Finish with {{$|1400|SP}}
+* Do not throw away any pizza.
+* Keep 5 orders above 70 percent happiness.
+|-
+|Side Story 5
+|October 17
+|{{$|5|EE}}<br>Serve 4 perfect pizza in level 9
+|Finish the level.
+|-
+|11
+|October 17
+|{{$|21|EE}}
+|
+* Finish with {{$|1050|SP}}
+* Catch 10 ghosts
+* Serve 4 perfect pizza orders
+|-
+|Side Story 6
+|October 17
+|{{$|5|EE}}<br>Collect {{$|30|ST}}
+|Finish the level
+|-
+|12
+|October 17
+|{{$|21|EE}}
+|
+* Finish with {{$|1350|SP}}
+* Finish under 04:30
+* Do not ask "what?"
+|-
+|Side Story 7
+|October 17
+|{{$|5|EE}}<br>Serve 4 perfect pizza in level 11
+|Finish the level.
+|-
+|13
+|October 17
+|{{$|21|EE}}
+|
+* Finish with {{$|1100|SP}}
+* Catch 10 ghosts.
+* Keep 4 orders above 70 percent happiness.
+|-
+|Side Story 8
+|October 17
+|{{$|5|EE}}<br>Clear all previous Side Stories
+|Finish the level.
+|-
+|Hard Level 3
+|October 17
+|{{$|10|EE}}
+|
+* Finish with {{$|1650|SP}}
+* Finish under 05:30
+* Serve 6 perfect pizza orders.
+|-
+|14
+|October 17
+|{{$|21|EE}}
+|
+* Finish with {{$|1900|SP}}
+* Finish under 05:00
+* Serve 6 perfect pizza orders.
+|}
+
+=== Star Rewards ===
+Earn rewards by collecting as many stars as possible. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+
+{|class="article-table"
+!Stars Earned
+!Reward
+|-
+|3
+|{{$|250}}
+|-
+|6
+|{{$|15|PG}}
+|-
+|9
+|{{$|250}}
+|-
+|12
+|{{Icon|Decorations Midnight Manor Rug.png}} '''Midnight Manor Rug'''
+|-
+|15
+|{{$|250}}
+|-
+|18
+|{{$|15|PG}}
+|-
+|21
+|{{$|5|PT}}
+|-
+|24
+|{{$|15|PG}}
+|-
+|27
+|{{Icon|Decorations Manor Mirror Case.png}} '''Manor Mirror Case'''
+|-
+|30
+|{{$|250}}
+|-
+|33
+|{{$|15|PG}}
+|-
+|39
+|{{$|5|PT}}
+|-
+|45
+|{{$|250}}
+|-
+|51
+|{{$|250}}
+|-
+|57
+|{{$|300}}
+|-
+|59
+|{{$|300}}
+|}
+
+=== Spooky Challenge ===
+The Spooky Challenge level unlocks once you complete levels 1–14. 
+
+In this challenge, you attempt to earn as many {{$||SP}} as you can in a limited amount of time. You may use any combination of boosters to assist in your challenge. As you earn {{$||SP}}, you earn rewards along with achievements and gain extra time. {{$||SP}} are not able to be combined with previous attempts, so the faster and more accurately your work the higher the point level and rewards you earn.
+
+There are two ways that the Spooky Challenge can end:
+
+* Failing an order.
+* Running out of time.
+
+=== Spooky Challenge Rewards ===
+{|class="article-table"
+!Spooky Points Earned {{$||SP}}
+!Reward
+|-
+|1000
+|{{$|150}}
+|-
+|2000
+|{{$|10|PG}}
+|-
+|3000
+|{{Icon|Decorations Cobweb Candles.png}} '''Cobweb Candles'''
+|-
+|4000
+|{{$|5|PT}}
+|-
+|5000
+|{{$|150}}
+|-
+|6000
+|{{$|10|PG}}
+|-
+|7000
+|{{$|200}}
+|-
+|8000
+|{{Icon|Decorations Letter Tip Jar.png}} '''Letter Tip Jar'''
+|-
+|9000
+|{{$|200}}
+|-
+|10 000
+|{{$|200}}
+|-
+|11 000
+|{{$|200}}
+|-
+|12000
+|{{$|250}}
+|}
+
+== List of orders ==
+{{Main|List of orders#Monster Mash (2026)}}
+
+== Decorations ==
+{{Main|Decorations}}
+
+=== Interior ===
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Manor Ballroom Floor.png|center|80x60px|Manor Ballroom Floor]]
+|Manor Ballroom Floor
+|
+|{{$|800|}}
+|-
+|[[File:Decorations Crimson Manor Wall.png|center|80x60px|Crimson Manor Wall]]
+|Crimson Manor Wall
+|
+|{{$|650|}}
+|-
+|[[File:Decorations Table Candelabra.png|center|80x60px|Table Candelabra]]
+|Table Candelabra
+|
+|{{$|8|PG}}
+|-
+|[[File:Decorations Midnight Vase.png|center|80x60px|Midnight Vase]]
+|Midnight Vase
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Midnight Manor Clock.png|center|80x60px|Midnight Manor Clock]]
+|Midnight Manor Clock
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Scary Statue.png|center|80x60px|Scary Statue]]
+|Scary Statue
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Red Velvet Curtains.png|center|80x60px|Red Velvet Curtains]]
+|Red Velvet Curtains
+|
+|{{$|400|}}
+|-
+|[[File:Decorations Manor Portraits.png|center|80x60px|Manor Portraits]]
+|Manor Portraits
+|
+|{{$|500|}}
+|-
+|[[File:Decorations Manor Table Set.png|center|80x60px|Manor Table Set]]
+|Manor Table Set
+|
+|{{$|1000|}}
+|-
+|[[File:Decorations Dark Manor Counter.png|center|80x60px|Dark Manor Counter]]
+|Dark Manor Counter
+|
+|{{$|1300|}}
+|-
+|[[File:Decorations Amethyst Chandelier.png|center|80x60px|Amethyst Chandelier]]
+|Amethyst Chandelier
+|
+|{{$|1500|}}
+|-
+|[[File:Decorations Manor Arch Frame.png|center|80x60px|Manor Arch Frame]]
+|Manor Arch Frame
+|
+|{{$|1500|}}
+|-
+|[[File:Decorations Midnight Manor Rug.png|center|80x60px|Midnight Manor Rug]]
+|Midnight Manor Rug
+|Event Reward
+|Free
+|-
+|[[File:Decorations Manor Mirror Case.png|center|80x60px|Manor Mirror Case]]
+|Manor Mirror Case
+|Event Reward
+|Free
+|-
+|[[File:Decorations Letter Tip Jar.png|center|80x60px|Letter Tip Jar]]
+|Letter Tip Jar
+|Event Reward
+|Free
+|-
+|[[File:Decorations Raven Quill Register.png|center|80x60px|Raven Quill Register]]
+|Raven Quill Register
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Scarlet Rose Dome.png|center|80x60px|Scarlet Rose Dome]]
+|Scarlet Rose Dome
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations Raven Mirror Hearth.png|center|80x60px|Raven Mirror Hearth]]
+|Raven Mirror Hearth
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Scaredy Topping Skins.png|center|80x60px|Scaredy Topping Skins]]
+|Scaredy Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|}
+
+=== Garden ===
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Gothic Glow Pumpkins.png|center|80x60px|Gothic Glow Pumpkins]]
+|Gothic Glow Pumpkins
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Stained Glass Arches.png|center|80x60px|Stained Glass Arches]]
+|Stained Glass Arches
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Manor Rose Bushes.png|center|80x60px|Manor Rose Bushes]]
+|Manor Rose Bushes
+|
+|{{$|550|}}
+|-
+|[[File:Decorations Manor Marble Edging.png|center|80x60px|Manor Marble Edging]]
+|Manor Marble Edging
+|
+|{{$|550|}}
+|-
+|[[File:Decorations Unruly Headstones.png|center|80x60px|Unruly Headstones]]
+|Unruly Headstones
+|
+|{{$|600|}}
+|-
+|[[File:Decorations Manor Tile Deck.png|center|80x60px|Manor Tile Deck]]
+|Manor Tile Deck
+|
+|{{$|650|}}
+|-
+|[[File:Decorations Midnight Garden Beds.png|center|80x60px|Midnight Garden Beds]]
+|Midnight Garden Beds
+|
+|{{$|850|}}
+|-
+|[[File:Decorations Manor Gargoyle Fence.png|center|80x60px|Manor Gargoyle Fence]]
+|Manor Gargoyle Fence
+|
+|{{$|1000|}}
+|-
+|[[File:Decorations Cobweb Candles.png|center|80x60px|Cobweb Candles]]
+|Cobweb Candles
+|Event Reward
+|Free
+|-
+|[[File:Decorations Midnight Manor Rug.png|center|80x60px|Midnight Manor Rug]]
+|Midnight Manor Rug
+|Event Reward
+|Free
+|-
+|[[File:Decorations Playful Chaise Cat.png|center|80x60px|Playful Chaise Cat]]
+|Playful Chaise Cat
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Phantom Pianist.png|center|80x60px|Phantom Pianist]]
+|Phantom Pianist
+|In-app purchase
+|US$2.99
+|-
+|}
+
+=== Kitchen ===
+These kitchen items were released October 8, 2026; one week prior to the Monster Mash event. This is a rerun of a previous kitchen decor release. 
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Gothic Dough Bin.png|center|80x60px|Gothic Dough Bin]]
+|Gothic Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Gothic Topping Bin.png|center|80x60px|Gothic Topping Bin]]
+|Gothic Topping Bin
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Gothic Pizza Cutter.png|center|80x60px|Gothic Pizza Cutter]]
+|Gothic Pizza Cutter
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Gothic Ladle.png|center|80x60px|Gothic Ladle]]
+|Gothic Ladle
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Gothic Board.png|center|80x60px|Gothic Board]]
+|Gothic Board
+|
+|{{$|40|PG}}
+|-
+|[[File:Decorations Gothic Warmer.png|center|80x60px|Gothic Warmer]]
+|Gothic Warmer
+|Unlock the Pizza Warmer
+|{{$|50|PG}}
+|-
+|[[File:Decorations Gothic Oven.png|center|80x60px|Gothic Oven]]
+|Gothic Oven
+|
+|{{$|60|PG}}
+|-
+|[[File:Decorations Gothic Garbage Can.png|center|80x60px]]
+|Gothic Garbage Can
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Gothic Prep Table.png|center|80x60px|Gothic Prep Table]]
+|Gothic Prep Table
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Gothic Cutting Table.png|center|80x60px|Gothic Cutting Table]]
+|Gothic Cutting Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Gothic Boxing Table.png|center|80x60px|Gothic Boxing Table]]
+|Gothic Boxing Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Crimson Rose Set.png|center|80x60px|Crimson Rose Set]]
+|Crimson Rose Set
+|In-app purchase
+|US$9.99
+|-
+|[[File:Decorations Dark Elegance Set.png|center|80x60px|Dark Elegance Set]]
+|Dark Elegance Set
+|In-app purchase
+|US$4.99
+|}
+
+== Avatar customizations ==
+{{Main|BakedIn app}}
+
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! scope="col" |Cost
+|-
+|[[File:BakedIn Avatar Hair Messy mid-length Victorian with sidepart.png|80x60px|center|Messy Victorian with sidepart]]
+|Messy mid-length Victorian with sidepart
+|{{$|3|PG}}
+|-
+| [[File:BakedIn Avatar Hair Long Victorian Curls.png|80x60px|center|Long Victorian Curls]]
+| Long Victorian Curls<ref group="note" name="level14">Play Level 14 of the Monster Mash event</ref>
+| Free
+|-
+|[[File:BakedIn Avatar Clothes Gothic Victorian Dress.png|80x60px|center|Gothic Victorian Dress]]
+|Gothic Victorian Dress
+|{{$|750}}
+|-
+|[[File:BakedIn Avatar Clothes Gothic Victorian Suit.png|80x60px|center|Gothic Victorian Suit]]
+|Gothic Victorian Suit
+|{{$|750}}
+|-
+|[[File:BakedIn Avatar Accessories Gothic Victorian Veil.png|80x60px|center|Gothic Victorian Veil]]
+|Gothic Victorian Veil
+|{{$|400}}
+|-
+|[[File:BakedIn Avatar Accessories Gothic Victorian Earrings.png|80x60px|center|Gothic Victorian Earrings]]
+|Gothic Victorian Earrings
+|{{$|420}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+File:Monster Mash 2026 Dracula visits pizzeria new player.png|[[Dracula]] visits your pizzeria (for players new to Monster Mash)
+File:Monster Mash 2026 Dracula visits pizzeria old player.png|Dracula visits your pizzeria once again
+File:Monster Mash 2026 Dracula says goodbye.png|Dracula about to say goodbye, as the event is over
+</gallery>
+=== Interface ===
+<gallery spacing="small">
+File:Monster Mash 2026 promo.png|In-game announcement for the event
+File:Monster Mash 2026 Intro.png|Event Intro
+File:Monster Mash 2026 Decor Promo.png|Event decor promo
+File:Monster Mash 2026 Retiring Items Notice.png|Notice for retiring decoration items
+File:Monster Mash 2026 Retiring Items Notice Full.png|The full text for the notice
+File:Monster Mash 2026 game start screen.png|The game's start screen during the event
+File:Monster Mash 2026 UI.png|Event UI
+File:Monster Mash 2026 ending.png|Event ending
+</gallery>
+=== Attendees ===
+<gallery class="halloween" widths="140" spacing="small" navigation="true" bordersize="none" position="center" captionalign="center" caption="Listed in order of appearance">
+File:Character Profile Dracula.png|link=Dracula|[[Dracula]]
+File:Character Profile Van Helsing.png|[[Van Helsing]]
+File:Character Profile Sweeney Todd.png|[[Sweeney Todd]]
+File:Character Profile María.png|[[María]]
+File:Character Profile Medusa.png|[[Medusa]]
+File:Character Profile Ollie Gaden Halloween.png|[[Ollie Gaden]]
+File:Character Profile Miguel McPizza Halloween 02.png|[[Miguel McPizza|Dr. Miguel McPizza]]
+File:Character Profile Gemma.png|[[Gemma]]
+File:Character Profile Harry Wolford.png|[[Sir Harry Wolford]]
+File:Character Profile Zack B Reins.png|[[Zack B. Reins]]
+File:Character Profile Headless Horseman.png|[[Headless Horseman]]
+File:Character Profile Sadako.png|[[Sadako]]
+File:Character Profile Blair Wagstaff.png|[[Blair Wagstaff]]
+File:Character Profile Kiki.png|[[Kiki]]
+File:Character Profile Frankie Jr.png|[[Frankie Jr.]]
+File:Character Profile Kelpie Myer.png|[[Kelpie Myer]]
+File:Character Profile Erik (The Phantom of the Opera).png|[[Erik, The Phantom of the Opera]]
+File:Character Profile Mason Voorhees.png|[[Mason Vorhees]]
+File:Character Profile Skully Holz.png|[[Skully Holz]]
+File:Character Profile Griffin Gatsby.png|[[Griffin Gatsby]]
+File:Character Profile Lola Buttons.png|[[Lola Buttons]]
+</gallery>
+
+== References ==
+
+[[Category:Events]]
+[[Category:2026 events]]
+[[Category:Halloween]]
+<references />
+
+== Notes ==
+<references group ="note"/>

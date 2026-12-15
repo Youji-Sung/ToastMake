@@ -1,0 +1,40 @@
+TITLE: Chester
+TS: 2025-12-23T19:29:05Z
+{{Character
+| title = Chester
+| image = Character Profile Chester.png
+| caption =
+| nicknames =
+| species = Grizzly bear
+| birthday = 
+| gender = Male
+| relationships =
+| likes = *[[:Category:Fungi|Fungi]]
+| dislikes =
+| affiliation =
+| occupation =
+| allies =
+| enemies =
+| appearances = Winter Festival ([[Winter Festival (2024)|2024]], [[Winter Festival (2025)|2025]])
+}}
+'''Chester the Grizzly Bear''' first appeared in the [[Winter Festival (2024)|2024 Winter Festival]] [[event]] and would visit if [[Mushroom]] was unlocked.
+
+== Appearance ==
+Chester is a tall bear with dark brown fur with some areas being light brown: his muzzle, his ears, and his belly. He has a red apple on his head. He wears a red sleeping robe with fuzzy white lining and a pair of green pajama pants, decorated with yellow pine trees, with a white drawstring.
+
+== Plot ==
+Chester is one of [[Buddy]]'s bears who was looking to hibernate on Winter. He would visit your pizzeria to get food for his hibernation. He would visit while feeling sleepy.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Chester Thanks 01.png|Chester saying thank you 1
+Chester Thanks 02.png|Chester saying thank you 2
+Chester Thanks 03.png|Chester saying thank you 3
+Chester Thanks 04.png|Chester saying thank you 4
+</gallery>
+
+[[Category:Christmas]]
+[[Category:Event characters]]

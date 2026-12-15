@@ -1,0 +1,269 @@
+TITLE: Bunny Basket (2024)
+TS: 2025-09-03T14:10:18Z
+The '''Bunny Basket''' event is an [[event]] running from March 26 (12:00 AM) to April 8, 2024 (11:59 PM) local time. It is available in version 5.8.0.<ref>[https://twitter.com/goodpizzagame/status/1770466829065953462 Bunny Basket 2024 promotion (Twitter)]</ref>
+
+== Gameplay ==
+
+=== Plot ===
+[[Oats]] comes (again) to the player's pizzeria saying that eggs are (again) hidden in and around her house. She asks you to go over and help find the hidden eggs at her yard.
+
+=== Event activities ===
+There are three types of activities during the event: collect 30 Painted Eggs, use 4 Oven Boosts, and complete 4 daily quests.
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Achieved?">
+{| class="article-table"
+!Level
+!Collect 30 Painted Eggs
+!Use 4 Oven Boosts
+!Finish 4 Quests
+|-
+|1
+|{{$|2|OT}}
+|{{$|2|OT}}
+|{{$|2|OT}}
+|-
+|2
+|{{$|30}}
+|{{$|30}}
+|{{$|30}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|50}}
+|{{$|50}}
+|{{$|50}}
+|-
+|5
+|colspan=3; style="text-align:center"|{{Icon|Decorations Bright Floral Wall.png}} '''Bright Floral Wall'''
+|-
+|6
+|{{$|5|OT}}
+|{{$|5|OT}}
+|{{$|5|OT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|75}}
+|{{$|75}}
+|{{$|75}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+|colspan=3; style="text-align:center"|{{Icon|Decorations Bunny Ears Register.png}} '''Bunny Ears Register'''
+|}</table-progress-tracking>
+
+=== Egg Hunting ===
+You can visit Oats' house, where you are able to hunt for painted eggs. Every real-life day, you receive 3 free entries to the house; if all 3 entries are used up, you could either watch an ad or pay a number of gems to play again. There are 3 different difficulties; easy (find 3 eggs in 30 seconds), medium (find 6 eggs in 25 seconds) and hard (find 8 eggs in 25 seconds). If you fail, you can either watch an ad or pay a gem for extra time or leave and come back to the house. You can play this mini game multiple times, but there is a limit of 50 eggs that can be collected on one single real-life day. Regardless of your victory, the eggs that you manage to hunt will get counted on the daily egg count.
+
+== Decorations ==
+<table-progress-tracking table-id="2" unique-column-index="2" header-label="Collected?">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+| [[File:Decorations Carrot Wall Light.png|80x60px|center|Carrot Wall Light]]
+|Carrot Wall Light
+|
+|{{$|160}}
+|-
+|[[File:Decorations Cottontail Table Set.png|80x60px|center|Cottontail Table Set]]
+|Cottontail Table Set
+|
+|{{$|150}}
+|-
+|[[File:Decorations Bubble Bushes.png|80x60px|center|Bubble Bushes]]
+|Bubble Bushes
+|
+|{{$|180}}
+|-
+|[[File:Decorations Spring Ceiling Garland.png|80x60px|center|Spring Ceiling Garland]]
+|Spring Ceiling Garland
+|
+|{{$|300}}
+|-
+|[[File:Decorations Minty Counter.png|80x60px|center|Minty Counter]]
+|Minty Counter
+|
+| {{$|500}} 
+|-
+|[[File:Decorations Grassy Floor.png|80x60px|center|Grassy Floor]]
+|Grassy Floor
+|
+|{{$|200}}
+|-
+|[[File:Decorations Painted Egg Neon.png|80x60px|center|Painted Egg Neon]]
+|Painted Egg Neon
+|
+|{{$|160}}
+|-
+|[[File:Decorations Table Egg Baskets.png|80x60px|center|Table Egg Baskets]]
+|Table Egg Baskets 
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Hatched Bunny Box.png|80x60px|center|Hatched Bunny Box]]
+|Hatched Bunny Box
+|
+|{{$|10|PG}}
+|-
+|[[File:Decorations Big Bunny Buddy.png|80x60px|center|Big Bunny Buddy]]
+|Big Bunny Buddy
+|
+|{{$|25|PG}}
+|-
+| [[File:Decorations Painted Egg Pot.png|80x60px|center|Painted Egg Pot]]
+|Painted Egg Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Carrot Wreath.png|80x60px|center|Carrot Wreath]]
+|Carrot Wreath
+|
+|{{$|260}}
+|-
+|[[File:Decorations Spring Chandelier.png|80x60px|center|Spring Chandelier]]
+|Spring Chandelier
+|
+|{{$|380}}
+|-
+|[[File:Decorations Bright Floral Wall.png|80x60px|center|Bright Floral Wall]]
+|Bright Floral Wall
+|Reach level 5 in all event activities 
+|Free
+|-
+|[[File:Decorations Bunny Ears Register.png|80x60px|center|Bunny Ears Register]]
+|Bunny Ears Register
+|Reach level 10 in all event activities 
+|Free
+|-
+| [[File:Decorations Floppy Case.png|80x60px|center|Floppy Case]]
+|Floppy Case
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Hoppy Roly-Poly.png|80x60px|center|Hoppy Roly-Poly]] 
+|Hoppy Roly-Poly
+|In-app purchase 
+| US$0.99
+|-
+|[[File:Decorations Floral Bunny Set.png|80x60px|center|Floral Bunny Set]]
+|Floral Bunny Set
+|In-app purchase
+|US$5.99
+|-
+|[[File:Decorations Springtime Specials Set.png|80x60px|center|Springtime Specials Set]]
+|Springtime Specials Set
+|In-app purchase
+|US$5.99
+|-
+| [[File:Decorations Bunny Mascot.png|80x60px|center|Bunny Mascot]]
+|Bunny Mascot
+|In-app purchase, purchase '''Hire Mascot''' [[Upgrades|upgrade]]
+|US$2.99
+|-
+| [[File:Decorations Spring Tulip Phonograph.png|80x60px|center|Spring Tulip Phonograph]]
+|Spring Tulip Phonograph
+|In-app purchase
+|US$1.99
+|-
+| [[File:Decorations Bunny Swing.png|80x60px|center|Bunny Swing]]
+|Bunny Swing
+|In-app purchase, unlock the [[garden]]
+|US$0.99
+|-
+| [[File:Decorations Butterfly Fence.png|80x60px|center|Butterfly Fence]]
+|Butterfly Fence
+|In-app purchase, unlock the [[garden]]
+|US$0.99
+|-
+| [[File:Decorations Painted Egg Basket.png|80x60px|center|Painted Egg Basket]]
+|Painted Egg Basket
+|Unlock the [[garden]]
+|{{$|20|PG}}
+|-
+| [[File:Decorations Bunny Treats.png|80x60px|center|Bunny Treats]]
+|Bunny Treats
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Light Up Eggs.png|80x60px|center|Light Up Eggs]]
+|Light Up Eggs
+|Unlock the [[garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Spring Floor.png|80x60px|center|Spring Floor]]
+|Spring Floor
+|Unlock the [[garden]]
+|{{$|175}}
+|-
+|[[File:Decorations Cuddle Bunny Rug.png|80x60px|center|Cuddle Bunny Rug]]
+|Cuddle Bunny Rug
+|Unlock the [[garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Floral Path.png|80x60px|center|Floral Path]]
+|Floral Path
+|Unlock the [[garden]]
+|{{$|220}}
+|-
+|[[File:Decorations Wisteria Trees.png|80x60px|center|Wisteria Trees]]
+|Wisteria Trees
+|Unlock the [[garden]]
+|{{$|270}}
+|-
+|[[File:Decorations Tulips.png|80x60px|center|Tulips]]
+|Tulips
+|Unlock the [[garden]]
+|{{$|350}}
+|}</table-progress-tracking>
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Bunny Basket 2024 Oats in Pizzeria1.png|[[Oats]] visits your pizzeria once again
+Bunny Basket 2024 Oats in Pizzeria2.png|Oats asking you to keep hunting Easter eggs
+Bunny Basket 2024 Oats in Pizzeria3.png|Oats telling you that her house is clean at the end of the event
+Bunny Basket 2024 Oats in Pizzeria4.png|Oats' dialogue when you have become friends with her on [[BakedIn app|BakedIn]]
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Bunny Basket 2024 game start screen.png|The game's start screen during the event
+Bunny Basket 2024 event uncompleted1.png|The uncompleted event activities
+Bunny Basket 2024 event uncompleted2.png|
+Bunny Basket 2024 Oats' Yard.png|[[Oats]]' Yard/Easter Egg hunt game mode
+Bunny Basket 2024 Egg hunt select.png|The difficulty selection of the Egg Hunt mode
+Bunny Basket 2024 Egg hunt hard.png|The start screen on a Hard Mode level, showing an objective and the eggs that fulfill said objective
+Bunny Basket 2024 Egg hunt win.png|Winning an Egg Hunt level
+Bunny Basket 2024 Egg hunt loss.png|Losing an Egg Hunt level
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Bunny Basket 2024 promo.png|Announcement for the event
+Bunny Basket 2024 intro.png|The event's introduction
+Bunny Basket 2024 Deco Promo.png|Promo for Easter decorations
+Bunny Basket 2024 ending.png|The event's ending
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2024 events]]
+[[Category:Easter]]

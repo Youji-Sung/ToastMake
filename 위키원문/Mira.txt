@@ -1,0 +1,30 @@
+TITLE: Mira
+TS: 2026-02-18T22:10:44Z
+{{Character
+| title = Mira
+| image = Character Profile Mira.png
+| caption =
+| nicknames =
+| species = Snow Leopard
+| birthday = 
+| gender = Female
+| relationships =
+| likes = *Pizzas with [[:Category:Meats|meat]] toppings
+| dislikes =
+| affiliation =
+| occupation =
+| allies =
+| enemies =
+| appearances = [[Winter Festival (2025)]]
+}}
+'''Mira''' the snow leopard is one of the animal friends [[Jingles]] brought along to Pizza City on [[Winter Festival (2025)]].
+
+== Appearance ==
+Mira is a snow leopard with light gray fur, white face and belly, and white tip on her tail. She also has dark gray spots on her forehead and cheeks and gray rosettes with dark gray rings all over her body. Over her head, she wears a conical hat decorated with red and green stripes and a white ball on its top. She also wears a yellow star earring on her left ear and a red scarf, decorated with thin green stripes and yellow stars, and a red bow around her neck.
+
+== Plot ==
+Mira first appears in your pizzeria stating that she usually spends her winters solo, prowling the mountains, but Jingles convinced her to visit the [[Winter Festival (2025)|Winter Festival in 2025]]. 
+
+== Related achievements ==
+{{Related achievements}}
+[[Category:Event characters]]

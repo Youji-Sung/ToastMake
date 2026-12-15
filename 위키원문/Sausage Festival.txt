@@ -1,0 +1,38 @@
+TITLE: Sausage Festival
+TS: 2024-05-07T22:54:49Z
+{{Outdated}}
+{{Chapter event
+| image = Chapter 1 Events Sausage Festival.png
+| occurs = [[Chapter 1]], Day 9
+| requires = [[Sausage]]
+| prev = [[Half Day]]
+| next = [[Mushroom Ceremony]]
+}}
+The '''Sausage Festival''' is a [[:Category:Chapter events|chapter event]] that occurs on Day 9 of [[Chapter 1]]. It is the second of four topping festivals scheduled to appear in the chapter.
+
+In the Sausage Festival, customers are more likely to order pizzas containing [[Sausage]].
+
+== Acquisition ==
+It is triggered automatically on Day 9.
+
+== Preparation ==
+It is recommended that players purchase Sausage, which can be unlocked for {{$|20}} on Night 3.
+
+== Theme ==
+[[File:Chapter 1 Events Sausage Festival decor.jpg|right|200px]]
+Light and dark brown streamers will be set up and a poster depicting two sausages high-fiving each other will be taped to the storefront window.{{-}}
+
+== Appearances ==
+=== In [[PNN]] news ===
+: "Today is the Sausage Festival! Call in sick and stake your claim in line for those sausage pizzas."
+
+=== In dialogue ===
+: Alicante: "Hey there, milksop. The sausage festival is today! It makes half and half day look like a bake walk. I’ve already upgraded my supplies to hold that sweet savoury sausage. Haha!"
+
+== See also ==
+* [[National Half Day]]
+* [[Mushroom Ceremony]]
+* [["O" Festival]]
+* [[Supreme Day]]
+[[Category:Chapter events]]
+[[pt-br: Festival da Calabresa]]

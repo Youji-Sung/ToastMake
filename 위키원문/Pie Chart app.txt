@@ -1,0 +1,278 @@
+TITLE: Pie Chart app
+TS: 2025-11-29T21:11:19Z
+{{App
+|title = Pie Chart app
+|image = PieChart app-icon.png
+|location = [[MyPad]]
+|features = * Receive customer reviews
+* Decrease or increase [[Profit#Rent|rent]]
+|unlocked = [[Chapter 2]]
+}}
+The '''Pie Chart app''' is one of {{Count}} available apps for the [[MyPad]]. It allows customers to leave reviews and lowers or raises the price paid for [[Profit|rent]] depending on the overall rating the pizzeria receives.
+
+Reviews and usernames used by customers are randomly generated based on their satisfaction with their orders. Occasionally, main and special characters may leave reviews inside ''Pie Chart'' too.
+
+== Acquisition ==
+In [[Chapter 2]], Day 32, the [[Landlord]] will visit and say your lease has been taken over by Pie Chart, who will now help out with the rent. The higher the shop's rating in Pie Chart, the lower the rent will be, and vice versa.
+
+== Gameplay ==
+Pie Chart ranking affects the amount paid for rent starting in Chapter 2. See [[Profit#Rent|Profit]] for more information.
+
+== Notable reviewers ==
+=== Story characters ===
+* [[Alicante]] from [[Chapter 1]] - @Etnacila
+* [[Peppertiti]] from [[Chapter 2]] - @SaucyMummy18
+* [[Angelica Béchamel]] from [[Chapter 4]] - @Angelicza
+* [[Megabyte]] from [[Chapter 4]] - @1048576bytes
+* [[Nasir]] from [[Chapter 4]] - @N
+
+=== [[Picture Wall]] characters ===
+* [[Albert Einstein]] - @Einstein
+* [[Captain Salame]] - @e}{plorer
+* [[Edgar Allan Poe]] - @EdgarPoe
+* [[Elon Musk]] - @boring_man
+* [[Elvis Presley]] - @TheKing
+* [[Marilyn Monroe]] - @m.monroe
+* [[Wolfgang Amadeus Mozart]] - @Amadeus
+
+=== Minor characters ===
+* [[Ollie Gaden|Math Student]] - @Studentofsauce
+* [[Pizza Poet]] - @ThePizzaPoet
+* [[Art Girl]] - @lovelypizzas
+
+=== Characters in other franchises ===
+* Raphael (''Teenage Mutant Ninja Turtles'') - @redninja
+* Donatello (''Teenage Mutant Ninja Turtles'') - @purpleninja
+* Leonardo (''Teenage Mutant Ninja Turtles'') - @blueninja
+* Michelangelo (''Teenage Mutant Ninja Turtles'') - @orangeninja
+
+== Reviews ==
+=== General ===
+==== 5 Star ====
+* "Za so mmm. Zawesome."
+* "I love pizza! Nobody loves it more than me!!!"
+* "The pizza was so good, it brought a tear to my eye."
+* "Move over celery, onion, and bell pepper; there's a new holy trinity of cheese, sauce, and dough making my mouth say hallelujah."
+* "The pizza was so good that I cut up the box to use as pizza scented air-fresheners."
+* "The sauce was so flavorful, I can't stop thinking about it!"
+* "After eating here my happiness improved one percent."
+* "Overwhelming aromatic flavor of spice. Slight smoky flavor is consistent, yet intense."
+* "The cheese was melted to perfection and the crust had just the right amount of crunch to it."
+* "The pizza was so good it sent me into a food coma. I just woke up. Alicante who?"
+* "Astounding aromatic note of pepper. Robust sauce flavor is consistent, yet intense."
+* "I tried pizza from all over the world, but nothing beats this one."
+* "I moved back to the city just for the pizza."
+* "I never knew pizza could taste this good. It's like a party in my mouth!"
+
+==== 4 Star ====
+* "Satisfactory. Stable ratio of cheese and sauce. Crisp."
+* "The dough did not support the greatness with which the cheese and sauce graced us, but two out of three ain't bad."
+* "Satisfying. Even ratio of cheese and sauce. Fresh."
+* "The crust was a little underwhelming, but the toppings more than made up for it."
+* "I thought I had a favorite pizza place, but this pie just stole my heart."
+* "I came in to screw with the bazoo running the joint, but the smell scammed me into a bite. How can something so flat be so delicious?"
+* "PIZZA! OMG! MILLION STARS."
+* "The pizza tasted even better than the box, and that was probably the best tasting pizza box I've ever eaten."
+* "This pizza was so good it almost made me forget the taste of the vegan pie-tastrophe."
+* "I never realized how great this place was when I lived nearby."
+* "My order was only 80% accurate, but it was 100% delicious."
+* "After eating at that new pizzeria, my happiness improved one percent."
+* "If you're a fan of thick, chewy crusts, this pizza will not disappoint."
+* "So I was having a bad day because my alarm didn't go off and I missed breakfast. Fortunately, I packed a lunch."
+* "I was skeptical about trying this pizza joint, but I'm so glad I did. It was a delicious surprise!"
+* "This pizza was the perfect cure for my case of the Mondays."
+
+==== 3 Star ====
+* "The crust was a nice consistency, but not much thought seemed to be put into the toppings."
+* "Mah pizza fell on teh grond."
+* "The crust was burnt, so I just slid the cheese and toppings onto the box and ate that. Not bad."
+* "Very light in flavor. The aroma gives off a hint of musk, and soot."
+* "It's the best pizza in town, but it's also the only pizza in town."
+* "The pizza was palatable but unimpressive and ultimately, unmemorable. Where am I?"
+* "If you're going for simple unfancy pizza, go to this place."
+* "I only wanted a slice, but I got a whole pizza. It was good, but not that good."
+* "I ordered a pizza and was not disappointed - it hit the spot."
+* "The pizza was average, nothing special but it filled me up for a decent price."
+* "I got scammed into trying a slice of the skinny, and now I'm questioning everything."
+* "Very mild in flavor. The aroma gives off a hint of sweat, and smoke."
+* "The cheese was gooey and the toppings were plentiful, but the crust was a bit too thick for my liking."
+* "The sauce was too sweet for my taste, but the toppings were fresh and tasty."
+* "This pizza had a unique combination of toppings that really worked well together."
+
+==== 2 Star ====
+* "I used to eat here every day, but I think they changed their recipe to buying frozen pizza."
+* "My friend recommended this place to me. We're not friends anymore.."
+* "This pizza was so greasy, I think I could have used it to oil my car engine."
+* "My meal was more topping than pie. At least it smelled good."
+* "Unstable. Sauce taste is masked completely. Insensible."
+* "I was hoping for a pizza that would make my taste buds dance, but instead, they just stood there awkwardly swaying."
+* "i don feel so good ε(´o︵o`)꒱"
+* "Unbalanced. The taste dies almost instantly. Lifeless."
+* "I came here for a Chicago pie. I shouldn't have. That being said, the proprietor was personable."
+* "This pizza was a real letdown. I had high hopes, but the taste fell flat like a deflated pizza crust."
+* "The pizza didn't taste much better than the box it came in. Not a bad tasting box though."
+* "By combining cheese, sauce, and dough, my meal met the dictionary definition of pizza but not the definition of good."
+* "The crust was so tough, I could barely get my teeth through it. I felt like I was gnawing on a tire."
+* "I've had better frozen pizza. And that's saying something."
+* "My pizza was easy on the eyes, but hard on the stomach."
+
+==== 1 Star ====
+* "Jarring. Smells of skunk and tastes of hedge clippings. Absolutely ghastly."
+* "I'd rather eat my own shoe than have another slice of this pizza."
+* "Gaudy. Smells of grandmother's soap and tastes of cardboard. Absolutely appalling."
+* "My tastebuds are forever tainted by sauce that has scarred my very soul. Also, no seating."
+* "The toppings on this pizza were so stale, I felt like I was eating ancient history."
+* "Save yourself a trip and replicate the taste of the pizza at home by spreading ketchup on cardboard."
+* "Disastrous service."
+* "The crust was so burnt, it looked like it had been through a forest fire."
+* "This pizza was so greasy, I could see my reflection in it."
+* "Not every pizza can be perfect, but they should at least be edible. Good thing I packed a lunch."
+* "Ingredients tasted like they had been frozen since the last ice age."
+* "BARF!"
+* "I ordered a pizza, I received an open face quesadilla."
+* "The meal wasn't worth the trip, and I live across the street!"
+* "This pizza is so bad, it was torture eating it."
+
+==== Burnt Pizza (1 Star) ====
+* "I think the Ovenist got my order wrong because they served my pizza well done. Like REALLY well done."
+* "The crust practically crumbled into ash when I ate it. Disgusting!"
+* "All the great reviews for this place are straight up LIES. My pizza was completely inedible!!!"
+* "The toppings were scorched and the pizza crust was burnt to a crisp! Close this shop down!"
+* "The bum in the kitchen basically forgot my pizza in the oven! It was overcooked to the point of oblivion."
+* "This is what I get for trying a new pizza place. Never coming here again."
+* "This pizza deserved to be in the garbage. Or better yet, in a museum for "Worst Pizza Ever Made!""
+* "Don't come here unless you like burnt pizza. If I could give it 0 stars, I would."
+
+==== Rejected Order (1 Star) ====
+* "I'll never understand why people still come here when the owner is so eager to kick people out."
+* "Abysmal customer service. The owner wouldn't even serve me."
+* "I'll never forget when I was going to tip 500 pizza funds and 45 gems but the owner kicked me out before I could. Oh well."
+* "Do yourself a favor and go somewhere else before the owner kicks you out."
+* "I filed a complaint against this place with the World Pizza Association. They're launching a full investigation."
+* "I gave the owner my heart and they gave me the boot."
+
+==== Ninja Turtles ====
+* Michelangelo, 5 stars: "The ingredients were so good, it tasted like I was eating pizza fresh off... the vine? Or do pizza's grow on trees? I'm not sure." [sic]
+* Leonardo, 4 stars: "This is the best place to eat after a day of fighting robot ninja."
+* Donatello, 3 stars: "My brothers and I live in the sewer, and we think this place is okay."
+* Raphael, 2 stars: "Not many places deliver to the sewer, so this is the best we got."
+* Michelangelo, 1 star: "Coming from someone who lives in the sewers, I think this place stinks."
+
+==== Alicantesux ====
+* 3 stars: "Better than Alicante's, but that's a low bar."
+* 2 stars: "Almost as awful as Alicante's."
+* 1 star: "This pizza was worse than Alicante's vegan pie-tastrophe."
+
+=== Chapter 4 ===
+==== 5 Star ====
+* "If this place ever closes, I will fight someone! They have the best pizza, and I will die before I eat pizza from anywhere else!"
+* "I could really tell how much care went into my order. I can't think of any other place that puts this much love into their pizza!"
+* "You know what? Everyone else can have BDP! I love coming here and having it all to myself, and I hope they never change!"
+* "I don't care how perfect BDP might be, this place will always be better!"
+* "I've never had a more perfectly balanced pizza! It's like it was digitally made and then printed, yet I saw no such machine capable of this in the restaurant."
+* "I've tested it and the pizza I got from here is just statically better than anywhere else!" [sic]
+* "It's hard to believe this perfect of a pizza was made by a human hands alone!" [sic]
+* "Best pizza in town! In the world! In the whole UNIVERSE!!!"
+
+==== 4 Star ====
+* "Don't ask me why I went in, but I'm so happy I did! Pizza taste just about as good as it smells." [sic]
+* "Excellent aroma made me cross the street. Excellent taste will bring me back. Not bad service either."
+* "I can see why this is one of the few places that's managed to stay open. May not be as high tech, but still really good!"
+* "I'm not usually one to write reviews, but this place deserves a good rating to hopefully keep it in business!"
+* "My pizza was definitely on par with Big Data Pizza. Might just have to start coming here instead."
+* "My order may have been a little off, but the service and pleasant atmosphere totally made up for that!"
+* "I came in because the line at BDP was too long and was pleasantly surprised! I'll most likely come here from now on!"
+
+==== 3 Star ====
+* "As long as you aren't holding it up to BDP's standards it's pretty good pizza."
+* "Most of other places were closed, so I took a chance here and was pleasantly surprised."
+* "Kind of loving the nostalgic vibes of a classic pizzeria, but the pizza itself could do with an upgrade."
+* "Decent pizza, but not much effort into making it perfect."
+* "Don't go to Big Data Pizza they said. Give another place a try they said. It'll be just as good they said... Well mediocre I say!"
+* "I would've liked to see more personalization in my order, but overall not bad."
+* "Would probably go again if they get with the times more."
+
+==== 2 Star ====
+* "I only came here because the line was long at BDP. It was nice inside, but I should have just stayed in line because the pizza was pretty lackluster."
+* "Good place to sit and wait for your order to be ready across the street at BDP."
+* "With so many places closing down I'm surprised they didn't try harder to get my order right..."
+* "I'd never eat here again, but it was nice to be somewhere so quiet for a change."
+* "Can't bring myself to put a one star since they were so nice, but everything about my order was bad."
+* "Nice atmosphere, not so nice pizza..."
+* "They really seem to be trying... It's just not working out well."
+
+==== 1 Star ====
+* "I think BDP allows this place to stay open just so people have a place to use the restroom while waiting in their line."
+* "This place was empty for a reason. Terrible pizza!"
+* "I really want to support struggling businesses, but with how bad the pizza was here I don't know if I can ever trust another pizzeria."
+* "This place was probably so empty because of how unmemorable the pizza... Wait, what am I writing about again?"
+* "A pizza from the dumpster outside of BDP would be 100% better than one cooked here."
+* "I should've known how bad the pizza was here from how empty the place was!"
+* "So empty I thought it was a ghost town. I'm more scared of the taste of that pizza haunting me than a spirit though!"
+
+==== Upset BDP Customers (1 Star) ====
+* "I came in clearly thinking I was at BDP and they just took my order and gave me back some poor excuse for a pizza that was not even close to what I wanted!"
+* "I'd been dreaming of my BDP order all day. Your pizza may have curbed my craving, but it's just rude to play with a person's pizza like that!!"
+* "I may have actually just ordered from this place, but now that they've lied to me I doubt I'll ever come back."
+* "Why wouldn't you just tell me I was at the wrong place instead of taking an order you clearly didn't know how to properly make?!"
+* "The con artist who works the front desk tricked me into thinking I was at Big Data Pizza! The pizza would have been decent if it wasn't full of lies!"
+
+=== Characters ===
+==== Alicante ====
+* Chapter 2, 3 stars: "Very good."
+* Chapter 4, 5 stars: "Wasn't expecting it to be so good...keep it up."
+
+==== Oliver ====
+* 1 star: "I failed my math test."
+* 2 stars: "I give this place a D, just like I got on my math test."
+* 3 stars: "C grade: Just good enough to pass."
+* 4 stars: "B+ for both math and pizza."
+* 5 stars: "I aced my math test!"
+
+==== Pizza Poet ====
+* 1 star: "Crust burnt like charcoal<br>Cheese and sauce questionable<br>A lunch lamented"
+* 2 stars: "Bland cheese blended badly<br>Expectations diminished<br>Patrons sat sadly<br>Pizza unfinished"
+* 3 stars: "Topped with three cheese blend<br>Sweet tomato sauce within<br>Cornerstone of crust"
+
+==== Nasir ====
+* 5 stars: "The first bite made me cry tears of joy. Pizza like yours is what makes this all worth it! Stay strong!!"
+
+==== Angelica ====
+* 5 stars: "This reminds me of the pizza my dad use to make. Thank you for helping me get that memory back..." [sic]
+
+==== Picture Wall (removed) ====
+===== Albert Einstein =====
+* 1 & 2 stars: "Well... A person who never made a mistake never tried anything new."
+* 4 & 5 stars: "My mind is relatively blown! Thanks for this incredible pizza!"
+
+===== Captain Salame =====
+* 4 & 5 stars: "Mmm! I'd give you my three ships for the secret to your delicious recipe!"
+
+===== Elon Musk =====
+* 1 & 2 stars: "I will make a colony on Mars, so people can be millions of miles away from this awful pizza."
+* 4 & 5 stars: "This pizza is so delicious! If you ever want to make this restaurant a chain, I'll invest in a heartbeat!"
+
+===== Edgar Allen Poe =====
+* 4 & 5 stars: "My tell-tale heart is beating so loudly. I can't wait to eat this; the suspense is killing me!"
+
+===== Marilyn Monroe =====
+* 1 & 2 stars: "It's better to be absolutely ridiculous than absolutely boring. But this pizza is absolutely both."
+
+=== Pumpkin Harvest ===
+==== 5 Stars ====
+* "I was visiting Jack's Pumpkin Patch when I heard about this shop! So glad they partnered up this season! The pumpkin pizza was flawless."
+* "EVERYONE GET YOUR PUMPKINS PIZZAS FROM HERE. THIS OVENIST IS A GENIUS." [sic]
+* "Jack O'Lanter's collaboration with this shop is the best thing to ever happen. Their pumpkin pizza is off the charts!"
+* "I saw a recommendation for this place on Pizzagram, and let me tell you, what everyone is saying is true! This place serves the yummiest pumpkin pizza!"
+
+==== 4 Stars ====
+* "I had my doubts when I saw pumpkin pizzas trending on Pizzagram, but this pizza truly blew me away!"
+* "I don't know why I even bother to eat anything else. Pumpkin pizza is a forever food."
+* "I usually don't follow trends, but the pumpkin pizza trend totally makes sense now that I've tried this pumpkin pizza."
+* "Pizzagram is never wrong. Pumpkins on pizza are delicious! I'm so glad Jack O'Lanter chose to collaborate with this Ovenist."
+
+== Related achievements ==
+{{Related achievements}}
+
+[[Category:Game mechanics]]
+[[pt-br: App do Tabela Redonda]]

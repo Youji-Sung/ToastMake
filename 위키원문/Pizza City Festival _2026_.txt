@@ -1,0 +1,467 @@
+TITLE: Pizza City Festival (2026)
+TS: 2026-04-10T21:48:35Z
+The '''Pizza City Festival''' was an [[Events|event]] available from March 12 (12:00 AM, local time) until March 25, 2026 (11:59 PM, local time). It was released in version 5.47.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1rk5zs0/something_big_is_baking_in_pizza_city_march_12th/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Event announcement (Reddit)]</ref>
+
+== Story ==
+
+=== Synopsis ===
+Whispers are spreading. Posters are going up. The ovens are heating earlier than usual...
+
+=== Plot ===
+Vote for your Pizza City ambassador to unlock exclusive in-game content!
+
+== Event activities ==
+
+=== Voting ===
+There are four rounds of voting throughout the event in which players can vote in. Clicking each candidate shows their statement for the competition.    
+
+To vote, you must rank your favorites - left is first, right is last. The top pick gets 6 {{Icon|heart.png}}, last place gets 1 {{Icon|heart.png}}. Once you confirm your ranking, it cannot be changed. However, you can boost the votes of your top choice by paying {{$|2|PG}} for 1 {{Icon|heart.png}} or {{$|20|PG}} for 10 {{Icon|heart.png}}.   
+
+After all votes are counted, the top two in each group advance to the final group. The winner of the competition will receive exclusive in-game content.   
+
+The schedule below follows UTC:   
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Date
+! class="unsortable" scope="col" |Group
+! class="unsortable" scope="col" |Candidates
+! class="unsortable" scope="col" |Winners
+|-
+|March 13 (11:00 PM) - March 16 (11:00 PM)
+|A
+|<gallery spacing="small" widths="80" columns="3">
+File:Character Profile Alicante.png|'''Alicante''': "There's no better option than me ya know?"
+File:Character Profile Keh.png|'''Dr. Keh''': "No one can defeat me. Not even in this."
+File:Character Profile Sasha.png|'''Sasha''': "I gotta make my kid proud, let's win this."
+File:Character Profile Angelica Béchamel.png|'''Angelica Béchamel''': "Ambassador huh? I like the sound of that."
+File:Character Profile Megabyte.png|'''Megabyte''': "You want to vote for me?! I must be glitching."
+File:Character Profile Cicero Burrata.png|'''Cicero Burrata''': "According to my studies, this'll be an easy win!"
+</gallery>
+|
+* Sasha
+* Cicero
+|-
+|March 16 (11:00 PM) - March 19 (11:00 PM)
+|B
+|<gallery spacing="small" widths="80" columns="3">
+File:Characters KimmySlice.png|'''Kimmy Slice:''' "O-M-G! This is literally the coolest you guys!"
+File:Character Profile Eleanor Greenfield.png|'''Eleanor Greenfield''': "I can't wait to harvest a win out of this!"
+File:Character Profile Miles-Work.png|'''Miles''': "I got this in the bag! Get it? Like my mailbag!"
+File:Character Profile Homelessman2.png|'''Buddy:''' "Buddies stick together. It's a simple necessity!"
+File:Character Profile Nasir.png|'''Nasir''': "The competition is fierce, so am I. Silently."
+File:Character Profile Flash.png|'''Flash''': "Don't worry. I won't fudge the votes. Much. Heh."
+</gallery>
+|
+* Buddy
+* Eleanor
+|-
+|March 19 (11:00 PM) - March 22 (11:00 PM)
+|C
+|<gallery spacing="small" widths="80" columns="3">
+File:Character Profile Pizzeria Mascot no costume.png|'''Parker McDough''': "This is so much fun, I could dance for hours."
+File:Character Profile Ollie Gaden.png|'''Oliver Gaden''': "ZA Fact: I'm the coolest kid you'll ever meet!"
+File:Character Profile Doctor.png|'''Dr. Miguel McPizza''': "A vote a day keeps the doctor away!"
+File:Character Profile Flora.png|'''Flora''': "Nothing more lovely than a friendly competition!"
+File:Character Profile Nic.png|'''Nic''': "A Pizza City ambassador ballot?! Rock on!"
+File:Character Profile Price.png|'''Dr. Andrew Price''': "Don't miss out! Limited time offer: vote for me!"
+</gallery>
+|
+* Parker
+* Oliver
+|-
+|March 22 (11:00 PM) - March 25 (11:00 PM)
+|Final
+|<gallery spacing="small" widths="80" columns="3">
+File:Character Profile Sasha.png|'''Sasha'''
+File:Character Profile Cicero Burrata.png|'''Cicero Burrata'''
+File:Character Profile Homelessman2.png|'''Buddy'''
+File:Character Profile Eleanor Greenfield.png|'''Eleanor Greenfield'''
+File:Character Profile Pizzeria Mascot no costume.png|'''Parker McDough'''
+File:Character Profile Ollie Gaden.png|'''Oliver Gaden'''
+</gallery>
+|
+|-
+|rowspan="2" |'''Winner'''
+|
+|style="text-align:center"|<gallery>
+File:Character Profile Homelessman2.png|'''Buddy'''
+</gallery>
+|
+|}
+
+=== Global vote standings ===
+
+===== Groups =====
+This is a list of global vote standings for Groups A, B, and C.
+{| class="article-table"
+!Standing
+! class="unsortable" scope="col" |Image
+!Candidate
+! class="unsortable" scope="col" |Hearts
+|-
+|1
+|[[File:Character Profile Pizzeria Mascot no costume.png|center|thumb|80x80px|Parker McDough]]
+|[[Parker McDough]]
+|{{Currency icon|744.33K|HE}}
+|-
+|2
+|[[File:Character Profile Homelessman2.png|center|80x80px|Buddy|alt=Buddy|thumb]]
+|[[Buddy]]
+|{{Currency icon|739.33K|HE}}
+|-
+|3
+|[[File:Character Profile Eleanor Greenfield.png|center|80x80px|Eleanor Greenfield|alt=Eleanor Greenfield|thumb]]
+|[[Eleanor Greenfield]]
+|{{Currency icon|720.88K|HE}}
+|-
+|4
+|[[File:Character Profile Ollie Gaden.png|center|thumb|80x80px|Oliver Gaden]]
+|[[Oliver Gaden]]
+|{{Currency icon|697.84K|HE}}
+|-
+|5
+|[[File:Characters KimmySlice.png|center|80x80px|Kimmy Slice|alt=Kimmy Slice|thumb]]
+|[[Kimmy Slice]]
+|{{Currency icon|652.53K|HE}}
+|-
+|6
+|[[File:Character Profile Sasha.png|center|80x80px|Sasha|alt=Sasha|thumb]]
+|[[Sasha]]
+|{{Currency icon|644.06K|HE}}
+|-
+|7
+|[[File:Character Profile Flora.png|center|thumb|80x80px|Flora]]
+|[[Flora]]
+|{{Currency icon|620.48K|HE}}
+|-
+|8
+|[[File:Character Profile Nic.png|center|80x80px|Nic|alt=Nic|thumb]]
+|[[Nic]]
+|{{Currency icon|576.95K|HE}}
+|-
+|9
+|[[File:Character Profile Cicero Burrata.png|center|80x80px|Cicero Burrata|alt=Cicero|thumb]]
+|[[Cicero Burrata]]
+|{{Currency icon|557.65K|HE}}
+|-
+|10
+|[[File:Character Profile Alicante.png|center|80x80px|Alicante|alt=Alicante|thumb]]
+|[[Alicante]]
+|{{Currency icon|534.98K|HE}}
+|-
+|11
+|[[File:Character Profile Doctor.png|center|80x80px|Dr. Miguel McPizza|alt=Dr. Miguel McPizza|thumb]]
+|[[Dr. Miguel McPizza]]
+|{{Currency icon|521.04K|HE}}
+|-
+|12
+|[[File:Character Profile Megabyte.png|center|thumb|80x80px|Megabyte]]
+|[[Megabyte]]
+|{{Currency icon|509.35K|HE}}
+|-
+|13
+|[[File:Character Profile Miles-Work.png|center|80x80px|Miles|alt=Miles|thumb]]
+|[[Miles]]
+|{{Currency icon|497.20K|HE}}
+|-
+|14
+|[[File:Character Profile Keh.png|center|80x80px|Dr. Michael Keh|alt=Dr. Keh|thumb]]
+|[[Dr. Michael Keh|Dr. Micahel Keh]]
+|{{Currency icon|433.87K|HE}}
+|-
+|15
+|[[File:Character Profile Angelica Béchamel.png|center|80x80px|Angelica Béchamel|alt=Angelica|thumb]]
+|[[Angelica Béchamel]]
+|{{Currency icon|421.14K|HE}}
+|-
+|16
+|[[File:Character Profile Nasir2.png|center|80x80px|Nasir|alt=Nasir|thumb]]
+|[[Nasir]]
+|{{Currency icon|362.88K|HE}}
+|-
+|17
+|[[File:Character Profile Price.png|center|thumb|80x80px|Dr. Andrew Price]]
+|[[Dr. Andrew Price]]
+|{{Currency icon|284.14K|HE}}
+|-
+|18
+|[[File:Character Profile Flash.png|center|80x80px|Flash|alt=Flash|thumb]]
+|[[Flash]]
+|{{Currency icon|237.72K|HE}}
+|}
+
+===== Final Standings =====
+Below is the list of the Final Group vote count.
+{| class="article-table"
+!Standing
+! class="unsortable" scope="col" |Image
+!Candidate
+! class="unsortable" scope="col" |Hearts
+|-
+|1
+|[[File:Character Profile Homelessman2.png|center|80x80px|Buddy|alt=Buddy|thumb]]
+|[[Buddy]]
+|{{Currency icon|762.27K|HE}}
+|-
+|2
+|[[File:Character Profile Eleanor Greenfield.png|center|80x80px|Eleanor Greenfield|alt=Eleanor Greenfield|thumb]]
+|[[Eleanor Greenfield]]
+|{{Currency icon|662.04K|HE}}
+|-
+|3
+|[[File:Character Profile Ollie Gaden.png|center|thumb|80x80px|Oliver Gaden]]
+|[[Oliver Gaden]]
+|{{Currency icon|554.25K|HE}}
+|-
+|4
+|[[File:Character Profile Pizzeria Mascot no costume.png|center|thumb|80x80px|Parker McDough]]
+|[[Parker McDough]]
+|{{Currency icon|476.42K|HE}}
+|-
+|5
+|[[File:Character Profile Sasha.png|center|80x80px|Sasha|alt=Sasha|thumb]]
+|[[Sasha]]
+|{{Currency icon|406.18K|HE}}
+|-
+|6
+|[[File:Character Profile Cicero Burrata.png|center|80x80px|Cicero Burrata|alt=Cicero|thumb]]
+|[[Cicero Burrata]]
+|{{Currency icon|379.81K|HE}}
+|}
+
+=== Event quests ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Quest
+! class="unsortable" scope="col" |Reward
+|-
+|Vote for 1 group
+|{{$|5|PG}}
+|-
+|Vote for 2 groups
+|{{$|5|PG}}
+|-
+|Vote for 3 groups
+|{{$|5|PG}}
+|-
+|Vote for 4 groups
+|{{Icon|Decorations Ovenist Starter Case.png}} '''Ovenist Starter Case'''
+|-
+|Serve 15 happy customers
+|{{Currency icon|50}}
+|-
+|Serve 30 happy customers
+|{{Currency icon|50}}
+|-
+|Serve 45 happy customers
+|{{Currency icon|50}}
+|-
+|Serve 60 happy customers
+|{{$|5|PG}}
+|-
+|Play 5 in-game days
+|{{Currency icon|50}}
+|-
+|Play 10 in-game days
+|{{Currency icon|50}}
+|-
+|Play 15 in-game days
+|{{Currency icon|50}}
+|-
+|Play 20 in-game days
+|{{Icon|Decorations Pizza Fact Board.png}} '''Pizza Fact Board'''
+|-
+|Finish 8 daily quests
+|{{Currency icon|50}}
+|-
+|Finish 16 daily quests
+|{{Currency icon|50}}
+|-
+|Finish 24 daily quests
+|{{Currency icon|50}}
+|-
+|Finish 32 daily quests
+|{{$|5|PG}}
+|}
+
+== Decorations ==
+{{Main|Decorations}}
+
+=== Interior ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+!
+|-
+|[[File:Decorations Yummy Pot.png|80x60px|center|Yummy Pot]]
+|Yummy Pot
+|
+|{{$|25|PG}}
+|
+|-
+|[[File:Decorations Pantry Tip Jar.png|80x60px|center|Pantry Tip Jar]]
+|Pantry Tip Jar
+|
+|{{$|25|PG}}
+|
+|-
+|[[File:Decorations Sunwashed Counter.png|80x60px|center|Sunwashed Counter]]
+|Sunwashed Counter
+|
+|{{$|1150}}
+|
+|-
+|[[File:Decorations Heartleaf Plant Pot.png|80x60px|center|Heartleaf Plant Pot]]
+|Heartleaf Plant Pot
+|
+|{{$|360}}
+|
+|-
+|[[File:Decorations Umbrella Rack.png|80x60px|center|Umbrella Rack]]
+|Umbrella Rack
+|
+|{{$|8|PG}}
+|
+|-
+|[[File:Decorations Golden Bake Hearth.png|80x60px|center|Golden Bake Hearth]]
+|Golden Bake Hearth
+|
+|{{$|35|PG}}
+|
+|-
+|[[File:Decorations Halfwood Harmony Wall.png|80x60px|center|Halfwood Harmony Wall]]
+|Halfwood Harmony Wall
+|
+|{{$|620}}
+|
+|-
+|[[File:Decorations Verdant Frame.png|80x60px|center|Verdant Frame]]
+|Verdant Frame
+|
+|{{$|1111}}
+|
+|-
+|[[File:Decorations Pi Slices Neon.png|80x60px|center|Pizza Slices Neon]]
+|Pizza Slices Neon
+|
+|{{$|360}}
+|
+|-
+|[[File:Decorations Ovenist Door Charms.png|80x60px|center|Ovenist Door Charms]]
+|Ovenist Door Charms
+|
+|{{$|18|PG}}
+|
+|-
+|[[File:Decorations Feedback Note Stickers.png|80x60px|center|Feedback Note Stickers]]
+|Feedback Note Stickers
+|
+|{{$|200}}
+|
+|-
+|[[File:Decorations Pizza Fest Garland.png|80x60px|center|Pizza Fest Garland]]
+|Pizza Fest Garland
+|
+|{{$|220}}
+|
+|-
+|[[File:Decorations Cushy Mushroom Table Set.png|80x60px|center|Cushy Mushroom Table Set]]
+|Cushy Mushroom Table Set
+|
+|{{$|1100}}
+|
+|-
+|[[File:Decorations Sauce Station.png|80x60px|center|Sauce Station]]
+|Sauce Station
+|
+|{{$|6|PG}}
+|
+|-
+|[[File:Decorations Ovenist Starter Case.png|80x60px|center|Ovenist Starter Case]]
+|Ovenist Starter Case
+|Vote for 4 groups
+|Free
+|
+|-
+|[[File:Decorations Pizza Fact Board.png|80x60px|center|Pizza Fact Board]]
+|Pizza Fact Board
+|Play 20 in-game days. 
+|Free
+|
+|-
+|[[File:Decorations_Buddy_Trophy.png|center|80x80px|Buddy Trophy]]
+|Buddy Trophy
+|
+* Only available from April 10-May 7, 2026<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1sbg09d/the_votes_are_in_the_winner_is_buddy/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Pizza City Festival limited time deco announcement (Reddit)]</ref>
+* Must have participated in event voting at least once
+|Interior
+|Free
+|-
+|[[File:Decorations Freshly Grated Finale.png|80x60px|center|Freshly Grated Finale]]
+|Freshly Grated Finale
+|In-app purchase
+|US$1.99
+|
+|-
+|[[File:Decorations Pizza Premiere Register.png|80x60px|center|Pizza Premiere Register]]
+|Pizza Premiere Register
+|In-app purchase
+|US$1.99
+|
+|-
+|[[File:Decorations Forky Cheese Mascot.png|80x60px|center|Forky Cheese Mascot]]
+|Forky Cheese Mascot
+|In-app purchase
+|US$2.99
+|
+|-
+|[[File:Decorations The Grand Slice Set.png|80x60px|center|The Grand Slice Set]]
+|The Grand Slice Set
+|In-app purchase
+|US$5.99
+|
+|}
+
+=== Avatar customizations ===
+{{Main|BakedIn app}}
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" |Cost
+|-
+| [[File:BakedIn Avatar Clothes Festival denim jacket with retro pizza graphic tee.png|80x60px|center]]
+|Festival denim jacket with retro pizza graphic tee
+|{{$|5|PG}}
+|-
+|[[File:BakedIn Avatar Accessories Pizza Slice Headband.png|80x60px|center]]
+|Pizza Slice Headband
+|{{$|400}}
+|-
+|[[File:BakedIn Avatar Accessories Pizza slice earrings.png|80x60px|center]]
+|Pizza slice earrings
+|{{$|300}}
+|-
+|[[File:BakedIn Avatar Hair Short Bob Straight Bangs.png|80x60px|center]]
+|Short bob with straight bangs
+|{{$|3|PG}}
+|}
+
+== Related Achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+File:Pizza City Festival (2026) intro.png|Event intro
+File:Pizza City Festival (2026) Decor Promo.png|Decorations promo
+File:Pizza City Festival (2026) customer wearing pizza scarf.png|A customer wearing a pizza-themed scarf
+File:Pizza City Festival (2026) customer wearing pizza earrings.png|A customer wearing a pair of pizza slice earrings
+File:Pizza City Festival (2026) Parker Vote1.png|Parker informs you about Group C's voting
+File:Pizza City Festival (2026) Parker Vote2.png|Parker asks for your vote
+File:Pizza City Festival (2026) ending.png|Event ending
+File:Pizza City Festival 2026 Winner Announcement.png|Winner announcement
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2026 events]]

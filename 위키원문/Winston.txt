@@ -1,0 +1,41 @@
+TITLE: Winston
+TS: 2026-12-11T19:21:16Z
+{{Character
+| title = Winston
+| image = Character Profile Winston.png
+| caption =
+| nicknames =
+| species = Reindeer
+| birthday = 
+| gender = Male
+| relationships =
+| likes = *[[Bell Pepper]]s
+| dislikes =
+| affiliation = Sleigh Flyers
+| occupation =
+| allies =
+| enemies =
+| appearances = Winter Festival ([[Winter Festival (2023)|2023]], [[Winter Festival (2024)|2024]], [[Winter Festival (2025)|2025]], [[Winter Festival (2026)|2026]])
+}}
+'''Winston the Reindeer''' was initially introduced in the [[Winter Festival (2023)|2023 Winter Festival]] [[event]] and appeared if [[Bell Pepper]] was unlocked. He makes another appearance in [[Winter Festival (2024)]].
+
+== Appearance ==
+Winston is a large reindeer with caramel fur. He also has beige colored fur around his eyes, on the outer parts of his ears, and on his tail. He has large brown antlers, rosy cheeks, a brown nose, and dark brown hooves. He wears a red collar with a golden bell around his neck and twinkling red-and-green Christmas string lights decorating his antlers.
+
+== History ==
+As the newest recruit for the Sleigh Flyers, Winston had been training the entire year. He then came along with the other animals to Pizza City on the North Pole Express, happy that he could take a break.
+
+== Plot ==
+Winston first visited your pizzeria ordering a bell pepper pizza, saying that it was his favorite fruit. In one of his orders, he said that a red-nosed reindeer gave him a bell pepper and ever since he has been in love with the topping. All his orders are bell pepper pizzas.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Winston Thanks 01.png|Winston saying thank you 1
+Winston Thanks 02.png|Winston saying thank you 2
+</gallery>
+
+[[Category:Christmas]]
+[[Category:Event characters]]

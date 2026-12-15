@@ -1,0 +1,38 @@
+TITLE: Tomato Sauce
+TS: 2025-04-05T19:06:01Z
+{{Ingredient
+| title = Tomato Sauce
+| image = Tomato Sauce.png
+| name = Tomate Sauce
+| other_names = *Marinara
+*Pizza sauce
+*Red sauce
+| type = Sauce
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = Free
+| value = {{$|1.00}}/pizza
+| cost = {{$|0.60}}/pizza
+| previous = [[Dough]]
+| next = [[Cheese]]
+}}
+'''Tomato Sauce''' is a [[:Category:Sauces|Sauce]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]].
+
+== Acquisition ==
+Tomato Sauce is available on Day 1 for free following the tutorial.
+
+== Pricing ==
+* Costs {{$|0.60}} per pizza.
+* Sells for {{$|1}} per pizza.
+
+== Upgrade ==
+The '''Sauce Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|25|PG}}
+* Steam: {{$|250}}
+
+{{Navbox ingredients}}
+
+[[Category:Sauces]]
+[[Category:Red ingredients]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Sauce tomate]]
+[[pt-br: Molho de Tomate]]

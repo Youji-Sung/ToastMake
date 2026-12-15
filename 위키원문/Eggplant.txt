@@ -1,0 +1,109 @@
+TITLE: Eggplant
+TS: 2025-10-16T23:53:40Z
+{{Needs image}}
+{{Ingredient
+| title = Eggplant
+| image = <gallery>
+Ingredients Eggplant.png|Default
+Ingredients Skins Egg-Phantom.png|Skin 1
+Ingredients Skins Pansy Eggplant.png|Skin 2
+Ingredients Skins Alien Eggplant.png|Skin 3
+Ingredients Skins Eggplant Unicorn.png|Skin 4
+Recipe Eggplant Halloween.png|Halloween 1
+Ingredients Skins Eggplant Mirrors.png|Halloween 2
+Ingredients Eggplant-Box.png|Box
+Recipe Eggplant.png|Recipe
+</gallery>
+| name = Eggplant
+| other_names = *Egg
+*Large purple tomato things
+| type = Fruit
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = Free
+| value = {{$|1.30}}/pizza
+| cost = Free (via plant pot/gardening)<br>{{$|1.26}}/pizza
+| previous = [[Mushroom]]
+| next = [[Olive]]
+}}
+'''Eggplant''' is a [[:Category:Fruits|Fruit]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]] as a gift from a [[Plant Lady|special customer]]. It is the fourth topping available in the game.
+
+When ordering, customers may use egg puns, mention breakfast, or refer to them as "large purple tomato things."
+
+==Acquisition==
+On Day 4, Plant Lady will visit the pizzeria offering a special gift in exchange for a free pizza. Make her any pizza and she will give a potted plant in return that will be placed on the front counter of the pizzeria. You will be tasked with watering the plant daily until it's ready to harvest, at which point she will return on Day 8 and request an eggplant pizza.
+
+Eggplant can then be unlocked for free on Night 8 in the '''Toppings''' section of the shop.
+
+==Pricing==
+* Costs nothing if harvested Eggplant is stocked; otherwise, it costs {{$|1.26}} per pizza ({{$|0.07}} a piece).
+* Sells for {{$|1.30}} per pizza.
+
+== Upgrade ==
+The '''Eggplant Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Egg-Phantom.png|80x60px|center|Egg-Phantom]] || Egg-Phantom || [[Monster Mash (2022)]] - '''Halloween Topping Trio''' || [[Mushroom]], [[Onion]]
+|-
+| [[File:Ingredients Skins Pansy Eggplant.png|80x60px|center|Pansy Eggplant]] || Pansy Eggplant || [[Floral Appreciation (2024)]] - '''Botanical Topping Skins''' || [[Pepperoni]], [[Onion]]
+|-
+| [[File:Ingredients Skins Alien Eggplant.png|80x60px|center|Alien Eggplant]] || Alien Eggplant || [[Women's Day Mini Event (2025)]] - '''Space Topping Skins''' || [[Anchovy]], [[Jalapeno]]
+|-
+|[[File:Ingredients Skins Eggplant Unicorn.png|center|65x65px]]
+|Eggplant Unicorn
+|[[Little Ovenists Event (2025)]] - '''Fantasy Topping Skins'''
+|[[Corn]], [[Onion]]
+|-
+|[[File:Ingredients Skins Eggplant Mirrors.png|80x60px|center|Eggplant Mirrors]] || Eggplant Mirrors || [[Monster Mash (2025)]] - '''Haunting Topping Skins'''
+|[[Olive]], [[Pepperoni]]
+|}
+
+==Gameplay==
+=== Potted version ===
+Eggplant has 6 growth stages, ranging from seedling to harvestable fruit. It must be watered for 5 game days before it's ready to harvest.
+
+A water drop icon {{TCI|water}} will be shown to remind players to water their new plant daily.
+
+At the end of its growth cycle, the eggplant fruit will be ready to harvest, denoted by a soft glow around the plant and a hand icon {{TCI|harvest}} allowing players to pick the fruit.
+
+{| class="article-table" style="text-align: center;"
+|-
+! Stage 1
+! Stage 2
+! Stage 3
+! Stage 4
+! Stage 5
+! Stage 6
+|-
+| scope="col"|[[File:Eggplant Stage-1.png|80x60px|center]]''Seedling''
+| scope="col"|[[File:Eggplant Stage-2.png|80x60px|center]]''Sprout''
+| scope="col"|[[File:Eggplant Stage-3.png|80x60px|center]]''Vegetative''
+| scope="col"|[[File:Eggplant Stage-4.png|80x60px|center]]''Flowering''
+| scope="col"|[[File:Eggplant Stage-5.png|80x60px|center]]''Ripening''
+| scope="col"|[[File:Eggplant Stage-6.png|80x60px|center]]''Harvestable''
+|}
+
+Once acquired, Eggplant will be in its own box in the kitchen workspace. It will have a gauge that will steadily deplete showing how much free eggplant is left in stock. If empty, you will have to pay Pizza Funds to use it (see the [[#Pricing|Pricing]] section above for more information).
+
+=== Garden version ===
+After finishing [[Chapter 4]], you will be able to plant Eggplants in the [[Garden]], which cost {{$|4}} per seed. Eggplants in the garden take 10 hours to fully mature.
+
+== Gallery ==
+
+== Trivia ==
+* Before version 4.0.0, it was the only topping in the game that had to be harvested to replenish its stock and was completely cost-free to you.
+* Before version 4.1.0, it was not required for variable recipes or recipes that required fruits, and was only necessary on pizzas that specifically asked for it.
+* In a previous version, it was the only missable topping in the game (if you did not give Plant Lady a pizza, you were unable to buy Eggplant later on).
+* For players who unlocked Eggplant before version 4.0.0, it is located between [[Basil]] and [[Shrimp]] in the kitchen workspace.
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Garden]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Aubergine]]
+[[id:Terong]]

@@ -1,0 +1,57 @@
+TITLE: New Beginnings Mini Event
+TS: 2025-09-03T10:28:48Z
+'''New Beginnings''' is the name of the mini-[[event]] available from January 18 (12:00 AM, local time) until January 24, 2024 (11:59 PM, local time). It is available on version 5.4.0.<ref name="newyear24">[https://twitter.com/goodpizzagame/status/1747333443468267536 New Beginnings Mini Event announcement (Twitter)]</ref>
+
+== Event activities ==
+There are three activities available during the span of the event: serve 15 happy customers, play 4 in-game days, and use 5 Oven Boosts.
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Done?">
+{| class="article-table"
+! Level
+! Serve 15 Happy Customers
+! Play 4 In-Game Days
+! Use 5 Oven Boosts
+|-
+| 1 || {{$|20}} || {{$|20}} || {{$|20}}
+|-
+| 2 || {{$|3|OT}} || {{$|3|OT}} || {{$|3|OT}}
+|-
+| 3 || {{$|3|PG}} || {{$|3|PG}} || {{$|3|PG}}
+|-
+| 4 || {{$|50}} || {{$|50}} || {{$|50}}
+|-
+| 5 || {{$|5|PG}} || {{$|5|PG}} || {{$|5|PG}}
+|-
+| 6 || {{Icon|Decorations 2024 Balloon Arch.png}} '''2024 Balloon Arch''' || {{Icon|Decorations Festive Garland.png}} '''Festive Garland''' || {{$|10|PG}}
+|}</table-progress-tracking>
+
+== Decorations ==
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations 2024 Balloon Arch.png|80x60px|center|2024 Balloon Arch]]
+|2024 Balloon Arch
+|Serve 90 happy customers
+| Free
+|-
+|[[File:Decorations Festive Garland.png|80x60px|center|Festive Garland]]
+|Festive Garland
+|Play 24 in-game days
+| Free
+|}
+
+== Gallery ==
+<gallery spacing="small">
+New Beginnings 2024 teaser.png|The event's announcement
+New Beginnings 2024 intro.png|The event's introduction
+New Beginnings 2024 event uncompleted.png|Event activity map (uncompleted)
+New Beginnings 2024 ending.png|The event's end
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2024 events]]

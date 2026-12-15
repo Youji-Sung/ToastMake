@@ -1,0 +1,59 @@
+TITLE: Pumpkin
+TS: 2026-11-23T12:13:19Z
+{{Ingredient
+| title = Pumpkin
+| image = <gallery>
+Ingredients Pumpkin.png|Single
+Ingredients Skins Spiced Pumpkin.png|Skin 1
+Ingredients Pumpkin-Box.png|Box
+Recipe Pumpkin.png|Recipe
+</gallery>
+| name = Pumpkin
+| other_names = 
+| type = Fruit
+| unlocked = * [[Pumpkin Pizza Palooza]]
+* Pumpkin Harvest ([[Pumpkin Harvest (2024)|2024]], [[Pumpkin Harvest (2025)|2025]])
+* [[Feast of Friendship (2026)]]
+| cost_to_unlock = Free
+| value = {{$|4}}/pizza
+| cost = * {{$|3.60}}/pizza ([[Pumpkin Pizza Palooza|PPP]], Pumpkin Harvest ([[Pumpkin Harvest (2024)|2024]]-[[Pumpkin Harvest (2025)|2025]]))
+* Free ([[Feast of Friendship (2026)|FoF 2026]], before finishing the story)
+* Free (via [[garden]]ing (after finishing FoF 2026))
+| previous = [[Artichoke]]
+| next = [[Rose Petal]]
+}}
+'''Pumpkin''' is a [[:Category:Fruits|fruit]] [[Ingredients|ingredient]] which is introduced in [[Pumpkin Pizza Palooza]] and the twenty-seventh topping in the game. It was initially introduced as a temporary topping but can now be earned permanently, once you finish the [[Feast of Friendship (2026)]] story.<ref name="FoF26">[https://www.instagram.com/reel/DfVTYdfj0Oc/ Feast of Friendship 2026 announcement (Instagram)]</ref>
+
+== Acquisition ==
+Pumpkin was introduced by [[Jack O'Lanter]], who is told by [[Plant Lady]] that you need some pumpkins to sell as a pizza topping. It immediately becomes available for free but only for the duration of the Pumpkin Pizza Palooza event.<ref name="PPP">[https://twitter.com/goodpizzagame/status/1724225786784432581 Pumpkin Pizza Palooza announcement (Twitter)]</ref> Once the event is over, you can no longer use it as a topping.
+
+Pumpkin returned in [[Pumpkin Harvest (2024)]] and [[Pumpkin Harvest (2025)]], again, as a temporary topping that can only be used during the duration of the event.<ref name="PH24">[https://x.com/goodpizzagame/status/1850555290061541413 Pumpkin Harvest (2024) sneak peek (Twitter)]</ref><ref name="PH25">[https://x.com/goodpizzagame/status/1985740407934763422 Pumpkin Harvest (2025) sneak peek (Twitter)]</ref>
+
+Pumpkin returned again in the [[Feast of Friendship (2026)]] event, where you can obtain it permanently when you finish the event story.<ref name="FoF26"/>
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+|[[File:Ingredients Skins Spiced Pumpkin.png|80x60px|center|Spiced Pumpkin]]
+|Spiced Pumpkin
+|[[Feast of Friendship (2026)]] - '''Feast Topping Skins'''
+|[[Chicken]], [[Sliced Tomato]]
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Trivia ==
+
+* Pumpkin is the first temporary topping to be unlocked permanently in [[Feast of Friendship (2026)]]
+** Additionally, it is the second temporary topping to be unlocked in events, with the first being [[Avocado]] in Bonfyre Fest.
+
+== References ==
+<references/>
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Missable ingredients]]
+[[fr:Citrouille]]

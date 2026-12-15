@@ -1,0 +1,38 @@
+TITLE: Michael
+TS: 2026-11-21T00:45:28Z
+{{Stub}}
+{{Character
+| title = Michael
+| image = Character Profile Athlete.png
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = [[Dylan]] (son)
+| likes = Basketball
+| occupation = Professional Athlete
+| appearances = * [[Chapter 3]]
+* [[Bonfyre Fest (2025)]]
+* [[Bonfyre Fest (2026)]]
+* [[10th Year Anniversary]]
+| height = }}
+'''Michael''' is a [[:Category:Characters|character]] who appears during [[Chapter 3]]. He is a professional basketball player and [[Dylan]]'s father.
+
+== Appearance ==
+Michael is a tall man with black skin and hair colour. He uses a blue tank top and a white band. He has a round nose and a black beard.
+
+== Personality ==
+
+== Related achievement ==
+{{Related achievements}}
+
+== Orders ==
+{{main|List of orders#Famous Athlete}}
+
+== Gallery ==
+<gallery>
+File:Dylan and Athlete Father's Day.png|Dylan (his son) on Father's Day
+</gallery>
+
+== Trivia ==
+* He was revealed to be Dylan's father in a special 2024 Father's Day update that was released during [[Pizza Pass - Season 2]].

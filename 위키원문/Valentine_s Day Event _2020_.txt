@@ -1,0 +1,73 @@
+TITLE: Valentine's Day Event (2020)
+TS: 2026-10-28T19:39:10Z
+{{Stub}}
+
+The '''2020 Valentine's Day Event''' was an [[event]] available in February 2020. The event included two stories for the [[Story app]]: "Secret Crush" and "I'm Your Biggest Fan."
+
+== Gameplay ==
+
+=== Levels ===
+
+== Decorations ==
+{{Main|Decorations}}
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Sweetheart_Box.png|center|60x60px|Sweetheart Box]]
+|Sweetheart Box
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Fresh_Wildflowers.png|center|67x67px|Fresh Wildflowers]]
+|Fresh Wildflowers
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Melting_Heart_Neon.png|center|70x70px|Melting Heart Neon]]
+|Melting Heart Neon
+|
+|Interior
+|{{$|125}}
+|-
+|[[File:Decorations_Blooming_Neon.png|center|80x80px|Blooming Neon]]
+|Blooming Neon
+|
+|Interior
+|{{$|125}}
+|-
+|[[File:Decorations_Heart_Topiary.png|center|60x60px|Heart Topiary]]
+|Heart Topiary
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Rose_Garland.png|center|60x60px|Rose Garland]]
+|Rose Garland
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Choose_Poster.png|center|60x60px|Choose Poster]]
+|Choose Poster <ref name="discontinued group="note">This item was removed permanently from the game with version 5.28.</ref>
+|
+|Interior
+|{{$|25}}
+|-
+|[[File:Decorations_Pizza_My_Heart_Set.png|center|60x60px|Pizza My Heart Set]]
+|Pizza My Heart Set
+|In-app purchase
+|Set
+|US$3.99
+|}
+
+== References ==
+
+=== Notes ===
+[[Category:Valentine's Day]]
+[[Category:2020 events]]

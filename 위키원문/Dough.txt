@@ -1,0 +1,58 @@
+TITLE: Dough
+TS: 2026-01-19T22:45:23Z
+{{Ingredient
+| title = Dough
+| image = <gallery>
+Ingredients PlainDough.png|Single
+Ingredients PlainDough-Box.png|Box
+</gallery>
+| name = Dough
+| other_names = *Flatbread
+*Bread
+| type = Dough
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = Free
+| value = {{$|5.00}}/pizza
+| cost = {{$|2.00}}/pizza
+| previous = None
+| next = [[Tomato Sauce]]
+}}
+'''Dough''' is a [[:Category:Doughs|Dough]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]].
+
+== Acquisition ==
+Dough is available on Day 1 for free following the tutorial.
+
+== Pricing ==
+* Costs {{$|2}} per pizza.
+* Sells for {{$|5}} per pizza.
+
+== Appearance ==
+The appearance of Dough changes based on how many times it is put in the oven.
+{| class="article-table" style="text-align: center;"
+! Image
+! Cook Level
+! Times Cooked
+|-
+| [[File:Ingredients PlainDough.png|80px|thumb|center]] || Raw || None
+|-
+| [[File:Ingredients PlainDough-Cooked.png|80px|thumb|center]] || Cooked || Baked once
+|-
+| [[File:Ingredients PlainDough-WellDone.png|80px|thumb|center]] || Well Done || Baked twice
+|-
+| [[File:Ingredients PlainDough-Burnt.png|80px|thumb|center]] || Burnt || Baked three times
+|-
+|[[File:Ingredients Plain Dough Very Burnt.png|center|thumb|83x83px]]
+|Very Burnt
+|Baked four times
+|-
+|[[File:Ingredients Plain Dough Extremely Burnt.png|center|80x80px]]
+|Extremely Burnt
+|Baked five or more times
+|}
+
+{{Navbox ingredients}}
+
+[[Category:Doughs]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Pâte]]
+[[pt-br: Massa]]

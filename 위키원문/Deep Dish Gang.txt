@@ -1,0 +1,46 @@
+TITLE: Deep Dish Gang
+TS: 2025-04-02T21:11:39Z
+{{Group
+| image = DeepDishGang.png
+| caption =
+| aliases =
+| type = Criminal organization
+| known_members = * Suspicious Guy
+* [[Flash]] (formerly)
+| location =
+| affiliations =
+| enemies = [[Stewards of Sacred Ingredients]]
+| appearances = * [[Chapter 1]]
+* [[Chapter 2]]
+* [[Chapter 3]]
+* [[Chapter 5]] (mentioned)
+}}
+{{Quote|Having fun with that Peezy Bake Oven?}}
+The '''Deep Dish Gang''' is a gang of thieves who occasionally come to your pizzeria to rob it.
+
+While an assumed member of the gang appears in [[Chapter 1]], they are first mentioned collectively in [[Chapter 2]] during a [[Pizza News Network|Pizza News Network (PNN)]] [[Pizza News Network/Broadcasts|broadcast]] as the group disrupting the operations of the [[Stewards of Sacred Ingredients]].
+
+It is revealed in [[Chapter 5]] by [[Cicero Burrata]] that while they are a nuisance, they only do petty crimes.
+
+== Gameplay ==
+The outcome of interacting with a Deep Dish Gang member varies, but usually results in the locks of the pizzeria needing repair and/or you losing [[Currency|Pizza Funds]] after being robbed.
+
+Progressing without repairing the locks will trigger the Deep Dish Gang to rob your store. The robbery will be covered on PNN, with a police officer stopping by and 10% of your funds missing.
+
+== Appearance ==
+All of the Deep Dish Gang members look the same and appear as a suspicious-looking male with a fair skin tone and medium-length brown hair, wearing a black hoodie with the hood pulled over a gray cap.
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Character Deep Dish Gang lamps.jpg
+Character Deep Dish Gang robbing.jpg
+Character Deep Dish Gang order all.jpg|A suspicious guy ordering a pizza
+</gallery>
+
+[[Category:Groups and organizations]]
+[[Category:Chapter 1 groups and organizations]]
+[[Category:Chapter 2 groups and organizations]]
+[[Category:Antagonists]]

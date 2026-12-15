@@ -1,0 +1,63 @@
+TITLE: Chicken
+TS: 2026-11-10T02:10:41Z
+{{Ingredient
+| title = Chicken
+| image = <gallery>
+Ingredients Chicken.png|Default
+Ingredients Skins BunnyChicken.png|Skin 1
+Ingredients Skins Gingerbread Chicken.png|Skin 2
+Ingredients Skins Baguette Chicken.png|Skin 3
+Ingredients Chicken-Box.png|Box
+Recipe Chicken.png|Recipe
+</gallery>
+| name = Chicken
+| type = Meat
+| type2 = White
+| unlocked = [[Chapter 3]]
+| cost_to_unlock = {{$|150}}
+| value = {{$|2.40}}/pizza
+| cost = {{$|2.16}}/pizza
+| previous = [[Corn]]
+| next = [[Garlic]]
+}}
+'''Chicken''' is a [[:Category:Meats|meat]] [[Ingredients|ingredient]] unlocked in [[Chapter 3]]. It is the fourteenth topping available in the game and the last topping unlocked in Chapter 3.
+
+== Acquisition ==
+Chicken, along with [[Corn]], becomes available one in-game day after you complete the [[Jack O'Lanter|Farmer]]'s [[List of orders#Farmer|order]] on Day 81 (or Day 10 of [[Chapter 3]]).
+
+== Upgrade ==
+The '''Chicken Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins BunnyChicken.png|80x60px|center|Bunny Chicken]] 
+| Bunny Chicken 
+| [[Decorations#Pet-Themed Kitchen Items|Pet-Themed Kitchen Items]] - '''Pet-Friendly Topping Skins''' 
+| [[Olive]], [[Shrimp]]
+|-
+|[[File:Ingredients Skins Gingerbread Chicken.png|80x60px|center|Gingerbread Chicken]] 
+|Gingerbread Chicken
+|[[Winter Festival (2025)]]
+|[[Mushroom]], [[Shrimp]]
+|-
+|[[File:Ingredients Skins Baguette Chicken.png|80x60px|center|Baguette Chicken]]
+|Baguette Chicken
+|[[Feast of Friendship (2026)]] - '''Feast Topping Skins'''
+|[[Sliced Tomato]], [[Pumpkin]]
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Meats]]
+[[Category:White ingredients]]
+[[Category:Chapter 3 ingredients]]
+[[fr:Poulet]]
+[[id:Ayam]]
+[[pt-br: Frango]]

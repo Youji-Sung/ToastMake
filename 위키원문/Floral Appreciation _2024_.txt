@@ -1,0 +1,476 @@
+TITLE: Floral Appreciation (2024)
+TS: 2025-08-29T21:58:36Z
+'''Floral Appreciation''' is the name of the 2024 Mother's Day [[event]], available from May 7 (12:00 AM) to May 20, 2024 (11:59 PM) local time.<ref name="floralappreciation2024">[https://x.com/goodpizzagame/status/1787499492872179948 Floral Appreciation 2024 announcement (Twitter)]</ref> It was released in version 5.10.0.<ref name="floralappreciation2024-requirements">[https://x.com/goodpizzagame/status/1787499496781353029 Requirements for playing the Floral Appreciation 2024 event (Twitter)]</ref> The story is accessible through the [[Story app]].
+
+== Gameplay ==
+=== Plot ===
+The story follows Alicante's daughter, [[Allie]], and her quest to bring a special Mother's Day gift to her grandmother, [[Valentina]], but she has a problem with keeping flowers fresh. Allie asks for your assistance in creating a memorable but secret moment for her and her family. This story also includes an all-new mini game, [[#Flower Arrangement|Flower Arrangement]].
+
+=== Event quests ===
+There are three quests you can do during the span of the event: obtain 40 stickers through the mini game, serve 60 happy customers, and use 5 Oven Boosts.
+<table-progress-tracking table-id="1" unique-column-index="1">
+{| class="article-table"
+! Level
+! Obtain 40 Stickers
+! Serve 60 Happy Customers
+! Use 5 Oven Boosts
+|-
+| 1 || {{$|20}} || {{$|20}} || {{$|20}}
+|-
+| 2 || {{$|3|OT}} || {{$|3|OT}} || {{$|3|OT}}
+|-
+| 3 || {{$|3|PG}} || {{$|3|PG}} || {{$|3|PG}}
+|-
+| 4 || {{$|50}} || {{$|50}} || {{$|50}}
+|-
+| 5 || {{$|5|PG}} || {{$|5|PG}} || {{$|5|PG}}
+|-
+| 6 || {{Icon|Decorations Allie's Sticker Box.png}} Allie's Sticker Box || {{Icon|Decorations Tea Party Treats.png}} Tea Party Treats || {{$|10|PG}}
+|}</table-progress-tracking>
+
+=== Flower Arrangement ===
+You can play the Flower Arrangement mini game to earn stickers. In the mini game, you must arrange hexagonal floral tiles of different shapes to fit within the bouquet puzzle within 30 seconds. There are two difficulties: Easy, which gives you 4 Stickers, and Hard, which gives you 8. If you fail to arrange the tiles within the time limit, you will be allowed extra time by watching an ad or paying with Pizza Gems. Subsequent failures during the same attempt will force you to pay with gems if you want another try.
+
+The first three plays are free, and you can get more plays with Pizza Gems or watching ads for the next two plays. After that, you can only play by paying with gems. The amount of free plays you get reset every real-life day.
+
+== Decorations ==
+<table-progress-tracking table-id="2" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost 
+|-
+|[[File:Decorations Table Butterfly.png|80x60px|center|Table Butterfly]]
+|Table Butterfly
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Flower Wreath.png|80x60px|center|Flower Wreath]]
+|Flower Wreath
+|
+|{{$|120}}
+|-
+|[[File:Decorations Typewriter Register.png|80x60px|center|Typewriter Register]]
+|Typewriter Register
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Tulip Vase.png|80x60px|center|Tulip Vase]]
+|Tulip Vase
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Floral MyPad.png|80x60px|center|Floral MyPad]]
+|Floral MyPad
+|
+| {{$|30|PG}}
+|-
+|[[File:Decorations Blooming Pitcher.png|80x60px|center|Blooming Pitcher]]
+|Blooming Pitcher
+|
+|{{$|320}}
+|-
+| [[File:Decorations Bouquet Table Set.png|80x60px|center|Bouquet Table Set]]
+|Bouquet Table Set
+|
+|{{$|380}}
+|-
+|[[File:Decorations Patchwork Counter.png|80x60px|center|Patchwork Counter]]
+|Patchwork Counter
+|
+|{{$|1,000}}
+|-
+|[[File:Decorations Meadow Floor.png|80x60px|center|Meadow Floor]]
+|Meadow Floor
+|
+|{{$|280}}
+|-
+|[[File:Decorations Carnation Tip Jar.png|80x60px|center|Carnation Tip Jar]]
+|Carnation Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Nurturing Nest Vase.png|80x60px|center|Nurturing Nest Vase]]
+|Nurturing Nest Vase
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Floral Applique Case.png|80x60px|center|Floral Applique Case]]
+|Floral Applique Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Letter Bouquet.png|80x60px|center|Letter Bouquet]]
+|Letter Bouquet
+|
+|{{$|160}}
+|-
+|[[File:Decorations Confetti Balloons.png|80x60px|center|Confetti Balloons]]
+|Confetti Balloons
+|
+|{{$|200}}
+|-
+|[[File:Decorations Afternoon Table Set.png|80x60px|center|Afternoon Table Set]]
+|Afternoon Table Set
+|
+|{{$|200}}
+|-
+|[[File:Decorations Playtime Wonderland.png|80x60px|center|Playtime Wonderland]]
+|Playtime Wonderland
+|
+| {{$|360}}
+|-
+|[[File:Decorations Chalk Flower Wall.png|80x60px|center|Chalk Flower Wall]]
+|Chalk Flower Wall
+|
+|{{$|125}}
+|-
+|[[File:Decorations Floral Sunshine.png|80x60px|center|Floral Sunshine]]
+|Floral Sunshine
+|
+|{{$|140}}
+|-
+|[[File:Decorations Floral Delight Box.png|80x60px|center|Floral Delight Box]]
+|Floral Delight Box
+|
+|{{$|180}}
+|-
+|[[File:Decorations Table Flower Basket.png|80x60px|center|Table Flower Basket]]
+|Table Flower Basket
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Balloon Flowers.png|80x60px|center|Balloon Flowers]]
+|Balloon Flowers
+|
+|{{$|120}}
+|-
+|[[File:Decorations Valentina's Vase.png|80x60px|center|Valentina's Vase]]
+|Valentina's Vase
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Sleepy Bears.png|80x60px|center|Sleepy Bears]]
+|Sleepy Bears 
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Bouquet Neon.png|80x60px|center|Bouquet Neon]]
+|Bouquet Neon
+|
+|{{$|130}}
+|-
+|[[File:Decorations Hanging Flower Ball.png|80x60px|center|Hanging Flower Ball]]
+|Hanging Flower Ball
+|
+|{{$|150}}
+|-
+|[[File:Decorations Fig Tree Pot.png|80x60px|center|Fig Tree Pot]]
+|Fig Tree Pot
+|
+|{{$|250}}
+|-
+|[[File:Decorations Party Side Table.png|80x60px|center|Party Side Table]]
+|Party Side Table
+|
+|{{$|250}}
+|-
+|[[File:Decorations Tulip Accent Wall.png|80x60px|center|Tulip Accent Wall]]
+|Tulip Accent Wall
+|
+|{{$|165}}
+|-
+|[[File:Decorations Lilipad Box.png|80x60px|center|Lilipad Box]]
+|Lilipad Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Table Tulips.png|80x60px|center|Table Tulips]]
+|Table Tulips
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Love Mom Neon.png|80x60px|center|Love Mom Neon]]
+|Love Mom Neon
+|
+|{{$|125}}
+|-
+|[[File:Decorations Flower Pot.png|80x60px|center|Flower Pot]]
+|Flower Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Momma Duck.png|80x60px|center|Momma Duck]]
+|Momma Duck
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations I Love Mom Poster.png|80x60px|center|I Love Mom Poster]]
+|I Love Mom Poster
+|
+|{{$|145}}
+|-
+|[[File:Decorations Orchid Plant.png|80x60px|center|Orchid Plant]]
+|Orchid Plant
+|
+|{{$|250}}
+|-
+|[[File:Decorations Vintage.png|80x60px|center|Vintage]]
+|Vintage
+|
+|{{$|165}}
+|-
+|[[File:Decorations Pizza My Heart Box.png|80x60px|center|Pizza My Heart Box]]
+|Pizza My Heart Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Green Bottles.png|80x60px|center|Green Bottles]]
+|Green Bottles
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Butterfly Open.png|80x60px|center|Butterfly Open]]
+|Butterfly Open
+|
+|{{$|125}}
+|-
+|[[File:Decorations Bear Figures.png|80x60px|center|Bear Figures]]
+|Bear Figures
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Floral Door Decor.png|80x60px|center|Floral Door Decor]]
+|Floral Door Decor
+|
+|{{$|150}}
+|-
+|[[File:Decorations Yellow Cloth.png|80x60px|center|Yellow Cloth]]
+|Yellow Cloth
+|
+|{{$|175}}
+|-
+|[[File:Decorations Cuckoo Clock.png|80x60px|center|Cuckoo Clock]]
+|Cuckoo Clock
+|
+|{{$|180}}
+|-
+|[[File:Decorations Yellow Floral Wall.png|80x60px|center|Yellow Floral Wall]]
+|Yellow Floral Wall
+|
+|{{$|165}}
+|-
+|[[File:Decorations Alicante's Box.png|80x60px|center|Alicante's Box]]
+|Alicante's Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Allie's Sticker Box.png|80x60px|center|Allie's Sticker Box]]
+|Allie's Sticker Box
+|Obtain 240 stickers
+|Free
+|-
+|[[File:Decorations Tea Party Treats.png|80x60px|center|Tea Party Treats]]
+|Tea Party Treats
+|Serve 360 Happy Customer
+|Free
+|-
+|[[File:Decorations Alicante Family Photo.png|80x60px|center|Alicante Family Photo]]
+|Alicante Family Photo
+|Finish the event's story
+|Free
+|-
+|[[File:Decorations Botanical Topping Skins.png|80x60px|center|Botanical Topping Skins]]
+|Botanical Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Woodland Charm Set.png|80x60px|center|Woodland Charm Set]]
+|Woodland Charm Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Warm Embrace Set.png|80x60px|center|Warm Embrace Set]]
+|Warm Embrace Set
+|In-app purchase
+|US$5.99
+|-
+|[[File:Decorations Heartwarming Harmony Set.png|80x60px|center|Heartwarming Harmony Set]]
+|Heartwarming Harmony Set
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Musical Bellflowers.png|80x60px|center|Musical Bellflowers]]
+|Musical Bellflowers
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations Leafy Lanterns.png|80x60px|center|Leafy Lanterns]]
+|Leafy Lanterns
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Raccoons Flying Kites.png|80x60px|center|Raccoons Flying Kites]]
+|Raccoons Flying Kites
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Creative Raccoons.png|80x60px|center|Creative Raccoons]]
+|Creative Raccoons
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Tulip Symphony.png|80x60px|center|Tulip Symphony]]
+|Tulip Symphony
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Baby Roo's Home.png|80x60px|center|Baby Roo's Home]]
+|Baby Roo's Home
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Playful Fox Family.png|80x60px|center|Playful Fox Family]]
+|Playful Fox Family
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Garden Soiree Set.png|80x60px|center|Garden Soiree Set]]
+|Garden Soiree Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Floral Nostalgia Set.png|80x60px|center|Floral Nostalgia Set]]
+|Floral Nostalgia Set
+|In-app purchase
+|US$5.99
+|-
+|[[File:Decorations Orchid Dreams Set.png|80x60px|center|Orchid Dreams Set]]
+|Orchid Dreams Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Vintage Sunshine Set.png|80x60px|center|Vintage Sunshine Set]]
+|Vintage Sunshine Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Duck Cuddles.png|80x60px|center|Duck Cuddles]]
+|Duck Cuddles
+|Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Tulip Rug.png|80x60px|center|Tulip Rug]]
+|Tulip Rug
+|Unlock the [[Garden]]
+|{{$|400}}
+|-
+|[[File:Decorations Bellflower Bushes.png|80x60px|center|Bellflower Bushes]]
+|Bellflower Bushes
+|Unlock the [[Garden]]
+|{{$|450}}
+|-
+|[[File:Decorations Field Floor.png|80x60px|center|Field Floor]]
+|Field Floor
+|Unlock the [[Garden]]
+|{{$|500}}
+|-
+|[[File:Decorations Seesaw Pathway.png|80x60px|center|Seesaw Pathway]]
+|Seesaw Pathway
+|Unlock the [[Garden]]
+|{{$|600}}
+|-
+|[[File:Decorations Swing Set Trees.png|80x60px|center|Swing Set Trees]]
+|Swing Set Trees
+|Unlock the [[Garden]]
+|{{$|750}}
+|-
+|[[File:Decorations Woodland Fences.png|80x60px|center|Woodland Fences]]
+|Woodland Fences
+|Unlock the [[Garden]]
+|{{$|1,000}}
+|-
+|[[File:Decorations Blooming Vase.png|80x60px|center|Blooming Vase]]
+|Blooming Vase
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Flower Field Rug.png|80x60px|center|Flower Field Rug]]
+|Flower Field Rug
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Wind Chimes.png|80x60px|center|Wind Chimes]]
+|Wind Chimes
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Bouquet of Red Flowers.png|80x60px|center|Bouquet of Red Flowers]]
+|Bouquet of Red Flowers
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Flower Petal Pathway.png|80x60px|center|Flower Petal Pathway]]
+|Flower Petal Pathway
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Antique Floor Rug.png|80x60px|center|Antique Floor Rug]]
+|Antique Floor Rug
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Spring Flower Fence.png|80x60px|center|Spring Flower Fence]]
+|Spring Flower Fence
+|Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Cherry Blossom Trees.png|80x60px|center|Cherry Blossom Trees]]
+|Cherry Blossom Trees
+|Unlock the [[Garden]]
+|{{$|260}}
+|}</table-progress-tracking>
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Floral Appreciation Day 2024 Allie in Pizzeria.png|[[Allie]] visiting the pizzeria
+Floral Appreciation Day 2024 Allie Asking for Help.png|Allie asking for help
+Floral Appreciation Day 2024 Allie Declining a Pizzza.png|Allie declining a pizza
+Floral Appreciation Day 2024 Valentina in Pizzeria.png|[[Valentina]] visiting the pizzeria
+Floral Appreciation Day 2024 Alicante in Pizzeria.png|[[Alicante]] visiting the pizzeria
+Floral Appreciation Day 2024 Allie and Valentina in Pizzeria.png|Allie thanking you, accompanied by her grandmother Valentina
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Mother's Day 2024 promo.png|In-game announcement for the event
+Floral Appreciation Day 2024 intro.png|The event's introduction
+Floral Appreciation Day 2024 deco promo.png|Promo for Mother's Day decorations
+Floral Appreciation Day 2024 game start screen.png|The game's start screen during the event
+Floral Appreciation Day 2024 event uncompleted.png|The event activities for the Floral Appreciation Event (uncompleted)
+Floral Appreciation Day 2024 Story app.png|The event in the [[Story app]]
+Floral Appreciation Day 2024 Story Progression.png|The story's progression screen in the [[MyPad]]
+Floral Appreciation Day 2024 Mini Game Choose Difficulty.png|The choose difficulty screen for the mini event
+Floral Appreciation Day 2024 Mini Game Level Start.png|The mini game
+Floral Appreciation Day 2024 Mini Game Complete Level.png|The completion screen of a mini game awarding stickers
+Floral Appreciation Day 2024 Mini Game Loss.png|Losing a mini game
+Floral Appreciation Day 2024 outro.png|The event's closing
+</gallery>
+
+=== Miscellaneous ===
+<gallery captionalign="center" hideaddbutton="true" spacing="small" orientation="landscape" widths="150">
+PNN Floral Appreciation Event.png|The first PNN newscast of the Floral Appreciation Event
+Floral Appreciation Day 2024 customer.png|A customer thinking that their mother will love your pizza
+Floral Appreciation Day 2024 customer2.png|A customer telling that their wife will be happy
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2024 events]]
+[[Category:Mother's Day]]

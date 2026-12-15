@@ -1,0 +1,235 @@
+TITLE: Valentine's Day Event (2022)
+TS: 2024-04-08T00:28:21Z
+The '''2022 Valentine's Day Event''' was an [[event]] available from February 14 (12:00 AM) until February 27, 2022 (11:59 PM) local time.<ref>[https://twitter.com/goodpizzagame/status/1489765767226658818?s=20&t=xND_5uFH7tnctaF1Mkb0gg Valentine's Day 2022 promotion (Twitter)]</ref> The event was released in version 4.4.0.<ref>[https://twitter.com/goodpizzagame/status/1491926933793169413?s=20&t=xND_5uFH7tnctaF1Mkb0gg Valentine's Day 2022 device requirements (Twitter)]</ref>
+
+== Gameplay ==
+=== Plot ===
+Following what happened in the [[Valentine's Day Event (2021)|last year's event]], [[Kevin]] wanted to take his relationship with [[Flora]] to the next level. He asked you to help with the engagement, down to the decorations. Completing the [[Story app]] quests gave you the upgraded version of the '''Special Event Cake'''.
+
+=== Event activities ===
+There were three activities you could do in the event: spend {{$|400}}, login for 2 real-life days, and serve 35 pizzas.
+{| class="article-table"
+! Level
+! Spend {{$|400}}
+! Login 2 Days
+! Make 35 Pizzas
+|-
+| 1 || {{$|1|OT}} || {{$|1|OT}} || {{$|1|OT}}
+|-
+| 2 || {{$|2|PG}} || {{$|2|PG}} || {{$|2|PG}}
+|-
+| 3 || {{$|20}} || {{$|20}} || [[File:Decorations Ceiling Heart Balloons.png|25px]] Ceiling Heart Balloons
+|-
+| 4 || {{$|3|PG}} || {{$|3|PG}} || {{$|3|PG}}
+|-
+| 5 || {{$|40}} || {{$|40}} || {{$|40}}
+|-
+| 6 || {{$|5|PG}} || {{$|5|PG}} || {{$|5|PG}}
+|-
+| '''Grand Prize''' || [[File:Currency Tip-Jar.png|25px]] +50% tips for 24 hours || {{$|20|PG}} || [[File:Decorations We're Engaged Box.png|25px]] We're Engaged Box
+|}
+
+== Decorations ==
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Sweetheart Box.png|80x60px|center|Sweetheart Box]]
+| Sweetheart Box
+| 
+| {{$|75}}
+|-
+|[[File:Decorations Pink Wood.png|80x60px|center|Pink Wood]]
+| Pink Wood
+| 
+| {{$|25}}
+|-
+|[[File:Decorations Heart Wall.png|80x60px|center|Heart Wall]]
+| Heart Wall
+| 
+| {{$|50}}
+|-
+|[[File:Decorations Plum Heart.png|80x60px|center|Plum Heart]]
+| Plum Heart
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Choose Poster.png|80x60px|center|Choose Poster]]
+| Choose Poster
+| 
+| {{$|25}}
+|-
+|[[File:Decorations Table Roses.png|80x60px|center|Table Roses]]
+| Table Roses
+| 
+| {{$|30}}
+|-
+|[[File:Decorations Heart Wreath.png|80x60px|center|Heart Wreath]]
+| Heart Wreath
+| 
+| {{$|40}}
+|-
+|[[File:Decorations Valentines Bouquet.png|80x60px|center|Valentines Bouquet]]
+| Valentines Bouquet
+| 
+| {{$|8|PG}}
+|-
+|[[File:Decorations Door Hearts.png|80x60px|center|Door Hearts]]
+| Door Hearts
+| 
+| {{$|50}}
+|-
+|[[File:Decorations Heart Balloons.png|80x60px|center|Heart Balloons]]
+| Heart Balloons
+| 
+| {{$|50}}
+|-
+|[[File:Decorations Fresh Wildflowers.png|80x60px|center|Fresh Wildflowers]]
+| Fresh Wildflowers
+| 
+| {{$|50}}
+|-
+|[[File:Decorations Twinkle Ceiling Drapes.png|80x60px|center|Twinkle Ceiling Drapes]]
+| Twinkle Ceiling Drapes
+| 
+| {{$|12|PG}}
+|-
+|[[File:Decorations Mailbox Neon.png|80x60px|center|Mailbox Neon]]
+| Mailbox Neon
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Floral Tip Jar.png|80x60px|center|Floral Tip Jar]]
+| Floral Tip Jar
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Love Letter Sticker.png|80x60px|center|Love Letter Sticker]]
+| Love Letter Sticker
+| 
+| {{$|90}}
+|-
+|[[File:Decorations Pizza Heart Sign.png|80x60px|center|Pizza Heart Sign]]
+| Pizza Heart Sign
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Melting Heart Neon.png|80x60px|center|Melting Heart Neon]]
+| Melting Heart Neon
+| 
+| {{$|125}}
+|-
+|[[File:Decorations Blooming Neon.png|80x60px|center|Blooming Neon]]
+| Blooming Neon
+| 
+| {{$|125}}
+|-
+|[[File:Decorations Heart Topiary.png|80x60px|center|Heart Topiary]]
+| Heart Topiary
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Rose Garland.png|80x60px|center|Rose Garland]]
+| Rose Garland
+| 
+| {{$|200}}
+|-
+|[[File:Decorations Pink Frame.png|80x60px|center|Pink Frame]]
+| Pink Frame
+| 
+| {{$|214}}
+|-
+|[[File:Decorations Valentine Table Set.png|80x60px|center|Valentine Table Set]]
+| Valentine Table Set
+| 
+| {{$|214}}
+|-
+|[[File:Decorations Love Birds.png|80x60px|center|Love Birds]]
+| Love Birds
+| 
+| {{$|648}}
+|-
+|[[File:Decorations Vinyl Record.png|80x60px|center|Vinyl Record]]
+| Vinyl Record
+| Start the event
+| Free
+|-
+|[[File:Decorations We're Engaged Box.png|80x60px|center|We're Engaged Box]]
+| We're Engaged Box
+| Make 214 pizzas during the event
+| Free
+|-
+|[[File:Decorations Romantic Floral Rug.png|80x60px|center|Romantic Floral Rug]]
+| Romantic Floral Rug
+| Reach Day 6 of the event
+| {{$|180}}
+|-
+|[[File:Decorations Half Pink Heart Wall.png|80x60px|center|Half Pink Heart Wall]]
+| Half Pink Heart Wall
+| Reach Day 6 of the event
+| {{$|180}}
+|-
+|[[File:Decorations Ceiling Heart Balloons.png|80x60px|center|Ceiling Heart Balloons]]
+| Ceiling Heart Balloons
+| Make 105 pizzas during the event
+| Free
+|-
+|[[File:Decorations Romantic Side Table.png|80x60px|center|Romantic Side Table]]
+| Romantic Side Table
+| Reach Day 6 of the event
+| {{$|200}}
+|-
+|[[File:Decorations Ceiling Fairy Lights.png|80x60px|center|Ceiling Fairy Lights]]
+| Ceiling Fairy Lights
+| Reach Day 6 of the event
+| {{$|214}}
+|-
+|[[File:Decorations Wax Floor Candles.png|80x60px|center|Wax Floor Candles]]
+| Wax Floor Candles
+| Reach Day 6 of the event
+| {{$|250}}
+|-
+|[[File:Decorations Special Event Cake.png|80x60px|center|Special Event Cake]]
+| Special Event Cake
+| Reach Day 6 of the event
+| {{$|500}}
+|-
+|[[File:Decorations Romantic Floral Curtains.png|80x60px|center|Romantic Floral Curtains]]
+| Romantic Floral Curtains
+| Reach Day 6 of the event
+| Free
+|-
+|[[File:Decorations Special Event Cake Upgraded.png|80x60px|center|Special Event Cake]]
+| Special Event Cake
+| Complete the Story app quests, upgrade to '''Special Event Cake'''
+| Free
+|}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Valentine's Day 2022 Kevin Introduction.png|[[Kevin]] meeting you
+Valentine's Day 2022 Proposal.png|Kevin proposing to [[Flora]]
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Valentine's Day 2022 introduction.png|Starting the event
+Valentine's Day 2022 Story app incomplete.png|The Story app quests
+Valentine's Day 2022 Valentine's Event incomplete.png|The full activity list for the Valentine's Event
+Valentine's Day 2022 Heart Pepperonis on Dough.png|Pepperonis shaped like hearts for the Valentine's Day event
+Valentine's Day 2022 ending.png|The event's ending
+</gallery>
+
+== Trivia ==
+*The number 214, which appears in the price values of some decos and the number of pizza needed to make for an event activity, is a reference to how the date of Valentine's Day written in the US American date format, i.e. 2/14.
+*When you tap on the Special Event Cake after finishing the Story app quests, you can see Kevin and Flora's proposal photo.
+*The date written on the bottom of the proposal photo is the real-life date on which you finished the Story.
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:Valentine's Day]]
+[[Category:2022 events]]

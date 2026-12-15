@@ -1,0 +1,134 @@
+TITLE: St. Patrick's Day Event (2022)
+TS: 2025-09-04T21:45:12Z
+The '''2022 St. Patrick's Day Event''' was an [[event]] available from March 15 (12:00 AM) until March 21, 2022 (11:59 PM) local time.<ref>[https://twitter.com/goodpizzagame/status/1503463377712025601 St. Patrick's Day 2022 release (Twitter)]</ref> The event was released in version 4.5.0.
+
+== Event activities ==
+There were three activities you could do in the event: spend {{$|200}}, play 4 game days, and serve 20 pizzas.
+{| class="article-table"
+! Level
+! Spend {{$|200}}
+! Play 4 Game Days
+! Make 20 Pizzas
+|-
+| 1 || {{$|1|OT}} || {{$|1|OT}} || {{$|1|OT}}
+|-
+| 2 || {{$|20}} || {{$|20}} || {{$|20}}
+|-
+| 3 || {{$|3|PG}} || {{$|3|PG}} || {{$|3|PG}}
+|-
+| 4 || {{$|50}} || {{$|50}} || {{$|50}}
+|-
+| 5 || {{$|75}} || {{$|75}} || {{$|75}}
+|-
+| 6 || {{$|5|PG}} || {{$|5|PG}} || {{$|5|PG}}
+|-
+| '''Grand Prize''' || [[File:Currency Tip-Jar.png|25px]] +50% tips for 24 hours || {{$|10|PG}} || {{Icon|Decorations Shamrock Wall Garland.png}} '''Shamrock Wall Garland'''
+|}
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Shamrock Garland.png|80x60px|center|Shamrock Garland]]
+| Shamrock Garland
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Lucky Horseshoe.png|80x60px|center|Lucky Horseshoe]]
+| Lucky Horseshoe
+| 
+| {{$|200}}
+|-
+|[[File:Decorations Leprechaun Hat Stack.png|80x60px|center|Leprechaun Hat Stack]]
+| Leprechaun Hat Stack
+| 
+| {{$|250}}
+|-
+|[[File:Decorations Paper Ring Chain.png|80x60px|center|Paper Ring Chain]]
+| Paper Ring Chain
+| 
+| {{$|400}}
+|-
+|[[File:Decorations Shamrock Wall Garland.png|80x60px|center|Shamrock Wall Garland]]
+| Shamrock Wall Garland
+| Make 120 pizzas in the event
+| Free
+|-
+|[[File:Decorations Clover Leaf.png|80x60px|center|Clover Leaf]]
+| Clover Leaf
+| 
+| {{$|200}}
+|-
+|[[File:Decorations Lucky Clover Box.png|80x60px|center|Lucky Clover Box]]
+| Lucky Clover Box
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Rustic Clover Tables.png|80x60px|center|Rustic Clover Tables]]
+| Rustic Clover Tables
+| 
+| {{$|300}}
+|-
+|[[File:Decorations Green Plaid Tables.png|80x60px|center|Green Plaid Tables]]
+| Green Plaid Tables
+| 
+| {{$|300}}
+|-
+|[[File:Decorations Table Clover Plant.png|80x60px|center|Table Clover Plant]]
+| Table Clover Plant
+| 
+| {{$|4|PG}}
+|-
+|[[File:Decorations Green Flower Bottles.png|80x60px|center|Green Flower Bottles]]
+| Green Flower Bottles
+| 
+| {{$|4|PG}}
+|-
+|[[File:Decorations Clover Flower Baskets.png|80x60px|center|Clover Flower Baskets]]
+| Clover Flower Baskets
+| 
+| {{$|4|PG}}
+|-
+|[[File:Decorations Pot O' Gold Neon.png|80x60px|center|Pot O' Gold Neon]]
+| Pot O' Gold Neon
+| 
+| {{$|125}}
+|-
+|[[File:Decorations Clover Patch Case.png|80x60px|center|Clover Patch Case]]
+| Clover Patch Case
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Leprechaun Hat Pot.png|80x60px|center|Leprechaun Hat Pot]]
+| Leprechaun Hat Pot
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Porcelain Clover Pot.png|80x60px|center|Porcelain Clover Pot]]
+| Porcelain Clover Pot
+| 
+| {{$|25|PG}}
+|-
+|[[File:Decorations Leprechaun Pal.png|80x60px|center|Leprechaun Pal]]
+| Leprechaun Pal
+| 
+| US$0.99
+|}
+</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+St. Patrick's Day Event 2022 event start.jpg|Starting the event
+St. Patrick's Day Event 2022 event tasks.jpg|List of event activities
+St. Patrick's Day Event 2022 clover bell peppers.jpg|[[Bell Pepper]]s shaped like clovers for the event
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:St. Patrick's Day]]
+[[Category:2022 events]]

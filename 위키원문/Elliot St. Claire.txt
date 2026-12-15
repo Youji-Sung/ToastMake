@@ -1,0 +1,59 @@
+TITLE: Elliot St. Claire
+TS: 2025-04-02T21:12:34Z
+{{Stub}}
+{{About|the supporting character who appears in [[Chapter 4]]|the [[Picture Wall]] character|Elon Musk}}
+{{Character
+| title = Elliot St. Claire
+| image = Character Profile Elliot St Claire.png
+| caption =
+| nicknames =
+| species = Human
+| gender = Male
+| relationships =
+| affiliation = * [[Peel]]
+* [[Big Data Pizza]] (player determined)
+| occupation = * Peel CEO
+* Big Data Pizza CEO (player determined)
+| allies =
+| enemies =
+| appearances = [[Chapter 4]]
+}}
+{{Quote|Hey hey, there's my business partner!}}
+'''Elliot St. Claire''' is a [[:Category:Supporting characters|supporting character]] that appears in [[Chapter 4]]. He is the chief executive officer of [[Peel]] and an inventor.
+
+== Appearance ==
+St. Claire has a fair-to-medium skin tone and short brown hair styled up. He wears a blue pin-striped vest, red tie, and a white shirt underneath. He also wears rose colored glasses that sits low on his nose.
+
+== Personality ==
+
+== History ==
+
+== Plot ==
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Old Appearance ===
+<gallery spacing="small">
+Character Elliot St Claire introduction.jpg|St. Claire introduces himself to you
+Character Elliot St Claire investment1.jpg|St. Claire asks you to invest in Mozza cars
+Character Elliot St Claire bdp investment.jpg|St. Claire asks your opinion on [[Big Data Pizza|BDP]]'s stock
+Character Elliot St Claire investment2.jpg|St. Claire asks you to invest in PizzaToken or Rocket
+</gallery>
+=== New Appearance ===
+<gallery spacing="small">
+Character Elliot St Claire re-introduction.png|St. Claire's new look
+</gallery>
+
+== Trivia ==
+* From what St. Claire offers you to invest in (an alternative-fueled car, cryptocurrency and a rocket), he is supposed to be a parody of [[Elon Musk]], even though Musk already exists as a character in the game as a [[Picture Wall]] customer.
+** Mozza cars are a parody of the electric vehicle and clean energy company Tesla.
+***The "Mozza" name is likely named after the type of cheese Mozzarella, one of the main ingredients in a pizza.
+** The cryptocurrency PizzaToken is a parody of dogecoin, a "meme coin" which Musk supported on Twitter.
+** Rocket refers to SpaceX, an aerospace manufacturer founded by Musk.
+* With version 5.22.1, the character's profile was re-imagined and introduced
+
+[[Category:Supporting characters]]
+[[Category:Chapter 4 characters]]
+[[pl:Elliot St. Claire]]

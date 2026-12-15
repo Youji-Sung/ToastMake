@@ -1,0 +1,47 @@
+TITLE: Half Day
+TS: 2024-05-07T22:52:21Z
+{{Chapter event
+| image = Chapter 1 Events Half Day.png
+| other_names = 1/2 Day, Half and Half Day
+| occurs = [[Chapter 1]], Day 4
+| requires =
+* [[Tomato Sauce]]
+* [[Cheese]]
+* [[Pepperoni]]
+| prev = None
+| next = [[Sausage Festival]]
+}}
+'''Half Day''', also stylized as '''1/2 Day''', is a [[:Category:Chapter events|chapter event]] that occurs on Day 4 of [[Chapter 1]]. It is the first of four topping festivals scheduled to appear in the chapter.
+
+On National Half Day, customers are more likely to order half and half pizzas.
+
+== Acquisition ==
+It is triggered automatically on Day 4.
+
+== Preparation ==
+The ingredients unlocked for free at the beginning of the chapter ([[Tomato Sauce]], [[Cheese]] and [[Pepperoni]]) can be used to complete it.
+
+== Theme ==
+[[File:Chapter 1 Events Half Day decor.jpg|right|200px]]
+Red and brown streamers will be set up and a poster depicting two people splitting a pepperoni pizza in half will be taped to the storefront window.{{-}}
+
+== Appearances ==
+=== In [[PNN]] news ===
+: "Today is 1/2 Day! Expect all non-pizza businesses to be closed as town lines up for their favorite half and half combos."
+
+=== In dialogue ===
+: Alicante: "I figured this little pizza shop of horrors would have been closed. Do you even offer half and half pizzas here?"
+
+If you choose "Yes":
+: Alicante: "At least you know how indecisive these people are! Let’s see how ya split those pizzas. Make a half cheese and half pepperoni."
+
+If you choose "No":
+: Alicante: "People are indecisive, rookie! Ya gotta let them mix and match! Let’s see how to split those pizzas. Make a half cheese and half pepperoni."
+
+== See also ==
+* [[Sausage Festival]]
+* [[Mushroom Ceremony]]
+* [["O" Festival]]
+* [[Supreme Day]]
+[[Category:Chapter events]]
+[[pt-br: Dia do Meio-a-Meio]]

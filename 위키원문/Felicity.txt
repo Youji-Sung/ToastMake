@@ -1,0 +1,37 @@
+TITLE: Felicity
+TS: 2025-03-09T03:01:31Z
+{{Character
+| title = Felicity
+| image = Character Profile Felicity.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Female
+| relationships = 
+| likes =
+| dislikes =
+| affiliation = 
+| occupation = Interior designer
+| allies =
+| enemies = 
+| appearances = 
+| height = }}
+'''Felicity''' is an interior designer who comes to your pizzeria to introduce customizable [[decorations]].
+
+== Appearance ==
+Felicity is a woman of average height with fair skin and a skinny build. She has brown hair in a bob haircut, thick eyebrows, a small nose, and a long neck. She wears large, round frame eyeglasses and white earrings. She also wears a dark orange shirt with white buttons, with its sleeves rolled up and tucked into a pair of dark blue pants. In her right arm she carries a blue book with a red bookmark.
+
+== Plot ==
+Felicity visits your pizzeria to guide you through a tutorial on customizable decorations, giving you a free '''Colorful Poster'''. After her visit, six more customizable decorations become available to buy.
+
+== Gallery ==
+<gallery hideaddbutton="true" spacing="small">
+Felicity introduces herself.png|Felicity introducing herself
+Felicity Introduction and Promotion Archive.png|Felicity's First In-Game Appearance (archive photo only)
+</gallery>
+
+== Trivia ==
+* Felicity's first appearance was in 2018, appearing at the end of day 6. She ordered a cheese pizza and promoted the release of Homematch, another TapBlaze game in which she is the main character. (Archive only, no longer used)
+
+[[Category:Minor characters]]

@@ -1,0 +1,93 @@
+TITLE: Kevin
+TS: 2026-02-05T03:25:02Z
+{{Stub}}
+{{Character
+| image = Character Profile Kevin.png
+| name = Kevin
+| species = Human
+| gender = Male
+| relationships = * [[Donny]] (father)
+* [[Anne]] (mother)
+* [[Flora]] (wife)
+* [[Bruce]] (father-in-law)
+* [[Jasmine]] (sister-in-law)
+* [[Miles]] (friend)
+* [[Bodii]] (former property)
+| occupation = Plant nursery owner
+| appearances = * [[:Category:Valentine's Day|Valentine's Day]]
+* [[Summer Event (2021)]]
+* [[Floral Appreciation (2024)]] (mentioned only in [[Pizza News Network|PNN]] [[Pizza News Network/Broadcasts|broadcast]])
+* [[10th Year Anniversary]]
+}}
+{{Quote|Hi, how's our secret mission coming along?}}
+'''Kevin''' is a [[:Category:Event characters|character]] who first appeared in the [[Valentine's Day Event (2020)|2020 Valentine's Day Event]]. He owns a plant nursery, which is where he first met his wife [[Flora]]. He appeared again in the rerelease of the same event in [[Valentine's Day Event (2021)|2021]] and [[Valentine's Day Event (2022)|its sequel]] the following year, and briefly in the [[Summer Event (2021)|Summer Event]] with [[Bodii]].
+
+== Appearance ==
+Kevin has a large nose with a rectangular face and short blond hair. He normally wears a blue button-up shirt beneath a brown apron.
+
+If you are successful in getting him a date with Flora, he shows up beside her wearing a brown suit jacket with a pink flower on the lapel, dark brown pants, and a blue button-up shirt.
+
+== Personality ==
+Kevin is very shy, to the point where he asks you to be his wingman to talk to Flora, the girl he is interested in and who stops by his shop every week to buy flowers.
+
+== History ==
+
+== Plot ==
+=== Valentine's Day Event (2020–2021) ===
+{{Main|Valentine's Day Event (2020)|Valentine's Day Event (2021)}}
+After a girl named Flora ordered a pizza, Kevin came in and explained that she was a customer who came by his plant nursery every week. Too shy to strike up a conversation with her, he decided to ask for your help in getting to know her better since your pizzeria is her favorite lunch spot.
+
+To accomplish this, he planned to ask her questions through pizzas. After paying for her first pizza, Kevin's next step was to have you cut Flora's pizza in half to see if she would be willing to share a pizza with someone else, then found out from her response that she was single.
+
+In the next step, he asked you to put [[Sausage]] on her pizza because it's his favorite topping. Although she didn't ask for the extra topping, Flora said she was feeling adventurous and decided to give it a try.
+
+Elated at her response, Kevin asked you to put her next pizza in a '''Sweetheart Box''' for the next step. Flora liked the design of the new pizza box, saying it looked like an art piece.
+
+To see if their zodiac signs were compatible, Kevin asked if you could draw his sign, Cancer, on Flora's next pizza. The following day, you told Kevin that Flora had figured out she had a secret admirer and decided to give a puzzle to solve of her own. Not the best puzzle solver, Kevin asked if you had a clue what her puzzle could mean.
+
+After giving Flora the correct half Pepperoni and half Sausage pizza, she agreed to go out with the person behind everything. Kevin later came by to give you the '''Cupid's Arrow''' counter [[Decorations|decoration]] as thanks and told you he was going to share a pizza with Flora.
+
+Following their first date, Kevin and Flora stopped by one last time to thank you for helping them get to know each other better, calling you a true pizza matchmaker. Before they left, they ordered Flora's favorite pizza and asked it to be cut in half for them to share.
+
+=== Summer Event (2021) ===
+{{Main|Summer Event (2021)}}
+Hearing you were utilizing their [[garden]] again, Kevin stopped by and gave you a [[Bodii|gnome decoration]], saying it would help with your garden and perhaps bring some luck.
+
+He appeared later and asked how you liked the gnome, mentioning how impressed he was to see your garden.
+
+=== Valentine's Day Event (2022) ===
+{{Main|Valentine's Day Event (2022)}}
+Kevin, unsure whether Flora was ready to take the next big step in their relationship, asked you for their help in finding out how Flora felt.
+
+=== Mother's Day Event (2022) ===
+{{Main|Mother's Day Event (2022)}}
+Kevin would appear on Day 2 (game time) in the event to offer 3 rare types of flowers. He also mentioned that Flora had become his fiancée. To help [[Alicante]], you chose to grow Tropicana Roses to surprise [[Valentina|his mother]] for Mother's Day, replacing the plant pot on the counter. Meanwhile, Kevin took away the plant pot you had until the flowers finished growing.
+
+=== Valentine's Day Event (2024) ===
+{{Main|Valentine's Day Event (2024)}}
+
+=== Mother's Day Event (2024) ===
+{{Main|Floral Appreciation (2024)}}
+[[Allie]] was supposed to get flowers for her [[Valentina|grandmother]] from Kevin's plant nursery, only to find out that it's closed. A [[Pizza News Network|PNN]] [[Pizza News Network/Broadcasts|broadcast]] reports that the nursery is closed because Kevin and his wife, Flora, are on a special honeymoon.
+
+=== 10th Year Anniversary ===
+Kevin and his wife Flora were in charge of the flower arrangement for the Greenfield Gala. With too many spare flowers at their disposal, they decided to give them away along with your pizzas. On Level 6, [[Nasir]] said that he and Kevin played "Oven & Orcs" together.
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Valentine's Day 2021 meeting Kevin.jpg|First meeting Kevin
+Valentine's Day 2021 Kevin and Flora date.jpg|Kevin goes on his first date with [[Flora]]
+Valentine's Day 2022 Kevin Introduction.png|Kevin returns for the [[Valentine's Day Event (2022)|2022 Valentine's Day Event]]
+Mother's Day 2022 Kevin return.jpg|Kevin returns for the [[Mother's Day Event (2022)|2022 Mother's Day Event]]
+Kevin and Donny Father's Day.png|Kevin and his father [[Donny]] on the Father's Day special
+</gallery>
+
+== Trivia ==
+* He likes [[Sausage]] on his pizza.
+* His astrological sign is Cancer.
+* He says he is not good at solving puzzles.
+
+[[Category:Event characters]]

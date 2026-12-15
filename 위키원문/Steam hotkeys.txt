@@ -1,0 +1,202 @@
+TITLE: Steam hotkeys
+TS: 2024-11-30T21:33:53Z
+Below is a list of '''default hotkeys''' available in the Steam version of ''[[Good Pizza, Great Pizza]]''. Additional hotkeys were added in version 5.18.0, with the ability to customize and map your own.
+
+==General==
+{| class="wikitable plainrowheaders" style="display: inline-table;"
+! scope=col | Action
+! Hotkey
+|-
+! scope=row | Interact / Confirm
+| Space
+|-
+! scope=row | Cancel
+| Backspace
+|-
+! scope=row | Close
+| Escape
+|-
+! scope=row | Pause Menu
+| F1
+|-
+! scope=row | Settings Menu
+| F2
+|-
+! scope=row | Shop
+| N
+|-
+! scope=row | MyPad
+| M
+|-
+! scope=row | Recipe Book
+| B
+|}
+
+{| class="wikitable plainrowheaders" style="display: inline-table;"
+! scope=col | Action
+! Hotkey
+|-
+! scope=row | BakedIn
+| K
+|-
+! scope=row | Garden
+| G
+|-
+! scope=row | Pie Chart
+| Y
+|-
+! scope=row | ZaZoom
+| U
+|-
+! scope=row | Quest App
+| I
+|-
+! scope=row | Achievement App
+| O
+|-
+! scope=row | Story App
+| H
+|-
+! scope=row | Collection App
+| L
+|}
+
+==Counter==
+{| class="wikitable plainrowheaders"
+! scope=col | Action
+! Hotkey
+|-
+! scope=row | Order Receipt
+| Tab
+|-
+! scope=row | Submit Pizza
+| Enter
+|}
+
+==Kitchen==
+{| class="wikitable plainrowheaders" style="display: inline-table;"
+! scope=col | Action
+! Hotkey
+|-
+! scope=row | Pan Camera Left
+| Left Arrow
+|-
+! scope=row | Pan Camera Right
+| Right Arrow
+|-
+! scope=row | Select Previous Pizza Zone
+| Shift + A
+|-
+! scope=row | Select Next Pizza Zone
+| Shift + D
+|-
+! scope=row | Move Pizza Left
+| Alt + A
+|-
+! scope=row | Move Pizza Right
+| Alt + D
+|-
+! scope=row | Select Prep Table 1
+| 1
+|-
+! scope=row | Move Pizza to Prep Table 1
+| Shift + 1
+|-
+! scope=row | Focus Camera on Prep Table 1
+| Alt + 1
+|-
+! scope=row | Select Prep Table 2
+| 2
+|-
+! scope=row | Move Pizza to Prep Table 2
+| Shift + 2
+|-
+! scope=row | Focus Camera on Prep Table 2
+| Alt + 2
+|-
+! scope=row | Select Prep Table 3
+| 3
+|-
+! scope=row | Move Pizza to Prep Table 3
+| Shift + 3
+|-
+! scope=row | Focus Camera on Prep Table 3
+| Alt + 3
+|-
+! scope=row | Select Oven
+| 4
+|-
+! scope=row | Move Pizza to Oven
+| Shift + 4
+|-
+! scope=row | Focus Camera on Oven
+| Alt + 4
+|-
+! scope=row | Select Cutting Table
+| 5
+|-
+! scope=row | Move Pizza to Cutting Table
+| Shift + 5
+|-
+! scope=row | Focus Camera on Cutting Table
+| Alt + 5
+|}
+
+{| class="wikitable plainrowheaders" style="display: inline-table;"
+! scope=col | Action
+! Hotkey
+|-
+! scope=row | Select Boxing Table
+| 6
+|-
+! scope=row | Move Pizza to Boxing Table
+| Shift + 6
+|-
+! scope=row | Focus Camera on Boxing Table
+| Alt + 6
+|-
+! scope=row | Select Warmer
+| 7
+|-
+! scope=row | Move Pizza to Warmer
+| Shift + 7
+|-
+! scope=row | Focus Camera on Warmer
+| Alt + 7
+|-
+! scope=row | Move Pizza to Trash
+| 0
+|-
+! scope=row | Spread Dough
+| F
+|-
+! scope=row | Spread Wheat Dough
+| Shift + F
+|-
+! scope=row | Navigate Topping Bin Up
+| W
+|-
+! scope=row | Navigate Topping Bin Left
+| A
+|-
+! scope=row | Navigate Topping Bin Down
+| S
+|-
+! scope=row | Navigate Topping Bin Right
+| D
+|-
+! scope=row | Deselect Topping Bin
+| X
+|-
+! scope=row | Use Autobuddy Left
+| Q
+|-
+! scope=row | Use Autobuddy Right
+| E
+|-
+! scope=row | Select Tomato Sauce
+| R
+|-
+! scope=row | Select Cheese
+| C
+|}

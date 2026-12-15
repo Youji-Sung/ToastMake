@@ -1,0 +1,208 @@
+TITLE: St. Patrick's Day Event (2023)
+TS: 2025-09-04T21:42:53Z
+The '''2023 St. Patrick's Day Event''' was an [[event]] available from March 15 until March 21, 2023 (11:59 PM, local time). It was available in version 4.21.0.<ref>[https://twitter.com/goodpizzagame/status/1634989380682268673 St. Patrick's Day 2023 release (Twitter)]</ref>
+
+== Event Activities ==
+There were three activities you could do during the span of the event: serve 15 happy customers, serve 35 pizzas, and use 5 Oven Boosts.
+{| class="article-table"
+! Level
+! Serve 15 Happy Customers
+! Serve 35 Pizzas
+! Use 5 Oven Boosts
+|-
+| 1 || {{$|1|OT}} || {{$|1|OT}} || {{$|1|OT}}
+|-
+| 2 || {{$|25}} || {{$|25}} || {{$|25}}
+|-
+| 3 || {{$|4|PG}} || {{$|4|PG}} || {{$|4|PG}}
+|-
+| 4 || {{$|50}} || {{$|50}} || {{$|50}}
+|-
+| 5 || {{$|8|PG}} || {{$|8|PG}} || {{$|8|PG}}
+|-
+| 6 || {{Icon|Decorations Leprechaun Box.png}} Leprechaun Box || [[File:Currency Tip-Jar.png|25px]] +50% tips for 24 hours || {{$|15|PG}}
+|}
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Shamrock Garland.png|80x60px|center|Shamrock Garland]]
+|Shamrock Garland
+|
+|{{$|150}}
+|-
+| [[File:Decorations Lucky Horseshoe.png|80x60px|center|Lucky Horseshoe]]
+|Lucky Horseshoe
+|
+|{{$|200}}
+|-
+| [[File:Decorations Leprechaun Hat Stack.png|80x60px|center|Leprechaun Hat Stack]] 
+|Leprechaun Hat Stack
+|
+|{{$|250}}
+|-
+|[[File:Decorations Paper Ring Chain.png|80x60px|center|Paper Ring Chain]]
+|Paper Ring Chain
+|
+|{{$|400}}
+|-
+| [[File:Decorations Shamrock Wall Garland.png|80x60px|center|Shamrock Wall Garland]]
+|Shamrock Wall Garland
+|
+|{{$|200}}
+|-
+|[[File:Decorations Clover Leaf.png|80x60px|center|Clover Leaf]]
+|Clover Leaf
+|
+|{{$|200}}
+|-
+|[[File:Decorations Lucky Clover Box.png|80x60px|center|Lucky Clover Box]]
+|Lucky Clover Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Rustic Clover Tables.png|80x60px|center|Rustic Clover Tables]]
+|Rustic Clover Tables
+|
+|{{$|300}}
+|-
+|[[File:Decorations Green Plaid Tables.png|80x60px|center|Green Plaid Tables]] 
+|Green Plaid Tables
+|
+|{{$|300}}
+|-
+|[[File:Decorations Table Clover Plant.png|80x60px|center|Table Clover Plant]]
+|Table Clover Plant
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Green Flower Bottles.png|80x60px|center|Green Flower Bottles]]
+|Green Flower Bottles
+|
+|{{$|4|PG}}
+|-
+| [[File:Decorations Clover Flower Baskets.png|80x60px|center|Clover Flower Baskets]]
+|Clover Flower Baskets
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Pot O' Gold Neon.png|80x60px|center|Pot O' Gold Neon]]
+|Pot O' Gold Neon
+|
+|{{$|125}}
+|-
+|[[File:Decorations Clover Patch Case.png|80x60px|center|Clover Patch Case]]
+|Clover Patch Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Leprechaun Hat Pot.png|80x60px|center|Leprechaun Hat Pot]]
+|Leprechaun Hat Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Porcelain Clover Pot.png|80x60px|center|Porcelain Clover Pot]]
+|Porcelain Clover Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Leprechaun Box.png|80x60px|center|Leprechaun Box]]
+|Leprechaun Box
+|Serve 90 happy customers during the event
+|Free
+|-
+|[[File:Decorations Leprechaun Pal.png|80x60px|center|Leprechaun Pal]]
+|Leprechaun Pal
+|In-app purchase
+| US$0.99
+|-
+|[[File:Decorations Leprechaun's Topping Skins.png|80x60px|center|Leprechaun's Topping Skins]]
+|Leprechaun's Topping Skins
+|In-app purchase
+| US$4.99
+|-
+|[[File:Decorations Lively Leprechaun Buddies.png|80x60px|center|Lively Leprechaun Buddies]]
+|Lively Leprechaun Buddies
+|In-app purchase
+| US$3.25
+|-
+|[[File:Decorations Lucky Little Ensemble.png|80x60px|center|Lucky Little Ensemble]]
+|Lucky Little Ensemble
+|In-app purchase
+| US$1.99
+|-
+|[[File:Decorations Pot O Leprechaun.png|80x60px|center|Pot O Leprechaun]]
+|Pot O Leprechaun
+|In-app purchase
+| US$1.25
+|-
+|[[File:Decorations Bubbly Leprechaun.png|80x60px|center|Bubbly Leprechaun]]
+|Bubbly Leprechaun
+|In-app purchase
+| US$1.25
+|-
+|[[File:Decorations Rustic Green Set.png|80x60px|center|Rustic Green Set]]
+|Rustic Green Set
+|In-app purchase
+| US$7.99
+|-
+|[[File:Decorations Edging Lucky Orbs.png|80x60px|center|Edging Lucky Orbs]]
+|Edging Lucky Orbs
+|Unlock the [[garden]]
+|{{$|100}}
+|-
+|[[File:Decorations Fluffy Rainbow Carpet.png|80x60px|center|Fluffy Rainbow Carpet]]
+|Fluffy Rainbow Carpet
+|Unlock the [[garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Clover Green Deck.png|80x60px|center|Clover Green Deck]]
+|Clover Green Deck
+|Unlock the [[garden]]
+|{{$|160}}
+|-
+|[[File:Decorations Lucky Windmills.png|80x60px|center|Lucky Windmills]]
+|Lucky Windmills
+|Unlock the [[garden]]
+|{{$|35|PG}}
+|-
+|[[File:Decorations Spring Clover Bushes.png|80x60px|center|Spring Clover Bushes]]
+|Spring Clover Bushes
+|Unlock the [[garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Four Leaf Pathway.png|80x60px|center|Four Leaf Pathway]]
+|Four Leaf Pathway
+|Unlock the [[garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Clover Wood Fence.png|80x60px|center|Clover Wood Fence]]
+|Clover Wood Fence
+|Unlock the [[garden]]
+|{{$|328}}
+|-
+|[[File:Decorations Festive Top Hat.png|80x60px|center|Festive Top Hat]]
+|Festive Top Hat
+|Unlock the [[garden]]
+|{{$|350}}
+|}
+</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+St. Patrick's Day intro.png|The event's introduction
+St. Patrick's Day Premium Deco promo.png|Promo for premium decorations
+St. Patrick's Day event uncompleted.png|Event activity map (uncompleted)
+St. Patrick's Day ending.png|The event's ending screen
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:St. Patrick's Day]]
+[[Category:2023 events]]

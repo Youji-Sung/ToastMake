@@ -1,0 +1,59 @@
+TITLE: ZaZoom app
+TS: 2026-11-16T13:50:31Z
+{{App
+|title = ZaZoom app
+|image = ZaZoom app-icon.png
+|location = [[MyPad]]
+|features =
+* Deliver pizzas to customers
+* Unlock Pizza Warmer
+|unlocked = [[Chapter 3]]
+}}
+The '''ZaZoom app''' is one of {{Count}} available apps for the [[MyPad]]. It introduces a new delivery service provided by ZaZoom, a company founded by [[Rufus Goldworthy]], which works with various pizzerias in the city to deliver freshly-baked pizzas to customers.
+
+Up to three ZaZoom orders can be fulfilled per game day. You need to manually accept each order via the ZaZoom app for the delivery person to come by. Only one order can be accepted at a time. Orders must be completed before the pickup time to receive payment.
+
+After the bug that happened in version 5.60.0 where in-app notification did not show up, you are allowed to enable or disable them from version 5.61.0 onward.
+
+== Acquisition ==
+At the start of [[Chapter 3]], a representative from ZaZoom will visit the pizzeria and introduce you to the main functions of the ZaZoom app. You do not need to complete Rufus Goldworthy's story arc in [[Chapter 2]] to unlock the app.
+
+== Gameplay ==
+To start using the new delivery service, the '''Pizza Warmer''' [[upgrade]] must be activated in the pizzeria.
+
+In order to access pies for ZaZoom orders, pizzas must be placed in the Pizza Warmer prior to the arranged pickup time. A maximum of five pizzas can be placed in the warming oven at a time, where they can be stored until pickup.
+
+Pizzas must then be manually selected from within the Warming Oven to give to the delivery person. When the delivery person appears you cannot return to the kitchens until they leave, so if the order has not been made and placed in the warming oven by that point, the order cannot be completed.
+
+=== Pickup times ===
+{| class="article-table"
+! #
+! Default
+! Daylight Savings
+|-
+| 1
+| 3:30pm
+| 3:45pm
+|-
+| 2
+| 5:15pm
+| 6:00pm
+|-
+| 3
+| 7:15pm
+| 8:15pm
+|}
+
+Pickup times are the same every day, but the actual time the delivery person shows up depends on whether there is an active in-store order at the time of pickup, at which point the order will be picked up once the current customer has been served. If the delivery person is late because you were busy during the scheduled pickup time, they may apologize and explain their lateness, such as having missed the pizzeria.
+
+=== Repairing ===
+Like the conventional oven, the Pizza Warmer will eventually need to be repaired. Warmer repairs cost {{$|30}}. See [[Profit#Warmer repair|Profit]] for more information.
+
+== Gallery ==
+<gallery>
+ZaZoom app UI 5.61.0.png|The UI of the ZaZoom app from version 5.61.0. You can enable or disable the in-app notifications by tapping or clicking the button on the top-right corner
+</gallery>
+
+== Related achievements ==
+{{Related achievements}}
+[[Category:Game mechanics]]

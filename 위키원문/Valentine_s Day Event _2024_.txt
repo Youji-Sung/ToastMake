@@ -1,0 +1,635 @@
+TITLE: Valentine's Day Event (2024)
+TS: 2025-09-03T12:40:13Z
+The '''2024 Valentine's Day Event''' is an event available from February 7 (12:00 AM) to February 20 (11:59 PM), 2024 local time. The event is available on version 5.5.0.<ref>[https://twitter.com/goodpizzagame/status/1750222872239571393 Valentine's Day 2024 promotion with correct dates (Twitter)]</ref><ref>[https://twitter.com/goodpizzagame/status/1750222873640493392 Valentine's Day 2024 requirements (Twitter)]</ref>
+
+=== Gameplay ===
+On the top, right-hand-side corner of the screen, there is a separate mode in the event where you serve pizzas to Kevin's and Flora's guests and relatives. From February 7–14, two levels will be unlocked every real-life day. Each of the levels costs various numbers of Wedding Invitations ({{$||WI}}) and has various numbers of customers and toppings available.
+
+You can earn {{$|1|WI}} per hour. You can also earn {{$|5|WI}} by watching and ad or paying {{$|5|PG}} to earn {{$|25|WI}}. If you quit a level, you will lose the Invitations.
+
+== Synopsis ==
+[[Kevin]] and [[Flora]] are getting married and they need your help to serve their guests at their venues.
+
+== List of orders ==
+{{main|List of orders#Valentine's Day 2024}}
+
+== Wedding Venues ==
+Each wedding level has three missions, where completing each will earn you a star. However, you do not have to earn all three to win. Regardless of whether you have not earned all three stars on a level, all the wedding levels can be replayed again and again. Make an order incorrectly and you can pay with Pizza Gems or leave and start over. Starting over will have you pay with Wedding Invitations again.
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Achieved?">
+{| class="article-table"
+! Level #
+! Release date
+! Cost
+! Mission
+|-
+| 1
+| Feb. 7, 2024
+| {{$|15|WI}}
+|
+#Finish the level.
+#Do not throw away any pizza.
+#Serve 3 perfect pizza orders.
+|-
+| 2
+| Feb. 7, 2024
+| {{$|15|WI}}
+|
+#Finish the level.
+#Do not throw away any pizza.
+#Serve 3 perfect pizza orders.
+|-
+| 3
+| Feb. 8, 2024
+| {{$|15|WI}}
+|
+#Finish the level.
+#Do not throw away any pizza.
+#Keep 3 orders above 70 percent happiness.
+|-
+| 4
+| Feb. 8, 2024
+| {{$|15|WI}}
+|
+#Finish the level.
+#Do not ask "what?"
+#Keep 4 orders above 70 percent happiness.
+|-
+| 5
+| Feb. 9, 2024
+| {{$|15|WI}}
+|
+#Finish the level.
+#Do not ask "what?"
+#Serve 4 perfect pizza orders.
+|-
+| 6
+| Feb. 9, 2024
+| {{$|15|WI}}
+|
+#Finish the level.
+#Finish under 240 seconds.
+#Do not ask "what?"
+|-
+| colspan="2"| '''Kevin and Flora's Wedding'''
+| Free
+| 
+|-
+| 7
+| Feb. 10, 2024
+| {{$|18|WI}}
+|
+#Finish the level.
+#Do not ask "what?"
+#Keep 4 orders above 70 percent happiness.
+|-
+| 8
+| Feb. 10, 2024
+| {{$|18|WI}}
+|
+#Finish the level.
+#Do not ask "what?"
+#Serve 5 perfect pizza orders.
+|-
+| 9
+| Feb. 11, 2024
+| {{$|18|WI}}
+|
+#Finish the level.
+#Finish under 360 seconds.
+#Do not ask "what?"
+|-
+| 10
+| Feb. 11, 2024
+| {{$|18|WI}}
+|
+#Finish the level.
+#Finish under 330 seconds.
+#Do not ask "what?"
+|-
+| 11
+| Feb. 12, 2024
+| {{$|21|WI}}
+| 
+#Finish the level.
+#Finish under 300 seconds.
+#Serve 5 perfect pizza orders.
+|-
+| 12
+| Feb. 13, 2024
+| {{$|21|WI}}
+| 
+#Finish the level.
+#Do not throw away any pizza.
+#Serve 6 perfect pizza orders.
+|-
+| 13
+| Feb. 13, 2024
+| {{$|21|WI}}
+| 
+#Finish the level.
+#Serve 6 perfect pizza orders.
+#Do not ask "what?"
+|-
+| 14
+| Feb. 14, 2024
+| {{$|21|WI}}
+| 
+#Finish the level.
+#Finish under 360 seconds.
+#Keep 6 orders above 70 percent happiness.
+|-
+| colspan="2" |'''Grand Prize'''
+| colspan="2" | {{Icon|Decorations Wedding Music Box.png}} '''Wedding Music Box'''
+|}</table-progress-tracking>
+
+=== Star Rewards ===
+Unlike in Bonfyre Fest or Monster Mash events, you will earn rewards by collecting as many stars as possible, instead of from completing a level. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+<table-progress-tracking table-id="2" unique-column-index="1" header-label="Earned?">
+{| class="article-table"
+!Stars Earned
+!Reward
+|-
+|3
+|{{$|30}}
+|-
+|6
+|{{$|3|OT}}
+|-
+|9
+|{{$|5|PG}}
+|-
+|12
+|{{$|30}}
+|-
+|15
+|{{$|3|AT}}
+|-
+|18
+|{{$|50}}
+|-
+|21
+|{{Icon|Decorations Glass Rose Chandelier.png}} '''Glass Rose Chandelier'''
+|-
+|24
+|{{$|5|OT}}
+|-
+|27
+|{{$|5|PG}}
+|-
+|30
+|{{$|80}}
+|-
+|33
+|{{$|10|PG}}
+|-
+|36
+|{{$|80}}
+|-
+|39
+|{{$|5|AT}}
+|-
+|42
+|{{Icon|Decorations Romantic Register.png}} '''Romantic Register'''
+|}</table-progress-tracking>
+
+== Decorations ==
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Sweetheart Box.png|80x60px|center|Sweetheart Box]]
+|Sweetheart Box
+|
+|{{$|75}}
+|-
+|[[File:Decorations Pink Wood.png|80x60px|center|Pink Wood]]
+|Pink Wood
+|
+|{{$|25}}
+|-
+|[[File:Decorations Heart Wall.png|80x60px|center|Heart Wall]]
+|Heart Wall
+|
+|{{$|50}}
+|-
+|[[File:Decorations Plum Heart.png|80x60px|center|Plum Heart]]
+|Plum Heart
+|
+|{{$|100}}
+|-
+|[[File:Decorations Choose Poster.png|80x60px|center|Choose Poster]]
+|Choose Poster
+|
+|{{$|25}}
+|-
+|[[File:Decorations Table Roses.png|80x60px|center|Table Roses]]
+|Table Roses
+|
+|{{$|30}}
+|-
+|[[File:Decorations Heart Wreath.png|80x60px|center|Heart Wreath]]
+|Heart Wreath
+|
+|{{$|40}}
+|-
+|[[File:Decorations Valentines Bouquet.png|80x60px|center|Valentines Bouquet]]
+|Valentines Bouquet
+|
+|{{$|8|PG}}
+|-
+|[[File:Decorations Door Hearts.png|80x60px|center|Door Hearts]]
+|Door Hearts
+|
+|{{$|50}}
+|-
+|[[File:Decorations Heart Balloons.png|80x60px|center|Heart Balloons]]
+|Heart Balloons
+|
+|{{$|50}}
+|-
+| [[File:Decorations Fresh Wildflowers.png|80x60px|center|Fresh Wildflowers]]
+|Fresh Wildflowers
+|
+|{{$|50}}
+|-
+|[[File:Decorations Twinkle Ceiling Drapes.png|80x60px|center|Twinkle Ceiling Drapes]]
+|Twinkle Ceiling Drapes 
+|
+|{{$|12|PG}}
+|-
+|[[File:Decorations Mailbox Neon.png|80x60px|center|Mailbox Neon]]
+|Mailbox Neon
+|
+|{{$|80}}
+|-
+|[[File:Decorations Floral Tip Jar.png|80x60px|center|Floral Tip Jar]]
+|Floral Tip Jar
+|
+|{{$|80}}
+|-
+|[[File:Decorations Love Letter Sticker.png|80x60px|center|Love Letter Sticker]]
+|Love Letter Sticker
+|
+|{{$|90}}
+|-
+|[[File:Decorations Pizza Heart Sign.png|80x60px|center|Pizza Heart Sign]] 
+|Pizza Heart Sign
+|
+|{{$|100}}
+|-
+|[[File:Decorations Melting Heart Neon.png|80x60px|center|Melting Heart Neon]]
+|Melting Heart Neon
+|
+|{{$|125}}
+|-
+|[[File:Decorations Blooming Neon.png|80x60px|center|Blooming Neon]]
+|Blooming Neon
+|
+|{{$|125}} 
+|-
+|[[File:Decorations Heart Topiary.png|80x60px|center|Heart Topiary]]
+|Heart Topiary
+|
+| {{$|150}}
+|-
+|[[File:Decorations Rose Garland.png|80x60px|center|Rose Garland]]
+|Rose Garland 
+|
+|{{$|200}}
+|-
+|[[File:Decorations Pink Frame.png|80x60px|center|Pink Frame]]
+|Pink Frame
+|
+|{{$|214}}
+|-
+|[[File:Decorations Valentine Table Set.png|80x60px|center|Valentine Table Set]]
+|Valentine Table Set 
+|
+|{{$|214}}
+|-
+|[[File:Decorations Love Birds.png|80x60px|center|Love Birds]]
+|Love Birds
+|
+|{{$|648}}
+|-
+|[[File:Decorations Vinyl Record.png|80x60px|center|Vinyl Record]]
+| Vinyl Record
+|
+|Free
+|-
+|[[File:Decorations We're Engaged Box.png|80x60px|center|We're Engaged Box]] 
+|We're Engaged Box
+|
+|Free
+|-
+|[[File:Decorations Romantic Floral Rug.png|80x60px|center|Romantic Floral Rug]]
+| Romantic Floral Rug
+|
+|{{$|180}}
+|-
+|[[File:Decorations Half Pink Heart Wall.png|80x60px|center|Half Pink Heart Wall]]
+|Half Pink Heart Wall
+|
+|{{$|180}}
+|-
+|[[File:Decorations Ceiling Heart Balloons.png|80x60px|center|Ceiling Heart Balloons]]
+|Ceiling Heart Balloons
+|
+|Free
+|-
+|[[File:Decorations Romantic Side Table New.png|80x60px|center|Romantic Side Table]]
+|Romantic Side Table
+|
+|{{$|200}}
+|-
+|[[File:Decorations Ceiling Fairy Lights.png|80x60px|center|Ceiling Fairy Lights]]
+|Ceiling Fairy Lights
+|
+|{{$|214}}
+|-
+|[[File:Decorations Wax Floor Candles.png|80x60px|center|Wax Floor Candles]]
+|Wax Floor Candles
+|
+|{{$|250}}
+|-
+|[[File:Decorations Special Event Cake.png|80x60px|center|Special Event Cake]]
+|Special Event Cake
+|
+|{{$|500}}
+|-
+|[[File:Decorations Romantic Floral Curtains.png|80x60px|center|Romantic Floral Curtains]]
+|Romantic Floral Curtains
+|
+|Free
+|-
+|[[File:Decorations Special Event Cake Upgraded.png|80x60px|center|Special Event Cake]]
+|Special Event Cake
+|
+|Free
+|-
+|[[File:Decorations Romantic Topping Skins.png|80x60px|center|Romantic Topping Skins]]
+|Romantic Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Devoted Topping Skins.png|80x60px|center|Devoted Topping Skins]]
+|Devoted Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Blooming Mascot.png|80x60px|center|Blooming Mascot]]
+|Blooming Mascot
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations Terracotta Pot.png|80x60px|center|Terracotta Pot]]
+|Terracotta Pot
+|In-app purchase
+| US$0.99
+|-
+|[[File:Decorations Lovers' Moon Chair.png|80x60px|center|Lovers' Moon Chair]]
+|Lovers' Moon Chair
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Magical Flower Bear.png|80x60px|center|Magical Flower Bear]]
+|Magical Flower Bear
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Cupid's Gazebo.png|80x60px|center|Cupid's Gazebo]]
+|Cupid's Gazebo
+|In-app purchase, unlock the [[garden]]
+| US$0.99
+|-
+|[[File:Decorations Valentine Fountain.png|80x60px|center|Valentine Fountain]]
+|Valentine Fountain
+|In-app purchase, unlock the [[garden]]
+| US$0.99
+|-
+|[[File:Decorations Slice of Valentine Set.png|80x60px|center|Slice of Valentine Set]]
+|Slice of Valentine Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Sweethearts Set.png|80x60px|center|Sweethearts Set]]
+|Sweetheart's Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Flirty Florals Set.png|80x60px|center|Flirty Florals Set]]
+|Flirty Florals Set
+|In-app purchase
+|US$5.99
+|-
+|[[File:Decorations Sending Love Set.png|80x60px|center|Sending Love Set]]
+|Sending Love Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Pizza My Heart Set.png|80x60px|center|Pizza My Heart Set]]
+|Pizza My Heart Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations I Love Pizza Set.png|80x60px|center|I Love Pizza Set]]
+|I Love Pizza Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Table Bud Vase.png|80x60px|center|Table Bud Vase]]
+|Table Bud Vase
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Bucket of Flowers.png|80x60px|center|Bucket of Flowers]]
+|Bucket of Flowers
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Floral Round Table.png|80x60px|center|Floral Round Table]]
+|Floral Round Table
+|
+|{{$|200}}
+|-
+|[[File:Decorations Hanging Flower Vine.png|80x60px|center|Hanging Flower Vine]]
+|Hanging Flower Vine
+|
+|{{$|214}}
+|-
+|[[File:Decorations Tiffany Glass Frame.png|80x60px|center|Tiffany Glass Frame]]
+|Tiffany Glass Frame
+|
+|{{$|300}}
+|-
+|[[File:Decorations Mint Floral Wall.png|80x60px|center|Mint Floral Wall]]
+|Mint Floral Wall
+|
+|{{$|214}}
+|-
+| [[File:Decorations Berry Checkers.png|80x60px|center|Berry Checkers]]
+|Berry Checkers
+|
+|{{$|214}}
+|-
+|[[File:Decorations Cupid's Arrow.png|80x60px|center|Cupid's Arrow]]
+|Cupid's Arrow
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Giant Tulip.png|80x60px|center|Giant Tulip]]
+|Giant Tulip
+|
+|{{$|350}}
+|-
+|[[File:Decorations Lovely Bunny Tip Jar.png|80x60px|center|Lovely Bunny Tip Jar]]
+|Lovely Bunny Tip Jar 
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Glittery Love Birds.png|80x60px|center|Glittery Love Birds]]
+|Glittery Love Birds ''(Rare)''
+|
+|{{$|2,500}}
+|-
+|[[File:Decorations Shining Cupid's Arrow.png|80x60px|center|Shining Cupid's Arrow]]
+|Shining Cupid's Arrow ''(Rare)''
+|
+|{{$|3,000}}
+|-
+|[[File:Decorations Blush Counter.png|80x60px|center|Blush Counter]]
+|Blush Counter
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Cupid's Vase.png|80x60px|center|Cupid's Vase]]
+|Cupid's Vase
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Rosy MyPad.png|80x60px|center|Rosy MyPad]]
+|Rosy MyPad
+|Unlock the [[MyPad]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Sweetheart Table Set.png|80x60px|center|Sweetheart Table Set]]
+|Sweetheart Table Set
+|
+|{{$|280}}
+|-
+|[[File:Decorations Romantic Bell.png|80x60px|center|Romantic Bell]]
+|Romantic Bell
+|
+|{{$|350}}
+|-
+|[[File:Decorations Stained Glass Wall.png|80x60px|center|Stained Glass Wall]]
+|Stained Glass Wall
+|
+|{{$|300}}
+|-
+|[[File:Decorations Rose Petal Floor.png|80x60px|center|Rose Petal Floor]]
+|Rose Petal Floor
+|
+|{{$|214}}
+|-
+|[[File:Decorations Glass Rose Chandelier.png|80x60px|center|Glass Rose Chandelier]]
+|Glass Rose Chandelier
+|Collect 21 stars on the Wedding levels
+| Free
+|-
+|[[File:Decorations Romantic Register.png|80x60px|center|Romantic Register]]
+|Romantic Register
+|Collect 42 stars on the Wedding levels
+| Free
+|-
+|[[File:Decorations Wedding Music Box.png|80x60px|center|Wedding Music Box]]
+|Wedding Music Box
+|Play all 14 Wedding levels
+| Free
+|-
+|[[File:Decorations Blooming Flowerbeds.png|80x60px|center|Blooming Flowerbeds]]
+|Blooming Flowerbeds
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Love Balloons.png|80x60px|center|Love Balloons]]
+|Love Balloons
+|Unlock the [[garden]]
+|{{$|180}}
+|-
+|[[File:Decorations Love Letter Rug.png|80x60px|center|Love Letter Rug]]
+|Love Letter Rug
+|Unlock the [[garden]]
+|{{$|240}}
+|-
+|[[File:Decorations Hyacinth Plants.png|80x60px|center|Hyacinth Plants]]
+|Hyacinth Plants
+|Unlock the [[garden]]
+|{{$|300}}
+|-
+|[[File:Decorations Heart Trees.png|80x60px|center|Heart Trees]]
+|Heart Trees
+|Unlock the [[garden]]
+|{{$|360}}
+|-
+|[[File:Decorations Charming Tile Deck.png|80x60px|center|Charming Tile Deck]]
+|Charming Tile Deck
+|Unlock the [[garden]]
+|{{$|400}}
+|-
+|[[File:Decorations Floral Lattice Fence.png|80x60px|center|Floral Lattice Fence]]
+|Floral Lattice Fence
+|Unlock the [[garden]]
+|{{$|450}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Valentine's Day 2024 Kevin and Flora wedding announcement.jpg|Kevin and Flora announce they're getting married.
+Valentine's Day 2024 Kevin and Flora's pre-wedding venue.jpg|Kevin and Flora's pre-wedding venue.
+Valentine's Day 2024 Kevin hands Rose Petal.png|Kevin giving you edible [[Rose Petal]]s as toppings
+Valentine's Day 2024 Donny in venue.png|[[Donny]] about to cry of joy
+Valentine's Day 2024 Anne in venue.png|[[Anne]] in the venue
+Valentine's Day 2024 Bruce in venue.png|[[Bruce]] in the venue
+Valentine's Day 2024 Nic and Lulu in venue.png|[[Nic]] and [[Lulu]] about to order a pizza
+Valentine's Day 2024 Jasmine in venue.png|[[Jasmine]] freaking out
+Valentine's Day 2024 Miles in venue.png|[[Miles]] in the venue, wearing his casual outfit
+Valentine's Day 2024 Dylan in venue.png|[[Dylan]]'s first appearance
+Valentine's Day 2024 Mimi in venue.png|[[Mimi]]'s first appearance
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Valentine's Day 2024 promo.png|Announcement for the event
+Valentine's Day 2024 intro.png|The event's introduction
+Valentine's Day 2024 deco promo.png|Promotion for Valentine's Day-themed [[decorations]]
+Valentine's Day 2024 start screen.png|The game's start screen during the event
+Valentine's Day 2024 Wedding uncompleted1.png|Uncompleted map for the Wedding levels
+Valentine's Day 2024 Wedding uncompleted2.png
+Valentine's Day 2024 Wedding uncompleted3.png
+Valentine's Day 2024 Wedding uncompleted4.png
+Valentine's Day 2024 Wedding order fail.png|Failing an order in a Wedding level
+Valentine's Day 2024 Story app.png|The event in the [[Story app]]
+Valentine's Day 2024 ending.png|The event's ending
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Valentine's Day 2024 BakedIn wedding dress and accessories.jpg|Wedding dress and accessories in BakedIn app.
+</gallery>
+
+== Trivia ==
+*The appearance of the decoration '''Romantic Side Table''' has been updated by the developers, as they were advised by the App Store guidelines not to show possible innuendos of alcohol.<ref>[https://twitter.com/goodpizzagame/status/1755306693720785058 Post regarding the new appearance of the Romantic Side Table, a Valentine's Day Steam sale, and versions 5.5.1-5.5.3 (Twitter)]</ref>
+**The wine bottle and wine glasses on the side table were changed into a fruit punch dispenser and regular glasses respectively.
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2024 events]]
+[[Category:Valentine's Day]]

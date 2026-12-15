@@ -1,0 +1,62 @@
+TITLE: Sasha
+TS: 2026-06-02T22:08:48Z
+{{Character
+| image = Character Profile Sasha.png
+| title = Sasha
+| species = Human
+| gender = Female
+| relationships = * [[Luca]] (son)
+* Unnamed mother
+* Gio (uncle)
+| affiliation = 
+| occupation = Restaurant owner
+| appearances = * [[Chapter 4]]
+* [[Pizza City Festival (2026)]]
+* [[Made with Love (2026)]]
+* [[Little Ovenists Event (2026)]]
+| birthday = July 21{{Ref|Artbook|54}}
+| height = 163&nbsp;cm{{Ref|Artbook|54}}
+|nicknames=Sashka (by mother)}}
+{{Quote|We have to look out for one another these days, you know?}}
+'''Sasha''' is a [[:Category:Supporting characters|supporting character]] in [[Chapter 4]]. She is the owner of a pizza parlor located across town and has a son. In the [[Made with Love (2026)|2026 Mother's Day event]], it is revealed that her son's name is [[Luca]].
+
+== Appearance ==
+Sasha has a medium skin tone and a mole near her left eye, with small creases below both of her eyes. Her medium-length, curly ginger hair is kept away from her face with a teal-green headband. She has on a white, long-sleeve blouse, which she wears under a yellow apron with a large middle pocket.
+
+== Personality ==
+Sasha is hardworking and caring, doing her best not only for her son and her business, but also wanting to make sure others are doing well too.
+
+== Plot ==
+=== [[Chapter 4]] ===
+Sasha visits several businesses, including yours, to see how the local shops are holding up after [[Big Data Pizza|Big Data Pizza (BDP)]] moved into town. As a shop owner herself, she is sympathetic and wishes there were more she could do to help everyone, but her business has started struggling too.
+
+When you next see Sasha, she is visibly tired. She says it has been a rough week and her son was up the previous night with a fever. If you offer her some pizza, she turns it down, explaining she is a little low on funds. She becomes a bit more hopeful when she sees you are doing all right, even if business is slow, and promises to stop by again the following week if her schedule allows.
+
+BDP has nearly completely monopolized Sasha's part of town by the next time she visits. Although she has been working overtime to save up, her son's fever keeps coming back and his medication is expensive. Eventually, Sasha seeks your help in keeping her business afloat so she can afford her son's medicine. She only asks for {{$|50}}, but appreciates any more that can be spared. If you give her the maximum amount, {{$|250}}, she promises to repay you as soon as she can and hugs you goodbye.
+
+On her final visit, Sasha has good <nowiki>news:</nowiki> she was able to keep her restaurant from closing and made enough to send her son to the hospital to get the treatment he needs. To say thank you, she gives you a new pizza box featuring her son's art, '''Sasha's Box''', and 5 seeds each of [[Garlic]], [[Sliced Tomato]], and [[Jalapeno]] from her garden. With her business doing so well, she returns the money she borrowed from you with interest in the sum of {{$|300}}. She thanks you for listening to her and hopes she can stop by again soon.
+
+=== [[Made with Love (2026)]] ===
+{{main|Made with Love (2026)}}
+
+=== [[Little Ovenists Event (2026)]] ===
+Sasha makes a brief appearance with her son, Luca. She brings him to Doughland Park as promised from the Mother's Day event. 
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Character Sasha introduction.jpg|Sasha introduces herself
+Character Sasha about son.jpg|Sasha talks about her son
+Character Sasha asking for help.jpg|Sasha asks you for help
+Character Sasha reward.jpg|Sasha gives you a gift for helping her
+</gallery>
+
+==References==
+<references/>
+
+[[Category:Supporting characters]]
+[[Category:Chapter 4 characters]]
+[[Category:Allies]]
+[[pl:Sasha]]

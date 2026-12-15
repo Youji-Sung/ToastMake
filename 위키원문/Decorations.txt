@@ -1,0 +1,1684 @@
+TITLE: Decorations
+TS: 2026-12-08T01:49:50Z
+{{CustomTabs
+|tab1 = Main
+|tab2 = Events
+|tab3 = Retired Events
+}}
+
+'''Decorations''' are purchasable items from the shop to change the cosmetic appearance of the pizzeria. Certain items are only available for a limited time through events and decoration drops.
+
+Finishing Day 8 will unlock the Exterior tab in the decorations section allowing you to buy exterior decorations.
+
+Finishing Day 13 will unlock the [[Garden]] and the Garden tab in the decorations section allowing to to buy garden decorations.
+
+You can save up to 3 layouts each for the interior, kitchen, garden, and exterior so you can reuse them later. The first one is free while the second slot costs {{$|500}} and the third slot costs {{$|50|PG}}.
+
+For avatar customizations, please see the [[BakedIn app|BakedIn App]].
+
+== [[:Category:Chapters|Main]] decorations ==
+=== Interior decorations ===
+==== Items ====
+These are decorations which are used to change the Pizzeria's cosmetic appearance.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Default Ceiling Lights.png|80x60px|center|Default Ceiling Lights]]
+|Default Ceiling Lights
+| ''Default item''
+|Free
+|-
+|[[File:Decorations Flat Cactus.png|80x60px|center|Flat Cactus]]
+|Flat Cactus
+| 
+| {{$|5|PG}}
+|-
+|[[File:Decorations Skinny Cactus.png|80x60px|center|Skinny Cactus]]
+|Skinny Cactus
+| 
+| {{$|5|PG}}
+|-
+|[[File:Decorations Snake Plant.png|80x60px|center|Snake Plant]]
+|Snake Plant
+| 
+| {{$|20}}
+|-
+|[[File:Decorations Croton Plant.png|80x60px|center|Croton Plant]]
+|Croton Plant
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Bird of Paradise Plant.png|80x60px|center|Bird of Paradise Plant]]
+|Bird of Paradise Plant
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Dodo Arcade.png|80x60px|center|Dodo Arcade]]
+|Dodo Arcade
+| 
+| {{$|750}}
+|-
+|[[File:Decorations Gummy Arcade.png|80x60px|center|Gummy Arcade]]
+|Gummy Arcade
+| 
+| {{$|750}}
+|-
+|[[File:Decorations Gumball Machine.png|80x60px|center|Gumball Machine]]
+|Gumball Machine
+| [[Chapter 2]]
+| {{$|500}}
+|-
+|[[File:Decorations Jukebox.png|80x60px|center|Jukebox]]
+|Jukebox
+| [[Chapter 2]]
+| {{$|500}}
+|-
+|[[File:Decorations Palooza Flag.png|80x60px|center|Palooza Flag]]
+|Palooza Flag
+| Win PizzaPalooza in [[Chapter 3]]
+|Free
+|-
+|[[File:Decorations Minimalist Clock.png|80x60px|center|Minimalist Clock]]
+|Minimalist Clock
+| 
+| {{$|20}}
+|-
+|[[File:Decorations Cat Clock.png|80x60px|center|Cat Clock]]
+|Cat Clock
+|Cat decoration<ref group="note" name="MMMeow">This item counts toward the Meow Meow Meow achievement. This item needs to be equipped in your shop to count towards the achievement.</ref>
+|{{$|4|PG}}
+|-
+|[[File:Decorations TV.png|80x60px|center|TV]]
+|T.V.
+| 
+| {{$|200}}
+|-
+|[[File:Decorations Alicante Poster.png|center|80x60px|Alicante Poster]]
+|Alicante Poster
+|Finish [[Chapter 1]] without buying every ingredient, Alicante will give you the missing ones for free in exchange for his poster being on your window. This item won't be removable until [[Chapter 3]].
+|Free
+|-
+|[[File:Decorations Vintage TV.png|80x60px|center|Vintage TV]]
+|Vintage T.V.
+| [[Chapter 4]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Retro Ceiling Light.png|80x60px|center|Retro Ceiling Light]]
+|Retro Ceiling Light
+| [[Chapter 4]]
+| {{$|180}}
+|-
+|[[File:Decorations Industrial Ceiling Light.png|80x60px|center|Industrial Ceiling Light]]
+|Industrial Ceiling Light
+| [[Chapter 4]]
+| {{$|180}}
+|-
+|[[File:Decorations Aloe Plant.png|80x60px|center|Aloe Plant]]
+|Aloe Plant
+| [[Chapter 4]]
+| {{$|250}}
+|-
+|[[File:Decorations Cabinet TV.png|80x60px|center|Cabinet TV]]
+|Cabinet T.V.
+| [[Chapter 4]]
+| {{$|1,200}}
+|-
+|[[File:Decorations Pithos Planters.png|80x60px|center|Pithos Planters]]
+|Pithos Planters (Left)
+|
+| {{$|260}}
+|-
+|[[File:Decorations Pithos Planters.png|80x60px|center|Pithos Planters]]
+|Pithos Planters Right)
+|
+| {{$|260}}
+|-
+|[[File:Decorations Roman Shield.png|80x60px|center|Roman Shield]]
+|Roman Shield
+|
+| {{$|320}}
+|-
+|[[File:Decorations Roman Curtains.png|80x60px|center|Roman Curtains]]
+|Roman Curtains
+|
+| {{$|150}}
+|-
+|[[File:Decorations Terra Cotta Planters.png|80x60px|center|Terra Cotta Planters]]
+|Terra Cotta Planters
+|
+| {{$|280}}
+|-
+|[[File:Decorations Tyrian Purple Garland.png|80x60px|center|Tyrian Purple Garland]]
+|Tyrian Purple Garland
+|
+| {{$|190}}
+|-
+|[[File:Decorations Taste of Rome Set.png|80x60px|center|Taste of Rome Set]]
+|Taste of Rome Set
+| In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Cheesella Poster.png|80x60px|center|Cheesella Poster]]
+|Cheesella Poster<ref group="note" name="windowposter">This is technically a poster but since it's placed on the windows, this decoration will go on this section instead.</ref>
+| Work together with [[Flash]], finish [[Chapter 5]]
+|Free
+|-
+|[[File:Decorations Detective's Wardrobe.png|80x60px|center|Detective's Wardrobe]]
+|Detective's Wardrobe
+| Finish [[Chapter 5]]
+| {{$|320}}
+|-
+|[[File:Decorations Detective's Bookcase.png|80x60px|center|Detective's Bookcase]]
+|Detective's Bookcase
+| Finish [[Chapter 5]]
+| {{$|360}}
+|-
+|[[File:Decorations Rotary Telephone.png|80x60px|center|Rotary Telephone]]
+|Rotary Telephone
+| Finish [[Chapter 5]]
+| {{$|600}}
+|-
+|[[File:Decorations Surveillance Set.png|80x60px|center|Surveillance Set]]
+|Surveillance Set
+| Finish [[Chapter 5]]
+| {{$|600}}
+|-
+|[[File:Decorations Window Film Sticker.png|80x60px|center|Window Film Sticker]]
+|Window Film Sticker
+| Finish [[Chapter 5]]
+| {{$|280}}
+|-
+|[[File:Decorations Wooden Floor Clock.png|center|80x60px|Wooden Floor Clock]]
+|Wooden Floor Clock
+|
+|{{$|600}}
+|}
+
+==== Posters ====
+These are installed on the left-hand-side wall.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Scary Bear Poster.png|80x60px|center|Scary Bear Poster]]
+|Scary Bear Poster<ref group="note" name="fnaf">A reference to ''[[Wikipedia:Five Nights at Freddy's|Five Nights at Freddy's]]'' Freddy Fazbear, Bonnie and Chica, who are housed at Freddy Fazbear's Pizza.</ref>
+|The poster was later removed from the game due to copyrighted issues, according to the official Good Pizza account on Instagram.
+|{{$|4|PG}}
+|-
+|[[File:Decorations Turtle Poster.png|80x60px|center|Turtle Poster]]
+|Turtle Poster<ref group="note" name="tmnt">A reference to Nickelodeon's poster for ''[[Wikipedia:Teenage Mutant Ninja Turtles|Teenage Mutant Ninja Turtles]]'', featuring Leonardo, Raphael, Donatello and Michelangelo.</ref>
+|This item was removed permanently from the game with version 5.28.
+|{{$|4|PG}}
+|-
+|[[File:Decorations Not Sponsored Poster.png|80x60px|center|Not Sponsored Poster]]
+|Not Sponsored Poster<ref group="note" name="ww">A reference to the "I will not bow to any sponsor" clip from the first ''[[Wikipedia:Wayne's World|Wayne's World]]'' film.</ref>
+|This item was removed permanently from the game with version 5.28.
+|{{$|4|PG}}
+|-
+|[[File:Decorations Za Wars Poster.png|80x60px|center|Za Wars Poster]]
+|Za Wars Poster<ref group="note" name="sw">A reference to the ''Star Wars'' "Style A" poster, the original poster for ''Star Wars'' designed and painted by Tom Jung in 1977. ([https://www.starwars.com/news/7-things-you-didnt-know-about-the-original-star-wars-poster source])</ref>
+|This item was removed permanently from the game with version 5.28.
+|{{$|8|PG}}
+|-
+|[[File:Decorations Son of Pizza Poster.png|80x60px|center|Son of Pizza Poster]]
+|Son of Pizza Poster<ref group="note" name="tsom">A reference to ''[[Wikipedia:The Son of Man|The Son of Man]]'' (''Le fils de l'homme'') painted by René Magritte in 1964.</ref>
+|This item was removed permanently from the game with version 5.28.
+|{{$|40}}
+|-
+|[[File:Decorations Pizza Boy Poster.png|80x60px|center|Pizza Boy Poster]]
+|Pizza Boy Poster
+|
+|{{$|40}}
+|-
+|[[File:Decorations Pizza City Metro Poster.png|80x60px|center|Pizza City Metro Poster]]
+|Pizza City Metro Poster<ref group="note" name="nyc">A reference to the design of the [[Wikipedia:New York City Subway|New York City metro system]].</ref>
+|
+|{{$|80}}
+|-
+|[[File:Decorations Mrs. Gherardini Poster.png|80x60px|center|Mrs. Gherardini Poster]]
+|Mrs. Gherardini Poster<ref group="note" name="ldv">A reference to the ''[[Wikipedia:Mona Lisa|Mona Lisa]]'' painted by Leonardo da Vinci in the early 16th century. The poster's title is taken from [[Wikipedia:Lisa del Giocondo|Lisa Gherardini]], who sat for the painting.</ref>
+|
+|{{$|100}}
+|-
+|[[File:Decorations Pizza Cat Poster.png|80x60px|center|Pizza Cat Poster]]
+|Pizza Cat Poster<ref group="note" name="nyan">A reference to [[Wikipedia:Nyan Cat|Nyan Cat]], a 2011 YouTube video which became an internet meme.</ref>
+|[[Chapter 2]]<br>Cat decoration<ref group="note" name="MMMeow">This item counts toward the Meow Meow Meow achievement. This item needs to be equipped in your shop to count towards the achievement.</ref><br>This item was removed permanently from the game with version 5.28.
+|{{$|4|PG}}
+|-
+|[[File:Decorations Vintage Restaurant Poster.png|80x60px|center|Vintage Restaurant Poster]]
+|Vintage Restaurant Poster
+|[[Chapter 2]]
+|{{$|4|PG}}
+|-
+|[[File:Decorations Buggin Bugs Poster.png|80x60px|center|Buggin Bugs Poster]]
+|Buggin Bugs Poster
+|[[Chapter 2]]
+|{{$|40}}
+|-
+|[[File:Decorations Baking Pizza Poster.png|80x60px|center|Baking Pizza Poster]]
+|Baking Pizza Poster<ref group="note" name="bb">A reference to ''[[Wikipedia:Breaking Bad|Breaking Bad]]'' season 3, episode 2 "Caballo sin Nombre."</ref>
+|[[Chapter 2]] 
+This item was removed permanently from the game with version 5.28.
+|{{$|40}}
+|-
+|[[File:Decorations Pizza Man Poster.png|80x60px|center|Pizza Man Poster]]
+|Pizza Man Poster<ref group="note" name="pac">A reference to the iconic ''[[Wikipedia:Pac-Man|Pac-Man]]'', whose design was inspired by the shape of a pizza with a slice taken out.</ref>
+|[[Chapter 2]] 
+This item was removed permanently from the game with version 5.28.
+|{{$|80}}
+|-
+|[[File:Decorations Pizzahawks Poster.png|80x60px|center|Pizzahawks Poster]]
+|Pizzahawks Poster<ref group="note" name="ehopper">A reference to the ''[[Wikipedia:Nighthawks (Hopper)|Nighthawks]]'' painting by Edward Hopper in 1942.</ref>
+|[[Chapter 2]]
+|{{$|85}}
+|-
+|[[File:Decorations Planet of Pizza Poster.png|80x60px|center|Planet of Pizza Poster]]
+|Planet of Pizza Poster<ref group="note" name="pixar">A reference to [[Wikipedia:List of Pixar film references#Pizza Planet|Pizza Planet]], a fictional pizza restaurant that first appeared in Pixar's ''[[Wikipedia:Toy Story|Toy Story]]''.</ref>
+|[[Chapter 2]] 
+This item was removed permanently from the game with version 5.28.
+|{{$|90}}
+|-
+|[[File:Decorations Stewards Poster.png|80x60px|center|Stewards Poster]]
+|Stewards Poster
+|[[Chapter 2]]
+|{{$|80}}
+|-
+|[[File:Decorations Anchovies Poster.png|80x60px|center|Anchovies Poster]]
+|Anchovies Poster 
+|[[Chapter 2]]
+|{{$|80}}
+|-
+|[[File:Decorations ZaZoom Poster.png|80x60px|center|ZaZoom Poster]]
+|ZaZoom Poster
+|Help [[Rufus Goldworthy]] in [[Chapter 2]]
+|Free
+|-
+|[[File:Decorations Slice of Pie Poster.png|80x60px|center|Slice of Pie Poster]]
+|Slice of Pie Poster
+|[[Chapter 4]]
+|{{$|4|PG}}
+|}
+
+==== Walls ====
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Red Brick.png|80x60px|center|Red Brick]]
+|Red Brick
+|''Default item''
+|Free
+|-
+|[[File:Decorations Grey Stripes.png|80x60px|center|Grey Stripes]]
+|Grey Stripes
+|
+|{{$|45}}
+|-
+|[[File:Decorations Pink Stripes.png|80x60px|center|Pink Stripes]]
+|Pink Stripes 
+|
+|{{$|45}}
+|-
+|[[File:Decorations White Brick.png|80x60px|center|White Brick]]
+|White Brick
+|
+|{{$|60}}
+|-
+|[[File:Decorations Plain White.png|80x60px|center|Plain White]]
+|Plain White
+|
+| {{$|70}}
+|-
+|[[File:Decorations Wood Panel.png|80x60px|center|Wood Panel]]
+|Wood Panel
+|
+|{{$|70}}
+|-
+|[[File:Decorations Elegant Wall.png|80x60px|center|Elegant Wall]]
+|Elegant Wall
+|
+|{{$|70}}
+|-
+|[[File:Decorations Cat Wall.png|80x60px|center|Cat Wall]]
+|Cat Wall
+|Cat decoration<ref group="note" name="MMMeow">This item counts toward the Meow Meow Meow achievement. This item needs to be equipped in your shop to count towards the achievement.</ref>
+|{{$|100}} 
+|-
+|[[File:Decorations Half Grey.png|80x60px|center|Half Grey]]
+|Half Grey
+|[[Chapter 2]]
+|{{$|70}} 
+|-
+|[[File:Decorations Half Pink.png|80x60px|center|Half Pink]]
+|Half Pink
+|[[Chapter 2]]
+|{{$|70}} 
+|-
+|[[File:Decorations Half Blue.png|80x60px|center|Half Blue]]
+|Half Blue
+|[[Chapter 2]]
+|{{$|70}}
+|-
+|[[File:Decorations Half Brick.png|80x60px|center|Half Brick]]
+|Half Brick
+|[[Chapter 2]]
+|{{$|70}}
+|-
+|[[File:Decorations Garden Wall.png|80x60px|center|Garden Wall]] 
+|Garden Wall
+|[[Chapter 2]]
+|{{$|150}}
+|-
+|[[File:Decorations Polka Dots.png|80x60px|center|Polka Dots]]
+|Polka Dots
+|[[Chapter 2]]
+|{{$|85}}
+|-
+|[[File:Decorations Half Wood.png|80x60px|center|Half Wood]]
+|Half Wood
+|[[Chapter 2]] 
+|{{$|120}}
+|-
+|[[File:Decorations Retro Wall.png|80x60px|center|Retro]]
+|Retro
+|[[Chapter 4]]
+|{{$|200}}
+|-
+|[[File:Decorations Teal Accent.png|80x60px|center|Teal Accent]]
+|Teal Accent
+|[[Chapter 4]]
+|{{$|200}}
+|-
+|[[File:Decoration Dry Stone Wall.png|80x60px|center|Dry Stone Wall]]
+|Dry Stone Wall
+|[[Chapter 5]]
+|{{$|200}}
+|-
+|[[File:Decoration Verdant Gallery Wall.png|80x60px|center|Verdant Gallery Wall]]
+|Verdant Gallery Wall
+|Finish [[Chapter 5]]
+|{{$|260}}
+|}
+
+==== Floor ====
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Pink Checkers.png|80x60px|center|Pink Checkers]]
+|Pink Checkers
+|''Default item''
+|Free
+|-
+|[[File:Decorations Red Carpet.png|80x60px|center|Red Carpet]]
+|Red Carpet 
+|
+|{{$|35}}
+|-
+|[[File:Decorations Blue Carpet.png|80x60px|center|Blue Carpet]]
+|Blue Carpet
+|
+|{{$|35}}
+|-
+|[[File:Decorations Green Carpet.png|80x60px|center|Green Carpet]]
+|Green Carpet
+|
+|{{$|35}}
+|-
+|[[File:Decorations White Tile.png|80x60px|center|White Tile]]
+|White Tile 
+|
+|
+{{$|50}}
+|-
+|[[File:Decorations Grey Tile.png|80x60px|center|Grey Tile]]
+|Grey Tile
+|
+|{{$|50}}
+|-
+|[[File:Decorations Zig Zag Light.png|80x60px|center|Zig Zag Light]]
+|Zig Zag Light
+|
+|{{$|90}}
+|-
+|[[File:Decorations Zig Zag Dark.png|80x60px|center|Zig Zag Dark]]
+|Zig Zag Dark
+|[[Chapter 2]]
+|{{$|90}}
+|-
+|[[File:Decorations Grey Checkers.png|80x60px|center|Grey Checkers]]
+|Grey Checkers
+|[[Chapter 2]]
+|{{$|100}}
+|-
+|[[File:Decorations Blue Checkers.png|80x60px|center|Blue Checkers]]
+|Blue Checkers 
+|[[Chapter 2]]
+|{{$|100}}
+|-
+|[[File:Decorations Brown Checkers.png|80x60px|center|Brown Checkers]]
+|Brown Checkers 
+|[[Chapter 2]]
+|{{$|100}}
+|-
+|[[File:Decorations Green Checkers.png|80x60px|center|Green Checkers]]
+| Green Checkers
+|[[Chapter 2]]
+|{{$|100}}
+|-
+|[[File:Decorations Light Wood.png|80x60px|center|Light Wood]]
+|Light Wood
+|[[Chapter 2]]
+|{{$|120}}
+|-
+|[[File:Decorations Dark Wood.png|80x60px|center|Dark Wood]]
+|Dark Wood
+|[[Chapter 2]]
+|{{$|120}}
+|-
+|[[File:Decorations Stone Floor.png|80x60px|center|Stone Floor]]
+| Stone Floor
+|[[Chapter 2]]
+|{{$|120}}
+|-
+|[[File:Decorations Grey Wood.png|80x60px|center|Grey Wood]]
+|Grey Wood 
+|[[Chapter 4]]
+|{{$|150}}
+|-
+|[[File:Decorations Black Checkers.png|80x60px|center|Black Checkers]]
+|Black Checkers
+|[[Chapter 4]]
+|{{$|200}}
+|-
+|[[File:Decorations Triangular Tile Floor.png|80x60px|center|Triangular Tile Floor]]
+|Triangular Tile Floor
+|
+|{{$|210}}
+|-
+|[[File:Decorations Suspicious Floor.png|80x60px|center|Suspicious Floor]]
+|Suspicious Floor
+|Finish [[Chapter 5]]
+|{{$|300}}
+|}
+
+==== Tables ====
+Tables are unlocked after purchasing the '''Tables''' [[Upgrades|upgrade]].
+
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Pink Cloth.png|80x60px|center|Pink Cloth]]
+| Pink Cloth
+|''Default item''
+|Free
+|-
+|[[File:Decorations Blue Cloth.png|80x60px|center|Blue Cloth]]
+|Blue Cloth 
+|
+|{{$|60}}
+|-
+|[[File:Decorations Green Cloth.png|80x60px|center|Green Cloth]]
+|Green Cloth
+|
+|{{$|60}}
+|-
+|[[File:Decorations White Cloth.png|80x60px|center|White Cloth]]
+|White Cloth
+|
+|{{$|60}}
+|-
+|[[File:Decorations Dark Round.png|80x60px|center|Dark Round]]
+|Dark Round
+|
+|{{$|120}}
+|-
+|[[File:Decorations Roman Table Set.png|80x60px|center|Roman Table Set]]
+|Roman Table Set
+|
+|{{$|290}}
+|-
+|[[File:Decorations Light Round.png|80x60px|center|Light Round]]
+|Light Round
+|[[Chapter 2]]
+|{{$|120}}
+|-
+|[[File:Decorations Wooden Stools.png|80x60px|center|Wooden Stools]]
+|Wooden Stools
+|[[Chapter 2]]
+|{{$|200}}
+|-
+| [[File:Decorations Chrome Round.png|80x60px|center|Chrome Round]]
+|Chrome Round
+|[[Chapter 4]]
+|{{$|300}}
+|-
+|[[File:Decorations Retro Diner Table.png|80x60px|center|Retro Diner Table]]
+|Retro Diner Table
+|[[Chapter 4]]
+|{{$|300}}
+|-
+|[[File:Decorations Detective Desk Set.png|80x60px|center|Detective Desk Set]]
+|Detective Desk Set
+|Finish [[Chapter 5]]
+|{{$|360}}
+|-
+|[[File:Decorations Shiny Table Set.png|center|80x60px|Shiny Table Set]]
+|Shiny Table Set
+|
+|{{$|750}}
+|}
+
+==== Table Items ====
+These are decorations which belong on tables.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Table Plants.png|80x60px|center|Table Plants]]
+|Table Plants
+|
+|{{$|3|PG}}
+|-
+|[[File:Decorations Table Candles.png|80x60px|center|Table Candles]]
+|Table Candles
+|
+|{{$|3|PG}}
+|-
+|[[File:Decorations Table Lemon Bowls.png|80x60px|center|Table Lemon Bowls]]
+|Table Lemon Bowls
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Table Cacti.png|80x60px|center|Table Cacti]]
+|Table Cacti
+|[[Chapter 2]]
+|{{$|3|PG}}
+|-
+|[[File:Decorations Napkin Holder.png|80x60px|center|Napkin Holder]]
+| Napkin Holder
+| [[Chapter 4]]
+|{{$|4|PG}}
+|-
+|[[File:Decorations Table Bankers Lamps.png|80x60px|center|Table Bankers Lamps]]
+|Table Bankers Lamps
+|Finish [[Chapter 5]]
+|{{$|6|PG}}
+|}
+
+==== Open Signs ====
+These decorations are installed on the storefront window.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Horizontal Open.png|80x60px|center|Horizontal Open]]
+|Horizontal Open 
+|''Default item''
+|Free
+|-
+|[[File:Decorations Vertical Open.png|80x60px|center|Vertical Open]]
+|Vertical Open
+|
+|{{$|15}}
+|-
+|[[File:Decorations Cat Open.png|80x60px|center|Cat Open]]
+|Cat Open
+|Cat decoration<ref group="note" name="MMMeow">This item counts toward the Meow Meow Meow achievement. This item needs to be equipped in your shop to count towards the achievement.</ref>
+|{{$|4|PG}}
+|-
+|[[File:Decorations Spanish Open.png|80x60px|center|Spanish Open]]
+|Spanish Open
+|
+|{{$|50}}
+|-
+|[[File:Decorations Solar Neon.png|80x60px|center|Solar Neon]]
+|Solar Neon
+|
+|{{$|160}}
+|-
+|[[File:Decorations Pizza Open.png|80x60px|center|Pizza Open]]
+|Pizza Open
+|[[Chapter 2]]
+|{{$|50}}
+|-
+|[[File:Decorations Neon Pizza.png|80x60px|center|Neon Pizza]]
+|Neon Pizza
+|[[Chapter 2]]
+|{{$|75}}
+|-
+| [[File:Decorations Retro Neon.png|80x60px|center|Retro Neon]]
+|Retro Neon
+|[[Chapter 4]]
+|{{$|125}}
+|-
+|[[File:Decorations Planet Neon.png|80x60px|center|Planet Neon]]
+|Planet Neon
+|[[Chapter 4]]
+|{{$|125}}
+|-
+|[[File:Decorations Pizza Clue Sign.png|80x60px|center|Pizza Clue Sign]]
+|Pizza Clue Sign
+|Finish [[Chapter 5]]
+|{{$|180}}
+|}
+
+==== Counters ====
+The place where things like the register and flower pot belongs.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Default Counter.png|80x60px|center|Default Counter]]
+|Default Counter 
+|''Default item''
+|Free
+|-
+|[[File:Decorations Chrome Counter.png|80x60px|center|Chrome Counter]]
+|Chrome Counter
+|[[Chapter 4]]
+|{{$|20|PG}}
+|-
+|[[File:Decorations Ebony Counter.png|80x60px|center|Ebony Counter]]
+|Ebony Counter
+|Finish [[Chapter 5]]
+|{{$|500}}
+|-
+|[[File:Decorations Light Wood Counter.png|80x60px|center|Light Wood Counter]]
+|Light Wood Counter
+|
+|{{$|1,000}}
+|-
+|[[File:Decorations Dark Wood Counter.png|80x60px|center|Dark Wood Counter]]
+|Dark Wood Counter
+|
+|{{$|1,000}}
+|}
+
+==== Counter Items ====
+Items that belong on the counter.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Default Register.png|80x60px|center|Default Register]]
+|Default Register
+|''Default item''
+|Free
+|-
+|[[File:Decoration Default Tip Jar.png|80x0px|center|Default Tip Jar]]
+|Default Tip Jar
+|''Default item''
+|Free
+|-
+|[[File:Decorations Lucky Cat.png|80x60px|center|Lucky Cat]]
+|Lucky Cat
+|Cat decoration<ref group="note" name="MMMeow">This item counts toward the Meow Meow Meow achievement. This item needs to be equipped in your shop to count towards the achievement.</ref>
+|{{$|888}}
+|-
+|[[File:Decorations Default Vase.png|80x60px|center|Default Vase]]
+|Default Vase
+|[[Chapter 2]]
+|{{$|500}}
+|-
+|[[File:Decorations Default_Watering_Can.png|80x60px|center|Default Watering Can]]
+|Default Watering Can
+|''Default item''
+|Free
+|-
+|[[File:Decorations Pizzaria Protector.png|80x60px|center|Pizzaria Protector]]
+|Pizzaria Protector
+|Complete [[Peppertiti]]'s challenge in [[Chapter 2]]
+|Free
+|-
+|[[File:Decorations Palooza Trophy.png|80x60px|center|Palooza Trophy]]
+|Palooza Trophy
+|Win PizzaPalooza in [[Chapter 3]]
+|Free
+|-
+|[[File:Decorations Retro Juice Crate.png|80x60px|center|Retro Juice Crate]]
+|Retro Juice Crate
+| [[Chapter 4]]
+|{{$|600}}
+|-
+|[[File:Decorations Honorary WPA Plaque.png|80x60px|center|Honorary WPA Plaque]]
+|Honorary WPA Plaque
+| Expose [[Angelica Béchamel]] in [[Chapter 4]], or purchase with gems if you hadn't exposed her.
+|Free (or {{$|30|PG}})
+|-
+|[[File:Decorations Record Player.png|80x60px|center|Record Player]]
+|Record Player
+|Do not expose [[Angelica Béchamel]] in [[Chapter 4]], or purchase with gems if you had exposed her.<br>Music player<ref group="note" name="Music">Tapping this item will turn it on and change the background music. Tap it again to turn it off.</ref>
+|Free (or {{$|30|PG}})
+|-
+|[[File:Decorations Gold Leaf Tip Jar.png|80x60px|center|Gold Leaf Tip Jar]]
+|Gold Leaf Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Antique Register.png|80x60px|center|Antique Register]]
+|Antique Register
+| [[Chapter 5]], in-app purchase
+|US$0.99
+|-
+|[[File:Decorations Pizza Trireme.png|80x60px|center|Pizza Trireme]]
+|Pizza Trireme
+| [[Chapter 5]], in-app purchase
+|US$0.99
+|-
+|[[File:Decorations Antique Globe.png|80x60px|center|Antique Globe]]
+|Antique Globe
+| Defeat [[Julius Cheeser]]
+|Free
+|-
+|[[File:Decorations Wooden Register.png|80x60px|center|Wooden Register]]
+|Wooden Register
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Gold_Horse.png|center|60x60px|Gold Horse]]
+|Gold Horse
+|
+* In-app purchase
+* Available during the year of the horse
+|US$0.99
+|}
+
+==== MyPad Cases ====
+Improves the MyPad's cosmetic appearance.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Pilos Helmet Case.png|80x60px|center|Pilos Helmet Case]]
+|Pilos Helmet Case
+| Unlock the [[MyPad]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Fairy Wings.png|80x60px|center|Fairy Wings]]
+|Fairy Wings
+| Unlock the [[MyPad]]
+|{{$|60|PG}}
+|-
+|[[File:Decorations Happy Dragon.png|80x60px|center|Happy Dragon]]
+|Happy Dragon
+| Unlock the [[MyPad]]
+|{{$|60|PG}}
+|-
+|[[File:Decorations Content Cat.png|80x60px|center|Content Cat]]
+|Content Cat
+| Unlock the [[MyPad]]<br>Cat decoration<ref group="note" name="MMMeow">This item counts toward the Meow Meow Meow achievement. This item needs to be equipped in your shop to count towards the achievement.</ref>
+|{{$|60|PG}}
+|-
+|[[File:Decorations Sherbet Cat.png|80x60px|center|Sherbet Cat]]
+|Sherbet Cat
+| Unlock the [[MyPad]]<br>Cat decoration<ref group="note" name="MMMeow">This item counts toward the Meow Meow Meow achievement. This item needs to be equipped in your shop to count towards the achievement.</ref>
+|{{$|60|PG}}
+|-
+|[[File:Decorations Clue Hunter Case.png|80x60px|center|Clue Hunter Case]]
+|Clue Hunter Case
+|Finish [[Chapter 5]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Wiggly Ears.png|80x60px|center|Wiggly Ears]]
+|Wiggly Ears
+|In-app purchase
+|US$0.99
+|}
+
+==== Plant Pots ====
+Something to grow the eggplant in.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Default Pot.png|80x60px|center|Default Pot]]
+|Default Pot
+|Help [[Plant Lady]] on Day 4
+|Free
+|-
+|[[File:Decorations Vintage Plant Pot.png|80x60px|center|Vintage Plant Pot]]
+|Vintage Plant Pot
+|[[Chapter 4]]
+|{{$|15|PG}}
+|-
+|[[File:Decorations Grecian Clay Pot.png|80x60px|center|Grecian Clay Pot]]
+|Grecian Clay Pot
+|
+|{{$|25|PG}}
+|}
+
+==== Door Frames ====
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Default Frame.png|80x60px|center|Default Frame]]
+|Default Frame
+|''Default item''
+|Free
+|-
+|[[File:Decorations Ionic Door Frame.png|80x60px|center|Ionic Door Frame]]
+|Ionic Door Frame
+|
+| {{$|350}}
+|}
+
+==== Dialogue Bubble ====
+Starting version 4.11.0,<ref>[https://twitter.com/goodpizzagame/status/1575921887443439616?s=20&t=8ZU0aWxUMYhgXvJ-AEcCOA Version 4.11.0 Release note (Twitter)]</ref> you can change the color or background of customer speech bubbles.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Default Bubble.png|80x60px|center|Default Bubble]]
+|Default Bubble
+|''Default item''
+|Free
+|-
+|[[File:Decorations Yellow Bubble.png|80x60px|center|Yellow Bubble]]
+|Yellow Bubble
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Red Bubble.png|80x60px|center|Red Bubble]]
+|Red Bubble 
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Purple Bubble.png|80x60px|center|Purple Bubble]]
+|Purple Bubble
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Pink Bubble.png|80x60px|center|Pink Bubble]]
+|Pink Bubble 
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Orange Bubble.png|80x60px|center|Orange Bubble]]
+|Orange Bubble
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Green Bubble.png|80x60px|center|Green Bubble]]
+|Green Bubble
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Blue Bubble.png|80x60px|center|Blue Bubble]]
+|Blue Bubble
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations ZA Bubble.png|80x60px|center|ZA Bubble]]
+|ZA Bubble
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Italian Bubble.png|80x60px|center|Italian Bubble]]
+|Italian Bubble
+|
+|{{$|25|PG}}
+|}
+
+==== Mascots ====
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Upgrades_HireMascot.png|80x60px|center|Pizza Mascot]]
+|Pizza Mascot
+|''Default item''
+|{{$|500}}
+|-
+|[[File:Decorations Shark Mascot.png|80x60px|center|Shark Mascot]]
+|Shark Mascot
+|
+* In-app purchase
+
+* Unlock mascot [[Upgrades|upgrade]]
+* Animated
+| US$2.99
+|-
+|[[File:Decorations Soda Mascot.png|center|46x46px|Soda Mascot]]
+|Soda Mascot
+|
+* In-app purchase
+
+* Unlock mascot [[Upgrades|upgrade]]
+* Animated
+|US$2.99
+|-
+|[[File:Decorations_Bear_Mascot.png|center|60x60px|Bear Mascot]]
+|Bear Mascot
+|
+* In-app purchase
+
+* Unlock mascot [[Upgrades|upgrade]]
+* Animated
+|US$2.99
+|}
+
+==== Customizable Decorations ====
+These decorations were introduced in version 5.15., [[Felicity]] will introduce you decorations whose colors you can customize. All of the following decoration items are customizable. To customize, you need to pick a mixture of up to five colors for a particular area of an item. You then pay with Paint Tickets ({{$||PT}}), which can be obtained from events, watching an advertisement, or pay with Pizza Gems. Customizable decorationss that are part of a special event ([[Pet Spectacular (2024)]], [[Bonfyre Fest (2024)]], etc.) are located on their respective pages.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Colorful Poster.png|80x60px|center|Colorful Poster]]
+|Colorful Poster
+|Gifted by [[Felicity]] in a tutorial
+|Free
+|-
+|[[File:Decorations Flower Pattern Wall.png|80x60px|center|Flower Pattern Wall]]
+|Flower Pattern Wall
+| 
+|{{$|220}}
+|-
+|[[File:Decorations Globe Light Chandelier.png|80x60px|center|Globe Light Chandelier]]
+|Globe Light Chandelier
+| 
+|{{$|190}}
+|-
+|[[File:Decorations Colorful Table Set.png|80x60px|center|Colorful Table Set]]
+|Colorful Table Set
+| 
+|{{$|240}}
+|-
+|[[File:Decorations Potted Fruit Tree.png|80x60px|center|Potted Fruit Tree]]
+|Potted Fruit Tree
+| 
+|{{$|300}}
+|-
+|[[File:Decorations Tulip Canvas.png|80x60px|center|Tulip Canvas]]
+|Tulip Canvas
+| 
+|{{$|500}}
+|-
+|[[File:Decorations Friendship Bear.png|80x60px|center|Friendship Bear]]
+|Friendship Bear
+| 
+|{{$|600}}
+|-
+|}
+
+===Cyber Downloadable Content (Steam Exclusive DLC)===
+These high-tech items are available to purchase on the Steam platform only. Upgrade your pizzeria to become the cyber shop that would make even Megabyte proud. You can get all of them for US$7.99.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:CYBER DLC SHOP MOCKUP.jpg|center|107x107px|Cyber DLC Shop Mockup]]
+|All items available in the Cyber DLC
+|Steam platform '''only'''
+|US$7.99
+|-
+|[[File:Decorations Cyber Door Frame.png|center|79x79px|Cyber Door Frame]]
+|Cyber Door Frame
+|
+|
+|-
+|[[File:Decorations Cyber Gear Case.png|center|60x60px|Cyber Gear Case]]
+|Cyber Gear Case
+|
+|
+|-
+|[[File:Decorations Cyber Pizzeria Wall.png|center|60x60px|Cyber Pizzeria Wall]]
+|Cyber Pizzeria Wall
+|
+|
+|-
+|[[File:Decorations Discount Poster.png|center|70x70px|Discount Poster]]
+|Discount Poster
+|
+|
+|-
+|[[File:Decorations Gaming Table Set.png|center|96x96px|Gaming Table Set]]
+| Gaming Table Set
+|
+|
+|-
+|[[File:Decorations Gaming TV.png|center|60x60px|Gaming TV]]
+|Gaming TV
+|
+|
+|-
+|[[File:Decorations Gashapon Machine.png|center|60x60px|Gashapon Machine]]
+|Gashapon Machine
+|
+|
+|-
+|[[File:Decorations Good Game Box.png|center|62x62px|Good Game Box]]
+|Good Game Box
+|
+|
+|-
+|[[File:Decorations Hexagon Tile.png|center|65x65px|Hexagon Tile]]
+| Hexagon Tile
+|
+|
+|-
+|[[File:Decorations Illuminated Register.png|center|73x73px|Illuminated Register]]
+|Illuminated Register
+|
+|
+|-
+|[[File:Decorations Pizza Crane Game.png|center|60x60px|Pizza Crane Game]]
+|Pizza Crane Game
+|
+|
+|-
+|[[File:Decorations Pizza WIFI Neon.png|center|60x60px|Pizza WIFI Neon]]
+|Pizza WIFI Neon
+|
+|
+|-
+|[[File:Decorations Table Neon Controller.png|center|60x60px|Table Neon Controller]]
+|Table Neon Controller
+|
+|
+|-
+|[[File:Decorations UFO Pot.png|center|68x68px|UFO Pot]]
+|UFO Pot
+|
+|
+|-
+|[[File:Decorations Virtual Pizza Boy.png|center|63x63px|Virtual Pizza Boy]]
+|Virtual Pizza Boy
+|
+|
+|}
+=== Kitchen items ===
+Items that belong in the kitchen. The appearance can be changed from the purchase of different sets. 
+
+==== Default ====
+These kitchen items are available when the player first starts the game. 
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Default_Board.png|center|60x60px|Default Board]]
+|Default Board
+|
+|Free
+|-
+|[[File:Decorations_Default_Prep_Table.png|center|60x60px|Default Prep Table]]
+|Default Prep Table
+|
+|Free
+|-
+|[[File:Decorations_Default_Cutting_Table.png|center|60x60px|Default Cutting Table]]
+|Default Cutting Table
+|
+|Free
+|-
+|[[File:Decorations_Default_Boxing_Table.png|center|60x60px|Default Boxing Table]]
+|Default Boxing Table
+|
+|Free
+|-
+|[[File:Decorations_Default_Dough_Bin.png|center|75x75px|Default Dough Bin]]
+|Default Dough Bin
+|
+|Free
+|-
+|[[File:Decorations_Default_Topping_Bin.png|center|60x60px|Default Topping Bin]]
+|Default Topping Bin
+|
+|Free
+|-
+|[[File:Decorations_Default_Ladle.png|center|60x60px|Default Pizza Ladle]]
+|Default Ladle
+|
+|Free
+|-
+|[[File:Decorations_Default_Pizza_Cutter.png|center|60x60px|Default Pizza Cutter]]
+|Default Pizza Cutter
+|
+|Free
+|-
+|[[File:Decorations_Default_Oven.png|center|69x69px|Default Oven]]
+|Default Oven
+|
+|Free
+|-
+|[[File:Decorations_Default_Pizza_Warmer.png|center|60x60px|Default Pizza Warmer]]
+|Default Pizza Warmer
+|Unlock the [[Pizza Warmer]] in [[Chapter 3]]
+|Free
+|-
+|[[File:Decorations_Default_Garbage_Can.png|center|60x60px|Default Garbage Can]]
+|Default Garbage Can
+|
+|Free
+|}
+
+==== Pizza Box ====
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Cardboard Box.png|80x60px|center|Cardboard Box]]
+|Cardboard Box
+|''Default item''
+|Free
+|-
+|[[File:Decorations Red Box.png|80x60px|center|Red Box]]
+|Red Box
+|
+|{{$|50}}
+|-
+|[[File:Decorations Orange Box.png|80x60px|center|Orange Box]]
+|Orange Box
+|
+|{{$|50}}
+|-
+|[[File:Decorations Yellow Box.png|80x60px|center|Yellow Box]]
+|Yellow Box
+|
+|{{$|50}}
+|-
+|[[File:Decorations Green Box.png|80x60px|center|Green Box]]
+|Green Box
+|
+|{{$|50}}
+|-
+|[[File:Decorations Blue Box.png|80x60px|center|Blue Box]]
+|Blue Box
+|
+|{{$|50}}
+|-
+|[[File:Decorations Purple Box.png|80x60px|center|Purple Box]]
+| Purple Box
+|
+|{{$|50}}
+|-
+|[[File:Decorations Pink Box.png|80x60px|center|Pink Box]]
+|Pink Box
+|
+|{{$|50}}
+|-
+|[[File:Decorations Minimalist Box.png|80x60px|center|Minimalist Box]]
+|Minimalist Box
+|
+|{{$|60}}
+|-
+|[[File:Decorations Dark Box.png|80x60px|center|Dark Box]]
+|Dark Box
+|
+|{{$|60}}
+|-
+|[[File:Decorations Gift Box.png|80x60px|center|Gift Box]]
+|Gift Box 
+|
+|{{$|60}}
+|-
+|[[File:Decorations Rainbow Box.png|80x60px|center|Rainbow Box]]
+| Rainbow Box
+|
+|{{$|60}}
+|-
+| [[File:Decorations Za Box.png|80x60px|center|Za Box]]
+|Za Box
+|
+|{{$|75}}
+|-
+|[[File:Decorations Okay Box.png|80x60px|center|Okay Box]]
+|Okay Box 
+|
+|{{$|80}}
+|-
+|[[File:Decorations Italian Box.png|80x60px|center|Italian Box]]
+|Italian Box
+|[[Chapter 2]]
+|{{$|100}}
+|-
+|[[File:Decorations Brick Box.png|80x60px|center|Brick Box]]
+|Brick Box
+|[[Chapter 2]]
+|{{$|110}}
+|-
+|[[File:Decorations Plain Box.png|80x60px|center|Plain Box]]
+|Plain Box
+|[[Chapter 2]]
+|{{$|125}}
+|-
+|[[File:Decorations Heart Box.png|80x60px|center|Heart Box]]
+|Heart Box
+|[[Chapter 2]]
+|{{$|125}}
+|-
+|[[File:Decorations Bear Box.png|80x60px|center|Bear Box]] 
+|Bear Box
+|[[Chapter 2]]
+|{{$|125}}
+|-
+|[[File:Decorations Liberty Box.png|80x60px|center|Liberty Box]] 
+|Liberty Box
+|[[Chapter 2]]
+|{{$|140}}
+|-
+|[[File:Decorations Starry Box.png|80x60px|center|Starry Box]]
+|Starry Box
+|[[Chapter 2]]
+|{{$|150}}
+|-
+|[[File:Decorations Retro Box.png|80x60px|center|Retro Box]]
+|Retro Box
+|[[Chapter 4]]
+|{{$|200}}
+|-
+|[[File:Decorations Sasha's Box.png|80x60px|center|Sasha's Box]] 
+|Sasha's Box
+|Help [[Sasha]] in [[Chapter 4]]
+|Free
+|}
+
+=== Exterior Decorations ===
+Available from version 5.18.0, these decorations are used to customize the appearance of your pizzeria's exterior.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Default Shop Frame.png|80x60px|center|Default Shop Frame]]
+|Default Shop Frame
+|''Default item''
+|Storefront
+|Free
+|-
+|[[File:Decorations Default Awning.png|80x60px|center|Default Awning]]
+|Default Awning
+|''Default item''
+|Storefront
+|Free
+|-
+|[[File:Decorations Cat Pizza Sign.png|80x60px|center|Cat Pizza Sign]]
+|Cat Pizza Sign
+| 
+|Storefront
+|{{$|50|PG}}
+|-
+|[[File:Decorations Green Striped Awning.png|80x60px|center|Green Striped Awning]]
+|Green Striped Awning
+| 
+|Storefront
+|{{$|2,500}}
+|-
+|[[File:Decorations Discount Pizza Banner.png|80x60px|center|Discount Pizza Banner]]
+|Discount Pizza Banner
+| 
+|Storefront
+|{{$|3,600}}
+|-
+|[[File:Decorations Dough Rolling Banner.png|80x60px|center|Dough Rolling Banner]]
+|Dough Rolling Banner
+| 
+|Storefront
+|{{$|3,800}}
+|-
+|[[File:Decorations Yellow Shop Frame.png|80x60px|center|Yellow Shop Frame]]
+|Yellow Shop Frame
+| 
+|Storefront
+|{{$|4,500}}
+|-
+|[[File:Decorations Default Table Set.png|80x60px|center|Default Table Set]]
+|Default Table Set
+|''Default item''
+|Table Area
+|Free
+|-
+|[[File:Decorations Table Condiments.png|80x60px|center|Table Condiments]]
+|Table Condiments
+| 
+|Table Area
+|{{$|6|PG}}
+|-
+|[[File:Decorations Table Pink Flowers.png|80x60px|center|Table Pink Flowers]]
+|Table Pink Flowers
+| 
+|Table Area
+|{{$|6|PG}}
+|-
+|[[File:Decorations Simple Table Set.png|80x60px|center|Simple Table Set]]
+|Simple Table Set
+| 
+|Table Area
+|{{$|3,150}}
+|-
+|[[File:Decorations Pretty Table Set.png|80x60px|center|Pretty Table Set]]
+|Pretty Table Set
+|
+|Table Area
+|{{$|3,400}}
+|-
+|[[File:Decorations Pizza Mat.png|80x60px|center|Pizza Mat]]
+|Pizza Mat
+| 
+|Sidewalk
+|{{$|500}}
+|-
+|[[File:Decorations Floral Mat.png|80x60px|center|Floral Mat]]
+|Floral Mat
+| 
+|Sidewalk
+|{{$|600}}
+|-
+|[[File:Decorations Monstera Plant.png|80x60px|center|Monstera Plant]]
+|Monstera Plant
+| 
+|Sidewalk
+|{{$|980}}
+|-
+|[[File:Decorations Chalkboard Sign.png|80x60px|center|Chalkboard Sign]]
+|Chalkboard Sign
+| 
+|Sidewalk
+|{{$|1,000}}
+|-
+|[[File:Decorations Red Canopy.png|80x60px|center|Red Canopy]]
+|Red Canopy
+| 
+|Side Area
+|{{$|20|PG}}
+|-
+|[[File:Decorations Leafy Green Patio.png|80x60px|center|Leafy Green Patio]]
+|Leafy Green Patio
+| 
+|Side Area
+|{{$|45|PG}}
+|-
+|[[File:Decorations Yellow Flower Bush.png|80x60px|center|Yellow Flower Bush]]
+|Yellow Flower Bush
+| 
+|Side Area
+|{{$|2,000}}
+|-
+|[[File:Decorations Round Topiary Trees.png|80x60px|center|Round Topiary Trees]]
+|Round Topiary Trees
+| 
+|Side Area
+|{{$|2,700}}
+|-
+|[[File:Decorations Twinkle Light Seating.png|80x60px|center|Twinkle Light Seating]]
+|Twinkle Light Seating
+| 
+|Side Area
+|{{$|3,200}}
+|-
+|[[File:Decorations Default Fence.png|80x60px|center|Default Fence]]
+|Default Fence
+|''Default item''
+|Rear
+|Free
+|-
+|[[File:Decorations Framed Wood Fence.png|80x60px|center|Framed Wood Fence]]
+|Framed Wood Fence
+| 
+|Rear
+|{{$|2,000}}
+|-
+|[[File:Decorations Rounded Picket Fence.png|80x60px|center|Rounded Picket Fence]]
+|Rounded Picket Fence
+| 
+|Rear
+|{{$|2,150}}
+|-
+|[[File:Decorations Inflatable Dancer.png|80x60px|center|Inflatable Dancer]]
+|Inflatable Dancer
+|In-app Purchase
+|Sidewalk
+|US$1.99
+|-
+|[[File:Decorations Onion Twirler Sign.png|80x60px|center|Onion Twirler Sign]]
+|Onion Twirler Sign
+|In-app Purchase
+|Storefront
+|US$1.99
+|}
+
+=== Garden ===
+After finishing Chapter 4, you can decorate the Garden.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Default Patio Deck.png|80x60px|center|Default Patio Deck]]
+|Default Patio Deck
+|
+|Free
+|-
+|[[File:Decorations Default Patio Carpet.png|80x60px|center|Default Patio Carpet]]
+|Default Patio Carpet
+|
+|Free
+|-
+|[[File:Decorations Default Brick Edging.png|80x60px|center|Default Brick Edging]]
+|Default Brick Edging
+|
+|Free
+|-
+|[[File:Decorations Default Marmalade Bush.png|80x60px|center|Default Marmalade Bush]]
+| Default Marmalade Bush
+|
+|Free
+|-
+|[[File:Decorations Default Wooden Fence.png|80x60px|center|Default Wooden Fence]]
+|Default Wooden Fence
+|
+|Free
+|-
+|[[File:Decorations Default Evergreen Trees.png|80x60px|center|Default Evergreen Trees]]
+|Default Evergreen Trees
+|
+|Free
+|-
+|[[File:Decorations Default Garden Bed.png|80x60px|center|Default Garden Bed]]
+|Default Garden Bed
+|
+|Free
+|-
+|[[File:Decorations Serape Carpet.png|80x60px|center|Serape Carpet]]
+|Serape Carpet
+|
+|{{$|75}}
+|-
+|[[File:Decorations Grass Carpet.png|80x60px|center|Grass Carpet]]
+|Grass Carpet
+|
+|{{$|75}}
+|-
+|[[File:Decorations Apple Blossom Clematis.png|80x60px|center|Apple Blossom Clematis]]
+|Apple Blossom Clematis
+|
+|{{$|100}}
+|-
+|[[File:Decorations Red Rose Bush.png|80x60px|center|Red Rose Bush]]
+|Red Rose Bush
+|
+|{{$|200}}
+|-
+|[[File:Decorations Marble Edging.png|80x60px|center|Marble Edging]]
+|Marble Edging
+|
+|{{$|80}}
+|-
+|[[File:Decorations Mildewed Edging.png|80x60px|center|Mildewed Edging]]
+|Mildewed Edging
+|
+|{{$|320}}
+|-
+|[[File:Decorations Heart Stones.png|80x60px|center|Heart Stones]]
+|Heart Stones
+|
+|{{$|250}}
+|-
+|[[File:Decorations Light Wood Deck.png|80x60px|center|Light Wood Deck]]
+|Light Wood Deck
+|
+|{{$|150}}
+|-
+|[[File:Decorations Mosaic Tile Deck.png|80x60px|center|Mosaic Tile Deck]]
+|Mosaic Tile Deck
+|
+|{{$|150}}
+|-
+|[[File:Decorations Apple Trees.png|80x60px|center|Apple Trees]]
+|Apple Trees
+|
+|{{$|300}}
+|-
+|[[File:Decorations Weeping Willow Trees.png|80x60px|center|Weeping Willow Trees]]
+|Weeping Willow Trees
+|
+|{{$|300}}
+|-
+|[[File:Decorations Turquoise Wooden Fence.png|80x60px|center|Turquoise Wooden Fence]]
+|Turquoise Wooden Fence
+|
+|{{$|120}}
+|-
+|[[File:Decorations Water Lily Pot.png|80x60px|center|Water Lily Pot]]
+|Water Lily Pot
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Potentilla Flower Pot.png|80x60px|center|Potentilla Flower Pot]]
+|Potentilla Flower Pot
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Serene Lounge.png|80x60px|center|Serene Lounge]]
+|Serene Lounge
+|[[Chapter 5]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Dry Brick Edging.png|80x60px|center|Dry Brick Edging]]
+|Dry Brick Edging
+|[[Chapter 5]]
+|{{$|150}}
+|-
+|[[File:Decorations Wildflower Vines.png|80x60px|center|Wildflower Vines]]
+|Wildflower Vines
+|[[Chapter 5]]
+|{{$|150}}
+|-
+|[[File:Decorations Wild Posies.png|80x60px|center|Wild Posies]]
+|Wild Posies
+|[[Chapter 5]]
+|{{$|200}}
+|-
+|[[File:Decorations Handwoven Rug.png|80x60px|center|Handwoven Rug]]
+|Handwoven Rug
+|[[Chapter 5]]
+|{{$|200}}
+|-
+|[[File:Decorations Hexagonal Tile Deck.png|80x60px|center|Hexagonal Tile Deck]]
+|Hexagonal Tile Deck
+|[[Chapter 5]]
+|{{$|200}}
+|-
+|[[File:Decorations Wildflower Centerpiece.png|80x60px|center|Wildflower Centerpiece]]
+|Wildflower Centerpiece
+|[[Chapter 5]]
+|{{$|240}}
+|-
+|[[File:Decorations Ethereal Fence.png|80x60px|center|Ethereal Fence]]
+|Ethereal Fence
+|[[Chapter 5]]
+|{{$|240}}
+|-
+|[[File:Decorations Olive Trees.png|80x60px|center|Olive Trees]]
+|Olive Trees
+|[[Chapter 5]]
+|{{$|280}}
+|-
+|[[File:Decorations Amethyst Curtain.png|80x60px|center|Amethyst Curtain]]
+|Amethyst Curtain
+|[[Chapter 5]]
+|{{$|300}}
+|-
+|[[File:Decorations Marble Fountain.png|80x60px|center|Marble Fountain]]
+|Marble Fountain
+|[[Chapter 5]], in-app purchase
+|US$0.99
+|-
+|[[File:Decorations Villa Vista Set.png|80x60px|center|Villa Vista Set]]
+|Villa Vista Set
+|[[Chapter 5]], in-app purchase
+|US$6.99
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+==Notes==
+<references group="note" />
+
+==References==
+<references />
+
+[[Category:Items]]
+[[id: Dekorasi]]

@@ -1,0 +1,67 @@
+TITLE: Bell Pepper
+TS: 2025-12-07T23:42:55Z
+{{Needs image}}
+{{Ingredient
+| title = Bell Pepper
+| image = <gallery>
+Ingredients Bell-Pepper.png|Default
+Ingredients Skins Evergreen Pepper.png|Skin 1
+Ingredients Skins Four Leaf Pepper.png|Skin 2
+Ingredients Skins Palm Tree Pepper.png|Skin 3
+Ingredients Bell-Pepper-Box.png|Box
+Recipe Bell-Pepper.png|Recipe
+</gallery>
+| name = Bell Pepper
+| other_names = Pepper
+| type = Fruit
+| type2 = Spicy
+| type3 = Green
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = {{$|100}}
+| value = {{$|1.80}}/pizza
+| cost = Free (via [[garden]]ing)<br>{{$|1.62}}/pizza
+| previous = [[Onion]]
+| next = [[Wheat Dough]]
+}}
+'''Bell Pepper''' is a [[:Category:Fruits|Fruit]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]]. It is the seventh topping available in the game and the last topping unlocked in the chapter.
+
+== Acquisition ==
+Bell Pepper can be unlocked for {{$|100}} on Night 15 in the '''Toppings''' section of the shop.
+
+== Pricing ==
+* Costs {{$|1.62}} per pizza ({{$|0.09}} a piece).
+* Sells for {{$|1.80}} per pizza.
+
+== Upgrade ==
+The '''Bell Pepper Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Evergreen Pepper.png|80x60px|center|Evergreen Pepper]] || Evergreen Pepper || [[Winter Festival (2022)]] - '''Jingles' Topping Skins''' || [[Bacon]], [[Pineapple]]
+|-
+| [[File:Ingredients Skins Four Leaf Pepper.png|80x60px|center|Four Leaf Pepper]] || Four Leaf Pepper || [[St. Patrick's Day Event (2023)]] - '''Leprechaun's Topping Skins || [[Bacon]], [[Basil]]
+|-
+| [[File:Ingredients Skins Palm Tree Pepper.png|80x60px|center|Palm Tree Pepper]] || Palm Tree Pepper || [[Bonfyre Fest (2025)]] - '''Sunny Topping Skins''' || [[Pineapple]], [[Fig]]s
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+== Trivia ==
+* Bell Pepper was previously featured in the [[Supreme Day]] chapter event, which was removed from the game when the length of [[Chapter 1]] was shortened to 21 days.
+* During St. Patrick's Day events, Bell Pepper will be shaped like clovers.
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Green ingredients]]
+[[Category:Spicy ingredients]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Poivron]]
+[[id:Paprika]]

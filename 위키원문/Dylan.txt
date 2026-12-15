@@ -1,0 +1,50 @@
+TITLE: Dylan
+TS: 2026-07-10T06:01:16Z
+{{stub}}
+{{Character
+| title = Dylan
+| image = <gallery>
+Character Profile Dylan.png|Casual
+Character Profile Dylan-Valentine.png|Valentine's Day
+Character Profile Dylan Children's Day.png|Children's Day
+Character Profile Dylan Halloween.png|Halloween
+</gallery>
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = [[Michael]] (father){{Ref|Artbook|63}}
+| likes = Basketball
+| dislikes =
+| affiliation = [[Wheatfield Elementary School]]
+| occupation = Student
+| allies =
+| enemies = 
+| appearances = 
+* Valentine's Day {[[Valentine's Day Event (2024)|2024]], [[Valentine's Day Event (2025)|2025]])
+* [[10th Year Anniversary]]
+* Little Ovenists Event ([[Little Ovenists Event (2024)|2024]], [[Little Ovenists Event (2025)|2025]], and [[Little Ovenists Event (2026)|2026]])
+* [[Monster Mash (2025)]]
+}}
+'''Dylan''' was introduced in the [[Valentine's Day Event (2024)|2024 Valentine's Day]] [[event]]. He was the ringbearer in [[Kevin]] and [[Flora]]'s wedding.<ref name="charreveal">[https://twitter.com/goodpizzagame/status/1750232119366828526 Dylan's character reveal announcement (Twitter)]</ref>
+
+== Appearance ==
+Dylan is a short boy with dark brown skin. He has small eyes, a round nose, thick eyebrows, and thick wavy black hair. He wears a purple numbered basketball jersey with white lines, along with a matching purple headband around his forehead. His jersey number is 24 and is always seen carrying a basketball.
+
+On [[Valentine's Day Event (2024)]], he wears a white dress shirt with a black bow tie and black suspenders.<ref name="charreveal"/>
+
+== Plot ==
+=== [[Valentine's Day Event (2024)]] ===
+
+== Gallery ==
+<gallery spacing="small">
+Valentine's Day 2024 Dylan in venue.png|Dylan's first appearance in [[Valentine's Day Event (2024)]]
+Dylan and Athlete Father's Day.png|Dylan with his father on the Father's Day special
+</gallery>
+
+== References ==
+<references />
+[[Category:Event characters]]
+[[Category:Valentine's Day]]
+[[Category:Regular characters]]

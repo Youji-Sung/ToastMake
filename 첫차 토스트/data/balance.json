@@ -1,0 +1,169 @@
+{
+  "start": 15000,
+  "rent": 3200,
+  "discount": 600,
+  "starsCut": 4,
+  "rate": 0.12,
+  "quick": 48,
+  "perExtra": 36,
+  "late": 90,
+  "ask": 4,
+  "friend": 2,
+  "grace": 12,
+  "relief": 6500,
+  "grant": 6200,
+  "markup": 2.4,
+  "house": 1.15,
+  "base": 1800,
+  "slotCount": 4,
+  "regularPerDay": 3,
+  "face": 4,
+  "crisp": 7,
+  "burn": 13,
+  "pan": 6,
+  "char": 14,
+  "vent": 6,
+  "rack": 1,
+  "limit": 5,
+  "pickupTime": 180,
+  "half": 0.5,
+  "spoilDay": 6,
+  "repair": 1800,
+  "prep": 3,
+  "slow": 0.6,
+  "festivalTime": 240,
+  "goal": 3,
+  "tool": {
+    "double": 13500,
+    "lamp": 11000,
+    "wide": 32000,
+    "rack": 22000,
+    "clip": 15500,
+    "twin": 26000,
+    "rest": 31000,
+    "iron": 18000,
+    "rail": 28000,
+    "guard": 45000,
+    "fan": 32000,
+    "bell": 41000
+  },
+  "food": {
+    "식빵": 160,
+    "달걀": 320,
+    "햄": 410,
+    "치즈": 300,
+    "채": 150,
+    "딸기": 180,
+    "버터": 120,
+    "소금": 40,
+    "호밀": 220,
+    "감자": 370,
+    "옥수수": 190,
+    "고추": 100,
+    "새우": 530,
+    "김": 100,
+    "사과": 230,
+    "베이컨": 450,
+    "두부": 300,
+    "들깨": 150,
+    "버섯": 280,
+    "유자": 210,
+    "오징어": 480,
+    "배": 170,
+    "쑥빵": 260,
+    "팥": 240
+  },
+  "decor": {
+    "d1": 6000,
+    "d2": 9000,
+    "d3": 12000,
+    "d4": 15000,
+    "d5": 18000,
+    "d6": 21000,
+    "d7": 6000,
+    "d8": 9000,
+    "d9": 12000,
+    "d10": 15000,
+    "d11": 18000,
+    "d12": 21000,
+    "d13": 6000,
+    "d14": 9000,
+    "d15": 12000,
+    "d16": 15000,
+    "d17": 18000,
+    "d18": 21000
+  },
+  "launchKRW": 9900,
+  "ventDivisor": 2,
+  "extraSlots": 2,
+  "lateRate": 0.5,
+  "pickupGrace": 30,
+  "roomGoal": 12,
+  "shiftGoal": 7,
+  "burnMargin": 0.1,
+  "serviceExtension": 18,
+  "roundUnit": 10,
+  "priceDays": {
+    "38": "고기",
+    "40": "밭",
+    "42": "해물",
+    "44": "구이",
+    "46": "단"
+  },
+  "repairPenalty": 2,
+  "houseDay": 37,
+  "stars": [
+    1,
+    3,
+    5
+  ],
+  "festivalClear": 2,
+  "memberTip": 250,
+  "sealGoal": 3,
+  "pickupPay": 1000,
+  "insight": 160,
+  "support": {
+    "5": {
+      "time": 8,
+      "stock": 2
+    },
+    "11": {
+      "rent": 800,
+      "time": 12
+    },
+    "16": {
+      "stock": 3,
+      "rent": 900
+    },
+    "22": {
+      "time": 14,
+      "stock": 3
+    },
+    "28": {
+      "stock": 4,
+      "time": 10
+    },
+    "34": {
+      "time": 8,
+      "rent": 1100
+    },
+    "39": {
+      "stock": 5,
+      "rent": 1300
+    },
+    "47": {
+      "time": 16,
+      "stock": 2
+    },
+    "54": {
+      "rent": 1500,
+      "stock": 4
+    },
+    "59": {
+      "time": 18,
+      "rent": 1600
+    }
+  },
+  "worksVent": 4,
+  "lateExtra": 50
+}

@@ -1,0 +1,61 @@
+TITLE: Sausage
+TS: 2025-04-05T19:05:34Z
+{{Needs image}}
+{{Ingredient
+| title = Sausage
+| image = <gallery>
+Ingredients Sausage.png|Single
+Ingredients Skins Tentacled Sausage.png|Skin
+Ingredients Skins Acorn Sausage.png|Skin2
+Ingredients Sausage-Box.png|Box
+Recipe Sausage.png|Recipe
+</gallery>
+| name = Sausage
+| other_names = Saus
+| type = Meat
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = {{$|20}}
+| value = {{$|3.00}}/pizza
+| cost = {{$|2.88}}/pizza
+| previous = [[Pepperoni]]
+| next = [[Mushroom]]
+}}
+'''Sausage''' is a [[:Category:Meats|Meat]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]]. It is the second topping available in the game.
+
+== Acquisition ==
+Sausage can be unlocked for {{$|20}} on Night 3 in the '''Toppings''' section of the shop.
+
+== Pricing ==
+* Costs {{$|2.88}} per pizza ({{$|0.16}} a piece).
+* Sells for {{$|3}} per pizza.
+
+== Upgrade ==
+The '''Sausage Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Tentacled Sausage.png|80x60px|center|Tentacled Sausage]] || Tentacled Sausage || [[Bonfyre Fest (2024)]] - '''Tropical Topping Skins''' || [[Mushroom]], [[Avocado]]
+|-
+| [[File:Ingredients Skins Acorn Sausage.png|80x60px|center|Acorn Sausage]] || Acorn Sausage || [[Pumpkin Harvest (2024)]] - '''Autumn Topping Skins''' || [[Corn]], [[Artichoke]]
+|}
+
+== Related events ==
+* [[Sausage Festival]]
+* [[Pork Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+{{Navbox ingredients}}
+
+[[Category:Meats]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Saucisse]]
+[[id:Sosis]]
+[[pt-br: Calabresa]]

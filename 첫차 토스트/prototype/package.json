@@ -1,0 +1,8 @@
+{
+  "name": "chotcha-toast-prototype",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.mjs && python -X utf8 -B tests/oracle.py"
+  }
+}

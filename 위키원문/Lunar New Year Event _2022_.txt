@@ -1,0 +1,215 @@
+TITLE: Lunar New Year Event (2022)
+TS: 2025-09-04T21:42:17Z
+The '''2022 Lunar New Year Event''' was an [[event]] available from January 31 (12:00 AM) until February 13, 2022 (11:59 PM) local time.<ref>[https://twitter.com/goodpizzagame/status/1359231139932639232?s=20 Lunar New Year Event 2022 promotion (Twitter)]</ref>
+
+== Gameplay ==
+Through the event, you could buy decorations inspired by the Lunar New Year theme. When a decoration item had been bought, it was permanently added to your decorations. In addition, [[Kimmy Slice]] and the [[Traveler]] made an appearance at the pizzeria.
+
+=== Kimmy Slice ===
+During the first in-game day of the event, Kimmy Slice visited you, giving a gift of {{$|88.88}}. When you responded with "Thank You," she came back the next in-game day and gave them the '''Blue Red Flag Lamp'''.
+
+=== Traveler ===
+The Traveler appeared during the event and ordered pizzas inspired by Chinese and Korean cuisine. The solutions to her orders can be found on the [[List of orders#Traveler/Carmen Sandiego|customer orders]] page.
+
+== Event activities ==
+There were three types of activities you could do during the event: make 20 pizzas, play 5 in-game days, and spend {{$|200}}. Each activity had 6 levels.
+
+{| class="article-table"
+! Level
+! Make 20 Pizzas
+! Play 5 Game Days
+! Spend {{$|200}}
+|-
+| 1 || {{$|1|OT}} || {{$|1|OT}} || {{$|1|OT}}
+|-
+| 2 || {{$|10}} || {{$|10}} || {{Seed|2}}
+|-
+| 3 || {{$|2|PG}} || {{$|2|PG}} || {{$|2|PG}}
+|-
+| 4 || {{$|2|OT}} || {{$|2|OT}} || {{$|2|OT}}
+|-
+| 5 || {{$|25}} || {{$|25}} || {{$|25}}
+|-
+| 6 || {{$|40}} || {{$|40}} || {{$|40}}
+|-
+| '''Grand Prize''' || [[File:Currency Tip-Jar.png|25px]] +50% tips for 24 hours || {{$|25|PG}} || [[File:Decorations Lucky Window Sticker.png|25px]] Lucky Window Sticker
+|}
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Good Fortune Box.png|80x60px|center|Good Fortune Box]]
+|Good Fortune Box
+| 
+| {{$|88}}
+|-
+|[[File:Decorations Lunar Red Wall.png|80x60px|center|Lunar Red Wall]]
+|Lunar Red Wall
+| 
+| {{$|288}}
+|-
+|[[File:Decorations Lucky Charm Bamboo.png|80x60px|center|Lucky Charm Bamboo]]
+|Lucky Charm Bamboo
+| 
+|{{$|8|PG}}
+|-
+|[[File:Decorations Fortune Bags.png|80x60px|center|Fortune Bags]]
+|Fortune Bags
+| 
+| {{$|68}}
+|-
+|[[File:Decorations Table Ingots.png|80x60px|center|Table Ingots]]
+|Table Ingots
+| 
+| {{$|68}}
+|-
+|[[File:Decorations Rice Holder.png|80x60px|center|Rice Holder]]
+|Rice Holder
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Hanging Lanterns.png|80x60px|center|Hanging Lanterns]]
+|Hanging Lanterns
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Door Fire Crackers.png|80x60px|center|Door Fire Crackers]]
+|Door Fire Crackers
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Fortune Knot.png|80x60px|center|Fortune Knot]]
+|Fortune Knot
+| 
+| {{$|80}}
+|-
+|[[File:Decorations Porcelain Pot.png|80x60px|center|Porcelain Pot]]
+|Porcelain Pot
+| 
+|{{$|18|PG}}
+|-
+|[[File:Decorations Gold Pig.png|80x60px|center|Gold Pig]]
+|Gold Pig
+| 
+|{{$|18|PG}}
+|-
+|[[File:Decorations Kite.png|80x60px|center|Kite]]
+|Kite
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Window Lanterns.png|80x60px|center|Window Lanterns]]
+|Window Lanterns
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Moon.png|80x60px|center|Moon]]
+|Moon
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Window Red Lanterns.png|80x60px|center|Window Red Lanterns]]
+|Window Red Lanterns
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Window Paper Cut.png|80x60px|center|Window Paper Cut]]
+|Window Paper Cut
+| 
+| {{$|100}}
+|-
+|[[File:Decorations Pink and Blue.png|80x60px|center|Pink and Blue]]
+|Pink and Blue
+| 
+| {{$|150}}
+|-
+|[[File:Decorations Prosperous Wall Fan.png|80x60px|center|Prosperous Wall Fan]]
+|Prosperous Wall Fan
+| 
+| {{$|188}}
+|-
+|[[File:Decorations Peach Blossom.png|80x60px|center|Peach Blossom]]
+|Peach Blossom
+| 
+| {{$|288}}
+|-
+|[[File:Decorations Gold Tree.png|80x60px|center|Gold Tree]]
+|Gold Tree
+| 
+| {{$|288}}
+|-
+|[[File:Decorations Lunar Table Set.png|80x60px|center|Lunar Table Set]]
+|Lunar Table Set
+| 
+| {{$|300}}
+|-
+|[[File:Decorations Blue Red Flag Lamp.png|80x60px|center|Blue Red Flag Lamp]]
+|Blue Red Flag Lamp
+| Given by [[Kimmy Slice]]
+|Free
+|-
+|[[File:Decorations Lucky Window Sticker.png|80x60px|center|Lucky Window Sticker]]
+|Lucky Window Sticker
+| Spend {{$|1,200}} during the [[Lunar New Year Event (2022)#Lunar Event|Lunar Event]]
+|Free
+|-
+|[[File:Decorations Gold Ox.png|80x60px|center|Gold Ox]]
+|Gold Ox
+| In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Gold Tiger.png|80x60px|center|Gold Tiger]]
+|Gold Tiger
+| In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Edging Traditional Lamps.png|80x60px|center|Edging Traditional Lamps]]
+|Edging Traditional Lamps
+| Unlock the [[Garden]]
+| {{$|68}}
+|-
+|[[File:Decorations Stone Brick Pathway.png|80x60px|center|Stone Brick Pathway]]
+|Stone Brick Pathway
+| Unlock the [[Garden]]
+| {{$|188}}
+|-
+|[[File:Decorations Plum Trees.png|80x60px|center|Plum Trees]]
+|Plum Trees
+| Unlock the [[Garden]]
+| {{$|288}}
+|-
+|[[File:Decorations Ancient Fence.png|80x60px|center|Ancient Fence]]
+|Ancient Fence
+| Unlock the [[Garden]]
+| {{$|368}}
+|}
+</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+Lunar New Year 2022 Intro.png|The introduction to the Lunar New Year Event
+Lunar New Year 2022 Kimmy Slice 1.png|[[Kimmy Slice]] greets you in the event
+Lunar New Year 2022 Kimmy Slice 2.png|[[Kimmy Slice]] gives you another gift
+Lunar New Year 2022 Lunar Event Incomplete.png|The full activity list for the Lunar Event
+</gallery>
+
+== Trivia ==
+* The 2022 Lunar New Year event was the first Lunar New Year update where players could complete event activities. Previously, Lunar New Year updates only introduced new decorations.
+* For a few real-life days, PNN will air broadcasts about facts regarding Lunar New Year in China and South Korea.
+* The number 8 appeared rather often in the price values of some decos, and in Kimmy Slice's gift. This is because the Chinese for "eight" (bā) sounds like the Chinese for "to become rich" (fā).<ref name="chinese_num_8">[[Wikipedia:Chinese numerology#Eight|Chinese numerology on the number 8]] at Wikipedia</ref>
+**The number 88 also looks like the Chinese character for "double joy" (囍).<ref name="chinese_num_8"/>
+**Ironically, there were only 4 garden decorations, despite 4 being an unlucky number in China and South Korea.<ref name="tetraphobia">[[Wikipedia:Tetraphobia|Tetraphobia]] at Wikipedia</ref>
+
+== References ==
+<references />
+
+[[id:]]
+[[Category:Events]]
+[[Category:Lunar New Year]]
+[[Category:2022 events]]

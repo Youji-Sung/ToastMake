@@ -1,0 +1,69 @@
+TITLE: Artichoke
+TS: 2026-08-12T20:39:44Z
+{{Ingredient
+| title = Artichoke
+| image = <gallery>
+Ingredients Artichoke.png|Single
+Ingredients Skins Gingko Artichoke.png|Skin 1
+Ingredients Skins Butterfly Artichoke.png|Skin 2
+Ingredients Skins Celestial Artichoke.png|Skin 3
+Ingredients Skins Budding Artichoke.png|Skin 4
+Ingredients Skins Yarn Artichoke.png|Skin 5
+Ingredients Artichoke-Box.png|Box
+Recipe Artichoke.png|Recipe
+</gallery>
+| name = Artichoke
+| other_names = Artichoke heart
+| type = Vegetable
+| unlocked = [[Chapter 5]]
+| cost_to_unlock = Free
+| value = {{$|5}}/pizza
+| cost = Free (via [[garden]]ing)
+| previous = [[Zucchini]]
+| next = [[Pumpkin]]
+}}
+'''Artichoke''', also referred by customers as '''Artichoke Heart''', is the first and only [[:Category:Vegetables|vegetable]] [[Ingredients|ingredient]] unlocked in [[Chapter 5]]. It is the twenty-sixth topping in the game.
+
+== Acquisition ==
+Artichoke becomes available when [[Cicero Burrata]] comes to your pizzeria the day after you show her a magazine article in her pizzeria, where Cicero gives you 10 Artichoke seeds in return. The topping is then unlocked, and its seeds become available in the seeds shop. You also obtain an Artichoke License so you can keep planting it permanently.
+
+== Upgrade ==
+The '''Artichoke Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Gingko Artichoke.png|80x60px|center|Gingko Artichoke]] || Gingko Artichoke || [[Pumpkin Harvest (2024)]] - '''Autumn Topping Skins''' || [[Sausage]], [[Corn]]
+|-
+| [[File:Ingredients Skins Butterfly Artichoke.png|80x60px|center|Butterfly Artichoke]] || Butterfly Artichoke || Rare Item Drop - '''Enchanting Topping Skins'''||[[Ham]], [[Jalapeno]]
+|-
+|[[File:Ingredients Skins Celestial Artichoke.png|80x60px|center|Celestial Artichoke]] ||Celestial Artichoke
+|[[Women's Day Mini Event (2026)]] - '''Dreamy Topping Skins'''
+|[[Corn]], [[Olive]]
+|-
+|[[File:Ingredients Skins Budding Artichoke.png|80x60px|center|Budding Artichoke]]
+|Budding Artichoke
+|[[Made with Love (2026)]] - '''Full Bloom Topping Skins'''
+|[[Corn]], [[Jalapeno]]
+|-
+|[[File:Ingredients Skins Yarn Artichoke.png|80x60px|center|Yarn Artichoke]]
+|Yarn Artichoke
+|[[Pet Spectacular (2026)]] - '''Pet Toppings Skins'''
+|[[Jalapeno]], [[Mushroom]]
+|}
+
+
+== Related achievements ==
+{{Related achievements}}
+
+== Trivia ==
+*[[Fig]]s, [[Zucchini]], and Artichoke are the only toppings not from events that can only be obtained by gardening.
+
+{{Navbox ingredients}}
+
+[[Category:Vegetables]]
+[[Category:Chapter 5 ingredients]]
+[[fr:Artichaut]]

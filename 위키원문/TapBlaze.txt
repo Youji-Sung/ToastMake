@@ -1,0 +1,54 @@
+TITLE: TapBlaze
+TS: 2026-02-17T02:32:08Z
+{{stub}}
+'''TapBlaze''' is a game development studio based in Los Angeles, California.
+
+== About ==
+: "TapBlaze was founded by three brothers from Queens, NY. Currently based in Los Angeles, [they] always had childhood dreams of teaming up together one day to build an enduring game company. Although each of [them] have had ups and downs in [their] journeys in life, [they] had each other and the common uplifting experience of games. It is [their] vision to share that with everyone."<ref name="tapblaze">[http://tapblaze.com/ TapBlaze official site]</ref>
+
+== Games published ==
+<!-- Section needs expansion -->
+
+{| class="article-table sortable"
+! Title
+! Platform
+! Release date
+|-
+| ''Colorflow'' || ||
+|-
+| ''Hair Salon Makeover'' || ||
+|-
+| ''Homecraft'' || Android, iOS ||28 September 2022
+|-
+|[https://good-coffee-great-coffee.fandom.com/wiki/Good_Coffee,_Great_Coffee_Wiki Good Coffee, Great Coffee]
+|Android, iOS
+|27 February 2025
+|-
+| ''[[Good Pizza, Great Pizza]]'' || Android, iOS, Steam, Nintendo Switch, Amazon Appstore ||1 December 2014 (for iOS)
+25 February 2015 (for Android)
+27 June 2016 (for Amazon Appstore)
+5 June 2018 (for Steam)
+3 September 2020 (for Nintendo Switch)
+|-
+| ''Gummy Gush'' || ||
+|-
+| ''Island Adventure'' || ||
+|-
+| ''My Cake Shop'' || ||
+|-
+| ''My Cake Shop 2'' || ||
+|-
+| ''My Pizza Shop'' || ||
+|-
+| ''My Pizza Shop 2'' || ||
+|-
+| ''Nail Salon Makeover'' || ||
+|-
+| ''Restaurant Dreams'' || ||
+|-
+| ''Sugar Fly'' || ||
+|}
+
+== References ==
+<references />
+[[Category:Good Pizza, Great Pizza]]

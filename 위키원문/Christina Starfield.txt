@@ -1,0 +1,44 @@
+TITLE: Christina Starfield
+TS: 2026-02-25T00:40:25Z
+{{Stub}}
+{{Character
+| image = Character Profile Christina Starfield.png
+| title = Christina Starfield
+| species = Human
+| birthday =
+| gender = Female
+| affiliation =Pizzaiolo II crew 
+| relationships =[[Maggie Ham]] (friend) 
+| occupation = Astronaut
+| appearances = * Women's Day Mini Event ([[Women's Day Mini Event (2025)|2025]], [[Women's Day Mini Event (2026)|2026]])
+* [[Pizza News Network]]
+}}
+{{Quote|This pizza is out of this world!}}
+'''Christina Starfield''' is a [[:Category:Characters|character]] who appeared in the [[Women's Day Mini Event (2025)|2025 Women's Day Mini Event]]. She is an astronaut and part of the [[Pizzailolo II crew]]. She visited your pizzeria after [[Luna]] posted about it on [[Pizzagram]].
+
+==Appearance==
+Christina has messy short, brown. She wears an blue astronaut uniform featuring a blue zip-up jacket decorated with a planet graphic, name badge on her right left chest, and a badge on her right upper arm. She carries an astronaut helmet in her left hand. 
+
+==Personality==
+
+==Plot==
+
+=== Women's Day Mini Event (2025-2026) ===
+Christina is featured in multiple [[Pizza News Network]] [[Pizza News Network/Broadcasts|broadcasts]] discussing her accomplishments and upcoming events such as a presentation at Wheatfield Elementary School. 
+
+After Luna's Pizzagram post featuring space-themed pizza orders goes viral, Christina makes a visit to your Pizzeria and surprises [[Simone]]. Simone exclaims that her best friend Luna is a big fan of hers and would like her to meet her one day as she is an aspiring astronaut. 
+
+The next day, Luna gets to meet Christina and they talk about space stories over pizza. She recommends Luna apply to the Cosmic Crust Space Program. 
+
+==Gallery==
+<gallery>
+Christina Starfield PNN Interview.png|Starfield being interviewed on [[Pizza News Network|PNN]]
+</gallery>
+
+==Trivia==
+* Christina Starfield may be based on American engineer and NASA astronaut Christina Koch, who is credited with six spacewalks, including the first three all-women spacewalks, and has spent a record total of 328 continuous days in space.<ref>[https://www.nasa.gov/people/christina-koch Christina Koch - NASA]</ref>
+
+==References==
+<references/>
+
+[[Category:Event characters]]

@@ -1,0 +1,56 @@
+TITLE: Octavia Bell
+TS: 2025-06-13T17:14:55Z
+{{Character
+| title = Octavia Bell
+| image = Character Profile Octavia Bell.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = November 12
+| gender = Female
+| relationships = [[Cicero Burrata]] (expedition teammate)
+| likes =
+| dislikes =
+| affiliation = [[ZArena]]
+| occupation = ZArena Keeper
+| allies =
+| enemies = [[Cicero Burrata]] (formerly)
+| appearances = [[Chapter 5]]
+| height = 5'6" (168&nbsp;cm){{Ref|Artbook|56}}
+}}
+{{Quote|I set forth on a quest to find the one who is worthy. You have potential.}}
+'''Octavia Bell''' is one of the main characters in [[Chapter 5]]. She is the keeper of the [[ZArena]], which replaces [[Big Data Pizza]]'s headquarters across the street from your pizzeria.
+
+== Appearance ==
+Octavia is a woman with fair skin and height of 168&nbsp;cm (according to the [[Collection app]]). She has round eyes with visible lashes, brown eyebrows, and a small, round nose. Her hair is also brown and long, reaching to her chest. The front part of her hair is braided to resemble laurel branches.
+
+On her ears, she wears golden earrings resembling laurel branches, each having five leaves. She wears a long, white dress with stripes, save for the sleeves, with a golden gorget around her shoulders, a nametag on the left part of her chest, and a golden belt around her waist. She wears two golden bracelets on each arm.<ref>[https://twitter.com/goodpizzagame/status/1706751646372708491 Chapter 5 merch promo (Twitter)]</ref>
+
+== Personality ==
+Not much is known about Octavia's real personality. However, under [[Julius Cheeser]]'s mind control, she is very strict about keeping the ZArena to the point that if you mess around too much, she will ask you to leave. She also likes only cheese pizza and only orders toppings when necessary (e.g. for the ZArena competition). [[Dr. Michael Keh]] also states that she acts like an ancient Romano instead of a modern human being.
+
+== History ==
+Before Chapter 5 begins, Octavia and archaeologist [[Cicero Burrata]] went to the Pomperonii ruins together for an archeological expedition. There, they found [[Julius Cheeser]]'s ancient Dough and Octavia tried the Dough, causing Cheeser to control her mind.
+
+== Plot ==
+Octavia visits your pizzeria after construction of the ZArena is finished and orders a cheese pizza from you. She introduces herself properly the next day and asks you to compete in the ZArena competition alongside [[Cicero Burrata]], [[Alicante]], and [[Dr. Michael Keh]] for a chance to win [[Julius Cheeser]]'s prized Ancient Dough.
+
+However, the competition is cancelled once the Dough is stolen. When you are questioned, she agrees that you are innocent as she saw what was going on in your pizzeria during the theft.
+
+When you find a photo of Octavia and Cicero inside Octavia's diary, Cicero reveals that Julius Cheeser had taken control of Octavia's mind when she ate a raw piece of the Dough in Pomperonii. After completing the Stone Tablet and defeating Cheeser, Octavia comes again to your pizzeria, saying she asked the [[World Pizza Association]] to have Cicero released and sealed the Dough inside the ZArena with the remaining Romano power inside it. She hopes to meet you again so you can know the real her better.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery hideaddbutton="true" captionalign="center" spacing="small" orientation="landscape" widths="150">
+Chapter 5 Octavia first appearance.png|Octavia's first appearance in the game
+</gallery>
+
+== Trivia ==
+* Octavia's given name is possibly a reference to historic Roman general Julius Caesar's heir, Caesar Augustus, who was also known as Octavian. Following Caesar's assassination, Octavian was named Caesar's adopted son and heir, inheriting his name, estate, and Roman army.<ref name="augustus">[[Wikipedia:Augustus|Augustus]] at Wikipedia</ref> Octavia could also refer to Octavian's half-sister, Octavia,<ref name="octavia-elder">[[Wikipedia:Octavia the Elder|Octavia the Elder]] at Wikipedia</ref> or his older sister of the same name.<ref name="octavia-younger">[[Wikipedia:Octavia the Younger|Octavia the Younger]] at Wikipedia</ref>
+
+== References ==
+<references/>
+[[Category:Chapter 5 characters]]
+[[pt-br: Octávia Bellão]]

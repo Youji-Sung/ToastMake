@@ -1,0 +1,44 @@
+TITLE: Iris
+TS: 2026-10-31T09:05:39Z
+{{Character
+| image = Character Profile Iris.png
+| title = Iris
+| occupation = Freelance Web Designer{{Ref|Artbook|64}}
+| species = Human
+| gender = Female
+| appearances = * Appears three times, then randomly with a 10% chance from Day 29 onwards <ref name=releasenote>[https://twitter.com/goodpizzagame/status/1581017845890109442 Version 4.12.0 Release Notes (Twitter)]</ref>
+* World Sign Language Week <ref>[https://x.com/goodpizzagame/status/1970142314807902354 Version 5.35.0 Release Notes (Twitter)]</ref>
+}}
+'''Iris''' is a special [[:Category:Characters|character]] introduced in Version 4.12.0 (mobile) or 1.12.0.0 (Steam). She appears randomly in your pizzeria. Unlike other characters and customers, she orders in ASL (American Sign Language).<ref name=irispromo>[https://twitter.com/goodpizzagame/status/1581017843268653061 Promotion for Iris (Twitter)]</ref>
+
+== Appearance ==
+Iris has fair skin and wavy light brown hair styled in a pixie cut with a streak of mint green. She wears a chocolate brown coat with a mint green shirt underneath as well as maroon trousers. On her ears are mint green earrings and she also wears a light brown belt on her waist.
+
+== Orders ==
+{{Main|List of orders#Iris}}
+Previously, Iris only showed up three times with a 10% chance of showing up.<ref name=releasenote>[https://twitter.com/goodpizzagame/status/1581017845890109442 Version 4.12.0 Release Notes (Twitter)]</ref> She makes her orders in ASL. If you do not understand what she is signing, she will eventually write the order down on a piece of paper.
+
+In version 5.35.0, Iris reappears again with new orders. Like the time when she first appeared, she still has a random chance of visiting your pizzeria. She is also a permanent special customer in your pizzeria, visiting even when you have already done all her orders.
+
+'''TIP:''' If you know how much each ingredient costs, you should be able to deduce what she wants to order, in case you do not speak ASL or miss her sign her order.
+* If she pays {{$|7}}, she wants a cheese pizza.
+* If she pays {{$|8.30}}, she wants an eggplant pizza.
+* If she pays {{$|10}}, she wants pepperoni pizza.
+* If she pays {{$|11.60}}, she wants a mushroom and pepperoni pizza.
+If she pays {{$|8.60}} , she either wants an onion or a mushroom pizza - you must pay attention to her signing. If she orders an onion pizza, she will make a sign near her eyes that looks like crying.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Trivia ==
+* There is an achievement for fulfilling one of her orders without using the hint.
+* She (along with [[Aiden]]) are the regular customers to not accept flowers.
+
+== Gallery ==
+<gallery>
+File:Iris in GPGP.png|Iris in the pizza shop
+</gallery>
+
+== References ==
+<references/>
+[[Category:Regular characters]]

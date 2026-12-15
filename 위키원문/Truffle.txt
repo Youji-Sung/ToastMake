@@ -1,0 +1,50 @@
+TITLE: Truffle
+TS: 2025-04-05T19:06:10Z
+{{Ingredient
+| title = Truffle
+| image = <gallery>
+Ingredients Truffle.png|Default
+Ingredients Skins Rose Truffle.png|Skin
+Ingredients Truffle-Box.png|Box
+Recipe Truffle.png|Recipe
+</gallery>
+| name = Truffle
+| type = Fungus
+| unlocked = *[[Pizza Pass - Season 1]]
+*[[Pizza Pass - Season 2]]
+*[[Pizza Pass - Season 3]]
+| cost_to_unlock = {{$|90}}/300 pieces (before completing the [[Pizza Pass - Season 1|Pizza Pass]] story)<br>{{$|45}}/300 pieces (after completing the Pizza Pass story)<br>Free (starting 5.11.0)
+| value = {{$|5.40}}/pizza
+| cost = {{$|4.86}}/pizza
+| previous = [[Tofu]]
+| next = [[Fig]]
+}}
+'''Truffle''' is a [[:Category:Fungi|fungus]] [[Ingredients|ingredient]] introduced in [[Pizza Pass - Season 1]]. It is the second fungus ingredient and the twenty-third topping in the game.
+
+== Acquisition ==
+Truffle was first mentioned by [[Veggie Man]] in Season 1 of the Pizza Pass event when it was available and was introduced when [[Plant Lady]] gave some of her friend's Truffles to you. However, you could only start using it from Day 3 of the event. Players who have completed the event are able to use Truffles in their game permanently.<ref>[https://twitter.com/goodpizzagame/status/1633553779042967552 GPGP FAQ: "Is Truffle permanent?"]</ref>
+
+Before completing the Pizza Pass event's story, you could only buy this ingredient in the Shop, costing one {{$|90}} per 300 pieces, and receive additional pieces as you progressed through Pizza Pass. However, it becomes available for half the price after completing the event's story.
+
+If you happen to miss Season 1 of Pizza Pass, you can unlock it on [[Pizza Pass - Season 2|Season 2]] in the Pass Shop for {{$|450|PPT2}} and its Autobuddy for {{$|600|PPT2}}.<ref>[https://x.com/goodpizzagame/status/1791123176321167822 Additional notes on Pizza Pass S2 (Twitter)]</ref>
+
+Since the start of [[Pizza Pass - Season 2]], truffle no longer need to be bought in the shop once the meter runs low. You now buy it like most toppings.
+
+Truffle and its Autobuddy make another return in the legacy shop of [[Pizza Pass - Season 3]], with the topping costing {{$|450|PPT3}} and its Autobuddy costing {{$|600|PPT3}}.
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release
+|-
+| [[File:Ingredients Skins Rose Truffle.png|80x60px|center|Rose Truffle]] || Rose Truffle || [[Pizza Pass - Season 1]] - '''Chef Pass''' and '''Master Pass'''
+|}
+
+== References ==
+<references/>
+
+{{Navbox ingredients}}
+
+[[Category:Pizza Pass]]
+[[Category:Fungi]]
+[[Category:Missable ingredients]]
+[[fr:Truffe]]

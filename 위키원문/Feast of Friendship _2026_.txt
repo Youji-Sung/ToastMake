@@ -1,0 +1,636 @@
+TITLE: Feast of Friendship (2026)
+TS: 2026-12-05T11:30:33Z
+'''Feast of Friendship''' is the name of the Autumn [[Events|event]] for 2026 available from November 18, 2026 (12:00 AM, local time) to December 4, 2026 (11:59 PM, local time) in version 5.61.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/s/umhhWnJq4K Event extension (Reddit)]</ref> This event features a topping, [[Pumpkin]], which can be unlocked permanently if you finish it.<ref>[https://www.instagram.com/reels/DfVTYdfj0Oc/ Feast of Friendship 2026 announcement (Instagram)]</ref>
+
+== Plot ==
+
+=== Pizza News Network ===
+{{Main|Pizza News Network/Broadcasts}}
+
+== Gameplay ==
+
+=== Pumpkin Patch ===
+The goal of the event is to earn various pumpkins to fill your pumpkin patch with all 6 types, then exchange them for rewards. You can do so by completing tasks and trading. Golden pumpkins can be used to turn it into any pumpkin. Additional golden pumpkins can be purchased with gems. 
+
+=== Tasks ===
+There are two types of tasks, event task which stay the same during the event and daily tasks, that refresh every day. Completing these tasks will reward you a random pumpkin out of the 6 types available. Watching ads will give you an additional pumpkin.
+
+==== Daily Tasks ====
+{| class="article-table"
+! rowspan="2" |Description
+! colspan="2" |Reward (Random pumpkin)
+|-
+! Mobile
+! Steam
+|-
+! colspan="3" |'''Daily Quests'''
+|-
+| Complete 1 daily quest
+| +1
+| +2
+|-
+|Complete 3 daily quests
+| +1
+| +2
+|-
+|Complete 5 daily quests
+| +1
+| +2
+|-
+! colspan="3" |'''Golden'''
+|-
+| Make 1 trade
+| +1 Golden Pumpkin
+| +1 Golden Pumpkin
+|-
+| Post 1 trade (Steam only)
+| -
+| +1 Golden Pumpkin
+|}
+
+==== Event tasks ====
+{| class="article-table"
+! rowspan="2" |Description
+! colspan="2" |Reward (Random pumpkin)
+|-
+! Mobile
+! Steam
+|-
+! colspan="3" |'''Kitchen'''
+|-
+| Serve 30 customers.
+| +2
+| +2
+|-
+|Serve 60 customers.
+| +2
+| +2
+|-
+|Serve 100 customers.
+| +3
+| +3
+|-
+|Serve 150 customers.
+| +3
+| +3
+|-
+|Serve 200 customers.
+| +4
+| +4
+|-
+|Make 20 perfect pizzas.
+| +2
+| +2
+|-
+|Make 40 perfect pizzas.
+| +2
+| +3
+|-
+|Make 60 perfect pizzas.
+| +3
+| +3
+|-
+|Make 80 perfect pizzas.
+| +3
+| +3
+|-
+|Make 100 perfect pizzas.
+| +4
+| +4
+|-
+|Serve 5 pumpkin pizzas.
+| +2
+| +2
+|-
+|Serve 10 pumpkin pizzas.
+| +2
+| +3
+|-
+|Serve 20 pumpkin pizzas.
+| +3
+| +3
+|-
+|Serve 30 pumpkin pizzas.
+| +3
+| +3
+|-
+|Serve 40 pumpkin pizzas.
+| +4
+| +4
+|-
+! colspan="3" |'''Garden'''
+|-
+|Plant 5 seeds.
+| +2
+| +2
+|-
+|Plant 10 seeds.
+| +2
+| +3
+|-
+|Plant 15 seeds.
+| +3
+| +3
+|-
+|Plant 25 seeds.
+| +3
+| +3
+|-
+|Plant 40 seeds.
+| +4
+| +4
+|-
+|Harvest 5 plants.
+| +2
+| +2
+|-
+|Harvest 10 plants.
+| +2
+| +3
+|-
+|Harvest 15 plants.
+| +3
+| +3
+|-
+|Harvest 25 plants.
+| +3
+| +3
+|-
+|Harvest 40 plants.
+| +4
+| +4
+|-
+! colspan="3" |'''Extra''' (mobile only)
+|-
+|Watch 5 ads.
+| +1
+| -
+|-
+|Watch 10 ads.
+| +2
+| -
+|-
+|Watch 15 ads.
+| +3
+| -
+|-
+|Watch 20 ads.
+| +4
+| -
+|}
+
+=== Trade ===
+Each day you are given 6 trades to post online to exchange pumpkins with NPCs, your friend list, or Ovenists around the world. It is a one to one exchange. You can also accept trades that other people post. Postings can be refreshed one time for free, then after you must pay gems to refresh. You also have the option to add them as a friend after a trade. 
+
+=== Rewards ===
+Bonus rewards are unlocked by watching an ad
+{| class="article-table"
+! rowspan="2"| Completed patches
+! colspan="2"| Reward (Mobile)
+! rowspan="2"| Reward (Steam)
+|-
+! Main reward
+! Bonus reward
+|-
+| Patch 1
+|{{$|250}}
+|{{$|50}}
+|{{$|400}}
+|-
+| Patch 2
+|{{$|10|PG}}
+|{{$|2|PG}}
+|{{$|15|PG}}
+|-
+| Patch 3
+|{{$|250}}
+|{{$|50}}
+|{{$|400}}
+|-
+| Patch 4
+|{{$|10|PG}}
+|{{$|2|PG}}
+|{{$|3|OT}}
+|-
+|Patch 5
+|{{$|275}}
+|{{$|50}}
+|{{$|425}}
+|-
+|Patch 6
+|{{$|2|OT}}
+|{{$|1|OT}}
+|{{$|15|PG}}
+|-
+|Patch 7
+|{{$|275}}
+|{{$|50}}
+|{{$|425}}
+|-
+|Patch 8
+|{{$|10|PG}}
+|{{$|2|PG}}
+|{{Icon|Decorations Goldenrod Register.png}} '''Goldenrod Register'''
+|-
+|Patch 9
+|{{$|300}}
+|{{$|50}}
+|{{$|450}}
+|-
+|Patch 10
+|{{Icon|Decorations Goldenrod Register.png}} '''Goldenrod Register'''
+| -
+|{{$|15|PG}}
+|-
+|Patch 11
+|{{$|300}}
+|{{$|50}}
+|{{$|450}}
+|-
+|Patch 12
+|{{$|15|PG}}
+|{{$|3|PG}}
+|{{$|20|PG}}
+|-
+|Patch 13
+|{{$|325}}
+|{{$|75}}
+|{{Icon|Decorations Wicker Repose.png}} '''Wicker Repose'''
+|-
+|Patch 14
+|{{$|2|OT}}
+|{{$|1|OT}}
+|{{$|475}}
+|-
+|Patch 15
+|{{$|325}}
+|{{$|75}}
+|{{$|3|OT}}
+|-
+|Patch 16
+|{{$|15|PG}}
+|{{$|3|PG}}
+|{{$|500}}
+|-
+|Patch 17
+|{{$|350}}
+|{{$|75}}
+|{{$|20|PG}}
+|-
+|Patch 18
+|{{Icon|Decorations Drifting Daisies Case.png}} '''Drifting Daisies Case'''
+| -
+|{{Icon|Decorations Drifting Daisies Case.png}} '''Drifting Daisies Case'''
+|-
+|Patch 19
+|{{$|350}}
+|{{$|75}}
+|{{$|500}}
+|-
+|Patch 20
+|{{$|15|PG}}
+|{{$|3|PG}}
+|{{$|20|PG}}
+|}
+
+== List of orders ==
+{{Main|List of orders}}
+
+=== Ingredient ===
+
+=== Recipes ===
+
+== Decorations ==
+{{Main|Decorations}}
+
+=== Kitchen ===
+These items were released one week prior to the main event.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Harvest Pizza Board.png|80x60px|center|Harvest Pizza Board]]
+|Harvest Board
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Harvest Prep Table.png|80x60px|center|Harvest Prep Table]]
+|Harvest Prep Table
+|
+|{{$|1,000}}
+|-
+|[[File:Decorations Harvest Cutting Table.png|80x60px|center|Harvest Cutting Board]]
+|Harvest Cutting Table
+|
+|{{$|1,500}}
+|-
+|[[File:Decorations Harvest Boxing Table.png|80x60px|center|Harvest Boxing Table]]
+|Harvest Boxing Table
+|
+|{{$|1,500}}
+|-
+|[[File:Decorations Harvest Dough Bin.png|80x60px|center|Harvest Dough Bin]]
+|Harvest Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Harvest Topping Bin.png|80x60px|center|Harvest Topping Bin]]
+|Harvest Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Harvest Ladle.png|80x60px|center|Harvest Ladle]]
+|Harvest Ladle
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Harvest Pizza Cutter.png|80x60px|center|Harvest Pizza Cutter]]
+|Harvest Pizza Cutter
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Harvest Oven.png|80x60px|center|Harvest Oven]]
+|Harvest Oven
+|
+|{{$|50|PG}}
+|-
+|[[File:Decorations Harvest Warmer.png|80x60px|center|Harvest Warmer]]
+|Harvest Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|45|PG}}
+|-
+|[[File:Decorations Harvest Garbage Can.png|80x60px|center|Harvest Garbage Can]]
+|Harvest Garbage Can
+|
+|{{$|1,200}}
+|-
+|[[File:Decorations_Harvest Culinary Set.png|center|64x64px|Harvest Culinary Set]]
+|Harvest Culinary Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations_Harvest Kitchen Set.png|center|64x64px|Harvest Kitchen Set]]
+|Harvest Kitchen Set
+|In-app purchase
+|US$9.99
+|}
+
+=== Interior/Exterior/Garden ===
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Information
+! scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Old_Friends_Poster.png|center|60x60px|Old Friends Poster]]
+|Old Friends Poster
+|Finish the autumn story.
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_New_Friend_Poster.png|center|60x60px|New Friend Poster]]
+|New Friend Poster
+|Finish the autumn story.
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Feast_Poster.png|center|60x60px|Feast Poster]]
+|Feast Poster
+|Finish the autumn story.
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Drifting_Daisies_Case.png|center|80x60px|Drifting Daisies Case]]
+|Drifting Daisies Case
+|Exchange Patch 18
+|Interior
+|Reward
+|-
+|[[File:Decorations Squirrel's_Hoard.png|center|80x60px|Squirrel's Hoard]]
+|Squirrel's Hoard
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Oakleaf_Vase.png|center|80x60px|Oakleaf Vase]]
+|Oakleaf Vase
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Goldenrod_Register.png|center|80x60px|Goldenrod Register]]
+|Goldenrod Register
+|Exchange Patch 8 (Steam) or 10 (Mobile)
+|Interior
+|Reward
+|-
+|[[File:Decorations Rustic_Tip_Jar.png|center|80x60px|Rustic Tip Jar]]
+|Rustic Tip Jar
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations Deciduous_Counter.png|center|80x60px|Deciduous Counter]]
+|Deciduous Counter
+|
+|Interior
+|{{$|1,350}}
+|-
+|[[File:Decorations Wheatfield_Easel.png|center|80x60px|Wheatfield Easel]]
+|Wheatfield Easel
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations Wildflower_Collection.png|center|80x60px|Wildflower Collection]]
+|Wildflower Collection
+|
+|Interior
+|{{$|650}}
+|-
+|[[File:Decorations Painting_of_Heucheras.png|center|80x60px|Painting of Heucheras]]
+|Painting of Heucheras
+|
+|Interior
+|{{$|500}}
+|-
+|[[File:Decorations Classic_Pendant_Light.png|center|80x60px|Classic Pendant Light]]
+|Classic Pendant Light
+|
+|Interior
+|{{$|750}}
+|-
+|[[File:Decorations Gossamer_Outlook.png|center|80x60px|Gossamer Outlook]]
+|Gossamer Outlook
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Birchwood_Wall.png|center|80x60px|Birchwood Wall]]
+|Birchwood Wall
+|
+|Interior
+|{{$|700}}
+|-
+|[[File:Decorations Fall_Parquet_Floor.png|center|80x60px|Fall Parquet Floor]]
+|Fall Parquet Floor
+|
+|Interior
+|{{$|800}}
+|-
+|[[File:Decorations Willow_Branch_Frame.png|center|80x60px|Willow Branch Frame]]
+|Willow Branch Frame
+|
+|Interior
+|{{$|1,450}}
+|-
+|[[File:Decorations Homey_Lace_Curtains.png|center|80x60px|Homey Lace Curtains]]
+|Homey Lace Curtains
+|
+|Interior
+|{{$|400}}
+|-
+|[[File:Decorations Harvest_Table Set.png|center|80x60px|Harvest Table Set]]
+|Harvest Table Set
+|
+|Interior
+|{{$|1,000}}
+|-
+|[[File:Decorations Blooming_Perennials.png|center|80x60px|Blooming Perennials]]
+|Blooming Perennials
+|
+|Interior
+|{{$|8|PG}}
+|-
+|[[File:Decorations Turkey_Mascot.png|center|80x60px|Turkey Mascot]]
+|Turkey Mascot
+|
+* In-app purchase
+* Purchase '''Hire Mascot''' [[Upgrades|upgrade]]
+|Interior
+|US$2.99
+|-
+|[[File:Decorations Feast Topping_Skins.png|center|80x60px|Feast Topping Skins]]
+|Feast Topping Skins
+|In-app purchase
+|Interior
+|US$3.99
+|-
+|rowspan="2"|[[File:Decorations Wicker_Repose.png|center|80x60px|Wicker Repose]]
+|rowspan="2"|Wicker Repose
+|rowspan="2"|Exchange Patch 13 (Steam)
+|rowspan="2"|Garden
+|{{$|30|PG}} (Mobile)
+|-
+|Free (Steam)
+|-
+|[[File:Decorations_Hideaway_Curtains.png|center|60x60px|Hideaway Curtains]]
+|Hideaway Curtains
+|
+* Customizable
+* Unlock the [[Garden]]
+|Garden
+|{{$|450}}
+|-
+|[[File:Decorations_Daisy_Chain_Pathway.png|center|60x60px|Daisy Chain Pathway]]
+|Daisy Chain Pathway
+|
+* Customizable
+* Unlock the [[Garden]]
+|Garden
+|{{$|600}}
+|-
+|[[File:Decorations Ochre_Trees.png|center|80x60px|Ochre Trees]]
+|Ochre Trees
+|
+|Garden
+|{{$|30|PG}}
+|-
+|[[File:Decorations Marigold_Bushes.png|center|80x60px|Marigold Bushes]]
+|Marigold Bushes
+|
+|Garden
+|{{$|550}}
+|-
+|[[File:Decorations Hidden_Harvest_Fence.png|center|80x60px|Hidden Harvest Fence]]
+|Hidden Harvest Fence
+|
+|Garden
+|{{$|1,000}}
+|-
+|[[File:Decorations Bountiful_Garden_Bed.png|center|80x60px|Bountiful Garden Bed]]
+|Bountiful Garden Bed
+|
+|Garden
+|{{$|750}}
+|-
+|[[File:Decorations Noveau_Deck.png|center|80x60px|Noveau Deck]]
+|Noveau Deck
+|
+|Garden
+|{{$|750}}
+|-
+|[[File:Decorations Flaxen_Easel.png|center|80x60px|Flaxen Easel]]
+|Flaxen Easel
+|In-app purchase
+|Garden
+|US$1.99
+|-
+|[[File:Decorations Cozy_Burlap_Rug.png|center|80x60px|Cozy Burlap Rug]]
+|Cozy Burlap Rug
+|
+|Garden
+|{{$|550}}
+|-
+|[[File:Decorations Autumn Moments Set.png|center|80x60px|Autumn Moments Set]]
+|Autumn Moments Set
+|In-app purchase
+|Interior
+|US$7.99
+|-
+|[[File:Decorations Bear Mascot.png|center|80x60px|Bear Mascot]]
+|Bear Mascot
+|In-app purchase
+|Interior
+|US$2.99
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Interface ===
+<gallery spacing="small">
+File:Feast of Friendship 2026 harvest kitchen deco promo.png|Harvest kitchen set promo
+File:Feast of Friendship 2026 autumn kitchen deco news1.png|Autumn kitchen set in the in-game news (1)
+File:Feast of Friendship 2026 autumn kitchen deco news2.png|Autumn kitchen set in the in-game news (2)
+File:Feast of Friendship 2026 harvest kitchen deco news1.png|Harvest kitchen set in the in-game news (1)
+File:Feast of Friendship 2026 harvest kitchen deco news2.png|Harvest kitchen set in the in-game news (2)
+File:Feast of Friendship 2026 announcement news1.png|Event announcement in the in-game news (1)
+File:Feast of Friendship 2026 announcement news2.png|Event announcement in the in-game news (2)
+File:Feast of Friendship 2026 intro.png|Event intro
+File:Feast of Friendship 2026 autumn deco news.png|Autumn decoration in the in-game news
+File:Feast of Friendship 2026 autumn deco retirement news1.png|Announcement of retiring decorations in the in-game news (1)
+File:Feast of Friendship 2026 autumn deco retirement news2.png|Announcement of retiring decorations in the in-game news (2)
+File:Feast of Friendship 2026 Golden Harvest Boost package.png|Golden Harvest Boost gift announcement
+File:Feast of Friendship 2026 game start screen.png|The game's start screen during the event
+File:Feast of Friendship 2026 Story app.png|The event's story in the [[Story app]]
+File:Feast of Friendship 2026 patch exchange.png|The pumpkin patch exchange screen (Mobile)
+File:Feast of Friendship 2026 patch daily tasks.png|The daily tasks for the pumpkin patch exchange
+File:Feast of Friendship 2026 patch event tasks.png|The event tasks for the pumpkin patch exchange
+File:Feast of Friendship 2026 announcement news.png|Event ending in the in-game news
+</gallery>
+
+=== Story ===
+<gallery spacing="small">
+File:Feast of Friendship 2026 Kimmy in pizzeria.png|[[Kimmy Slice]] visits your pizzeria
+File:Feast of Friendship 2026 Gathering.png|NPC gathering
+</gallery>
+
+== References ==
+<references/>
+[[Category:2026 events]]
+[[Category:Autumn]]

@@ -1,0 +1,29 @@
+TITLE: Pork Belly
+TS: 2025-04-06T02:09:12Z
+{{Ingredient
+| title = Pork Belly
+| image = <gallery>
+Ingredients Pork Belly-Box.png|Box
+Recipe Pork Belly.png|Recipe
+</gallery>
+| name = Pork Belly
+| type = Meat
+| unlocked = [[Grand Pi]]
+| cost_to_unlock = Free
+| previous = [[Chili Bean Sauce]]
+| next = [[Potato]]
+}}
+'''Pork Belly''' is a temporary [[:Category:Meats|meat]] [[Ingredients|ingredient]] that was introduced in the [[Grand Pi]] [[event]]. It is the twentieth topping available in the game.
+
+==Acquisition==
+Pork Belly becomes immediately available as a topping, along with [[Potato]], in Day 1 of Grand Pi and can only be used in the Grand Pi event mode.
+
+==Trivia==
+*The only time you get to use Pork Belly, [[Potato]], and [[Tofu]] outside of the [[Grand Pi]] event is in [[Dr. Michael Keh]]'s kitchen in [[Chapter 5]].
+
+{{Navbox ingredients}}
+
+[[Category:Meats]]
+[[Category:Grand Pi]]
+[[Category:Temporary ingredients]]
+[[fr:Poitrine de porc]]

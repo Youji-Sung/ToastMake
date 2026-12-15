@@ -1,0 +1,78 @@
+TITLE: Shrimp
+TS: 2026-10-14T19:00:20Z
+{{Ingredient
+| title = Shrimp
+| image = <gallery>
+Ingredients Shrimp.png|Default
+Ingredients Skins Embracing Shrimp.png|Skin 1
+Ingredients Skins KittyShrimp.png|Skin 2
+Ingredients Skins Candy Shrimp.png|Skin 3
+Ingredients Skins Beach Shrimp.png|Skin 4
+Ingredients Skins Scaredy Cat Shrimp.png|Skin 5
+Ingredients Shrimp-Box.png|Box
+Recipe Shrimp.png|Recipe
+</gallery>
+| name = Shrimp
+| other_names = *Prawns
+*''Gamberi''
+*Fruit of the sea
+| type = Meat
+| type2 = Seafood
+| unlocked = [[Chapter 3]]
+| cost_to_unlock = {{$|150}}
+| value = {{$|3.60}}/pizza
+| cost = {{$|3.24}}/pizza
+| previous = [[Basil]]
+| next = [[Corn]]
+}}
+'''Shrimp''' is an [[Ingredients|ingredient]] unlocked in Chapter 3. Customers may refer to shrimp in their orders as "the fruit of the sea," "prawns," or ''gamberi'', which is Italian for shrimp. Shrimp is a meat and seafood topping.
+
+== Acquisition ==
+Shrimp is unlocked on day 78 (or 7th day of [[Chapter 3]]), a day after completing the [[Steve|Surfer]]'s [[List of orders#Surfer Dude|order]].
+
+== Upgrade ==
+The '''Shrimp Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Embracing Shrimp.png|80x60px|center|Embracing Shrimp]] 
+|Embracing Shrimp 
+| [[Valentine's Day Event (2023)]] - '''Romantic Topping Skins''' 
+| [[Pepperoni]], [[Corn]]
+|-
+| [[File:Ingredients Skins KittyShrimp.png|80x60px|center|Kitty Shrimp]] 
+| Kitty Shrimp 
+| [[Decorations#Pet-Themed Kitchen Items|Pet-Themed Kitchen Items]] - '''Pet-Friendly Topping Skins''' 
+| [[Olive]], [[Chicken]]
+|-
+|[[File:Ingredients Skins Candy Shrimp.png|80x60px|center|Candy Cane Shrimp]]
+|Candy Cane Shrimp
+|[[Winter Festival (2025)]] - '''Festive Topping Skins'''
+|[[Mushroom]], [[Chicken]]
+|-
+|[[File:Ingredients Skins Beach Shrimp.png|80x60px|center|Beach Shrimp]]
+|Beach Shrimp
+|[[Bonfyre Fest (2026)]] - '''Beach Day Skins'''
+|[[Avocado]], [[Mushroom]]
+|-
+|[[File:Ingredients Skins Scaredy Cat Shrimp.png|80x60px|center|Scaredy Cat Shrimp]]
+|Scaredy Cat Shrimp
+|[[Monster Mash (2026)]] - '''Scaredy Topping Skins'''
+|[[Anchovy]], [[Basil]]
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Meats]]
+[[Category:Seafood]]
+[[Category:Chapter 3 ingredients]]
+[[fr:Crevette]]
+[[id:Udang]]
+[[pt-br: Camarão]]

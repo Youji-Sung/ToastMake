@@ -1,0 +1,202 @@
+TITLE: Pet Spectacular (2024)
+TS: 2025-09-03T10:39:51Z
+The '''Pet Spectacular Event''' is an [[event]] available from August 8 (12:00 AM, local time) until August 21, 2024 (11:59 PM, local time) and is the first event of its kind. It is available in version 5.15.0 for iOS/Android and 1.25.0 on Steam.<ref name="littleovenist2023">[https://x.com/goodpizzagame/status/1817576341719363701 Pet Spectacular 2024 Event promo (Twitter)]</ref>
+
+==Event activities==
+There are three activities available during the span of the event: serve 30 happy customers, use 4 Oven Boosts, and complete 4 quests.
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Achieved?">
+{| class="article-table"
+!Level
+!Serve 30 Happy Customers
+!Use 4 Oven Boosts
+!Complete 4 Quests
+|-
+|1||{{$|2|OT}}||{{$|2|OT}}||{{$|2|OT}}
+|-
+|2||{{$|50}}||{{$|50}}||{{$|50}}
+|-
+|3||{{$|3|PG}}||{{$|3|PG}}||{{$|3|PG}}
+|-
+|4||{{$|70}}||{{$|70}}||{{$|70}}
+|-
+|5||colspan="3" style="text-align:center;"|{{Icon|Decorations Cat Poster.png}} '''Cat Poster'''
+|-
+|6||{{$|4|PT}}||{{$|4|PT}}||{{$|4|PT}}
+|-
+|7||{{$|5|PG}}||{{$|5|PG}}||{{$|5|PG}}
+|-
+|8||{{$|90}}||{{$|90}}||{{$|90}}
+|-
+|9||{{$|8|PG}}||{{$|8|PG}}||{{$|8|PG}}
+|-
+|10||colspan="3" style="text-align:center;"|{{Icon|Decorations_Puppy_Pot.png}} '''Puppy Pot'''
+|}</table-progress-tracking>
+
+==List of orders==
+{{main|List of orders#Pet Spectacular}}
+
+==Decorations==
+<table-progress-tracking table-id="2" unique-column-index="2" header-label="Collected?">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Availability
+! scope="col" |Cost
+|-
+|[[File:Decorations Paw Lights.png|80x60px|center|Paw Lights]]
+|Paw Lights ''(Customizable)''
+|
+|{{$|680}}
+|-
+|[[File:Decorations Paw Print Floor.png|80x60px|center|Paw Print Floor]]
+|Paw Print Floor
+|
+|{{$|420}}
+|-
+|[[File:Decorations Fence Wall.png|80x60px|center|Fence Wall]]
+|Fence Wall
+|
+|{{$|540}}
+|-
+|[[File:Decorations Cat Mug.png|80x60px|center|Cat Mug]]
+|Cat Mug
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Kitty Tree.png|80x60px|center|Kitty Tree]]
+|Kitty Tree
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Kitty Register.png|80x60px|center|Kitty Register]]
+|Kitty Register
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Playful Paws Sticker.png|80x60px|center|Playful Paws Sticker]]
+|Playful Paws Sticker
+|
+|{{$|320}}
+|-
+|[[File:Decorations Pet Balloons.png|80x60px|center|Pet Balloons]]
+|Pet Balloons
+|
+|{{$|380}}
+|-
+|[[File:Decorations Pet-Friendly Table Set.png|80x60px|center|Pet-Friendly Table Set]]
+|Pet-Friendly Table Set
+|
+|{{$|610}}
+|-
+|[[File:Decorations Feline Frame.png|80x60px|center|Feline Frame]]
+|Feline Frame
+|
+|{{$|780}}
+|-
+|[[File:Decorations Cat Poster.png|80x60px|center|Cat Poster]]
+|Cat Poster ''(Customizable)''
+|Reach level 5 in all event activities 
+|Free
+|-
+|[[File:Decorations Puppy Pot.png|80x60px|center|Puppy Pot]]
+|Puppy Pot
+|Reach level 10 in all event activities 
+|Free
+|-
+|[[File:Decorations Kitty MyPad.png|80x60px|center|Kitty MyPad]]
+|Kitty MyPad
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Stacked Pets.png|80x60px|center|Stacked Pets]]
+|Stacked Pets
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Doggy Headquarters.png|80x60px|center|Doggy Headquarters]]
+|Doggy Headquarters
+|In-app purchase, unlock the [[garden]]
+|US$1.99
+|-
+|[[File:Decorations Mr. Whiskers.png|80x60px|center|Mr. Whiskers]]
+|Mr. Whiskers
+|In-app purchase, unlock the [[garden]]
+|US$1.99
+|-
+|[[File:Decorations Pet Party Set.png|80x60px|center|Pet Party Set]]
+|Pet Party Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Cuddle Rug.png|80x60px|center|Cuddle Rug]]
+|Cuddle Rug ''(Customizable)''
+|Unlock the [[garden]]
+|{{$|650}}
+|-
+|[[File:Decorations Training Poles.png|80x60px|center|Training Poles]]
+|Training Poles
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Pet Playground.png|80x60px|center|Pet Playground]]
+|Pet Playground
+|Unlock the [[garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Curved Bushes.png|80x60px|center|Curved Bushes]]
+|Curved Bushes
+|Unlock the [[garden]]
+|{{$|500}}
+|-
+|[[File:Decorations Fruity Pathway.png|80x60px|center|Fruity Pathway]]
+|Fruity Pathway
+|Unlock the [[garden]]
+|{{$|540}}
+|-
+|[[File:Decorations Paw Tile Deck.png|80x60px|center|Paw Tile Deck]]
+|Paw Tile Deck
+|Unlock the [[garden]]
+|{{$|640}}
+|-
+|[[File:Decorations Garland Trees.png|80x60px|center|Garland Trees]]
+|Garland Trees
+|Unlock the [[garden]]
+|{{$|810}}
+|-
+|[[File:Decorations Playpen Fence.png|80x60px|center|Playpen Fence]]
+|Playpen Fence
+|Unlock the [[garden]]
+|{{$|960}}
+|}</table-progress-tracking>
+
+==Related achievement==
+{{Related achievements}}
+
+==Gallery==
+<gallery spacing="small">
+Pet Spectacular 2024 promo.png|In-game announcement for the event
+Pet Spectacular 2024 intro.png|The event's introduction
+Pet Spectacular 2024 deco promo.png|Promo for pet-themed decoration
+Pet Spectacular 2024 game start screen.png|The game's start screen during the event
+Pet Spectacular 2024 ui uncompleted1.png|The event's activity rewards, uncompleted
+Pet Spectacular 2024 ui uncompleted2.png
+Pet Spectacular 2024 ending.png|The event's ending
+</gallery>
+
+===Pets===
+<gallery spacing="small">
+Character Profile Bubbles.png|Bubbles the goldfish with their owner
+Character Profile Hannibal.png|Hannibal around their owner's neck
+Character Profile Pep Ollie Belle.png|Parakeets Pep, Ollie, and Belle perching on their owner
+Character Profile Eggtart.jpg|Eggtart the cat with their owner
+Character Profile Nora.jpg|Nora the dog with their owner
+Character Profile Samy.jpg|Samy the puppy with their owner, [[Ollie Gaden]]
+Character Profile Kisa.png|Kisa the cat in his owner's hand
+Character Profile Coco.png|Coco the guinea pig, eating while on their owner [[Mimi]]'s head
+Edgar Allen Poe in Pet Spectacular.png|[[Edgar Allan Poe]] with his pet raven perched on his shoulder
+</gallery>
+
+==References==
+<references />
+[[Category:Events]]
+[[Category:2024 events]]

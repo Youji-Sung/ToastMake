@@ -1,0 +1,69 @@
+TITLE: Olive
+TS: 2026-02-23T18:40:02Z
+{{Needs image}}
+{{Ingredient
+| title = Olive
+| image = <gallery>
+Ingredients Olive.png|Single
+Ingredients Skins Cupid's Olives.png|Skin 1
+Ingredients Skins Pawlives.png|Skin 2
+Ingredients Skins Stardust Olive.png|Skin 3
+Ingredients Skins Olive Crows.png|Halloween
+Ingredients Olive-Box.png|Box
+Recipe Olive.png|Recipe
+</gallery>
+| name = Olive
+| type = Fruit
+| unlocked = [[Chapter 1]]
+| cost_to_unlock = {{$|50}}
+| value = {{$|1.60}}
+| cost = Free (via [[garden]]ing)<br>{{$|1.44}}/pizza
+| previous = [[Eggplant]]
+| next = [[Onion]]
+}}
+'''Olive''' is a [[:Category:Fruits|Fruit]] [[Ingredients|ingredient]] unlocked in [[Chapter 1]]. It is the fifth topping available in the game.
+
+== Acquisition ==
+Olive can be unlocked for {{$|50}} on Night 8 in the '''Toppings''' section of the shop.
+
+== Pricing ==
+* Costs {{$|1.44}} per pizza ({{$|0.08}} a piece).
+* Sells for {{$|1.60}} per pizza.
+
+== Upgrade ==
+The '''Olive Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Cupid's Olives.png|80x60px|center|Cupid's Olives]] || Cupid's Olives || [[Valentine's Day Event (2024)]] - '''Devoted Topping Skins''' || [[Onion]], [[Ham]]
+|-
+| [[File:Ingredients Skins Pawlives.png|80x60px|center|Pawlives]] || Pawlives || [[Decorations#Pet-Themed Kitchen Items|Pet-Themed Kitchen Items]] - '''Pet-Friendly Topping Skins''' || [[Shrimp]], [[Chicken]]
+|-
+|[[File:Ingredients Skins Olive Crows.png|80x60px|center|Olive Crows]] || Olive Crows || [[Monster Mash (2025)]] - '''Haunting Topping Skins'''
+|[[Pepperoni]], [[Eggplant]]
+|-
+|[[File:Ingredients Skins Stardust Olive.png|center|80x80px|Stardust Olive]]
+|Stardust Olive
+|[[Women's Day Mini Event (2026)]] - '''Dreamy Topping Skins'''
+|[[Artichoke]], [[Corn]]
+|}
+
+== Related events ==
+* [["O" Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+{{Navbox ingredients}}
+
+[[Category:Fruits]]
+[[Category:Chapter 1 ingredients]]
+[[fr:Olive]]
+[[id:Zaitun]]
+[[pt-br: Azeitona]]

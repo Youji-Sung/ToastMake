@@ -1,0 +1,208 @@
+TITLE: Carnival Event (2025)
+TS: 2025-09-17T19:32:57Z
+The 2025 '''Carnival''' [[event]] runs from February 25 (12:00 AM) to March 10 (11:59 PM) local time.<ref>[https://x.com/goodpizzagame/status/1893330667976503612 Carnival event 2025 announcement (Twitter)]</ref> It was released in version 5.23.0 and was available for players past Day 8.<ref>[https://x.com/goodpizzagame/status/1893330670635614582 Carnival event 2025 requirements (Twitter)]</ref>
+
+== Event activities ==
+There are three types of activities you can do during the event: serve 25 happy customers, use 4 Oven Boosts, and finish 4 Quests. Every activity has 10 levels, which you can skip to a higher one using gems.
+{| class="article-table"
+!Level
+!Serve 25 Happy Customers
+!Use 4 Oven Boosts
+!Finish 4 Quests
+|-
+|1
+|{{$|3|OT}}
+|{{$|3|OT}}
+|{{$|3|OT}}
+|-
+|2
+|{{$|75}}
+|{{$|75}}
+|{{$|75}}
+|-
+|3
+|{{$|3|PG}}
+|{{$|3|PG}}
+|{{$|3|PG}}
+|-
+|4
+|{{$|100}}
+|{{$|100}}
+|{{$|100}}
+|-
+|5
+|colspan="3" style="text-align:center;"|{{Icon|Decorations Popcorn Bucket.png}} '''Popcorn Bucket'''
+|-
+|6*
+|{{$|5|PT}}
+|{{$|5|PT}}
+|{{$|5|PT}}
+|-
+|7
+|{{$|5|PG}}
+|{{$|5|PG}}
+|{{$|5|PG}}
+|-
+|8
+|{{$|120}}
+|{{$|120}}
+|{{$|120}}
+|-
+|9
+|{{$|8|PG}}
+|{{$|8|PG}}
+|{{$|8|PG}}
+|-
+|10
+|colspan="3" style="text-align:center;"|{{Icon|Decorations Carnival Shop Frame.png}} '''Carnival Shop Frame'''
+|}</table-progress-tracking>
+<nowiki>*</nowiki>The milestone for level 6 is 180 customers and, starting then, you need to serve 30 happy customers per level.
+
+== Decorations ==
+===New items===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Popcorn Bucket.png|80x60px|center|Popcorn Bucket]]
+|Popcorn Bucket
+|Serve 125 happy customers, use 20 oven boosts, and complete 20 quests during the event
+|Free
+|-
+|[[File:Decorations Carnival Shop Frame.png|80x60px|center|Carnival Shop Frame]]
+|Carnival Shop Frame
+|Serve 300 happy customers, use 40 oven boosts, and complete 40 quests during the event
+|Free
+|-
+|[[File:Decorations Confetti Cannon.png|80x60px|center|Confetti Cannon]]
+|Confetti Cannon
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Parrot Parade Float.png|center|80x60px|Parrot Parade Float]]
+|Parrot Parade Float
+|In-app purchase, unlock the [[Garden]]
+|US$1.99
+|-
+|[[File:Decorations Festival Fireworks.png|center|80x60px|Festival Fireworks]]
+|Festival Fireworks
+|In-app purchase, unlock the [[Garden]]
+|US$1.99
+|-
+|[[File:Decorations Party Parade Set.png|80x60px|center|Party Parade Set]]
+|Party Parade Set
+|In-app purchase
+|US$5.99
+|}
+
+
+===Returning items===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Table Colorful Feathers.png|80x60px|center|Table Colorful Feathers]]
+|Table Colorful Feathers
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Carnival Stand Register.png|80x60px|center|Carnival Stand Register]]
+|Carnival Stand Register
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Rio Extravagant Case.png|80x60px|center|Rio Extravagant Case]]
+|Rio Extravagant Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Drum Table Set.png|80x60px|center|Drum Table Set]]
+|Drum Table Set
+|
+|{{$|150}}
+|-
+|[[File:Decorations Carnival Party Frame.png|80x60px|center|Carnival Party Frame]]
+|Carnival Party Frame
+|
+|{{$|300}}
+|-
+|[[File:Decorations Festival Mural Wall.png|80x60px|center|Festival Mural Wall]]
+|Festival Mural Wall
+|
+|{{$|160}}
+|-
+|[[File:Decorations Carnival Confetti.png|80x60px|center|Carnival Confetti]]
+|Carnival Confetti
+|
+|{{$|165}}
+|-
+|[[File:Decorations Carnival Balloon Floats.png|80x60px|center|Carnival Balloon Floats]]
+|Carnival Balloon Floats
+|
+|{{$|200}}
+|-
+|[[File:Decorations Embellished Umbrella.png|80x60px|center|Embellished Umbrella]]
+|Embellished Umbrella
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Spotlight Stage.png|80x60px|center|Spotlight Stage]]
+|Spotlight Stage
+|Unlock the [[Garden]]
+|{{$|35|PG}}
+|-
+|[[File:Decorations Edging Carnival Masks.png|80x60px|center|Edging Carnival Masks]]
+|Edging Carnival Masks
+|Unlock the [[Garden]]
+|{{$|240}}
+|-
+|[[File:Decorations Feathered Path.png|80x60px|center|Feathered Path]]
+|Feathered Path
+|Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Elephant Ear Bushes.png|80x60px|center|Elephant Ear Bushes]]
+|Elephant Ear Bushes
+|Unlock the [[Garden]]
+|{{$|280}}
+|-
+|[[File:Decorations Party Palm Trees.png|80x60px|center|Party Palm Trees]]
+|Party Palm Trees
+|Unlock the [[Garden]]
+|{{$|360}}
+|-
+|[[File:Decorations Festival Floor.png|94x94px|center|Festival Floor]]
+|Festival Floor
+|Unlock the [[Garden]]
+|{{$|400}}
+|-
+|[[File:Decorations Carnival Fence.png|80x60px|center|Carnival Fence]]
+|Carnival Fence
+|Unlock the [[Garden]]
+|{{$|450}}
+|-
+|[[File:Decorations Carnival Peacock Mascot.png|center|80x60px|Peacock Mascot]]
+|Peacock Mascot
+|In-app purchase, purchase '''Hire Mascot''' [[Upgrades|upgrade]]
+|US$2.99
+|}
+
+== Gallery ==
+<gallery spacing="small">
+Carnival 2025 promo.png|Announcement for the event
+Carnival 2025 intro.png|The event's introduction
+Carnival 2025 event activities uncompleted1.png|Event activities UI (uncompleted)
+Carnival 2025 event activities uncompleted2.png
+Carnival 2025 customer dressed for Carnival.png|A customer dressed for the Carnival
+Carnival 2025 ending.png|The event's ending
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2025 events]]
+[[Category:Carnival]]

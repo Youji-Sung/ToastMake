@@ -1,0 +1,306 @@
+TITLE: Pizza Party (2026)
+TS: 2026-11-21T01:10:20Z
+The '''Multiplayer Event''', called '''Pizza Party: Imposter''', is an [[event]] available from September 22 (12:00 AM) to October 5, 2026, (11:59 PM) local time. It is available in version 5.57.0.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/s/qlXdyRNBi7 Event announcement (Reddit)]</ref>
+
+== Gameplay ==
+The game is called '''Imposter'''. Each player is given a word prompt to draw with the pizza toppings available and a role (civilian or imposter). Out of the players, only one player is the imposter and is given a different word. You are given a set amount of time to draw the word with the pizza toppings available. After, each player must vote for who they think is the imposter. At the end, the game reveals who the imposter was. If the civilians guess who the imposter is, they win. The imposter wins if no one guesses who it is
+
+To start a game, you can either join a quick match and join random players, create a private room or join a room via a code you receive from a friend. On the next page, you can also see who you recently played with and have the option to add them as a friend. 
+
+=== Event tasks ===
+{| class="article-table sortable"
+! scope="col" class="unsortable" |'''Event Tasks'''
+! scope="col" class="unsortable" |'''Task Points'''
+|-
+|Play 2 rounds
+| +20
+|-
+|Play 5 rounds
+| +30
+|-
+|Play 10 rounds
+| +50
+|-
+|Play 20 rounds
+| +70
+|-
+|Play 20 rounds
+| +90
+|-
+|Win 5 rounds
+| +40
+|-
+|Win 10 rounds
+| +50
+|-
+|Win 15 rounds
+| +60
+|-
+|Win 20 rounds
+| +80
+|-
+|Identify the imposter 5 times
+| +40
+|-
+|Identify the imposter 15 times
+| +60
+|-
+|Send 10 reactions
+| +25
+|-
+|Win 2 rounds in a row
+| +40
+|-
+|Win 5 rounds in a row
+| +70
+|-
+|Log in on 2 days
+| +60
+|-
+|Log in on 5 days
+| +70
+|-
+|Log in on 7 days
+| +90
+|-
+|Play with 5 different ovenists
+| +25
+|-
+|Play with 12 different ovenists
+| +30
+|}
+
+=== Rewards ===
+To earn rewards you must collect task points from completing event tasks. You can double the amount given by watching an ad.  
+{| class="article-table"
+!Total task points
+!Reward
+|-
+|35
+|{{$|50}}
+|-
+|80
+|{{$|2|AT}}
+|-
+|130
+|{{$|5|PG}}
+|-
+|185
+|{{$|50}}
+|-
+|250
+|{{Icon|Decorations Controller Display.png}} '''Controller Display'''
+|-
+|300
+|{{$|3|AT}}
+|-
+|360
+|{{$|50}}
+|-
+|425
+|{{$|5|PG}}
+|-
+|490
+|{{$|50}}
+|-
+|555
+|{{$|3|AT}}
+|-
+|620
+|{{$|80}}
+|-
+|690
+|{{$|5|PG}}
+|-
+|760
+|{{Icon|Decorations Cartridge Case.png}} '''Cartridge Case'''
+|-
+|830
+|{{$|120}}
+|-
+|900
+|{{$|10|PG}}
+|}
+
+== Decorations ==
+{{Main|Decorations}}
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Cartridge_Case.png|center|80x80px|Cartridge Case]]
+|Cartridge Case
+|Reward
+|Interior
+|Free
+|-
+|[[File:Decorations_Chicken_Gachapon.png|center|60x60px|Chicken Gachapon]]
+|Chicken Gachapon
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations_Yellow_Die_Pot.png|center|64x64px|Yellow Die Pot]]
+|Yellow Die Pot
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Taodstool_Arcade_Register.png|center|60x60px|Toadstool Arcade Register]]
+|Taodstool Arcade Register
+|In-app purchase
+|Interior
+|US$2.99
+|-
+|[[File:Decorations_Card_Deck_Tip_Jar.png|center|61x61px|Card Deck Tip Jar]]
+|Card Deck Tip Jar
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Gaming_Shelf_Counter.png|center|60x60px|Gaming Shelf Counter]]
+|Gaming Shelf Counter
+|
+|Interior
+|{{$|1250}}
+|-
+|[[File:Decorations_Snack_Bar_Basket.png|center|60x60px|Snack Bar Basket]]
+|Snack Bar Basket
+|
+|Interior
+|{{$|18|PG}}
+|-
+|[[File:Decorations_Arcade_Fridge.png|center|60x60px|Arcade Fridge]]
+|Arcade Fridge
+|
+|Interior
+|{{$|660}}
+|-
+|[[File:Decorations_Party_Bear.png|center|60x60px|Party Bear]]
+|Party Bear
+|In-app purchase
+|Interior
+|US$1.99
+|-
+|[[File:Decorations_Controller_Display.png|center|80x80px|Controller Display]]
+|Controller Display
+|Reward
+|Interior
+|Free
+|-
+|[[File:Decorations_Checker_Accented_Wall.png|center|60x60px|Checker Accented Wall]]
+|Checker Accented Wall
+|
+|Interior
+|{{$|650}}
+|-
+|[[File:Decorations_Bright_Blue_Checkers.png|center|80x80px|Bright Blue Checkers]]
+|Bright Blue Checkers
+|
+|Interior
+|{{$|800}}
+|-
+|[[File:Decorations_One_Star_Frame.png|center|80x80px|One Star Frame]]
+|One Star Frame
+|
+|Interior
+|{{$|1500}}
+|-
+|[[File:Decorations_Bolt_Neon.png|center|60x60px|Bolt Neon]]
+|Bolt Neon
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations_Yellow_Block_Light.png|center|60x60px|Yellow Block Light]]
+|Yellow Block Light
+|
+|Interior
+|{{$|700}}
+|-
+|[[File:Decorations_Game_Cafe_Table_Set.png|center|80x80px|Game Cafe Table Set]]
+|Game Cafe Table Set
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations_Cards_and_Game_Pieces.png|center|80x80px|Cards and Game Pieces]]
+|Cards and Game Pieces
+|
+|Interior
+|{{$|9|PG}}
+|-
+|[[File:Decorations_Fun_Time_Set.png|center|60x60px|Fun Time Set]]
+|Fun Time Set
+|In-app purchase
+|Interior
+|US$5.99
+|}
+
+== Avatar customizations ==
+{{Main|BakedIn app}}
+{| class="article-table"
+!Image
+!Description
+!Cost
+|-
+|[[File:BakedIn_Avatar_Head_Wide_Oval.png|center|60x60px]]
+|Wide oval face shape
+|Free
+|-
+|[[File:BakedIn_Avatar_Hair_Long_Face_Framing_Bangs.png|center|60x60px]]
+|Long hair with face framing bangs
+|{{$|3|PG}}
+|-
+|[[File:BakedIn_Avatar_Hair_Fluffy_Bob.png|center|60x60px]]
+|Fluffy bob
+|{{$|3|PG}}
+|-
+|[[File:BakedIn_Avatar_Clothes_Blue_Mini_T-Shirt_Knot_Hearts_and_Bear_Charm.png|center|60x60px]]
+|Blue mini T-shirt with hearts graphic and knot and bear charm
+|{{$|750}}
+|-
+|[[File:BakedIn_Avatar_Clothes_Blue_Long_Sleeve_Retro_Fanny_Pack.png|center|60x60px]]
+|Blue long sleeve with retro fanny pack
+|{{$|750}}
+|-
+|[[File:BakedIn_Avatar_Accessories_Pink_Rectangular_Sunglasses.png|center|60x60px|Horns]]
+|Pink Rectangular Sunglasses
+|{{$|420}}
+|-
+|[[File:BakedIn_Avatar_Accessories_White_Purple_Blue_Headphones.png|center|60x60px]]
+|White, purple, and blue headphones
+|{{$|400}}
+|-
+|[[File:BakedIn_Avatar_Accessories_Star_Face_Tattoo_L.png|center|60x60px]]
+|Star face tattoo (left cheek)
+|{{$|5|PG}}
+|-
+|[[File:BakedIn_Avatar_Accessories_X_Face_Tattoo_L.png|center|60x60px]]
+|X face tattoo (left cheek)
+|{{$|5|PG}}
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+=== Interface ===
+<gallery spacing="small">
+File:Multiplayer event 2026 promo.png|Event promo
+File:Multiplayer event 2026 event intro.png|Event intro
+File:Multiplayer event 2026 decor promo.png|Decor promo
+File:Pizza Party 2026 end.png|Event end
+File:Multiplayer Event 2026 UI 1.png|Event UI homepage
+File:Multiplayer Event 2026 UI2.png|Event UI gameplay
+File:Multiplayer Event 2026 task and rewards.png|Event tasks and rewards
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2026 events]]

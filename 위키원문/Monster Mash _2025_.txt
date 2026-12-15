@@ -1,0 +1,682 @@
+TITLE: Monster Mash (2025)
+TS: 2026-02-18T22:10:57Z
+'''Monster Mash''' is the name of the 2025 Halloween [[event]] available from October 16 (12:00 AM, local time) until October 31, 2025 (11:59 PM, local time). It is available in version 5.37.0.<ref>[https://x.com/goodpizzagame/status/1976665535669580184 Monster Mash 2025 announcement (x, formerly Twitter)]</ref>
+
+== Plot ==
+[[Dracula]] is hosting his annual Monster Mash party at Castle Dracula with his monster friends and asks the Ovenist for help to make pizzas and keep his guests entertained. However, there have been odd occurrences: flickering lights, objects moving by themselves, and believing he's being watched, at Castle Dracula and he needs the ovenist's help to help solve the case. 
+
+At his castle, the ovenist encounters all of his spooky monster friends from past events including the debut of new characters, [[Medusa]] and [[Miguel McPizza|Dr. Miguel McPizza]]. The Ovenist assists Dracula and [[Van Helsing|Abraham Van Helsing]] in catching and solving the mystery of the appearing ghosts. 
+
+At the end of the event, the culprit is identified. It was revealed to be [[Oliver Gaden]] who was behind the ghost appearances. Evidence included changing the channel to the [[Pizza News Network]], the dog toy, and the unfinished math homework he left on the swamp monster, [[Kelpie Myer]]'s, dresser. Dracula and Van Helsing were able to lure him in with a pile of finished math homework and pizza. Oliver explained that he did it for fun by borrowing one of [[Blair Wagstaff]]'s spellbooks. He's proud of himself for being able to scare the scariest of monsters. Dracula found it hard to stay mad as his Monster Mash was such a success and bids the Ovenist farewell. 
+
+== Gameplay ==
+
+=== Spooky Points ===
+{{$||SP}} Spooky Points function the same as {{$||HY}} Hype from [[Bonfyre Fest (2024)|Bonfyre Fest]]. They can be used to earn Spooky Rewards. Serve perfect pizzas to gain {{$||SP}}. 
+
+To gain bonus {{$||SP}}:
+
+* Make perfect pizzas by placing all required toppings correctly.
+* Serve the correct pizza with customer happiness at 70% or higher.
+* Catch the ghosts in the kitchen (Each are worth {{$|15|SP}})
+
+{{$||SP}} Decrease as customers wait for their pizzas.
+
+If you run out of {{$||SP}}, the level ends and you'll need to spend more {{$||EE}} to retry.
+
+=== Boosters ===
+You can use boosters to help you in a level. There are four different boosters:
+{| class="article-table"
+!Image
+!Booster Name
+!Description
+|-
+|[[File:Booster Candy.png|center|80x60px|Candy Booster]]
+|Candy
+|Gain an additional {{$|50|SP}} per order
+|-
+|[[File:Booster Magic Wand.png|center|80x60px|Magic Wand Booster]]
+|Magic Wand
+|Increase each customer's happiness  by 25%.
+|-
+|[[File:Booster Oven Accelerator.png|center|80x60px|Oven Accelerator Booster]]
+|Oven Accelerator
+|Grants faster oven speed for the level
+|-
+|[[File:Booster Autobuddy Helper.png|center|80x60px|Autobuddy Helper Booster]]
+|Autobuddy Helper
+|Allows you to have all autobuddies.
+|}
+You can earn a boost by watching an advertisement or three by paying {{$|5|PG}}, except for the Autobuddy Helper boost, where you can only get with gems (one for {{$|3|PG}}, three for {{$|8|PG}}). Each boost only works in a level. Winning or losing the level will cause them to expire and you have to use or get more. '''Boosters will expire after event ends.'''
+
+=== Castle Levels ===
+Each level requires a certain amount of {{$||EE}} Energy Elixir to start. {{$|1|EE}} is gained every 30 minutes, with a maximum of 50. Additional {{$||EE}} can be gained by spending {{$||PG}} Pizza Gems or watching ads.
+
+Each level has 3 missions to complete which will earn you up to three stars({{Icon|Star.png}}) that can be used to claim rewards from the Star Reward section. The missions are shown in the dialog box before you start a level, and can also be referred to while playing the level by clicking the {{Icon|Star.png}} icon at the bottom of the screen. If you leave the level before finishing, your progress will be lost. 
+
+Levels get more challenging the farther you progress, but boosters can be used to help you complete a level. Levels were unlocked in a staggered order as with last year's event.
+
+{|class="article-table"
+!Level
+!Available
+!Cost
+!Missions
+!Challenge
+|-
+|1
+|October 16
+|{{$|15|EE}}
+|
+* Finish with {{$|500|SP}}
+* Do not throw away any pizza
+* Do not ask "what?"
+|None
+|-
+|2
+|October 16
+|{{$|15|EE}}
+|
+* Finish with {{$|600|SP}}
+* Do not throw away any pizza
+* Serve 3 perfect pizza orders
+|None
+|-
+|3
+|October 16
+|{{$|15|EE}}
+|
+* Finish with {{$|700|SP}}
+* Do not ask "what?"
+* Keep 3 orders above 70% happiness
+|None
+|-
+|4
+|October 16
+|{{$|15|EE}}
+|
+* Finish with {{$|800|SP}}
+* Finish under 03:00
+* Serve 4 perfect pizza orders
+|None
+|-
+|5
+|October 17
+|{{$|18|EE}}
+|
+* Finish with {{$|900|SP}}
+* Catch 10 ghosts
+* Do not ask "what?"
+|None
+|-
+|6
+|October 17
+|{{$|18|EE}}
+|
+* Finish with {{$|950|SP}}
+* Finish under 04:00
+* Serve 4 perfect pizza orders
+|None
+|-
+|7
+|October 17
+|{{$|18|EE}}
+|
+* Finish with {{$|1050|SP}}
+* Catch 10 ghosts
+* Do not ask "what?"
+|None
+|-
+|8
+|October 17
+|{{$|18|EE}}
+|
+* Finish with {{$|1250|SP}}
+* Finish under 04:30
+* Do not ask "what?"
+|Autobuddies disabled
+|-
+|9
+|October 18
+|{{$|21|EE}}
+|
+* Finish with {{$|1300|SP}}
+* Do not ask "what?"]
+* Keep 5 orders above 70 percent happines
+|None
+|-
+|10
+|October 18
+|{{$|21|EE}}
+|
+* Finish with {{$|1400|SP}}
+* Catch 10 ghosts
+* Do not ask "what?"
+|None
+|-
+|11
+|October 18
+|{{$|21|EE}}
+|
+* Finish with {{$|1450|SP}}
+* Finish under 03:00
+* Serve 5 perfect pizza orders
+|Autobuddies disabled
+|-
+|12
+|October 18
+|{{$|21|EE}}
+|
+* Finish with {{$|1600|SP}}
+* Finish under 03:30
+* Keep 6 orders above 70 percent happiness
+|None
+|-
+|13
+|October 18
+|{{$|21|EE}}
+|
+* Finish with {{$|1750|SP}}
+* Do not ask "what?"
+* Serve 6 perfect pizza orders
+|None
+|-
+|14
+|October 18
+|{{$|21|EE}}
+|
+* Finish with {{$|2000|SP}}
+* Finish under 05:00
+* Do not ask "what?"
+|Autobuddies disabled
+|}
+=== Star Rewards ===
+Earn rewards by collecting as many stars as possible. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+
+{|class="article-table"
+!Stars Earned
+!Reward
+|-
+|3
+|{{$|100}}
+|-
+|6
+|{{$|3|AT}}
+|-
+|9
+|{{$|6|PG}}
+|-
+|12
+|{{Icon|Decorations Gilded Blue MyPad.png}} '''Gilded Blue MyPad'''
+|-
+|15
+|{{$|2|PT}}
+|-
+|18
+|{{$|150}}
+|-
+|21
+|{{$|4|AT}}
+|-
+|24
+|{{$|12|PG}}
+|-
+|27
+|{{$|3|PT}}
+|-
+|30
+|{{$|200}}
+|-
+|33
+|{{$|5|AT}}
+|-
+|36
+|{{$|18|PG}}
+|-
+|39
+|{{$|4|PT}}
+|-
+|42
+|{{Icon|Decorations Tipped Scales Register.png}} '''Tipped Scales Register'''
+|}
+
+=== Spooky Challenge ===
+The Spooky Challenge level unlocks once you complete levels 1–14. 
+
+In this challenge, you attempt to earn as many {{$||SP}} as you can in a limited amount of time. You may use any combination of boosters to assist in your challenge. As you earn {{$||SP}}, you earn rewards along with achievements and gain extra time. {{$||SP}} are not able to be combined with previous attempts, so the faster and more accurately your work the higher the point level and rewards you earn.
+
+There are two ways that the Spooky Challenge can end:
+
+* Failing an order.
+* Running out of time.
+
+=== Spooky Challenge Rewards ===
+{|class="article-table"
+!Spooky Points Earned {{$||SP}}
+!Reward
+|-
+|1000
+|{{$|120}}
+|-
+|1100
+|{{$|6|AT}}
+|-
+|1200
+|{{$|120}}
+|-
+|1300
+|{{$|3|PT}}
+|-
+|1400
+|{{$|12|PG}}
+|-
+|1500
+|{{$|120}}
+|-
+|1600
+|{{$|6|AT}}
+|-
+|1700
+|{{$|120}}
+|-
+|1800
+|{{$|3|PT}}
+|-
+|1900
+|{{$|12|PG}}
+|-
+|2000
+|{{Icon|Decorations Floating Candles.png}} '''Floating Candles'''
+|-
+|2300
+|{{$|40}}
+|-
+|2600
+|{{$|40}}
+|-
+|2900
+|{{$|40}}
+|-
+|3200
+|{{$|40}}
+|-
+|3500
+|{{$|2|PG}}
+|-
+|3800
+|{{$|40}}
+|-
+|4100
+|{{$|40}}
+|-
+|4400
+|{{$|40}}
+|-
+|4700
+|{{$|40}}
+|-
+|5000
+|{{$|2|PG}}
+|-
+|5200
+|{{$|25}}
+|-
+|5400
+|{{$|25}}
+|-
+|5600
+|{{$|25}}
+|-
+|5800
+|{{$|25}}
+|-
+|6000
+|{{$|1|PG}}
+|-
+|6200
+|{{$|25}}
+|-
+|6400
+|{{$|25}}
+|-
+|6600
+|{{$|25}}
+|-
+|6800
+|{{$|25}}
+|-
+|7000
+|{{$|1|PG}}
+|-
+|7200
+|{{$|25}}
+|-
+|7400
+|{{$|25}}
+|-
+|7600
+|{{$|25}}
+|-
+|7800
+|{{$|25}}
+|-
+|8000
+|{{$|1|PG}}
+|}
+== List of orders ==
+{{Main|List of orders#Monster Mash (2025)}}
+
+== Decorations ==
+
+=== New items ===
+
+==== Interior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Mystical Curtains.png|center|80x60px|Mystical Curtains]]
+|Mystical Curtains
+|
+|{{$|400|}}
+|-
+|[[File:Decorations Purple Stone Wall.png|center|80x60px|Purple Stone Wall]]
+|Purple Stone Wall
+|
+|{{$|520|}}
+|-
+|[[File:Decorations Crypt Floor.png|center|80x60px|Crypt Floor]]
+|Crypt Floor
+|
+|{{$|620|}}
+|-
+|[[File:Decorations Candelabra.png|center|80x60px|Candelabra]]
+|Candelabra
+|
+|{{$|640|}}
+|-
+|[[File:Decorations Arcane Bookcase.png|center|80x60px|Arcane Bookcase]]
+|Arcane Bookcase
+|
+|{{$|700|}}
+|-
+|[[File:Decorations Oracle Table Set.png|center|80x60px|Oracle Table Set]]
+|Oracle Table Set
+|
+|{{$|850|}}
+|-
+|[[File:Decorations Arcane Counter.png|center|80x60px|Arcane Counter]]
+|Arcane Counter
+|
+|{{$|1350|}}
+|-
+|[[File:Decorations Prism Frame.png|center|80x60px|Prism Frame]]
+|Prism Frame
+|
+|{{$|1350|}}
+|-
+|[[File:Decorations Crystals & Candles.png|center|80x60px|Crystals & Candles]]
+|Crystals & Candles
+|
+|{{$|1500|}}
+|-
+|[[File:Decorations Spooky Candle.png|center|80x60px|Spooky Candle]]
+|Spooky Candle
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Fortune Tip Jar.png|center|80x60px|Fortune Tip Jar]]
+|Fortune Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Lunar Vase.png|center|80x60px|Lunar Vase]]
+|Lunar Vase
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Haunted Portrait.png|center|80x60px|Haunted Portrait]]
+|Haunted Portrait
+|
+|{{$|40|PG}}
+|-
+|[[File:Decorations Haunting Topping Skins.png|center|80x60px|Haunting Topping Skins.png]]
+|Haunting Topping Skins
+|
+|US$3.99
+|-
+|[[File:Decorations Ghost Witch Mascot.png|center|80x60px|Ghost Witch Mascot]]
+|Ghost Witch Mascot
+|
+* In-app purchase
+* Purchase '''Hire Mascot''' [[Upgrades|upgrade]]
+|US$2.99
+|-
+|[[File:Decorations Wizard's Study Set.png|center|80x60px|Wizard's Study Set]]
+|Wizard's Study Set
+|In-app purchase
+|US$9.99
+|-
+|[[File:Decorations Tarot Deck.png|center|80x60px|Tarot Deck]]
+|Tarot Deck
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations Divine Fortunes Set.png|center|80x60px|Divine Fortunes Set]]
+|Divine Fortunes Set
+|In-app purchase
+|US$9.99
+|}
+
+==== Exterior ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Stone Steps.png|center|80x60px|Stone Steps]]
+|Stone Steps
+|
+|{{$|550|}}
+|-
+|[[File:Decorations Antique Lampposts.png|center|80x60px|Antique Lampposts]]
+|Antique Lampposts
+|
+|{{$|2400|}}
+|-
+|[[File:Decorations Bench Table Set.png|center|80x60px|Bench Table Set]]
+|Bench Table Set
+|
+|{{$|2500|}}
+|-
+|[[File:Decorations Violet Rose Banner.png|center|80x60px|Violet Rose Banner]]
+|Violet Rose Banner
+|
+|{{$|3550|}}
+|-
+|[[File:Decorations Prism Shop Frame.png|center|80x60px|Prism Shop Frame]]
+|Prism Shop Frame
+|
+|{{$|5000|}}
+|-
+|[[File:Decorations Enchanted Forest.png|center|80x60px|Enchanted Forest]]
+|Enchanted Forest
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Forgotten Train.png|center|80x60px|Forgotten Train]]
+|Forgotten Train
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Tarot Cards Sign.png|center|80x60px|Tarot Cards Sign]]
+|Tarot Cards Sign
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Shop Spirits.png|center|80x60px|Shop Spirits]]
+|Shop Spirits
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Midnight Owl.png|center|80x60px|Midnight Owl]]
+|Midnight Owl
+|In-app purchase
+|US$1.99
+|-
+|}
+
+==== Garden ====
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Enchanted Curtains.png|center|80x60px|Enchanted Curtains]]
+|Enchanted Curtains
+|
+|{{$|520|}}
+|-
+|[[File:Decorations Arcane Pathway.png|center|80x60px|Arcane Pathway]]
+|Arcane Pathway
+|
+|{{$|600|}}
+|-
+|[[File:Decorations Lunar Rug.png|center|80x60px|Lunar Rug]]
+|Lunar Rug
+|
+|{{$|650|}}
+|-
+|}
+
+==== Kitchen ====
+These kitchen items were released October 9, 2025, one week prior to the Monster Mash event. 
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Gothic Dough Bin.png|center|80x60px|Gothic Dough Bin]]
+|Gothic Dough Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Gothic Topping Bin.png|center|80x60px|Gothic Topping Bin]]
+|Gothic Topping Bin
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Gothic Pizza Cutter.png|center|80x60px|Gothic Pizza Cutter]]
+|Gothic Pizza Cutter
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Gothic Ladle.png|center|80x60px|Gothic Ladle]]
+|Gothic Ladle
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Gothic Board.png|center|80x60px|Gothic Board]]
+|Gothic Board
+|
+|{{$|40|PG}}
+|-
+|[[File:Decorations Gothic Warmer.png|center|80x60px|Gothic Warmer]]
+|Gothic Warmer
+|Unlock the Pizza Warmer
+|{{$|50|PG}}
+|-
+|[[File:Decorations Gothic Oven.png|center|80x60px|Gothic Oven]]
+|Gothic Oven
+|
+|{{$|60|PG}}
+|-
+|[[File:Decorations Gothic Garbage Can.png|center|80x60px]]
+|Gothic Garbage Can
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Gothic Prep Table.png|center|80x60px|Gothic Prep Table]]
+|Gothic Prep Table
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Gothic Cutting Table.png|center|80x60px|Gothic Cutting Table]]
+|Gothic Cutting Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Gothic Boxing Table.png|center|80x60px|Gothic Boxing Table]]
+|Gothic Boxing Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Crimson Rose Set.png|center|80x60px|Crimson Rose Set]]
+|Crimson Rose Set
+|In-app purchase
+|US$9.99
+|-
+|[[File:Decorations Dark Elegance Set.png|center|80x60px|Dark Elegance Set]]
+|Dark Elegance Set
+|In-app purchase
+|US$4.99
+|}
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+=== Story ===
+<gallery>
+File:Monster Mash 2025 Dracula's Castle.png|Dracula greets you at his castle
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+File:Monster Mash 2025 start.png|Start of the event announcement
+File:Monster Mash 2025 deco promo.png|Promo for Halloween-themed decorations
+File:Monster Mash 2025 Gothic Kitchen Set promo.png|Promo for Halloween-themed kitchen set
+File:Monster Mash 2025 game start screen.png|Start screen during the event
+File:Monster Mash 2025 UI.png|Event's level screen
+File:Monster Mash 2025 ending.png|The event's ending
+</gallery>
+
+=== Attendees ===
+<gallery class="halloween" widths="140" spacing="small" navigation="true" bordersize="none" position="center" captionalign="center" caption="Listed in order of appearance">
+File:Character Profile Dracula.png|link=Dracula|[[Dracula]]
+File:Character Profile Van Helsing.png|link=Van_Helsing|[[Van Helsing]]
+File:Character Profile Medusa.png|link=Medusa|[[Medusa]]
+File:Character Profile Ollie Gaden Halloween.png|link=Ollie_Gaden|[[Ollie Gaden]]
+File:Character Profile Doctor Halloween.png|link=Doctor|[[Miguel McPizza|Dr. Miguel McPizza]]
+File:Character Profile Zack B Reins.png|link=Zack_B._Reins|[[Zack B. Reins]]
+File:Character Profile Gemma.png|link=Gemma|[[Gemma]]
+File:Character Profile Harry Wolford.png|link=Sir_Harry_Wolford|[[Sir Harry Wolford]]
+File:Character Profile Kelpie Myer.png|link=Kelpie_Myer|[[Kelpie Myer]]
+File:Character Profile Mason Voorhees.png|link=Mason_Voorhees|[[Mason Vorhees]]
+File:Character Profile Skully Holz.png|link=Skully_Holz|[[Skully Holz]]
+File:Character Profile Blair Wagstaff.png|link=Blair_Wagstaff|[[Blair Wagstaff]]
+File:Character Profile Frankie Jr.png|link=Frankie_Jr.|[[Frankie Jr.]]
+File:Character Profile Kiki.png|link=Kiki|[[Kiki]]
+File:Character Profile Headless Horseman.png|link=Headless_Horseman|[[Headless Horseman]]
+File:Character Profile Erik (The Phantom of the Opera).png|link=Erik,_The_Phantom_of_the_Opera|[[Erik, The Phantom of the Opera]]
+File:Character Profile Griffin Gatsby.png|link=Griffin_Gatsby|[[Griffin Gatsby]]
+File:Character Profile Sadako.png|link=Sadako|[[Sadako]]
+File:Character Profile Lola Buttons.png|[[Lola Buttons]]
+</gallery>
+=== Miscellaneous ===
+
+== Trivia ==
+
+* If the Ovenist completes Medusa's order wrong, she will petrify them temporarily unless they have equipped the Anti-petrification glasses on their Avatar
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:2025 events]]
+[[Category:Halloween]]

@@ -1,0 +1,23 @@
+TITLE: Chili Bean Sauce
+TS: 2025-04-06T02:09:10Z
+{{Ingredient
+| title = Chili Bean Sauce
+| image = Chili Bean Sauce.png
+| name = Chili Bean Sauce
+| type = Sauce
+| unlocked = [[Grand Pi]]
+| cost_to_unlock = Free
+| previous = [[Avocado]]
+| next = [[Pork Belly]]
+}}
+'''Chili Bean Sauce''' is a temporary [[:Category:Sauces|Sauce]] [[Ingredients|ingredient]] introduced in the [[Grand Pi]] tournament. It is the third sauce ingredient in the game.
+
+== Acquisition ==
+Chili Bean Sauce immediately becomes available in the Grand Pi tournament Day 1. It can only be used in the Grand Pi event mode of the game.
+
+{{Navbox ingredients}}
+
+[[Category:Sauces]]
+[[Category:Grand Pi]]
+[[Category:Temporary ingredients]]
+[[fr:Sauce chili]]

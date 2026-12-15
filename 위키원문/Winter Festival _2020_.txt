@@ -1,0 +1,283 @@
+TITLE: Winter Festival (2020)
+TS: 2025-09-04T21:45:54Z
+{{Quote|Winter is coming, so brace yourselves for another fun-filled festive event! Get your coats and mittens out of the closet, and stay tuned for all the holiday hijinks we have planned for you!}}
+'''Winter Festival''' was the name of the 2020 [[Christmas]] [[event]]. It was available from December 21, 2020 until January 4, 2021 local time.<ref>[https://twitter.com/goodpizzagame/status/1335013007248637955?s=20 Winter Festival 2020 promotion (Twitter)]</ref>
+
+The event was released in Version 3.5.8.<ref>[https://twitter.com/goodpizzagame/status/1340130947383975938?s=20 Winter Festival 2020 release (Twitter)]</ref>
+
+== Gameplay ==
+In addition to the [[decorations]] offered in the shop, players could earn special decorations by purchasing them with Wintermints.
+
+=== Wintermints ===
+Wintermints are a special type of peppermint candy currency specific to Winter Festival events. Players earned a maximum of {{$|5|WM}} for every great pizza they served a customer. Additionally, {{$|20|WM}} could be collected daily as a login bonus. In-app purchases also awarded players bonus Wintermints with each purchase.
+
+Any unspent Wintermints leftover from the event were converted into [[Currency|Pizza Funds]] at a rate of 1:1.
+
+=== Giftboxes ===
+One giftbox could be purchased daily with Wintermints containing a random decoration from the current decoration tier. There were three types of giftboxes separated by tier, varying in appearance and price.
+
+{| class="article-table"
+! Image
+! Item
+! Price
+|-
+| [[File:Winter Festival Giftbox Tier 1.png|center|100x80px|Tier 1 Giftbox]]
+| Tier 1 Giftbox
+| {{$|40|WM}}
+|-
+| [[File:Winter Festival Giftbox Tier 2.png|center|100x80px|Tier 2 Giftbox]]
+| Tier 2 Giftbox
+| {{$|90|WM}}
+|-
+| [[File:Winter Festival Giftbox Tier 3.png|center|100x80px|Tier 3 Giftbox]]
+| Tier 3 Giftbox
+| {{$|200|WM}}
+|}
+
+=== Tier system ===
+Wintermint decorations were separated into three tiers, with each tier needing to be completed before the next one could be unlocked. However, players were also given the option of unlocking decorations from any tier, albeit at an increased cost.
+
+{| class="article-table"
+! Item
+! Tier
+|-
+| Golden Star Tree
+| Tier 1
+|-
+| Log Cabin
+| Tier 1
+|-
+| Neon Gift Box
+| Tier 1
+|-
+| Ye Olde Candle
+| Tier 1
+|-
+| Festive Lamppost
+| Tier 1
+|-
+| Festive Table
+| Tier 1
+|-
+| Frosty Windows
+| Tier 2
+|-
+| Patchwork Deer Mount
+| Tier 2
+|-
+| Patchwork Bear Mount
+| Tier 2
+|-
+| Grandfather Clock
+| Tier 2
+|-
+| Festive Fireplace
+| Tier 3
+|-
+| Nutcracker
+| Tier 3
+|}
+
+== Plot ==
+In the event, a cat dressed in holiday attire named [[Jingles]] "procured" decorations from his boss, the Big Man up at the North Pole. He offered you some items to decorate your pizzeria with in exchange for his favorite treat, Wintermints.
+
+== Decorations ==
+<table-progress-tracking table-id="1" unique-column-index="2">
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Winter Garland White.png|80x60px|center|Winter Garland White]]
+|Winter Garland White
+|
+|{{$|10|PC}}
+|-
+|[[File:Decorations White Wreath.png|80x60px|center|White Wreath]]
+|White Wreath
+|
+|{{$|10|PC}}
+|-
+|[[File:Decorations Ball Ornament.png|80x60px|center|Ball Ornament]]
+|Ball Ornament
+|
+|{{$|10|PC}}
+|-
+|[[File:Decorations String Lights.png|80x60px|center|String Lights]]
+|String Lights
+|
+|{{$|10|PC}}
+|-
+|[[File:Decorations Winter Garland.png|80x60px|center|Winter Garland]]
+|Winter Garland
+|
+| {{$|25}}
+|-
+|[[File:Decorations Neon Snowflakes.png|80x60px|center|Neon Snowflakes]]
+|Neon Snowflakes
+|
+| {{$|25}}
+|-
+|[[File:Decorations Wreath.png|80x60px|center|Wreath]]
+|Wreath
+|
+| {{$|25}}
+|-
+|[[File:Decorations Colored Ball Ornament.png|80x60px|center|Colored Ball Ornament]]
+|Colored Ball Ornament
+|
+| {{$|125}}
+|-
+|[[File:Decorations Colored String Lights.png|80x60px|center|Colored String Lights]]
+|Colored String Lights
+|
+| {{$|25}}
+|-
+|[[File:Decorations Snowman Poster.png|80x60px|center|Snowman Poster]]
+|Snowman Poster
+|
+|{{$|40|PC}}
+|-
+|[[File:Decorations Table Snowmen.png|80x60px|center|Table Snowmen]]
+|Table Snowmen
+|
+| {{$|50}}
+|-
+|[[File:Decorations Modern Register.png|80x60px|center|Modern Register]]
+|Modern Register
+|
+|{{$|100|PC}}
+|-
+|[[File:Decorations Snowy Tree.png|80x60px|center|Snowy Tree]]
+|Snowy Tree
+|
+|{{$|120|PC}}
+|-
+|[[File:Decorations Evergreen Tree.png|80x60px|center|Evergreen Tree]]
+|Evergreen Tree
+|
+| {{$|200}}
+|-
+|[[File:Decorations White Counter.png|80x60px|center|White Counter]]
+|White Counter
+|
+| {{$|250}}
+|-
+|[[File:Decorations Deer Bud White.png|80x60px|center|Deer Bud White]]
+|Deer Bud White
+|
+|{{$|328|PC}}
+|-
+|[[File:Decorations Deer Bud.png|80x60px|center|Deer Bud]]
+|Deer Bud
+|
+| {{$|648}}
+|-
+|[[File:Decorations White Round.png|80x60px|center|White Round]]
+|White Round
+|
+| {{$|250}}
+|-
+|[[File:Decorations Gingerbread Pot.png|80x60px|center|Gingerbread Pot]]
+|Gingerbread Pot
+|
+|US$0.99
+|-
+|[[File:Decorations Wreath Chandelier.png|80x60px|center|Wreath Chandelier]]
+|Wreath Chandelier
+|
+|US$0.99
+|-
+|[[File:Decorations Warm N Fuzzy.png|80x60px|center|Warm N Fuzzy]]
+|Warm N Fuzzy
+|
+|US$0.99
+|-
+|[[File:Decorations White Carpet.png|80x60px|center|White Carpet]]
+|White Carpet
+|
+| {{$|50}}
+|-
+|[[File:Decorations Plain Red.png|80x60px|center|Plain Red]]
+|Plain Red
+|
+| {{$|50}}
+|-
+|[[File:Decorations Golden Star Tree.png|80x60px|center|Golden Star Tree]]
+|Golden Star Tree
+|
+|{{$|60|WM}}
+|-
+|[[File:Decorations Log Cabin.png|80x60px|center|Log Cabin]]
+|Log Cabin
+|
+|{{$|60|WM}}
+|-
+|[[File:Decorations Neon Gift Box.png|80x60px|center|Neon Gift Box]]
+|Neon Gift Box
+|
+|{{$|60|WM}}
+|-
+|[[File:Decorations Ye Olde Candle.png|80x60px|center|Ye Olde Candle]]
+|Ye Olde Candle
+|
+|{{$|60|WM}}
+|-
+|[[File:Decorations Festive Lamppost.png|80x60px|center|Festive Lamppost]]
+|Festive Lamppost
+|
+|{{$|60|WM}}
+|-
+|[[File:Decorations Festive Table.png|80x60px|center|Festive Table]]
+|Festive Table
+|
+|{{$|60|WM}}
+|-
+|[[File:Decorations Frosty Windows.png|80x60px|center|Frosty Windows]]
+|Frosty Windows
+|Buy all Tier 1 decorations
+|{{$|180|WM}}
+|-
+|[[File:Decorations Patchwork Deer Mount.png|80x60px|center|Patchwork Deer Mount]]
+|Patchwork Deer Mount
+|Buy all Tier 1 decorations
+|{{$|180|WM}}
+|-
+|[[File:Decorations Patchwork Bear Mount.png|80x60px|center|Patchwork Bear Mount]]
+|Patchwork Bear Mount
+|Buy all Tier 1 decorations
+|{{$|180|WM}}
+|-
+|[[File:Decorations Grandfather Clock.png|80x60px|center|Grandfather Clock]]
+|Grandfather Clock
+|Buy all Tier 1 decorations
+|{{$|180|WM}}
+|-
+|[[File:Decorations Festive Fireplace.png|80x60px|center|Festive Fireplace]]
+|Festive Fireplace
+|Buy all Tier 2 decorations
+|{{$|500|WM}}
+|-
+|[[File:Decorations Nutcracker.png|80x60px|center|Nutcracker]]
+|Nutcracker
+|Buy all Tier 2 decorations
+|{{$|500|WM}}
+|}
+</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+Winter Festival 2020 introduction.jpg|Introduction to the event
+Winter Festival 2020 ui start.jpg|Main event menu
+Winter Festival 2020 Jingles introduction.jpg|First meeting [[Jingles]]
+Winter Festival 2020 Jingles giftbox.jpg|[[Jingles]] talking about giftboxes
+Winter Festival 2020 Kimmy Slice.jpg|[[Kimmy Slice]] asking about holiday decor
+</gallery>
+
+== References ==
+<references />
+[[Category:Events]]
+[[Category:Christmas]]
+[[Category:2020 events]]

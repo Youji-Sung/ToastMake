@@ -1,0 +1,282 @@
+TITLE: Thankful Hearts (2022)
+TS: 2024-04-08T00:27:59Z
+'''Thankful Hearts''' was the name of the 2022 Autumn event. It was available on November 23, 2022 until November 29, 2022.<ref name="preview">The release date of the event was first revealed on [[TapBlaze]]'s [https://store.tapblaze.com online shop].</ref><ref name="autumn2022">[https://twitter.com/goodpizzagame/status/1594798294928072708?s=20&t=t0pjqD11HC8S7uZJBwd1yQ Thankful Hearts 2022 release promo tweet]</ref>
+
+== Story ==
+One of the game's developers came to your pizzeria to ask for heartwarming stories for this year's Thankful Hearts. Each day, you met a customer who had a thanks-giving story to share.
+
+== List of orders ==
+{{Main|List of orders#Autumn Event 2022}}
+
+== Event activities ==
+{| class="article-table"
+! Stories Earned
+! Reward
+! Game Days Played
+! Reward
+! Ads Watched
+! Reward
+|-
+| 1 || {{$|20}} || 5 || {{$|20}} || 3 || {{$|20}}
+|-
+| 2 || {{$|3|OT}} || 10 || {{$|3|OT}} || 6 || {{$|3|OT}}
+|-
+| 3 || {{$|4|PG}} || 20 ||{{$|4|PG}} || 9 || {{$|4|PG}}
+|-
+| 4 || {{$|50}} || 30 || {{$|50}} || 15 || {{$|50}}
+|-
+| 6 || {{$|8|PG}} || 40 || {{$|8|PG}} || 21 || {{$|8|PG}}
+|-
+| 8 || {{Icon|Decorations Caramel Patterned Floor.png}} '''Caramel Patterned Floor''' || 55 || {{Icon|Decorations Marquee Striped Wall.png}} '''Marquee Striped Wall''' || 33 || {{$|15|PG}}
+|}
+
+== Decorations ==
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Table Dried Wheat.png|80x60px|center|Table Dried Wheat]]
+|Table Dried Wheat
+|
+|{{$|50}}
+|-
+|[[File:Decorations Dry Flower Tip Jar.png|80x60px|center|Dry Flower Tip Jar]]
+|Dry Flower Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Autumn Wreath.png|80x60px|center|Autumn Wreath]]
+|Autumn Wreath
+|
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Leaf Open.png|80x60px|center|Autumn Leaf Open]]
+|Autumn Leaf Open
+|
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Cornucopia.png|80x60px|center|Autumn Cornucopia]]
+|Autumn Cornucopia
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Ancient Plant Pot.png|80x60px|center|Autumn Ancient Plant Pot]]
+|Autumn Cornucopia
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Pumpkin String Lights.png|80x60px|center|Pumpkin String Lights]]
+|Pumpkin String Lights
+|
+|{{$|200}}
+|-
+|[[File:Decorations Cozy Table Set.png|80x60px|center|Cozy Table Set]]
+|Cozy Table Set
+|
+|{{$|200}}
+|-
+|[[File:Decorations Edging Pumpkins.png|80x60px|center|Edging Pumpkins]]
+|Edging Pumpkins
+| Unlock the [[Garden]]
+|{{$|50}}
+|-
+|[[File:Decorations Icelandic Rug.png|80x60px|center|Icelandic Rug]]
+|Icelandic Rug
+| Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Patio Deck.png|80x60px|center|Autumn Patio Deck]]
+|Autumn Patio Deck
+| Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Cheeky Scarecrow.png|80x60px|center|Cheeky Scarecrow]]
+|Cheeky Scarecrow
+| Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Garden Haystack.png|80x60px|center|Garden Haystack]]
+|Garden Haystack
+| Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Purple Flower Barrel.png|80x60px|center|Purple Flower Barrel]]
+|Purple Flower Barrel
+| Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Autumn Stepping Stones.png|80x60px|center|Autumn Stepping Stones]]
+|Autumn Stepping Stones
+| Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Tickseed Flower Bushes.png|80x60px|center|Tickseed Flower Bushes]]
+|Tickseed Flower Bushes
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Golden Maple Trees.png|80x60px|center|Golden Maple Trees]]
+|Golden Maple Trees
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Wooden Ranch Fence.png|80x60px|center|Wooden Ranch Fence]]
+|Wooden Ranch Fence
+| Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Autumn Box.png|80x60px|center|Autumn Box]]
+|Autumn Box
+| 
+| {{$|8|PG}}
+|-
+|[[File:Decorations Victorian Grey.png|80x60px|center|Victorian Grey]]
+|Victorian Grey
+| 
+| {{$|10|PG}}
+|-
+|[[File:Decorations Cozy Autumn Wall.png|80x60px|center|Cozy Autumn Wall]]
+|Cozy Autumn Wall
+| 
+| {{$|8|PG}}
+|-
+|[[File:Decorations Table Persimmon Vase.png|80x60px|center|Table Persimmon Vase]]
+|Table Persimmon Vase
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Maple Tip Jar.png|80x60px|center|Maple Tip Jar]]
+|Maple Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Marble Pot.png|80x60px|center|Marble Pot]]
+|Marble Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Woody Case.png|80x60px|center|Woody Case]]
+|Woody Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Marquee Table Set.png|80x60px|center|Marquee Table Set]]
+|Marquee Table Set
+|
+|{{$|180}}
+|-
+|[[File:Decorations Rustic Hive Lights.png|80x60px|center|Rustic Hive Lights]]
+|Rustic Hive Lights
+|
+|{{$|300}}
+|-
+|[[File:Decorations Caramel Patterned Floor.png|80x60px|center|Caramel Patterned Floor]]
+|Caramel Patterned Floor
+|Complete all 8 stories during the event
+| Free
+|-
+|[[File:Decorations Marquee Striped Wall.png|80x60px|center|Marquee Striped Wall]]
+|Marquee Striped Wall
+|Play 55 in-game days during the event
+| Free
+|-
+|[[File:Decorations Accent Wall Plates.png|80x60px|center|Accent Wall Plates]]
+|Accent Wall Plates
+|Complete the event
+| Free
+|-
+|[[File:Decorations Cottage Bird House.png|80x60px|center|Cottage Bird House]]
+|Cottage Bird House
+| In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Hedgehog Harvest Baskets.png|80x60px|center|Hedgehog Harvest Baskets]]
+|Hedgehog Harvest Baskets
+| In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Harvest Hearth.png|80x60px|center|Harvest Hearth]]
+|Harvest Hearth
+| In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Cheeky Turkey.png|80x60px|center|Cheeky Turkey]]
+|Cheeky Turkey
+| In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Fairy Garden Mushrooms.png|80x60px|center|Fairy Garden Mushrooms]]
+|Fairy Garden Mushrooms
+| Unlock the [[Garden]]
+|{{$|100}}
+|-
+|[[File:Decorations Autumn Wheelbarrow.png|80x60px|center|Autumn Wheelbarrow]]
+|Autumn Wheelbarrow
+| Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Fall Forest Rug.png|80x60px|center|Fall Forest Rug]]
+|Fall Forest Rug
+| Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Red Wood Floor.png|80x60px|center|Red Wood Floor]]
+|Red Wood Floor
+| Unlock the [[Garden]]
+|{{$|180}}
+|-
+|[[File:Decorations Poinsettia Bushes.png|80x60px|center|Poinsettia Bushes]]
+|Poinsettia Bushes
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Mushroom Log Path.png|80x60px|center|Mushroom Log Path]]
+|Mushroom Log Path
+| Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations White Picket Fence.png|80x60px|center|White Picket Fence]]
+|White Picket Fence
+| Unlock the [[Garden]]
+|{{$|300}}
+|-
+|[[File:Decorations Fruitful Apple Trees.png|80x60px|center|Fruitful Apple Trees]]
+|White Picket Fence
+| Unlock the [[Garden]]
+|{{$|320}}
+|}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Thankful Hearts 2022 Gamedev in Pizzeria.png|One of the game's developers visiting your pizzeria
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Thankful Hearts 2022 intro.png|The event's introduction
+Thankful Hearts 2022 game start screen.png|The game's start screen during the event's period
+Thankful Hearts 2022 Decos promo.png|Promotion for Autumn-themed decorations
+Thankful Hearts 2022 premium Decos promo.png|Promotion for premium Autumn-themed decorations
+Thankful Hearts Story app day 1.png|The event's Story app display (Day 1)
+Thankful Hearts 2022 ui incomplete.png
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+Thankful Hearts 2022 preview.webp|Sneak preview of the event.
+Thankful Hearts 2022 preview product page.png|Full product page preview of the event on [[TapBlaze]]'s [https://store.tapblaze.com online shop].
+</gallery>
+
+== Trivia ==
+* The event was initially announced via social media, with a sneak preview hidden among the products on [[TapBlaze]]'s [https://store.tapblaze.com online shop].
+
+== Notes and references ==
+<references/>
+
+[[Category:Autumn]]
+[[Category:Events]]
+[[Category:2022 events]]

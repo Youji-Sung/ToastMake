@@ -1,0 +1,54 @@
+TITLE: Dracula
+TS: 2026-02-05T02:36:56Z
+{{Character
+| title = Dracula
+| image = Character Profile Dracula.png
+| caption =
+| nicknames = Drac
+| species = Vampire
+| age = Unknown
+| gender = Male
+| relationships =
+| likes = * [[Cheese]]
+* [[Pesto Sauce]]
+* [[Tomato Sauce]]
+* [[Pepperoni]]
+* [[Sausage]]
+* [[Mushroom]]
+* [[Bacon]]
+* [[Ham]]
+| dislikes = [[Onion]]
+| affiliation =
+| occupation = Party Host
+| allies =
+| enemies =
+| appearances = [[:Category: Halloween|Monster Mash]]
+}}
+{{Quote|Don't worry. All we want is your pizza, not your soul... Yet.}}
+'''Dracula''' is a [[:Category:Event characters|character]] that appeared in the [[Monster Mash]] [[event]], based on the antagonist of the 1897 horror novel by Bram Stoker.
+
+== Appearance ==
+Based on his typical appearance throughout modern popular culture, Dracula has dark, slicked back hair with a streak of white. He has a long, pointy nose and a thin, pale face. His dark cloak has an upturned collar with red lining that fans out above his shoulders and is tied with a simple bow. Beneath it, he wears a white shirt with a high collar. When he speaks, two elongated canine fangs are visible.
+
+== Personality ==
+Dracula is a charismatic party host and has a dark sense of humor. Unlike typical depictions of Dracula, he likes garlic but dislikes onions; he is also willing to try other ingredients, such as [[Mushroom]]s and [[Bell Pepper]]s.
+
+== History ==
+Dracula was notorious for his all-blood diet back in Transylvania, and later decided to branch out by flying around the world to try new cuisines.
+
+== Plot ==
+=== Monster Mash 2020 ===
+In the event, Dracula stumbled upon your pizzeria after smelling the delicious aroma of freshly baked pizzas while flying over the city. He tasked you with making pizzas for him and his friends during his Halloween party in exchange for [[Crescent Coin]]s.
+
+For cooking for him and his friends, Dracula gave you the '''Nightmare Box''' as a reward.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Monster Mash 2020 Dracula start.jpg
+Monster Mash 2020 Dracula end.jpg
+</gallery>
+
+[[Category:Event characters]]

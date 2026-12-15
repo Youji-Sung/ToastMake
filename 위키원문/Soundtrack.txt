@@ -1,0 +1,61 @@
+TITLE: Soundtrack
+TS: 2023-10-16T17:38:31Z
+{{stub}}
+This page covers the '''soundtrack''' of the game.
+
+==Main soundtrack==
+The main soundtrack of the game. Basically, the day themes, menu themes and so on.
+{| class="fandom-table"
+!Track Name
+!Icon
+!Audio File
+!Appearance
+|-
+|'''Title Screen'''
+|[[File:Placeholder.png|90x90px]]
+|[[File:Gpgp-soundtrack-titlescreen.wav]]
+|This music plays when in the title screen menu.
+|-
+|'''Day Theme'''
+|[[File:Placeholder.png|90x90px]]
+|[[File:Gpgp-soundtrack-daytheme.wav]]
+|This track appears on a normal day with no special customers.
+|-
+|'''Night Theme'''
+|[[File:Placeholder.png|90x90px]]
+|[[File:Gpgp-soundtrack-nighttheme.wav]]
+|This music plays in the night menu (menu after the end of a day).
+|-
+|'''''Day Theme (Rain)'''''
+|[[File:Placeholder.png|90x90px]]
+|[[File:Gpgp-soundtrack-dayrain-.wav]]
+|This track appears on a rainy day with no special customers.
+|}
+
+'''*Titles written in ''italics'' are a bit lower-quality or mono versions because of the file size limit.'''
+
+==Character themes==
+Music that plays when you're having a conversation with a special character.
+{| class="fandom-table"
+!Track Name
+!Icon
+!Audio File
+!Character
+|-
+|[https://youtu.be/hOlOB4_3KCo '''Alicante's Theme''']
+|[[File:Placeholder.png|90x90px]]
+|[[File:Alicante's Theme.mp3|thumb]]
+|[[Alicante]]
+|-
+|'''[https://youtu.be/E9HSNGyvwh8 Angelica Béchamel]'''
+|[[File:Placeholder.png|90x90px]]
+|[[File:Y2mate.com - Angelica Béchamel.mp3|thumb]]
+|[[Angelica Béchamel]]
+|-
+|'''[https://youtu.be/kwNVUVaekFM M3g46yt3]'''
+|[[File:Placeholder.png|90x90px]]
+|[[File:M3g46yt3.mp3|thumb]]
+|[[Megabyte]]
+|}
+
+'''''Custom icons are yet to be made, as well as more tracks added. This is just a startup of the page.'''''

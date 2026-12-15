@@ -1,0 +1,40 @@
+TITLE: Mushroom Ceremony
+TS: 2024-05-07T22:47:47Z
+{{Outdated}}
+{{Chapter event
+| image = Chapter 1 Events Mushroom Ceremony.png
+| other_names = Mushroom Festival
+| occurs = [[Chapter 1]], Day 14
+| requires = [[Mushroom]]
+| prev = [[Sausage Festival]]
+| next = [["O" Festival]]
+}}
+The '''Mushroom Ceremony''', also called the '''Mushroom Festival''', is a [[:Category:Chapter events|chapter event]] that occurs on Day 14 of [[Chapter 1]]. It is the third of four topping festivals scheduled to appear in the chapter.
+
+In the Mushroom Ceremony, customers are more likely to order pizzas containing [[Mushroom]].
+
+== Acquisition ==
+It is triggered automatically on Day 14.
+
+== Preparation ==
+It is recommended that players purchase Mushroom, which can be unlocked for {{$|35}} on Night 5.
+
+== Theme ==
+[[File:Chapter 1 Events Mushroom Ceremony decor.jpg|right|200px]]
+Brown and cream streamers will be set up and a poster depicting a troop of mushrooms stacked upon each other will be taped to the storefront window.{{-}}
+
+== Appearances ==
+=== In [[PNN]] news ===
+: "Entire town turns out for last week’s Sausage Festival, but many go home hungry. Learn how to claim your pie at the Mushroom Festival today!"
+
+: "Pizzeria runs out of mushrooms during the Mushroom Festival. Mushroom stocks skyrocket; Pizza prices plummet."
+
+: "Local man found covered in mushrooms after a wild Mushroom Festival."
+
+== See also ==
+* [[National Half Day]]
+* [[Sausage Festival]]
+* [["O" Festival]]
+* [[Supreme Day]]
+[[Category:Chapter events]]
+[[pt-br: Cerimônia do Cogumelo]]

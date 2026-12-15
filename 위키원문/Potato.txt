@@ -1,0 +1,29 @@
+TITLE: Potato
+TS: 2025-04-06T02:09:14Z
+{{Ingredient
+| title = Potato
+| image = <gallery>
+Ingredients Potato-Box.png|Box
+Recipe Potato.png|Recipe
+</gallery>
+| name = Potato
+| type = Vegetable
+| unlocked = [[Grand Pi]]
+| cost_to_unlock = Free
+| previous = [[Pork Belly]]
+| next = [[Tofu]]
+}}
+'''Potato''' is a temporary [[:Category:Vegetables|vegetable]] [[Ingredients|ingredient]] that was introduced in the [[Grand Pi]] [[event]]. It is the twenty-first topping available in the game.
+
+==Acquisition==
+Potato becomes immediately available as a topping, along with [[Pork Belly]], in Day 1 of Grand Pi and can only be used in the Grand Pi event mode.
+
+==Trivia==
+*The only time you get to use [[Pork Belly]], Potato, and [[Tofu]] outside of the [[Grand Pi]] event is in [[Dr. Michael Keh]]'s kitchen in [[Chapter 5]].
+
+{{Navbox ingredients}}
+
+[[Category:Vegetables]]
+[[Category:Grand Pi]]
+[[Category:Temporary ingredients]]
+[[fr:Pomme de terre]]

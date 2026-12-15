@@ -1,0 +1,251 @@
+TITLE: Vase
+TS: 2026-05-08T20:01:19Z
+The '''Vase''' is an item placed in the counter area, that can be bought under [[upgrades]] starting with [[chapter 2]]. 
+
+When given flowers customers can be permanently upgraded with a higher happiness level, eventually resulting in an increase in tips.
+
+== Vase Mechanics ==
+The Vase is placed on the counter in place of the eggplant pot. 
+
+After watering the vase for the first time a random sprout of a tropicana rose, red star hibiscus, moonflower or tulip will appear.
+
+The vase needs to be watered a total of 5 times before it can be gifted to the customer. A hand symbol will shop up on top of the flowers signaling they are ready to be given away. 
+
+== Gifting Flowers ==
+The flowers can be given to a customer either at the beginning when they order or at the end before they are given their pizza.
+
+Only regular customers can be given flowers. This excludes delivery people, the firefighter, Iris or other special characters.
+
+Flowers also can only be given away when the order consists of one textbox. If this is not the case you will get an error message that the customer is happy and doesn't want flowers.
+
+== Happiness Upgrades ==
+Giving a customer a certain number of flowers will increase their happy meter (patience) and will increase the default tip you get with orders. 
+
+The percentage and tip increase are not coupled. The first happiness increased comes after gifting two flowers, the first tip increase after gifting five. An overview can be found in the table below 
+
+With version 5.48.2 flower counts of regular customers are also transferred to their costumed event version, so it is no longer required to individually level up differently dressed versions of the same character.
+
+The current visible happiness is 125% and there are a total of 82 regulars, that can be upgraded.
+{| class="article-table"
+|+
+!Level
+!Happiness
+Level
+!Flowers needed
+for next level
+!Total Flowers 
+given
+!Guaranteed tip
+!Total tip
+(estimate)
+|-
+|1
+|100%
+|0
+|0
+|0
+|30%
+|-
+|2
+|109%
+|2
+|2
+|0
+|30%
+|-
+|
+|109%
+|3
+|5
+|6.5%
+|36.5%
+|-
+|3
+|119%
+|3
+|8
+|6,5%
+|36.5%
+|-
+|4
+|124%
+|2
+|10
+|13%
+|43%
+|}
+
+== Growth Cycle ==
+{| class="article-table" style="text-align: center;"
+!Name
+!Start
+!Stage 1
+!Stage 2
+!Stage 3
+!Stage 4
+!Stage 5
+|-
+|'''Tropicana Rose'''
+| scope="col" |[[File:Decorations Default Vase.png|center|60x60px]]
+| scope="col" |[[File:Rose Stage 1.png|center|60x60px]]
+| scope="col" |[[File:Rose Stage 2.png|center|60x60px]]
+| scope="col" |[[File:Rose Stage 3.png|center|60x60px]]
+| scope="col" |[[File:Rose Stage 4.png|center|60x60px]]
+| scope="col" |[[File:Rose Stage 5.png|center|60x60px]]
+|-
+|'''Red Star Hibiscus'''
+| scope="col" |[[File:Decorations Default Vase.png|center|60x60px]]
+| scope="col" |[[File:Hibiscus Stage 1.png|center|60x60px]]
+| scope="col" |[[File:Hibiscus Stage 2.png|center|60x60px]]
+| scope="col" |[[File:Hibiscus Stage 3.png|center|60x60px]]
+| scope="col" |[[File:Hibiscus Stage 4.png|center|60x60px]]
+| scope="col" |[[File:Hibiscus Stage 5.png|center|60x60px]]
+|-
+|'''Moonflower'''
+| scope="col" |[[File:Decorations Default Vase.png|center|60x60px]]
+| scope="col" |[[File:Moon Flower Stage 1.png|center|60x60px]]
+| scope="col" |[[File:Moon Flower Stage 2.png|center|60x60px]]
+| scope="col" |[[File:Moon Flower Stage 3.png|center|60x60px]]
+| scope="col" |[[File:Moon Flower Stage 4.png|center|60x60px]]
+| scope="col" |[[File:Moon Flower Stage 5.png|center|60x60px]]
+|-
+|'''Orange Tulip'''
+| scope="col" |[[File:Decorations Default Vase.png|center|60x60px]]
+| scope="col" |[[File:Tulip Stage 1.png|center|60x60px]]
+| scope="col" |[[File:Tulip Orange Stage 2.png|center|60x60px]]
+| scope="col" |[[File:Tulip Orange Stage 3.png|center|60x60px]]
+| scope="col" |[[File:Tulip Orange Stage 4.png|center|60x60px]]
+| scope="col" |[[File:Tulip Orange Stage 5.png|center|60x60px]]
+|-
+|'''Pink Tulip'''
+| scope="col" |[[File:Decorations Default Vase.png|center|60x60px]]
+| scope="col" |[[File:Tulip Stage 1.png|center|60x60px]]
+| scope="col" |[[File:Tulip Pink Stage 2.png|center|60x60px]]
+| scope="col" |[[File:Tulip Pink Stage 3.png|center|60x60px]]
+| scope="col" |[[File:Tulip Pink Stage 4.png|center|60x60px]]
+| scope="col" |[[File:Tulip Pink Stage 5.png|center|60x60px]]
+|-
+|'''Purple Tulip'''
+| scope="col" |[[File:Decorations Default Vase.png|center|60x60px]]
+| scope="col" |[[File:Tulip Stage 1.png|center|60x60px]]
+| scope="col" |[[File:Tulip Purple Stage 2.png|center|60x60px]]
+| scope="col" |[[File:Tulip Purple Stage 3.png|center|60x60px]]
+| scope="col" |[[File:Tulip Purple Stage 4.png|center|60x60px]]
+| scope="col" |[[File:Tulip Purple Stage 5.png|center|60x60px]]
+|-
+|'''Yellow''' 
+'''Tulip'''
+| scope="col" |[[File:Decorations Default Vase.png|center|60x60px]]
+| scope="col" |[[File:Tulip Stage 1.png|center|60x60px]]
+| scope="col" |[[File:Tulip Yellow Stage 2.png|center|60x60px]]
+| scope="col" |[[File:Tulip Yellow Stage 3.png|center|60x60px]]
+| scope="col" |[[File:Tulip Yellow Stage 4.png|center|60x60px]]
+| scope="col" |[[File:Tulip Yellow Stage 5.png|center|60x60px]]
+|}
+
+== Related Decorations ==
+This decor can only be bought after the Default Vase has been unlocked and purchased.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations_Default_Vase.png|center|60x60px|Default Vase]]
+|Default Vase
+|[[Chapter 2]]
+|{{$|500}}
+|-
+|[[File:Decorations_Gold_Vase.png|center|60x60px|Gold Vase]]
+|Gold Vase
+|Gold Decoration Drop
+|{{$|50|PG}}
+|-
+|[[File:Decorations_Cupid's_Vase.png|center|68x68px|Cupid's Vase]]
+|Cupid's Vase
+|Valentine's Day
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Swan_Lovers_Vase.png|center|60x60px|Swan Lovers Vase]]
+|Swan Lovers Vase
+|Valentine's Day
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Stardrop_Vase.png|center|60x60px|Stardrop Vase]]
+|Stardrop Vase
+|Women's Day
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Protect_Wildlife_Vase.png|center|62x62px|Protect Wildlife Vase]]
+|Protect Wildlife Vase
+|Earth Day
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Valentina's_Vase.png|center|60x60px|Valentina's Vase]]
+|Valentina's Vase
+|Mother's Day
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Nurturing_Nest_Vase.png|center|60x60px|Nurturing Nest Vase]]
+|Nurturing Nest Vase
+|Mother's Day
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Tulip_Vase.png|center|60x60px|Tulip Vase]]
+|Tulip Vase
+|Mother's Day
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Tulip_Pitcher_Vase.png|center|60x60px|Tulip Pitcher Vase]]
+|Tulip PItcher Vase
+|Mother's Day
+|Free
+|-
+|[[File:Decorations_Island_Vase.png|center|60x60px|Island Vase]]
+|Island Vase
+|Summer
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Kitty_Vase.png|center|60x60px|Kitty Vase]]
+|Kitty Vase
+|Pet Spectacular
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Lunar_Vase.png|center|60x60px|Lunar Vase]]
+|Lunar Vase
+|Halloween
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Floral_Vase.png|center|60x60px|Floral Vase]]
+|Floral Vase
+|Autumn
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Snowman_Vase.png|center|64x64px|Snowman Vase]]
+|Snowman Vase
+|Christmas
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Dazzling_Doughnut_Vase.png|center|60x60px|Dazzling Doughnut Vase]]
+|Dazzling Doughnut Vase
+|Christmas
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Apple_Vase.png|center|60x60px|Apple Vase]]
+|Apple Vase
+|Pizza Pass 4
+|{{$|130|PPT4}}
+|-
+|[[File:Decorations_Striped_Sea_Vase.png|center|60x60px|Striped Sea Vase]]
+|Striped Sea Vase
+|Pizza Pass 5
+|{{$|125|PPT5}}
+|-
+|[[File:Decorations_Bedtime_Story_Vase.png|center|72x72px|Bedtime Story Vase]]
+|Bedtime Story Vase
+|Mother's Day
+|Free
+|}
+
+
+[[Category:Upgrades]]

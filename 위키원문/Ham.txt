@@ -1,0 +1,71 @@
+TITLE: Ham
+TS: 2026-05-31T16:20:53Z
+{{Needs image}}
+{{Ingredient
+| title = Ham
+| image = <gallery>
+Ingredients Ham.png|Single
+Ingredients Skins Love Letter Ham.png|Skin 1
+Ingredients Skins Rose Ham.png|Skin 2
+Ingredients Skins Planet Ham.png|Skin 3
+Ingredients Skins Deck of Ham.png|Skin 4
+Ingredients Ham-Box.png|Box
+Recipe Ham.png|Recipe
+</gallery>
+| name = Ham
+| other_names = Meat squares
+| type = Meat
+| unlocked = [[Chapter 2]]
+| cost_to_unlock = {{$|125}}
+| value = {{$|2.80}}/pizza
+| cost = {{$|2.52}}/pizza
+| previous = [[Anchovy]]
+| next = [[Basil]]
+}}
+'''Ham''' is a [[:Category:Meats|Meat]] [[Ingredients|ingredient]] unlocked in [[Chapter 2]].
+
+== Acquisition ==
+Ham becomes available for {{$|125}} in the '''Toppings''' section of the shop on Night 28, one day after meeting the [[Stewards of Sacred Ingredients]].
+
+== Pricing ==
+* Costs {{$|2.52}} per pizza ({{$|0.14}} a piece).
+* Sells for {{$|2.80}} per pizza.
+
+== Upgrade ==
+The '''Ham Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Love Letter Ham.png|80x60px|center|Love Letter Ham]] || Love Letter Ham || [[Valentine's Day Event (2024)]] - '''Devoted Topping Skins''' || [[Olive]], [[Onion]]
+|-
+| [[File:Ingredients Skins Rose Ham.png|80x60px|center|Rose Ham]]||Rose Ham ||Rare Item Drop - '''Enchanting Topping Skins'''
+|[[Artichoke]], [[Jalapeno]]
+|-
+|[[File:Ingredients Skins Planet Ham.png|80x60px|center|Planet Ham]]
+|Planet Ham
+|Black Friday Sale - '''Jurassic Topping Skins'''
+|[[Basil]], [[Sliced Tomato]]
+|-
+|[[File:Ingredients Skins Deck of Ham.png|80x60px|center|Deck of Ham]]
+|Deck of Ham
+|[[Little Ovenists Event (2026)]] - '''Curioser Topping Skins'''
+|[[Anchovy]], [[Garlic]]
+|}
+
+== Related events ==
+* [[Pork Festival]]
+* [[Hawaiian Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+{{Navbox ingredients}}
+
+[[Category:Meats]]
+[[Category:Chapter 2 ingredients]]
+[[fr:Jambon]]
+[[id:Ham]]

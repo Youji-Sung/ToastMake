@@ -1,0 +1,36 @@
+TITLE: Luna
+TS: 2026-02-25T01:04:23Z
+{{Stub}}
+{{Character
+| image = Character Profile Luna.png
+| title = Luna
+| species = Human
+| birthday =
+| gender = Female
+| affiliation = 
+| relationships = * [[Simone]] (best friend)
+| occupation = 
+| appearances = *Women's  Day Mini Event ([[Women's Day Mini Event (2025)|2025]], [[Women's Day Mini Event (2026)|2026]])
+}}
+{{Quote|Hello, hello! I come in peace, Ovenist. But I am hungry...}}
+'''Luna''' is a [[:Category:Characters|character]] who appeared in the [[Women's Day Mini Event (2025)|2025 Women's Day Mini Event]]. She is [[Simone]]'s best friend and aspires to be an astronaut like her hero, [[Christina Starfield]].
+
+==Appearance==
+Luna has a round face and brown skin tone. She has round eyes, a small wide nose, and platinum blond hair styled in a fringed bob. She wears a blue bomber jacket with a logo based on NASA on the front and a space rocket logo on the arm. Underneath her jacket, she has on an orange top and dark khaki pants. A pair of dark safety goggles sit atop her head, and she has a black backpack with a telescope sticking out of it slung over her right shoulder and rolled up papers in her left hand.
+
+==Personality==
+
+==Plot==
+
+=== Women's Day Mini Event (2025-2026) ===
+Luna visits your pizzeria with her best friend [[Simone]]. After ordering a pizza, they go to the Garlich Observatory for a star-gazing sleepover.
+
+After the next day's Pizza News Network broadcast, Luna visits and tells you her aspirations to be an astronaut and to go on as many trips as Christina Starfield, an astronaut she looks up to. She leaves to go see E.T. The Extra Topping with Simone after her Coding The Future meeting. 
+
+Rumors spread that the Pizzaiolo II Crew are looking for a place to have their first Earth pie which gives Luna an idea to post photos of your space-themed pizzas on Pizzagram in hopes it will catch Starfield's attention. After the third attempt, Starfield visits your pizzeria and tells space stories to Luna over pizza. She is encouraged by Starfield to apply to the Cosmic Crust Space Program to start her astronaut journey.
+
+==Trivia==
+* Luna's name is of Latin origin and means "moon".
+
+[[Category:Event characters]]
+[[Category:Regular characters]]

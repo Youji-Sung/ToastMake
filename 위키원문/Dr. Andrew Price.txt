@@ -1,0 +1,206 @@
+TITLE: Dr. Andrew Price
+TS: 2026-06-26T20:52:38Z
+{{Stub}}
+{{Character
+| image = Character Profile Price.png
+| title = Andrew Price
+| species = Human
+| gender = Male
+| relationships = 
+| affiliation = 
+| occupation = Salesperson
+| appearances = *  [[Chapter 3]]
+* [[Chapter 4]]
+* [[Pizza City Festival (2026)]]
+* [[w:c:Good-Coffee-Great Coffee|Good Coffee, Great Coffee]]
+| nicknames = Andy
+| birthday = November 10{{Ref|Artbook|53}}
+| height = 176&nbsp;cm{{Ref|Artbook|53}}
+}}
+{{Quote|When your business is in a jam, Dr. Price is your man!}}
+'''Dr. Andrew Price'''{{Ref|Artbook|53}} is a [[:Category:Supporting characters|supporting character]] who appears in [[Chapter 4]]. He is a [[Pizza News Network]] sponsor and salesperson who makes several appearances throughout the chapter in the news and the pizzeria.
+
+== Appearance ==
+Price has a medium skin tone and dark, medium-length hair. He has thick eyebrows and stubble along his jawline. He wears a white t-shirt underneath a deep blue, button-up shirt with pockets near the hem and white buttons.
+
+== Personality ==
+
+== Plot ==
+Throughout Chapter 4, Price will advertise various products during a segment called the "Dr. Price Specials" on the local news.
+
+The first few times he visits the pizzeria, he offers you free advertising for your newest toppings to boost sales. He will also visit to offer another ad for the new pizza option, the House Special.
+
+After a heated conversation with [[Angelica Béchamel]], Price will admit he overheard and wants to help. He advises you that to get more business you need more advertising and offers to come in every day to the shop with his best ads for you to choose from.
+
+During his final visit, he confesses he is not an amazing and upstanding television salesman and that almost everything he sells is a sham. He only wanted to make some money off his gadgets in the beginning but decided to take the ads seriously to keep the pizzeria from closing when they started to bring in more customers. Before he leaves, he mentions he might pursue advertisement since he did so well at it, allowing you to respond positively or be skeptical about his new idea.
+
+=== Good Coffee, Great Coffee ===
+Price makes a small appearance during the [[w:c:Good-Coffee-Great Coffee: Mint Cooldown (2026)|Mint Cooldown]] event where he makes an appearance having invented a new toothpaste called MintyPeak. He recruits a bard named [[w:c:Good-Coffee-Great Coffee:Cosmo|Cosmo]] to make a jingle for his commercials. 
+
+== Services ==
+=== Gadgets ===
+During Chapter 4, you can buy Dr. Price's gadgets in the store. You will no longer be able to buy them after completing the chapter.
+{| class="article-table"
+! Image
+! Item
+! Description
+! Cost
+|-
+| [[File:Gadget Bugs Spray.png|80px|Bugs Spray]]
+| Bugs Spray
+| A spray a day, keeps the bugs away!
+| {{$|5}}
+|-
+| [[File:Gadget Cleaning Machine.png|80px|Cleaning Machine]]
+| Cleaning Machine
+| Make your MyPad germ free!
+| {{$|5}}
+|-
+| [[File:Gadget Lock.png|80px|Lock]]
+| Lock
+| Vintage security to deter the modern thief.
+| {{$|5}}
+|-
+| [[File:Gadget Mountain Rain.png|80px|Mountain Rain]]
+| Mountain Rain
+| Miracle water for your plants!
+| {{$|5}}
+|-
+| [[File:Gadget Oven Glue.png|80px|Oven Glue]]
+| Oven Glue
+| Stick it. Fix it.
+| {{$|5}}
+|}
+
+=== Promotional ads ===
+On certain in-game days in Chapter 4, Dr. Price will come by and offer you ads to choose from. The ads will make customers order more pizzas with the advertised products. During Price Hikes, which increase the cost of using ingredients, it is recommended to choose an ad that insures you will not be negatively affected by the price gouging.
+{| class="article-table sortable"
+! class="unsortable" | Image
+! Name
+! class="unsortable" | Description
+! Price
+|-
+|
+| Smells Good (1)
+| +75% garlic orders for 1 day
+| Free
+|-
+|
+| Smells Good (2)
+| +200% garlic orders for 1 day
+| Free
+|-
+|
+| Smells Good (3)
+| +400% garlic orders for 2 days
+| Free
+|-
+|
+| More Tomatoes (1)
+| +75% tomato orders for 1 day
+| {{$|5}}
+|-
+|
+| More Tomatoes (2)
+| +200% tomato orders for 1 day
+| {{$|10}}
+|-
+|
+| More Tomatoes (3)
+| +400% tomato orders for 2 days
+| {{$|25}}
+|-
+|[[File:GPGP poster hot1.png|left|frameless|115x115px]]
+| Hot! Hot! Hot! (1)
+| +75% jalapeno orders for 1 day
+| {{$|5}}
+|-
+|[[File:GPGP poster hot2.png|left|frameless|115x115px]]
+| Hot! Hot! Hot! (2)
+| +200% jalapeno orders for 1 day
+| {{$|10}}
+|-
+|[[File:GPGP poster hot3.png|left|frameless|115x115px]]
+| Hot! Hot! Hot! (3)
+| +400% jalapeno orders for 2 days
+| {{$|25}}
+|-
+|
+| Here Only! (1)
+| +75% house special orders for 1 day
+| {{$|5}}
+|-
+|
+| Here Only! (2)
+| +200% house special orders for 1 day
+| {{$|10}}
+|-
+|
+| Here Only! (3)
+| +400% house special orders for 2 days
+| {{$|25}}
+|-
+|[[File:GPGP poster sausnpep.jpg|left|frameless|116x116px]]
+| Saus-N-Pep (4)
+| Only get pepperoni and sausage orders today
+| {{$|20}}
+|-
+|[[File:GPGP poster meatlover.jpg|left|frameless|116x116px]]
+| Meat Lover (4)
+| Only get meat orders today
+| {{$|20}}
+|-
+|[[File:GPGP poster goveggie.jpg|left|frameless|116x116px]]
+| Go Veggie (4)
+| Only get veggie orders today
+| {{$|20}}
+|-
+|[[File:GPGP poster meatlesslover.jpg|left|frameless|115x115px]]
+| Meatless Lover (4)
+| Only get non-meat orders today
+| {{$|20}}
+|-
+|[[File:GPGP poster catchoftheday.jpg|left|frameless|115x115px]]
+| Catch of the Day (4)
+| Only get seafood orders today
+| {{$|20}}
+|-
+|[[File:GPGP Poster Sweet Treat 4 Star.png|frameless|116x116px]]
+| Sweet Treat (4)
+| Only get fruit orders today
+| {{$|20}}
+|-
+|[[File:GPGP poster crimsonflavor.jpg|left|frameless|115x115px]]
+| Crimson Flavor (4)
+| Only get red topping orders today
+| {{$|20}}
+|-
+|[[File:GPGP poster sageadvice.jpg|left|frameless|115x115px]]
+| Sage Advice (4)
+| Only get green topping orders today
+| {{$|20}}
+|-
+|[[File:GPGP Poster Here Only 4 Star.png|left|frameless|115x115px]]
+| Here Only! (4)
+| Only get house special orders today
+| {{$|20}}
+|-
+|[[File:GPGP Poster Fresh Produce 4 Star.png|left|frameless|115x115px]]
+| Fresh Produce (4)
+| Only get garden topping orders today
+| {{$|20}}
+|}
+
+== Gallery ==
+<gallery spacing="small">
+Character Price on PNN.jpg|First appearance on [[Pizza News Network|PNN]]
+Character Price first meeting.jpg|Dr. Price meets you for the first time in [[Chapter 4]]
+Character Price introduction.jpg|Dr. Price introduces himself
+Character Price surprised.jpg|Dr. Price shows surprise the [[Garlic]] ad worked
+Character Price about ads.jpg|Dr. Price offers to help you
+Character Price on TV deco.png|Dr. Price's show on the TV decoration 
+</gallery>
+
+[[Category:Supporting characters]]
+[[Category:Chapter 4 characters]]
+[[pt-br: Dr. Preço]]

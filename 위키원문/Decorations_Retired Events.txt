@@ -1,0 +1,3639 @@
+TITLE: Decorations/Retired Events
+TS: 2026-11-28T08:05:07Z
+{{DISPLAYTITLE:Retired event decorations}}
+{{CustomTabs
+|tab1 = Main
+|tab2 = Events
+|tab3 = Retired Events
+}}
+Decorations listed here either did not return the following year or were officially '''retired'''. Decorations acquired during these events will permanently stay in your inventory.
+
+At random times, [[w:c:good-coffee-great-coffee:Esperanza|Esperanza]] will appear and a very limited number of retired decorations will be available for purchase under the tab called Cosmic Selections. 
+
+== Giveaway & Contest Rewards ==
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_1000 Thanks Box.png|center|80x60px|1000 Thanks Box]]
+|1000 Thanks Box
+|From a May 2022 giveaway for reaching 2000 Discord members. First place reward. Limited to 2. 
+|Interior
+|
+|-
+|[[File:Decorations_Rich Alicante Box.png|center|80x60px|Rich Alicante Box]]
+|Rich Alicante Box
+|From a November 2022 giveaway for reaching 3000 Discord members. First place reward. Limited to 1. 
+|Interior
+|
+|-
+|[[File:Decorations 10k Ovenists Box.png|center|80x60px|10K Ovenists Box]]
+|10K Ovenists Box
+|From a giveaway for reaching 10k reddit members.
+|Interior
+|
+|-
+|[[File:Decorations_Buddy_Plush.png|center|80x60px|Buddy Plush]]
+|Buddy Plush
+|Reward for completing a merchandise survey (available January 3–February 3, 2024)<ref name="buddy-plush24">[https://twitter.com/goodpizzagame/status/1742701428265861580 Buddy Plush merchandise survey promo (Twitter)]</ref>
+|Interior
+|
+|}
+
+
+== [[:Category:Lunar New Year|Lunar New Year]] ==
+These decorations were available in the Lunar New Year item drop. They were available February 10–18, 2021 <ref name="lunar2021">[https://twitter.com/goodpizzagame/status/1357455875661733888?s=20 Lunar New Year 2021 promotion (Twitter)]</ref> and January 31-February 13, 2022.<ref name="lunar2022">[https://twitter.com/goodpizzagame/status/1481408008282206209?s=20 Lunar New Year 2022 promotion (Twitter)]</ref>
+
+Chinese zodiac gold statues are still available during the recurring gold event as in-app purchases.
+===Lunar New Year (2019)===
+
+These decorations were first available end of January 2019.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Kite.png|center|80x60px|Kite]]
+|Kite
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations_Peach_Blossom.png|center|80x60px|Peach Blossom]]
+|Peach Blossom
+|
+|Interior
+|{{$|288}}
+|-
+|[[File:Decorations_Window_Lanterns.png|center|80x60px|Window Lanterns]]
+|Window Lanterns
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations_Fortune_Bags.png|center|80x60px|Fortune Bags]]
+|Fortune Bags
+|
+|Interior
+|{{$|68}}
+|-
+|[[File:Decorations_Pink_and_Blue.png|center|80x60px|Pink and Blue]]
+|Pink and Blue
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Moon.png|center|80x60px|Moon]]
+|Moon
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations_Rice_Holder.png|center|80x60px|Rice Holder]]
+|Rice Holder
+|
+|Interior
+|{{$|80}}
+|-
+|[[File:Decorations_Gold_Tree.png|center|80x60px|Gold Tree]]
+|Gold Tree
+|
+|Interior
+|{{$|288}}
+|-
+|[[File:Decorations_Hanging_Lanterns.png|center|80x60px|Hanging Lanterns]]
+|Hanging Lanterns
+|
+|Interior
+|{{$|80}}
+|-
+|[[File:Decorations_Window_Red_Lanterns.png|center|80x60px|Window Red Lanterns]]
+|Red Window Lanterns
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations_Table_Ingots.png|center|80x60px|Table Ingots]]
+|Table Ingots
+|
+|Interior
+|{{$|68}}
+|-
+|[[File:Decorations_Door_Fire_Crackers.png|center|80x60px|Door Fire Crackers]]
+|Door Fire Crackers
+|
+|Interior
+|{{$|80}}
+|-
+|[[File:Decorations_Window_Paper_Cut.png|center|80x60px|Window Paper Cut]]
+|Window Paper-cut
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations_Fortune_Knot.png|center|80x60px|Fortune Knot]]
+|Fortune Knot
+|
+|Interior
+|{{$|80}}
+|}
+===[[Lunar New Year Event (2022)|Lunar New Year (2022)]]===
+
+These decorations were first available from January 31-February 13, 2022.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Lunar_Red_Wall.png|center|80x60px|Lunar Red Wall]]
+|Lunar Red Wall
+|
+|Interior
+|{{$|288}}
+|-
+|[[File:Decorations_Good_Fortune_Box.png|center|80x60px|Good Fortune Box]]
+|Good Fortune Box
+|
+|Interior
+|{{$|88}}
+|-
+|[[File:Decorations_Lucky_Charm_Bamboo.png|center|80x60px|Lucky Charm Bamboo]]
+|Lucky Charm Bamboo
+|
+|Interior
+|{{$|8|PG}}
+|-
+|[[File:Decorations_Porcelain_Pot.png|center|80x60px|Porcelain Pot]]
+|Porcelain Pot
+|
+|Interior
+|{{$|18|PG}}
+|-
+|[[File:Decorations_Prosperous_Wall_Fan.png|center|80x60px|Prosperous Wall Fan]]
+|Prosperous Wall Fan
+|
+|Interior
+|{{$|188}}
+|-
+|[[File:Decorations_Lunar_Table_Set.png|center|80x60px|Lunar Table Set]]
+|Lunar Table Set
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations_Blue_Red_Flag_Lamp.png|center|80x60px|Blue Red Flag Lamp]]
+|Blue Red Flag Lamp
+|Given by [[Kimmy Slice]]
+|Interior
+|Free
+|-
+|[[File:Decorations_Lucky_Window_Sticker.png|center|80x60px|Lucky Window Sticker]]
+|Spring Window Sticker
+|
+* Spend {{$|1200}}  during the [[Lunar New Year Event (2022)#Lunar Event|Lunar Event]]
+
+* Original name was Lucky Window Sticker
+|Interior
+|Free
+|-
+|[[File:Decorations_Edging_Traditional_Lamps.png|center|80x60px|Edging Traditional Lamps]]
+|Edging Traditional Lamps
+|Unlock the [[Garden]]
+|Garden
+|{{$|68}}
+|-
+|[[File:Decorations_Stone_Brick_Pathway.png|center|80x60px|Stone Brick Pathway]]
+|Stone Brick Pathway
+|Unlock the [[Garden]]
+|Garden
+|{{$|188}}
+|-
+|[[File:Decorations_Plum_Trees.png|center|80x60px|Plum Trees]]
+|Plum Trees
+|Unlock the [[Garden]]
+|Garden
+|{{$|288}}
+|-
+|[[File:Decorations_Ancient_Fence.png|center|80x60px|Ancient Fence]]
+|Ancient Fence
+|Unlock the [[Garden]]
+|Garden
+|{{$|368}}
+|}
+
+== Valentine's Day ==
+
+=== Valentine I  (2018) ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Choose_Poster.png|center|80x60px|Choose Poster]]
+|Choose Poster
+|This item was removed permanently from the game with version 5.28.
+|Interior
+|{{$|25}}
+|}
+=== Valentine II  (2020) ===
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Vinyl_Record.png|center|80x60px|Vinyl Record]]
+|Vinyl Record
+|Item is no longer obtainable.
+|Interior
+|Free
+|}
+
+== [[:Category:Carnival|Carnival]] ==
+These decorations were available in the Carnival item drop. They were available February 15–21, 2023,<ref name="carnival2023">[https://twitter.com/goodpizzagame/status/1625602226076123136 Carnival 2023 promotion (Twitter)]</ref> February 13–19, 2024,<ref name="carnival2024">[https://twitter.com/goodpizzagame/status/1757119382830952881 Carnival 2024 promotion (Twitter)]</ref> February 25-March 10, 2025,<ref name="carnival2025">[https://x.com/goodpizzagame/status/1893330667976503612 Carnival 2025 promotion (Twitter)]</ref> and February 18-March 17, 2026.<ref name=":5">[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1r39v74/last_chance_carnival_decorations_are_coming_back/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Carnival 2026 promotion (Reddit)]</ref>
+
+This event has been retired indefinitely. Decorations can show up randomly in the Cosmic Selection.
+
+===Carnival (2023)===
+Decorations can be viewed in their respective locations under the ''Carnival'' tab. First available from February 15–21, 2023.
+<table-progress-tracking table-id="car1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Carnival_Confetti.png|center|80x60px|Carnival Confetti]]
+|Carnival Confetti
+|
+|Interior
+|{{$|165}}
+|-
+|[[File:Decorations_Festival_Mural_Wall.png|center|80x60px|Festival Mural Wall]]
+|Festival Mural Wall
+|
+|Interior
+|{{$|160}}
+|-
+|[[File:Decorations_Table_Colorful_Feathers.png|center|80x60px|Table Colorful Feathers]]
+|Table Colorful Feathers
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Carnival_Stand_Register.png|center|80x60px|Carnival Stand Register]]
+|Carnival Stand Register
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Rio_Extravagant_Case.png|center|80x60px|Rio Extravagant Case]]
+|Rio Extravagant Case
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Drum_Table_Set.png|center|80x60px|Drum Table Set]]
+|Drum Table Set
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Carnival_Balloon_Floats.png|center|80x60px|Carnival Balloon Floats]]
+|Carnival Balloon Floats
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Carnival_Party_Frame.png|center|80x60px|Carnival Party Frame]]
+|Carnival Party Frame
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations_Cupcake_Carousel.png|center|80x60px|Cupcake Carousel]]
+|Cupcake Carousel
+|
+* In-app purchase
+* Animated
+|Interior
+|US$0.99
+|-
+|[[File:Decorations_Samba_Solo_Stage.png|center|80x60px|Samba Solo Stage]]
+|Samba Solo Stage
+|
+* In-app purchase
+
+* Musical
+|Interior
+|US$1.99
+|}
+</table-progress-tracking>
+
+Samba Solo Stage<ref name="Music" group="note" />
+
+===Carnival (2024)===
+Decorations can be viewed in their respective locations under the ''Carnival'' tab. First available from February 13–19, 2024
+<table-progress-tracking table-id="car2" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Carnival_Peacock_Mascot.png|center|80x60px|Peacock Mascot]]
+|Peacock Mascot
+|
+* In-app purchase
+
+* Unlock mascot [[Upgrades|upgrade]]
+* Animated
+|Interior
+|US$2.99
+|-
+|[[File:Decorations_Confetti_Cannon.png|center|80x60px|Confetti Cannon]]
+|Confetti Cannon
+|
+* In-app purchase
+* Interactable
+|Interior
+|US$0.99
+|-
+|[[File:Decorations_Embellished_Umbrella.png|center|80x60px|Embellished Umbrella]]
+|Embellished Umbrella
+|Unlock the [[garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Spotlight_Stage.png|center|80x60px|Spotlight Stage]]
+|Spotlight Stage
+|Unlock the [[garden]]
+|Garden
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Edging_Carnival_Masks.png|center|80x60px|Edging Carnival Masks]]
+|Edging Carnival Masks
+|Unlock the [[garden]]
+|Garden
+|{{$|240}}
+|-
+|[[File:Decorations_Feathered_Path.png|center|80x60px|Feathered Path]]
+|Feathered Path
+|Unlock the [[garden]]
+|Garden
+|{{$|250}}
+|-
+|[[File:Decorations_Elephant_Ear_Bushes.png|center|80x60px|Elephant Ear Bushes]]
+|Elephant Ear Bushes
+|Unlock the [[garden]]
+|Garden
+|{{$|280}}
+|-
+|[[File:Decorations_Party_Palm_Trees.png|center|80x60px|Party Palm Trees]]
+|Party Palm Trees
+|Unlock the [[garden]]
+|Garden
+|{{$|360}}
+|-
+|[[File:Decorations_Festival_Floor.png|center|80x60px|Festival Floor]]
+|Festival Floor
+|Unlock the [[garden]]
+|Garden
+|{{$|400}}
+|-
+|[[File:Decorations_Carnival_Fence.png|center|80x60px|Carnival Fence]]
+|Carnival Fence
+|Unlock the [[garden]]
+|Garden
+|{{$|450}}
+|-
+|[[File:Decorations_Festival_Fireworks.png|center|80x60px|Festival Fireworks]]
+|Festival Fireworks
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+* Interactable
+|Garden
+|US$1.99
+|-
+|[[File:Decorations_Parrot_Parade_Float.png|center|80x60px|Parrot Parade Float]]
+|Parrot Parade Float
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+* Interactable
+|Garden
+|US$1.99
+|-
+|[[File:Decorations_Party_Parade_Set.png|center|80x60px|Party Parade Set]]
+|Party Parade Set
+|In-app purchase
+|Interior and Garden
+|US$5.99
+|}
+</table-progress-tracking>
+===[[Carnival Event (2025)|Carnival (2025)]]===
+
+Decorations can be viewed in their respective locations under the ''Carnival'' tab. First available from February 25-March 10, 2025.
+<table-progress-tracking table-id="car4" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Popcorn_Bucket.png|center|80x60px|Popcorn Bucket]]
+|Popcorn Bucket
+|
+|Interior
+|{{$|450}}
+|-
+|[[File:Decorations_Carnival_Shop_Frame.png|center|80x60px|Carnival Shop Frame]]
+|Carnival Shop Frame
+|
+|Exterior
+|{{$|4,500}}
+|}
+</table-progress-tracking>
+== [[:Category:St. Patrick's Day|St. Patrick's Day]] ==
+These decorations were available in the St. Patrick's Day [[Event]]. They were available March 15–19, 2021,<ref name="stpat2021">[https://twitter.com/goodpizzagame/status/1371610552842084352?s=20 St. Patrick's Day 2021 promotion (Twitter)]</ref> March 15–21, 2022,<ref name="stpat2022">[https://twitter.com/goodpizzagame/status/1503463377712025601 St. Patrick's Day 2022 release (Twitter)]</ref> March 15–21, 2023<ref name="stpat2023">[https://twitter.com/goodpizzagame/status/1634989380682268673 St. Patrick's Day 2023 release (Twitter)]</ref> March 13–19, 2024,<ref name="stpat2024">[https://x.com/goodpizzagame/status/1767568198742798508?s=20 St. Patrick's Day 2024 release (Twitter)]</ref> March 13–26, 2025,<ref name="stpat2025">[https://x.com/goodpizzagame/status/1899164122706551098 St. Patrick's Day 2025 release (Twitter)]</ref> and March 18-April 14, 2026.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1rvphlp/st_patricks_decors_begin_soon/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button St. Patrick's Day 2026 deco announcement (Reddit)]</ref>
+
+This event has been retired indefinitely. Decorations can show up randomly in the Cosmic Selection.
+
+===St. Patricks I (2021)===
+
+Decorations can be viewed in their respective locations under the ''St. Patricks I'' tab. First available from March 15–19, 2021.
+<table-progress-tracking table-id="pat1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Clover_Leaf.png|center|80x60px|Clover Leaf]]
+|Clover Leaf
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Table_Clover_Plant.png|center|80x60px|Table Clover Plant]]
+|Table Clover Plant
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Leprechaun_Hat_Pot.png|center|80x60px|Leprechaun Hat Pot]]
+|Leprechaun Hat Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Pot_O'_Gold_Neon.png|center|80x60px|Pot O' Gold Neon]]
+|Pot O' Gold Neon
+|
+|Interior
+|{{$|125}}
+|-
+|[[File:Decorations_Shamrock_Garland.png|center|80x60px|Shamrock Garland]]
+|Shamrock Garland
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Lucky_Clover_Box.png|center|80x60px|Lucky Clover Box]]
+|Lucky Clover Box
+|
+|Kitchen
+|{{$|150}}
+|-
+|[[File:Decorations_Shaking_Shamrocks_Set.png|center|80x60px|Shaking Shamrocks Set]]
+|Shaking Shamrocks Set
+|In-app purchase
+|Set
+|US$3.99
+|}
+</table-progress-tracking>
+===[[St. Patrick's Day Event (2022)|St. Patricks II (2022)]]===
+
+Decorations can be viewed in their respective locations under the ''St. Patricks II'' tab. First available from March 15–21, 2022.
+<table-progress-tracking table-id="pat2" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Green_Flower_Bottles.png|center|80x60px|Green Flower Bottles]]
+|Green Flower Bottles
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Clover_Flower_Baskets.png|center|80x60px|Clover Flower Baskets]]
+|Clover Flower Baskets
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Porcelain_Clover_Pot.png|center|80x60px|Porcelain Clover Pot]]
+|Porcelain Clover Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Clover_Patch_Case.png|center|80x60px|Clover Patch Case]]
+|Clover Patch Case
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Lucky_Horseshoe.png|center|80x60px|Lucky Horseshoe]]
+|Lucky Horseshoe
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Shamrock_Wall_Garland.png|center|80x60px|Shamrock Wall Garland]]
+|Shamrock Wall Garland
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Leprechaun_Hat_Stack.png|center|80x60px|Leprechaun Hat Stack]]
+|Leprechaun Hat Stack
+|
+|Interior
+|{{$|250}}
+|-
+|[[File:Decorations_Rustic_Clover_Tables.png|center|80x60px|Rustic Clover Tables]]
+|Rustic Clover Tables
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations_Green_Plaid_Tables.png|center|80x60px|Green Plaid Tables]]
+|Green Plaid Tables
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations_Paper_Ring_Chain.png|center|80x60px|Paper Ring Chain]]
+|Paper Ring Chain
+|
+|Interior
+|{{$|400}}
+|-
+|[[File:Decorations_Leprechaun_Pal.png|center|80x60px|Leprechaun Pal]]
+|Leprechaun Pal
+|In-app purchase
+|Interior
+|US$0.99
+|-
+|[[File:Decorations_Rustic_Green_Set.png|center|80x60px|Rustic Green Set]]
+|Rustic Green Set
+|In-app purchase
+|Set
+|US$7.99
+|}
+</table-progress-tracking>
+===[[St. Patrick's Day Event (2023)|St. Patricks III (2023)]]===
+
+Decorations can be viewed in their respective locations under the ''St. Patricks III'' tab. First available from March 15–21, 2023.
+<table-progress-tracking table-id="pat3" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Lucky_Little_Ensemble.png|center|80x60px|Lucky Little Ensemble]]
+|Lucky Little Ensemble
+|
+* In-app purchase
+* Musical
+|Interior
+|US$1.99
+|-
+|[[File:Decorations_Leprechaun_Box.png|center|80x60px|Leprechaun Box]]
+|Leprechaun Box
+|
+|Kitchen
+|{{$|280}}
+|-
+|[[File:Decorations_Edging_Lucky_Orbs.png|center|80x60px|Edging Lucky Orbs]]
+|Edging Lucky Orbs
+|Unlock the [[garden]]
+|Garden
+|{{$|160}}
+|-
+|[[File:Decorations_Lucky_Windmills.png|center|80x60px|Lucky Windmills]]
+|Lucky Windmills
+|Unlock the [[garden]]
+|Garden
+|{{$|35|PG}}
+|-
+|[[File:Decorations_Fluffy_Rainbow_Carpet.png|center|80x60px|Fluffy Rainbow Carpet]]
+|Fluffy Rainbow Carpet
+|Unlock the [[garden]]
+|Garden
+|{{$|180}}
+|-
+|[[File:Decorations_Clover_Green_Deck.png|center|80x60px|Clover Green Deck]]
+|Clover Green Deck
+|Unlock the [[garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations_Spring_Clover_Bushes.png|center|80x60px|Spring Clover Bushes]]
+|Spring Clover Bushes
+|Unlock the [[garden]]
+|Garden
+|{{$|240}}
+|-
+|[[File:Decorations_Four_Leaf_Pathway.png|center|80x60px|Four Leaf Pathway]]
+|Four Leaf Pathway
+|Unlock the [[garden]]
+|Garden
+|{{$|240}}
+|-
+|[[File:Decorations_Clover_Wood_Fence.png|center|80x60px|Clover Wood Fence]]
+|Clover Wood Fence
+|Unlock the [[garden]]
+|Garden
+|{{$|328}}
+|-
+|[[File:Decorations_Festive_Top_Hat.png|center|80x60px|Festive Top Hat]]
+|Festive Top Hat
+|Unlock the [[garden]]
+|Garden
+|{{$|350}}
+|-
+|[[File:Decorations_Bubbly_Leprechaun.png|center|80x60px|Bubbly Leprechaun]]
+|Bubbly Leprechaun
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+* Animated
+|Garden
+|US$0.99
+|-
+|[[File:Decorations_Pot_O_Leprechaun.png|center|80x60px|Pot O Leprechaun]]
+|Pot O' Leprechaun
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+* Animated
+|Garden
+|US$0.99
+|-
+|[[File:Decorations_Lively_Leprechaun_Buddies.png|center|80x60px|Lively Leprechaun Buddies]]
+|Lively Leprechaun Buddies
+|In-app purchase
+|Set
+|US$2.99
+|-
+|[[File:Decorations_Lucky_Clovers_Set.png|center|80x60px|Lucky Clovers Set]]
+|Lucky Clovers Set
+|In-app purchase
+|Set
+|US$4.99
+|-
+|[[File:Decorations_Leprechaun's_Topping_Skins.png|center|80x60px|Leprechaun's Topping Skins]]
+|Leprechaun's Topping Skins
+|In-app purchase
+|Toppings
+|US$3.99
+|}
+</table-progress-tracking>
+===[[St. Patrick's Day Event (2024)|St. Patricks IV (2024)]]===
+
+Decorations can be viewed in their respective locations under the ''St. Patricks IV'' tab. First available from March 13–19, 2024.
+<table-progress-tracking table-id="pat4" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Terracotta_Floor_Tile.png|center|80x60px|Terracotta Floor Tile]]
+|Terracotta Floor Tile
+|
+|Interior
+|{{$|220}}
+|-
+|[[File:Decorations_Pot_of_Tips.png|center|80x60px|Pot of Tips]]
+|Pot of Tips
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Lucky_Irish_Charms.png|center|80x60px|Lucky Irish Charms]]
+|Lucky Irish Charms
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Leprechaun_Neon.png|center|80x60px|Leprechaun Neon]]
+|Leprechaun Neon
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Leprechaun's_Balloons.png|center|80x60px|Leprechaun's Balloons]]
+|Leprechaun's Balloons
+|
+|Interior
+|{{$|280}}
+|-
+|[[File:Decorations_Rainbow_Backdrop.png|center|80x60px|Rainbow Backdrop]]
+|Rainbow Backdrop
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations_Green_Frame.png|center|80x60px|Green Frame]]
+|Green Frame
+|
+|Interior
+|{{$|777}}
+|-
+|[[File:Decorations_Balancing_Leprechaun.png|center|80x60px|Balancing Leprechaun]]
+|Balancing Leprechaun
+|
+* In-app purchase
+* Animated
+|Interior
+|US$1.99
+|-
+|[[File:Decorations_Good_Luck_Charm_Set.png|center|80x60px|Good Luck Charm Set]]
+|Good Luck Charm Set
+|In-app purchase
+|Set
+|US$5.99
+|}
+</table-progress-tracking>
+===[[St. Patrick's Day Event (2025)|St. Patricks V (2025)]]===
+
+Decorations can be viewed in their respective locations under the ''St. Patricks V'' tab. First available from March 13–26, 2025.
+<table-progress-tracking table-id="pat5" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Shamrock_MyPad.png|center|80x60px|Shamrock MyPad]]
+|Shamrock MyPad
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Good_Luck_Balloons.png|center|80x60px|Good Luck Balloons]]
+|Good Luck Balloons
+|Rare item
+|Interior
+|{{$|2,500}}
+|-
+|[[File:Decorations_Lucky_Clover_Mascot.png|center|80x60px|Lucky Clover Mascot]]
+|Lucky Clover Mascot
+|
+* In-app purchase
+
+* Unlock mascot [[Upgrades|upgrade]]
+* Animated
+|Interior
+|US$2.99
+|-
+|[[File:Decorations_Glittery_Four_Leaf_Pathway.png|center|80x60px|Glittery Four Leaf Pathway]]
+|Glittery Four Leaf Pathway
+|
+* Rare item
+
+* Unlock the [[garden]]
+|Garden
+|{{$|3,000}}
+|-
+|[[File:Decorations_Shamrock_Awning.png|center|80x60px|Shamrock Awning]]
+|Shamrock Awning
+|
+|Exterior
+|{{$|2,600}}
+|-
+|[[File:Decorations_Flourishing_Clovers.png|center|80x60px|Flourishing Clovers]]
+|Flourishing Clovers
+|
+* In-app purchase
+* Animated
+|Exterior
+|US$0.99
+|}
+</table-progress-tracking>
+
+== [[:Category:Easter|Bunny Basket]] ==
+These decorations were available in the Bunny Basket [[Events|event]]. It was available April 4–17, 2023,<ref name="easter2023">[https://twitter.com/goodpizzagame/status/1640524093224112129 Bunny Basket 2023 promotion (Twitter)]</ref> March 26-April 8, 2024,<ref name="easter2024">[https://twitter.com/goodpizzagame/status/1771191993990877440 Bunny Basket 2024 promotion (Twitter)]</ref> and April 24 - May 7, 2025,<ref>[https://x.com/goodpizzagame/status/1915059850234470791 Bunny Basket Decoration 2025 Announcement (X, formerly Twitter)]</ref> and April 15-May 12, 2026.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1slgee6/spring_and_bunny_is_back_from_415_512/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Bunny Basket 2026 deco announcement (Reddit)]</ref>
+
+This event has been retired indefinitely. Decorations can show up randomly in the Cosmic Selection.
+
+===[[Bunny Basket (2023)|Spring I (2023)]]===
+
+Decorations can be viewed in their respective locations under the ''Spring I'' tab. First available from April 4–17, 2023.
+<table-progress-tracking table-id="bun1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! class="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Grassy_Floor.png|center|80x60px|Grassy Floor]]
+|Grassy Floor
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Table_Egg_Baskets.png|center|80x60px|Table Egg Baskets]]
+|Table Egg Baskets
+|
+|Interior
+|{{$|6|PG}}
+|-
+|[[File:Decorations_Big_Bunny_Buddy.png|center|80x60px|Big Bunny Buddy]]
+|Big Bunny Buddy
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Happy_Table_Set.png|center|80x60px|Happy Table Set]]
+|Happy Table Set
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Carrot_Wall_Light.png|center|80x60px|Carrot Wall Light]]
+|Carrot Wall Light
+|
+|Interior
+|{{$|160}}
+|-
+|[[File:Decorations_Painted_Egg_Neon.png|center|80x60px|Painted Egg Neon]]
+|Painted Egg Neon
+|
+|Interior
+|{{$|160}}
+|-
+|[[File:Decorations_Bubble_Bushes.png|center|80x60px|Bubble Bushes]]
+|Bubble Bushes
+|
+|Interior
+|{{$|180}}
+|-
+|[[File:Decorations_Spring_Ceiling_Garland.png|center|80x60px|Spring Ceiling Garland]]
+|Spring Ceiling Garland
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations_Minty_Counter.png|center|80x60px|Minty Counter]]
+|Minty Counter
+|
+|Interior
+|{{$|500}}
+|-
+|[[File:Decorations_Hoppy_Roly-Poly.png|center|80x60px|Hoppy Roly-Poly]]
+|Hoppy Roly-Poly
+|
+* In-app purchase
+* Interactable
+|Interior
+|US$0.99
+|-
+|[[File:Decorations_Floppy_Case.png|center|80x60px|Floppy Case]]
+|Floppy Case
+|
+* In-app purchase
+* Animated
+|Interior
+|US$0.99
+|-
+|[[File:Decorations_Hatched_Bunny_Box.png|center|80x60px|Hatched Bunny Box]]
+|Hatched Bunny Box
+|
+|Kitchen
+|{{$|10|PG}}
+|-
+|[[File:Decorations_Floral_Bunny_Set.png|center|80x60px|Floral Bunny Set]]
+|Floral Bunny Set
+|In-app purchase
+|Set
+|US$5.99
+|}
+</table-progress-tracking>
+===[[Bunny Basket (2024)|Spring II (2024)]]===
+
+Decorations can be viewed in their respective locations under the ''Spring II'' tab. First available March 26-April 8, 2024.
+<table-progress-tracking table-id="bun2" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! class="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Bright_Floral_Wall.png|center|80x60px|Bright Floral Wall]]
+|Bright Floral Wall
+|
+|Interior
+|{{$|160}}
+|-
+|[[File:Decorations_Painted_Egg_Pot.png|center|80x60px|Painted Egg Pot]]
+|Painted Egg Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Bunny_Ears_Register.png|center|80x60px|Bunny Ears Register]]
+|Bunny Ears Register
+|
+|Interior
+|{{$|40|PG}}
+|-
+|[[File:Decorations_Carrot_Wreath.png|center|80x60px|Carrot Wreath]]
+|Carrot Wreath
+|
+|Interior
+|{{$|260}}
+|-
+|[[File:Decorations_Spring_Chandelier.png|center|80x60px|Spring Chandelier]]
+|Spring Chandelier
+|
+|Interior
+|{{$|380}}
+|-
+|[[File:Decorations_Bunny_Mascot.png|center|80x60px|Bunny Mascot]]
+|Bunny Mascot
+|
+* In-app purchase
+* Unlock mascot [[Upgrades|upgrade]]
+* Animated
+|Interior
+|US$2.99
+|-
+|[[File:Decorations_Spring_Tulip_Phonograph.png|center|80x60px|Spring Tulip Phonograph]]
+|Spring Tulip Phonograph
+|
+* In-app purchase
+* Musical
+|Interior
+|US$1.99
+|-
+|[[File:Decorations_Painted_Egg_Basket.png|center|80x60px|Painted Egg Basket]]
+|Painted Egg Basket
+|Unlock the [[garden]]
+|Garden
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Bunny_Treats.png|center|80x60px|Bunny Treats]]
+|Bunny Treats
+|Unlock the [[garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Light-Up_Eggs.png|center|80x60px|Light-Up Eggs]]
+|Light-Up Eggs
+|Unlock the [[garden]]
+|Garden
+|{{$|150}}
+|-
+|[[File:Decorations_Spring_Floor.png|center|80x60px|Spring Floor]]
+|Spring Floor
+|Unlock the [[garden]]
+|Garden
+|{{$|175}}
+|-
+|[[File:Decorations_Cuddle_Bunny_Rug.png|center|80x60px|Cuddle Bunny Rug]]
+|Cuddle Bunny Rug
+|Unlock the [[garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations_Floral_Path.png|center|80x60px|Floral Path]]
+|Floral Path
+|Unlock the [[garden]]
+|Garden
+|{{$|220}}
+|-
+|[[File:Decorations_Wisteria_Trees.png|center|80x60px|Wisteria Trees]]
+|Wisteria Trees
+|Unlock the [[garden]]
+|Garden
+|{{$|270}}
+|-
+|[[File:Decorations_Tulips.png|center|80x60px|Tulips]]
+|Tulips
+|Unlock the [[garden]]
+|Garden
+|{{$|350}}
+|-
+|[[File:Decorations_Bunny_Swing.png|center|80x60px|Bunny Swing]]
+|Bunny Swing
+|
+* In-app purchase
+* Unlock the [[garden]]
+* Interactable
+|Garden
+|US$0.99
+|-
+|[[File:Decorations_Butterfly_Fence.png|center|80x60px|Butterfly Fence]]
+|Butterfly Fence
+|
+* In-app purchase
+* Unlock the [[garden]]
+* Animated
+|Garden
+|US$0.99
+|-
+|[[File:Decorations_Springtime_Specials_Set.png|center|80x60px|Springtime Specials Set]]
+|Springtime Specials Set
+|In-app purchase
+|Set
+|US$5.99
+|-
+|[[File:Decorations_Spring_Hops_Set.png|center|80x60px|Spring Hops Set]]
+|Spring Hops Set
+|In-app purchase
+|Set
+|US$3.99
+|-
+|[[File:Decorations_Bright_Blossoms_Set.png|center|80x60px|Bright Blossoms Set]]
+|Bright Blossoms Set
+|In-app purchase
+|Set
+|US$5.99
+|}
+</table-progress-tracking>
+
+Spring Tulip Phonograph note<ref name="Music" group="note">Tapping this item will turn it on and change the background music. Tap it again to turn it off.</ref>
+
+== [[:Category:Earth Day|Earth Day]] ==
+These decorations were available in the Earth Day [[Events|Event]]. It was available April 21–25, 2021,<ref name="earth2021">[https://twitter.com/goodpizzagame/status/1382763350027689988?s=20 Earth Day 2021 promotion (Twitter)]</ref> April 20–26, 2022,<ref name="earth2022">[https://twitter.com/goodpizzagame/status/1514382407809478660 Earth Day 2022 promotion (Twitter)]</ref> April 20–26, 2023,<ref name="earth2023">[https://twitter.com/goodpizzagame/status/1646656931174682625 Earth Day 2023 promotion (Twitter)]</ref> April 17–23, 2024,<ref name="earth2024">[https://x.com/goodpizzagame/status/1777714922811453486 Earth Day 2024 promotion (Twitter)]</ref> April 17–30, 2025,<ref name="earth2025">[https://x.com/goodpizzagame/status/1912562048375873891 Earth Day 2025 promotion (Twitter)]</ref> and May 13-June 9, 2026.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1sswqmd/happy_earth_day_from_gpgp_and_one_more_surprise/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Earth Day 2026 promotion (Reddit)]</ref>
+
+This event has been retired indefinitely. Decorations can show up randomly in the Cosmic Selection.
+
+===Earth Day I (2021)===
+
+Decorations can be viewed in their respective locations under the ''Earth Day I'' tab. First available from April 21–25, 2021.
+<table-progress-tracking table-id="eday1" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Pancake_Plant.png|center|80x60px|Pancake Plant]]
+|Pancake Plant
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Honeycomb.png|center|80x60px|Honeycomb]]
+|Honeycomb
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Blooming_Hedgehog.png|center|80x60px|Blooming Hedgehog]]
+|Blooming Hedgehog
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Log_Tables.png|center|80x60px|Log Tables]]
+|Log Tables
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Fiddle_Tree_Right.png|center|80x60px|Fiddle Tree Right]]
+|Fiddle Tree Right
+|
+|Interior
+|{{$|225}}
+|-
+|[[File:Decorations_Fiddle_Tree_Left.png|center|80x60px|Fiddle Tree Left]]
+|Fiddle Tree Left
+|
+|Interior
+|{{$|240}}
+|-
+|[[File:Decorations_Ceiling_Vines.png|center|80x60px|Ceiling Vines]]
+|Ceiling Vines
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations_Dark_Wood_Frame.png|center|80x60px|Dark Wood Frame]]
+|Dark Wood Frame
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations_Pandan_Leaf_Box.png|center|80x60px|Pandan Leaf Box]]
+|Pandan Leaf Box
+|
+|Kitchen
+|{{$|120}}
+|-
+|[[File:Decorations_Forest_Friends_Set.png|center|80x60px|Forest Friends Set]]
+|Forest Friends Set
+|In-app purchase
+|Set
+|US$5.99
+|}
+</table-progress-tracking>
+===[[Earth Day Event (2022)|Earth Day II (2022)]]===
+
+Decorations can be viewed in their respective locations under the ''Earth Day II'' tab. First available from April 20–26, 2022.
+<table-progress-tracking table-id="eday2" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Sea_Blue_Carpet.png|center|80x60px|Sea Blue Carpet]]
+|Sea Blue Carpet
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Blue_Algae_Wall.png|center|80x60px|Blue Algae Wall]]
+|Blue Algae Wall
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Table_Seaweed_Plant.png|center|80x60px|Table Seaweed Plant]]
+|Table Seaweed Plant
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Octopus_Open.png|center|80x60px|Octopus Open]]
+|Octopus Open
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations_Fishy_Coral_Planter.png|center|80x60px|Fishy Coral Planter]]
+|Fishy Coral Planter
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Crabby_Case.png|center|80x60px|Crabby Case]]
+|Crabby Case
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Starfish_Clock.png|center|80x60px|Starfish Clock]]
+|Starfish Clock
+|
+|Interior
+|{{$|140}}
+|-
+|[[File:Decorations_Under_the_Sea_Sticker.png|center|80x60px|Under the Sea Sticker]]
+|Under the Sea Sticker
+|
+|Interior
+|{{$|160}}
+|-
+|[[File:Decorations_Baby_Blue_Counter.png|center|80x60px|Baby Blue Counter]]
+|Baby Blue Counter
+|
+|Interior
+|{{$|500}}
+|-
+|[[File:Decorations_Love_Earth_Box.png|center|80x60px|Love Earth Box]]
+|Love Earth Box
+|
+|Kitchen
+|{{$|150}}
+|-
+|[[File:Decorations_Sea_Rocks.png|center|80x60px|Sea Rocks]]
+|Sea Rocks
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Glitter_Whale_Statue.png|center|80x60px|Glitter Whale Statue]]
+|Glitter Whale Statue
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Orange_Coral_Reef.png|center|80x60px|Orange Coral Reef]]
+|Orange Coral Reef
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Edging_Conches.png|center|80x60px|Edging Conches]]
+|Edging Conches
+|Unlock the [[Garden]]
+|Garden
+|{{$|160}}
+|-
+|[[File:Decorations_Sea_Turtle_Rug.png|center|80x60px|Sea Turtle Rug]]
+|Sea Turtle Rug
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations_Starfish_Pathway.png|center|80x60px|Starfish Pathway]]
+|Starfish Pathway
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations_Deep_Dish_Sea_Set.png|center|80x60px|Deep Dish Sea Set]]
+|Deep Dish Sea Set
+|In-app purchase
+|Set
+|US$6.99
+|}
+</table-progress-tracking>
+===[[Earth Day Event (2023)|Earth Day III (2023)]]===
+
+Decorations can be viewed in their respective locations under the ''Earth Day III'' tab. First available from April 20–26, 2023.
+<table-progress-tracking table-id="eday3" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Snuggly_Rhino_Jar.png|center|80x60px|Snuggly Rhino Jar]]
+|Snuggly Rhino Jar
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Sleepy_Polar_Bear.png|center|80x60px|Sleepy Polar Bear]]
+|Sleepy Polar Bear
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Dodo_Bird_Poster.png|center|80x60px|Dodo Bird Poster]]
+|Dodo Bird Poster
+|
+|Interior
+|{{$|160}}
+|-
+|[[File:Decorations_Playful_Porpoises.png|center|80x60px|Playful Porpoises]]
+|Playful Porpoises
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations_Big_Globe_Mascot.png|center|80x60px|Big Globe Mascot]]
+|Big Globe Mascot
+|
+* In-app purchase
+
+* Unlock mascot [[Upgrades|upgrade]]
+* Animated
+|Interior
+|US$2.99
+|-
+|[[File:Decorations_Celebrated_Saola.png|center|80x60px|Celebrated Saola]]
+|Celebrated Saola
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Ferny_Bushes.png|center|80x60px|Ferny Bushes]]
+|Ferny Bushes
+|Unlock the [[Garden]]
+|Garden
+|{{$|30|PG}}
+|-
+|[[File:Decorations_Log_Edging.png|center|80x60px|Log Edging]]
+|Log Edging
+|Unlock the [[Garden]]
+|Garden
+|{{$|150}}
+|-
+|[[File:Decorations_Monarch_Butterfly_Rug.png|center|80x60px|Monarch Butterfly Rug]]
+|Monarch Butterfly Rug
+|Unlock the [[Garden]]
+|Garden
+|{{$|180}}
+|-
+|[[File:Decorations_Critter_Trail.png|center|80x60px|Critter Trail]]
+|Critter Trail
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations_Logscape_Deck.png|center|80x60px|Logscape Deck]]
+|Logscape Deck
+|Unlock the [[Garden]]
+|Garden
+|{{$|225}}
+|-
+|[[File:Decorations_Vine_Covered_Trees.png|center|80x60px|Vine Covered Trees]]
+|Vine Covered Trees
+|Unlock the [[Garden]]
+|Garden
+|{{$|240}}
+|-
+|[[File:Decorations_Feathered_Fence.png|center|80x60px|Feathered Fence]]
+|Feathered Fence
+|Unlock the [[Garden]]
+|Garden
+|{{$|260}}
+|-
+|[[File:Decorations_Rainbow_Forest_Elephant.png|center|80x60px|Rainbow Forest Elephant]]
+|Rainbow Forest Elephant
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+* Interactable
+|Garden
+|US$0.99
+|-
+|[[File:Decorations_Cuddly_Panda_Bear.png|center|80x60px|Cuddly Panda Bear]]
+|Cuddly Panda Bear
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+* Animated
+|Garden
+|US$0.99
+|-
+|[[File:Decorations_Peaceful_Planet_Set.png|center|80x60px|Peaceful Planet Set]]
+|Peaceful Planet Set
+|In-app purchase
+|Set
+|US$3.99
+|}
+</table-progress-tracking>
+===[[Earth Day Event (2024)|Earth Day IV (2024)]]===
+
+Decorations can be viewed in their respective locations under the ''Earth Day IV'' tab. First available from April 17–23, 2024.
+<table-progress-tracking table-id="eday4" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Reclaimed_Wood_Floor.png|center|80x60px|Reclaimed Wood Floor]]
+|Reclaimed Wood Floor
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations_Eco-Friendly_Wall.png|center|80x60px|Eco-Friendly Wall]]
+|Eco-Friendly Wall
+|
+|Interior
+|{{$|560}}
+|-
+|[[File:Decorations_Table_Bottle_Vases.png|center|80x60px|Table Bottle Vases]]
+|Table Bottle Vases
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations_Protect_Wildlife_Vase.png|center|80x60px|Protect Wildlife Vase]]
+|Protect Wildlife Vase
+|Unlock '''[[Vase]]''' [[Upgrades|upgrade]]
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations_Planet_Earth_Neon.png|center|80x60px|Planet Earth Neon]]
+|Planet Earth Neon
+|
+|Interior
+|{{$|160}}
+|-
+|[[File:Decorations_Oil_Barrel_Table_Set.png|center|80x60px|Oil Barrel Table Set]]
+|Oil Barrel Table Set
+|
+|Interior
+|{{$|240}}
+|-
+|[[File:Decorations_Recycled_Light_Bulbs.png|center|80x60px|Recycled Light Bulbs]]
+|Recycled Light Bulbs
+|
+|Interior
+|{{$|270}}
+|-
+|[[File:Decorations_Homemade_Cloth_Clock.png|center|80x60px|Homemade Cloth Clock]]
+|Homemade Cloth Clock
+|
+|Interior
+|{{$|275}}
+|-
+|[[File:Decorations_Globe_Lamp.png|center|80x60px|Globe Lamp]]
+|Globe Lamp
+|
+|Interior
+|{{$|325}}
+|-
+|[[File:Decorations_Sustainable_Plant_Holders.png|center|80x60px|Sustainable Plant Holders]]
+|Sustainable Plant Holders
+|
+|Interior
+|{{$|340}}
+|-
+|[[File:Decorations_Ocean_Blue_Frame.png|center|80x60px|Ocean Blue Frame]]
+|Ocean Blue Frame
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations_Sparkling_Porpoises.png|center|80x60px|Sparkling Porpoises]]
+|Sparkling Porpoises
+|Rare item
+|Interior
+|{{$|2,500}}
+|-
+|[[File:Decorations_Shiny_Fishy_Planter.png|center|80x60px|Shiny Fishy Planter]]
+|Shiny Fishy Planter
+|Rare item
+|Interior
+|{{$|3,000}}
+|-
+|[[File:Decorations_Chia_the_Sheep.png|center|80x60px|Chia the Sheep]]
+|Chia the Sheep
+|
+* In-app purchase
+* Interactable
+|Interior
+|US$0.99
+|-
+|[[File:Decorations_Earth_Care_Companion.png|center|80x60px|Earth Care Companion]]
+|Earth Care Companion
+|
+* In-app purchase
+* Interactable
+|Interior
+|US$3.99
+|-
+|[[File:Decorations_Earth_Buddy_Box.png|center|80x60px|Earth Buddy Box]]
+|Earth Buddy Box
+|
+|Kitchen
+|{{$|15|PG}}
+|}
+</table-progress-tracking>
+
+== [[Bonfyre Fest]] ==
+These decorations were available in the [[:Category:Summer|Summer]] [[event]]. It was available from August 20<ref name="summer2020">[https://twitter.com/goodpizzagame/status/1290429801426112514?s=20 Seeds and Sauces 2020 promotion (Twitter)]</ref>-September 22, 2020,<ref>[https://twitter.com/goodpizzagame/status/1305653175349698560?s=20 Seeds and Sauces 2020 end notice (Twitter)]</ref> June 25-July 8, 2021,<ref name="summer2021">[https://twitter.com/goodpizzagame/status/1406012418791141378?s=20 Summer Event 2021 promotion (Twitter)]</ref> and June 22-July 10, 2022.<ref name="summer2022">[https://twitter.com/goodpizzagame/status/1539306339532361731?cxt=HHwWhsCqhbq929wqAAAA Bonfyre Fest 2022 Promotion (Twitter)]</ref><ref>[https://twitter.com/goodpizzagame/status/1542665636538482688 Bonfyre Fest extension notice (Twitter)]</ref>
+
+=== [[Summer Event (2020)|Summer I (2020)]] ===
+Decorations can be viewed in their respective locations under the ''Summer I'' tab. Available August 2019 & from August 20-September 22, 2020.
+
+<table-progress-tracking table-id="Summer I" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Sand Floor.png|center|80x60px|Sand Floor]]
+|Sand Floor
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Half Green.png|center|80x60px|Half Green]]
+|Half Green
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Table Pineapples.png|center|80x60px|Table Pineapples]]
+|Table Pineapples
+|Released 2019
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations Pink Stripes Table.png|center|80x60px|Pink Stripes]]
+|Striped Cloth
+|Released 2019
+|Interior
+|{{$|80}}
+|-
+|[[File:Decorations Summer Open.png|center|80x60px|Summer Open]]
+|Summer Open
+|Released 2019
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations Llama Tip Jar.png|center|80x60px|Llama Tip Jar]]
+|Llama Tip Jar
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations Cactus Pot.png|center|80x60px|Cactus Pot]]
+|Cactus Pot
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations Split Leaf.png|center|80x60px|Split Leaf]]
+|Split Leaf
+|Released 2019
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Surfboard.png|center|80x60px|Surfboard]]
+|Surfboard
+|Released 2019
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Ceiling Fan.png|center|80x60px|Ceiling Fan]]
+|Ceiling Fan
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations Counter Fan.png|center|80x60px|Counter Fan]]
+|Counter Fan
+|
+* In-app purchase
+* Interactable
+* Released 2019
+|Interior
+|US$0.99
+|-
+|[[File:Decorations Summer Box.png|center|80x60px|Summer Box]]
+|Summer Box
+|
+|Kitchen
+|{{$|150}}
+|-
+|[[File:Decorations Surf and Sun Set.png|center|80x60px|Surf and Sun Set]]
+|Surf and Sun Set
+|In-app purchase
+|Set
+|US$7.99
+|}
+</table-progress-tracking>
+
+=== Summer II (2021) ===
+Decorations can be viewed in their respective locations under the ''Summer II'' tab Available from June 25-July 8, 2021.
+<table-progress-tracking table-id="summer II" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Rainbow Sticker.png|center|80x60px|Rainbow Sticker]]
+|Rainbow Sticker
+|Item does not show up in the Summer II Collection view but can be found in the Door Decor section.
+|Interior
+|{{$|80}}
+|-
+|[[File:Decorations Honeybee Clock.png|center|80x60px|Honeybee Clock]]
+|Honeybee Clock
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations Ladybug.png|center|80x60px|Ladybug]]
+|Ladybug
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Garden Gnome.png|center|80x60px|Garden Gnome]]
+|Garden Gnome
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Vintage Ceiling Lights.png|center|80x60px|Vintage Ceiling Lights]]
+|Vintage Ceiling Lights
+|
+|Interior
+|{{$|250}}
+|-
+|[[File:Decorations Honeybee Fan.png|center|80x60px|Honeybee Fan]]
+|Honeybee Fan
+|
+|Interior
+|{{$|250}}
+|-
+|[[File:Decorations Hanging Plant Wall.png|center|80x60px|Hanging Plant Wall]]
+|Hanging Plant Wall
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations Drink Vending Machine.png|center|80x60px|Drink Vending Machine]]
+|Drink Vending Machine
+|
+|Interior
+|{{$|800}}
+|-
+|[[File:Decorations Sunflower Fiesta Set.png|center|80x60px|Sunflower Fiesta Set]]
+|Sunflower Fiesta Set
+|In-app purchase
+|Set
+|US$6.99
+|}
+</table-progress-tracking>
+
+=== [[Bonfyre Fest (2022)|Summer III (2022)]] ===
+Decorations can be viewed in their respective locations under the ''Summer III'' tab. Available from June 22-July 10, 2022.
+
+<table-progress-tracking table-id="summer III" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Half Tile Wall.png|center|80x60px|Half Tile Wall]]
+|Half Tile Wall
+|
+|Interior
+|{{$|10|PG}}
+|-
+|[[File:Decorations Blue Panel Wall.png|center|80x60px|Blue Panel Wall]]
+|Blue Panel Wall
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Table Ice Cream Float.png|center|80x60px|Table Ice Cream Float]]
+|Table Ice Cream Float
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations Fire Extinguisher.png|center|80x60px|Fire Extinguisher]]
+|Fire Extinguisher
+|
+|Interior
+|{{$|90}}
+|-
+|[[File:Decorations Shark Zone Sign.png|center|80x60px|Shark Zone Sign]]
+|Shark Zone Sign
+|
+|Interior
+|{{$|120}}
+|-
+|[[File:Decorations Tiki Tip Jar.png|center|80x60px|Tiki Tip Jar]]
+|Tiki Tip Jar
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Shark Jaw Case.png|center|80x60px|Shark Jaw Case]]
+|Shark Jaw Case
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Duckling Tube.png|center|80x60px|Duckling Tube]]
+|Duckling Tube
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Nautical Fish Net.png|center|80x60px|Nautical Fish Net]]
+|Nautical Fish Net
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Beach Table Set.png|center|80x60px|Beach Table Set]]
+|Beach Table Set
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Coconut Tree.png|center|80x60px|Coconut Tree]]
+|Coconut Tree
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations Tropical Ceiling Fan.png|center|80x60px|Tropical Ceiling Fan]]
+|Tropical Ceiling Fan
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations Shark Mascot.png|center|80x60px|Shark Mascot]]
+|Shark Mascot
+|
+* In-app purchase
+* Unlock mascot [[Upgrades|upgrade]]
+* Animated
+|Interior
+|US$2.99
+|-
+|[[File:Decorations Sailing Seagull.png|center|80x60px|Sailing Seagull]]
+|Sailing Seagull
+|
+* In-app purchase
+* Interactable
+|Interior
+|US$0.99
+|-
+|[[File:Decorations Dancing Plumeria.png|center|80x60px|Dancing Plumeria]]
+|Dancing Plumeria
+|
+* In-app purchase
+* Animated
+|Interior
+|US$0.99
+|-
+|[[File:Decorations Summer Sunset Box.png|center|80x60px|Summer Sunset Box]]
+|Summer Sunset Box
+|
+|Kitchen
+|{{$|180}}
+|-
+|[[File:Decorations Edging Candles.png|center|80x60px|Edging Candles]]
+|Edging Candles
+|Unlock the [[Garden]]
+|Garden
+|{{$|80}}
+|-
+|[[File:Decorations Summer Wave Rug.png|center|80x60px|Summer Wave Rug]]
+|Summer Wave Rug
+|Unlock the [[Garden]]
+|Garden
+|{{$|120}}
+|-
+|[[File:Decorations Sand Castle.png|center|80x60px|Sand Castle]]
+|Sand Castle
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations Hanging Hammock Chair.png|center|80x60px|Hanging Hammock Chair]]
+|Hanging Hammock Chair
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations Teak Wood Floor.png|center|80x60px|Teak Wood Floor]]
+|Teak Wood Floor
+|Unlock the [[Garden]]
+|Garden
+|{{$|150}}
+|-
+|[[File:Decorations Tree Stump Pathway.png|center|80x60px|Tree Stump Pathway]]
+|Tree Stump Pathway
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations False Indigo Flowers.png|center|80x60px|False Indigo Flowers]]
+|False Indigo Flowers
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations Tiki Hut Fence.png|center|80x60px|Tiki Hut Fence]]
+|Tiki Hut Fence
+|Unlock the [[Garden]]
+|Garden
+|{{$|250}}
+|-
+|[[File:Decorations Banana Trees.png|center|80x60px|Banana Trees]]
+|Banana Trees
+|Unlock the [[Garden]]
+|Garden
+|{{$|300}}
+|-
+|[[File:Decorations Tiki Torch.png|center|80x60px|Tiki Torch]]
+|Tiki Torch
+|
+* In-app purchase
+* Unlock the [[garden]]
+* Animated
+|Garden
+|US$0.99
+|-
+|[[File:Decorations Aloha Garden Set.png|center|80x60px|Aloha Garden Set]]
+|Aloha Garden Set
+|In-app purchase
+|Set
+|US$7.99
+|-
+|[[File:Decorations Splash Spectacular Set.png|center|80x60px|Splash Spectacular Set]]
+|Splash Spectacular Set
+|In-app purchase
+|Set
+|US$7.99
+|}
+</table-progress-tracking>
+
+== [[:Category:Halloween|Halloween]]==
+These decorations were available for a limited time during [[:Category:Halloween|halloween]] [[events]]. They were available from October, 2017/2018/2019, October 26-November 2020,<ref name="halloween2020">[https://twitter.com/goodpizzagame/status/1319079725357125632?s=20 Monster Mash 2020 promotion (Twitter)]</ref> October 25-November 7, 2021,<ref name="halloween2021">[https://twitter.com/goodpizzagame/status/1448444214199533569?s=20 Monster Mash 2021 promotion (Twitter)]</ref> and October 25-November 7, 2022.<ref name="halloween2022">[https://twitter.com/goodpizzagame/status/1583539958823800833?s=20&t=m_8iDjXrdG75P27uJNPDzw Monster Mash 2022 promotion (Twitter)]</ref>
+
+===Halloween I (2017-2019)===
+Decorations can be viewed in their respective locations under the ''Halloween I'' tab. Available October 2017, 2018, 2019.
+
+<table-progress-tracking table-id="Halloween I" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Gothic Checkers.png|center|80x60px|Gothic Checkers]]
+|Gothic Checkers
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations_Dracula's_Castle_Floor.png|center|80x60px|Dracula's Castle Floor]]
+|Dracula's Castle Floor
+|Released 2024
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Gothic Walls.png|center|80x60px|Gothic]]
+|Gothic Wall
+|
+|Interior
+|{{$|140}}
+|-
+|[[File:Decorations Halloween Stripes.png|center|80x60px|Halloween Stripes]]
+|Halloween Stripes
+|Released 2017
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Gothic Candles.png|center|80x60px|Gothic Candles]]
+|Gothic Candles
+|
+|Interior
+|{{$|6|PG}}
+|-
+|[[File:Decorations Dia de los Muertos Poster.png|center|80x60px|Dia de los Muertos Poster]]
+|Dia de los Muertos Poster
+|Released 2017
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations Bat Case.png|center|80x60px|Bat Case]]
+|Bat Case
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Table Pumpkins.png|center|80x60px|Table Pumpkins]]
+|Table Pumpkins
+|Released 2017
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Otiose Ghost.png|center|80x60px|Otiose Ghost]]
+|Otiose Ghost
+|Released 2017
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Gothic Table.png|center|80x60px|Gothic]]
+|Gothic Table Set
+|
+|Interior
+|{{$|175}}
+|-
+|[[File:Decorations Hanging Bats.png|center|80x60px|Hanging Bats]]
+|Hanging Bats
+|Released 2017
+|Interior
+|{{$|180}}
+|-
+|[[File:Decorations Wall Photos.png|center|80x60px|Wall Photos]]
+|Wall Photos
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Skeleton Open.png|center|80x60px|Skeleton Open]]
+|Skeleton Open
+|Released 2017
+|Interior
+|{{$|250}}
+|-
+|[[File:Decorations Gothic Chandelier.png|center|80x60px|Gothic Chandelier]]
+|Gothic Chandelier
+|
+|Interior
+|{{$|250}}
+|-
+|[[File:Decorations Library.png|center|80x60px|Library]]
+|Library
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations Dark Frame.png|center|80x60px|Dark Frame]]
+|Dark Frame
+|
+|Interior
+|{{$|300}}
+|-
+|[[File:Decorations Vampire Box.png|center|80x60px|Vampire Box]]
+|Vampire Box
+|
+|Kitchen
+|{{$|180}}
+|-
+|[[File:Decorations Classic Goth Set.png|center|80x60px|Classic Goth Set]]
+|Classic Goth Set
+|In-app purchase
+|Set
+|US$9.99
+|}
+</table-progress-tracking>
+Vampire Box note<ref group="note">Reward for completing the 2019 Halloween Event; was a Steam exclusive with the 2019 Halloween Set DLC.</ref>
+===[[Monster Mash (2020)|Halloween II (2020)]]===
+Decorations can be viewed in their respective locations under the ''Halloween II'' tab. Available from October 26-November, 2020.
+
+<table-progress-tracking table-id="Halloween II" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Mysterious Cat Clock.png|center|80x60px|Mysterious Cat Clock]]
+|Mysterious Cat Clock
+|Cat decoration
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations Halloween Stickers.png|center|80x60px|Halloween Stickers]]
+|Halloween Stickers
+|
+|Interior
+|{{$|120}}
+|-
+|[[File:Decorations Pumpkin Pot.png|center|80x60px|Pumpkin Pot]]
+|Pumpkin Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Neon Brain.png|center|80x60px|Neon Brain]]
+|Neon Brain
+|
+|Interior
+|{{$|140}}
+|-
+|[[File:Decorations Lazy Bone Bud.png|center|80x60px|Lazy Bone Bud]]
+|Lazy Bone Bud
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations Eye Pad.png|center|80x60px|Eye Pad]]
+|Eye Pad
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations Vintage Register.png|center|80x60px|Vintage Register]]
+|Vintage Register
+|
+|Interior
+|{{$|500}}
+|-
+|[[File:Decorations Nightmare Box.png|center|80x60px|Nightmare Box]]
+|Nightmare Box
+|
+|Kitchen
+|{{$|180|}}
+|-
+|[[File:Decorations Nightmare Za Set.png|center|80x60px|Nightmare Za Set]]
+|Nightmare Za Set
+|In-app purchase
+|Set
+|US$7.99
+|}
+</table-progress-tracking>
+Cat decoration note <ref name="MMMeow" group="note">This item counts toward the Meow Meow Meow [[List of achievements|achievement]]. This item needs to be equipped in your shop to count towards it.</ref>
+===[[Monster Mash (2021)|Halloween III (2021)]]===
+Decorations can be viewed in their respective locations under the ''Halloween III'' tab. Available from October 25-November 7, 2021.
+
+<table-progress-tracking table-id="Halloween III" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Victorian Orange.png|center|80x60px|Victorian Orange]]
+|Victorian Orange
+|
+|Interior
+|{{$|175}}
+|-
+|[[File:Decorations Victorian Blue.png|center|80x60px|Victorian Blue]]
+|Victorian Blue
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Hanging Ghosts.png|center|80x60px|Hanging Ghosts]]
+|Hanging Ghosts
+|
+|Interior
+|{{$|10|PG}}
+|-
+|[[File:Decorations Halloween Door Ribbons.png|center|80x60px|Halloween Door Ribbons]]
+|Halloween Door Ribbons
+|
+|Interior
+|{{$|100}}
+|-
+|[[File:Decorations Witch's Broom.png|center|80x60px|Witch's Broom]]
+|Witch's Broom
+|
+|Interior
+|{{$|120}}
+|-
+|[[File:Decorations Witch's Pot Open.png|center|80x60px|Witch's Pot Open]]
+|Witch's Pot Open
+|
+|Interior
+|{{$|125}}
+|-
+|[[File:Decorations Bone Witch.png|center|80x60px|Bone Witch]]
+|Bone Witch
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Cat-o'-lantern.png|center|80x60px|Cat-o'-lantern]]
+|Cat-o'-lantern
+|Cat decoration
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Skull Pot.png|center|80x60px|Skull Pot]]
+|Skull Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Halloween Table Set.png|center|80x60px|Halloween Table Set]]
+|Halloween Table Set
+|
+|Interior
+|{{$|175}}
+|-
+|[[File:Decorations Purple Eye Pansies.png|center|80x60px|Purple Eye Pansies]]
+|Purple Eye Pansies
+|
+|Interior
+|{{$|250}}
+|-
+|[[File:Decorations Mummy Box.png|center|80x60px|Mummy Box]]
+|Mummy Box
+|
+|Kitchen
+|{{$|10|PG}}
+|-
+|[[File:Decorations Garden Spotlights.png|center|80x60px|Garden Spotlights]]
+|Garden Spotlights
+|Unlock the [[Garden]]
+|Garden
+|{{$|90}}
+|-
+|[[File:Decorations Friendly Witch Statue.png|center|80x60px|Friendly Witch Statue]]
+|Friendly Witch Statue
+|Unlock the [[Garden]]
+|Garden
+|{{$|20|PG}}
+|-
+|[[File:Decorations Garden Jack-O-Lanterns.png|center|80x60px|Garden Jack-O-Lanterns]]
+|Garden Jack-O-Lanterns
+|Unlock the [[Garden]]
+|Garden
+|{{$|20|PG}}
+|-
+|[[File:Decorations Venus Flytrap Pot.png|center|80x60px|Venus Flytrap Pot]]
+|Venus Flytrap Pot
+|Unlock the [[Garden]]
+|Garden
+|{{$|20|PG}}
+|-
+|[[File:Decorations Moon and Stars Rug.png|center|80x60px|Moon and Stars Rug]]
+|Moon and Stars Rug
+|Unlock the [[Garden]]
+|Garden
+|{{$|100}}
+|-
+|[[File:Decorations Fence Spider Webs.png|center|80x60px|Fence Spider Webs]]
+|Fence Spider Webs
+|Unlock the [[Garden]]
+|Garden
+|{{$|120}}
+|-
+|[[File:Decorations Twisted Trees.png|center|80x60px|Twisted Trees]]
+|Twisted Trees
+|Unlock the [[Garden]]
+|Garden
+|{{$|150}}
+|-
+|[[File:Decorations Victorian Tile Deck.png|center|80x60px|Victorian Tile Deck]]
+|Victorian Tile Deck
+|Unlock the [[Garden]]
+|Garden
+|{{$|150}}
+|-
+|[[File:Decorations Bone Path.png|center|80x60px|Bone Path]]
+|Bone Path
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations Broken Bat Fence.png|center|80x60px|Broken Bat Fence]]
+|Broken Bat Fence
+|Unlock the [[Garden]]
+|Garden
+|{{$|250}}
+|-
+|[[File:Decorations Eerily Elegant Set.png|center|80x60px|Eerily Elegant Set]]
+|Eerily Elegant Set
+|In-app purchase
+|Set
+|US$7.99
+|-
+|[[File:Decorations_Twisty_Garden_Set.png|center|80x60px|Twisty Garden Set]]
+|Twisty Garden Set
+|In-app purchase
+|Set
+|US$6.99
+|}
+</table-progress-tracking>
+Cat-o'-lantern note<ref name="MMMeow" group="note"/>
+===[[Monster Mash (2022)|Halloween IV (2022)]]===
+Decorations can be viewed in their respective locations under the ''Halloween VI'' tab.Available from October 25-November 7, 2022
+
+<table-progress-tracking table-id="Halloween IV" unique-column-index="2">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Victorian Floor.png|center|80x60px|Victorian Floor]]
+|Victorian Floor
+|
+|Interior
+|{{$|150}}
+|-
+|[[File:Decorations Gothic Brick.png|center|80x60px|Gothic Brick]]
+|Gothic Brick
+|
+|Interior
+|{{$|170}}
+|-
+|[[File:Decorations Creepy Cuddly Toy.png|center|80x60px|Creepy Cuddly Toy]]
+|Creepy Cuddly Toy
+|
+|Interior
+|{{$|6|PG}}
+|-
+|[[File:Decorations Oil Lamps.png|center|80x60px|Oil Lamps]]
+|Oil Lamps
+|
+|Interior
+|{{$|15|PG}}
+|-
+|[[File:Decorations Batwing Plant.png|center|80x60px|Batwing Plant]]
+|Batwing Plant
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations Spooky Fireplace.png|center|80x60px|Spooky Fireplace]]
+|Spooky Fireplace
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Victorian Table Set.png|center|80x60px|Victorian Table Set]]
+|Victorian Table Set
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Neon Spiderweb.png|center|80x60px|Neon Spiderweb]]
+|Neon Spiderweb
+|
+|Interior
+|{{$|140}}
+|-
+|[[File:Decorations Coat Rack.png|center|80x60px|Coat Rack]]
+|Coat Rack
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Looking Glass.png|center|80x60px|Looking Glass]]
+|Looking Glass
+|
+|Interior
+|{{$|250}}
+|-
+|[[File:Decorations Cracked Doorframe.png|center|80x60px|Cracked Doorframe]]
+|Cracked Doorframe
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations Scaredy Cat.png|center|80x60px|Scaredy Cat]]
+|Scaredy Cat
+|
+* In-app purchase
+* Animated
+|Interior
+|US$0.99
+|-
+|[[File:Decorations T-Rex Wall Mount.png|center|80x60px|T-Rex Wall Mount]]
+|T-Rex Wall Mount
+|
+* In-app purchase
+* Animated
+|Interior
+|US$1.99
+|-
+|[[File:Decorations Skeleton Hands.png|center|80x60px|Skeleton Hands]]
+|Skeleton Hands
+|Unlock the [[Garden]]
+|Garden
+|{{$|15|PG}}
+|-
+|[[File:Decorations Witch's Altar.png|center|80x60px|Witch's Altar]]
+|Witch's Altar
+|Unlock the [[Garden]]
+|Garden
+|{{$|20|PG}}
+|-
+|[[File:Decorations Zombie Vines.png|center|80x60px|Zombie Vines]]
+|Zombie Vines
+|Unlock the [[Garden]]
+|Garden
+|{{$|135}}
+|-
+|[[File:Decorations Funeral Flower.png|center|80x60px|Funeral Flower]]
+|Funeral Flowers
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations Pallbearer's Prints.png|center|80x60px|Pallbearer's Prints]]
+|Pallbearer's Prints
+|Unlock the [[Garden]]
+|Garden
+|{{$|220}}
+|-
+|[[File:Decorations Pine Trees.png|center|80x60px|Pine Trees]]
+|Pine Trees
+|Unlock the [[Garden]]
+|Garden
+|{{$|240}}
+|-
+|[[File:Decorations Cemetery Gate.png|center|80x60px|Cemetery Gate]]
+|Cemetery Gate
+|Unlock the [[Garden]]
+|Garden
+|{{$|300}}
+|-
+|[[File:Decorations Witch's Hideout.png|center|80x60px|Witch's Hideout]]
+|Witch's Hideout
+|
+* In-app purchase
+* Unlock the [[Garden]]
+* Animated
+|Garden
+|US$0.99
+|-
+|[[File:Decorations Magic Broom.png|center|80x60px|Magic Broom]]
+|Magic Broom
+|
+* In-app purchase
+* Unlock the [[Garden]]
+* Animated
+|Garden
+|US$0.99
+|-
+|[[File:Decorations Spectral Souls Set.png|center|80x60px|Spectral Souls Set]]
+|Spectral Souls Set
+|In-app purchase
+|Set
+|US$3.99
+|-
+|[[File:Decorations Mysterious Antiques Set.png|center|80x60px|Mysterious Antiques Set]]
+|Mysterious Antiques Set
+|In-app purchase
+|Set
+|US$6.99
+|-
+|[[File:Decorations_Bewitched_Garden_Set.png|center|80x60px|Bewitched Garden Set]]
+|Bewitched Garden Set
+|In-app purchase
+|Set
+|US$4.99
+|-
+|[[File:Decorations Halloween Topping Trio.png|center|80x60px|Halloween Topping Trio]]
+|Halloween Topping Trio
+|In-app purchase
+|Toppings
+|US$3.99
+|}
+</table-progress-tracking>
+
+== [[:Category:Autumn|Autumn]] ==
+These decorations were only during [[:Category:Autumn|Autumn]] events, starting from November 23-December 6, 2021,<ref name="autumn2021">[https://twitter.com/goodpizzagame/status/1460809230676488197?s=20 Thankful Hearts 2021 promotion (Twitter)]</ref> November 23–29, 2022,<ref name="autumn2022">[https://twitter.com/goodpizzagame/status/1594798294928072708?s=20 Thankful Hearts 2022 promotion (Twitter)]</ref> 
+
+===[[Thankful Hearts (2021)|Autumn I (2021)]]===
+
+Decorations can be viewed in their respective locations under the ''Autumn I'' tab. First released from November 23-December 6, 2021.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Victorian Grey.png|center|80x60px|Victorian Grey]]
+|Victorian Grey
+|
+|Interior
+|{{$|10|PG}}
+|-
+|[[File:Decorations Cozy Autumn Wall.png|center|80x60px|Cozy Autumn Wall]]
+|Cozy Autumn Wall
+|
+|Interior
+|{{$|8|PG}}
+|-
+|[[File:Decorations Table Dried Wheat.png|center|80x60px|Table Dried Wheat]]
+|Table Dried Wheat
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations Dry Flower Tip Jar.png|center|80x60px|Dry Flower Tip Jar]]
+|Dry Flower Tip Jar
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations Autumn Cornucopia.png|center|80x60px|Autumn Cornucopia]]
+|Autumn Cornucopia
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations Ancient Plant Pot.png|center|80x60px|Autumn Ancient Plant Pot]]
+|Ancient Plant Pot
+|
+|Interior
+|{{$|30|PG}}
+|-
+|[[File:Decorations Autumn Wreath.png|center|80x60px|Autumn Wreath]]
+|Autumn Wreath
+|
+|Interior
+|{{$|180}}
+|-
+|[[File:Decorations Autumn Leaf Open.png|center|80x60px|Autumn Leaf Open]]
+|Autumn Leaf Open
+|
+|Interior
+|{{$|180}}
+|-
+|[[File:Decorations Pumpkin String Lights.png|center|80x60px|Pumpkin String Lights]]
+|Pumpkin String Lights
+|
+|Interior
+|{{$|260}}
+|-
+|[[File:Decorations Cozy Table Set.png|center|80x60px|Cozy Table Set]]
+|Cozy Table Set
+|
+|Interior
+|{{$|200}}
+|-
+|[[File:Decorations Autumn Box.png|center|80x60px|Autumn Box]]
+|Autumn Box
+|
+|Kitchen
+|{{$|8|PG}}
+|-
+|[[File:Decorations Cheeky Scarecrow.png|center|80x60px|Cheeky Scarecrow]]
+|Cheeky Scarecrow
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations Garden Haystack.png|center|80x60px|Garden Haystack]]
+|Garden Haystack
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations Purple Flower Barrel.png|center|80x60px|Purple Flower Barrel]]
+|Purple Flower Barrel
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations Edging Pumpkins.png|center|80x60px|Edging Pumpkins]]
+|Edging Pumpkins
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations Autumn Stepping Stones.png|center|80x60px|Autumn Stepping Stones]]
+|Autumn Stepping Stones
+|Unlock the [[Garden]]
+|Garden
+|{{$|225}}
+|-
+|[[File:Decorations Icelandic Rug.png|center|80x60px|Icelandic Rug]]
+|Icelandic Rug
+|Unlock the [[Garden]]
+|Garden
+|{{$|120}}
+|-
+|[[File:Decorations Autumn Patio Deck.png|center|80x60px|Autumn Patio Deck]]
+|Autumn Patio Deck
+|Unlock the [[Garden]]
+|Garden
+|{{$|120}}
+|-
+|[[File:Decorations Tickseed Flower Bushes.png|center|80x60px|Tickseed Flower Bushes]]
+|Tickseed Flower Bushes
+|Unlock the [[Garden]]
+|Garden
+|{{$|300}}
+|-
+|[[File:Decorations Golden Maple Trees.png|center|80x60px|Golden Maple Trees]]
+|Golden Maple Trees
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations Wooden Ranch Fence.png|center|80x60px|Wooden Ranch Fence]]
+|Wooden Ranch Fence
+|Unlock the [[Garden]]
+|Garden
+|{{$|250}}
+|-
+|[[File:Decorations Maple Magic Set.png|center|80x60px|Maple Magic Set]]
+|Maple Magic Set
+|In-app purchase
+|Set
+|US$6.99
+|-
+|[[File:Decorations Cozy Corner Set.png|center|80x60px|Cozy Corner Set]]
+|Cozy Corner Set
+|In-app purchase
+|Set
+|US$7.99
+|}
+
+===[[Thankful Hearts (2022)|Autumn II (2022)]]===
+
+Decorations can be viewed in their respective locations under the ''Autumn II'' tab. First released from November 23–29, 2022.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations Caramel Patterned Floor.png|center|80x60px|Caramel Patterned Floor]]
+|Caramel Patterned Floor
+|
+|Interior
+|{{$|260}}
+|-
+|[[File:Decorations Marquee Striped Wall.png|center|80x60px|Marquee Striped Wall]]
+|Marquee Striped Wall
+|
+|Interior
+|{{$|280}}
+|-
+|[[File:Decorations Table Persimmon Vase.png|center|80x60px|Table Persimmon Vase]]
+|Table Persimmon Vase
+|
+|Interior
+|{{$|4|PG}}
+|-
+|[[File:Decorations Accent Wall Plates.png|center|80x60px|Accent Wall Plates]]
+|Accent Wall Plates
+|
+|Interior
+|{{$|15|PG}}
+|-
+|[[File:Decorations Maple Tip Jar.png|center|80x60px|Maple Tip Jar]]
+|Maple Tip Jar
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations Marble Pot.png|center|80x60px|Marble Pot]]
+|Marble Pot
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Woody Case.png|center|80x60px|Woody Case]]
+|Woody Case
+|
+|Interior
+|{{$|25|PG}}
+|-
+|[[File:Decorations Marquee Table Set.png|center|80x60px|Marquee Table Set]]
+|Marquee Table Set
+|
+|Interior
+|{{$|180}}
+|-
+|[[File:Decorations Rustic Hive Lights.png|center|80x60px|Rustic Hive Lights]]
+|Rustic Hive Lights
+|
+|Interior
+|{{$|350}}
+|-
+|[[File:Decorations Cheeky Turkey.png|center|80x60px|Cheeky Turkey]]
+|Cheeky Turkey
+|
+* In-app purchase
+* Animated
+|Interior
+|US$0.99
+|-
+|[[File:Decorations Harvest Hearth.png|center|80x60px|Harvest Hearth]]
+|Harvest Hearth
+|
+* In-app purchase
+* Interactable
+|Interior
+|US$0.99
+|-
+|[[File:Decorations Autumn Wheelbarrow.png|center|80x60px|Autumn Wheelbarrow]]
+|Autumn Wheelbarrow
+|Unlock the [[Garden]]
+|Garden
+|{{$|25|PG}}
+|-
+|[[File:Decorations Fairy Garden Mushrooms.png|center|80x60px|Fairy Garden Mushrooms]]
+|Fairy Garden Mushrooms
+|Unlock the [[Garden]]
+|Garden
+|{{$|200}}
+|-
+|[[File:Decorations Fall Forest Rug.png|center|80x60px|Fall Forest Rug]]
+|Fall Forest Rug
+|Unlock the [[Garden]]
+|Garden
+|{{$|220}}
+|-
+|[[File:Decorations Red Wood Floor.png|center|80x60px|Red Wood Floor]]
+|Red Wood Floor
+|Unlock the [[Garden]]
+|Garden
+|{{$|240}}
+|-
+|[[File:Decorations Poinsettia Bushes.png|center|80x60px|Poinsettia Bushes]]
+|Poinsettia Bushes
+|Unlock the [[Garden]]
+|Garden
+|{{$|250}}
+|-
+|[[File:Decorations Mushroom Log Path.png|center|80x60px|Mushroom Log Path]]
+|Mushroom Log Path
+|Unlock the [[Garden]]
+|Garden
+|{{$|270}}
+|-
+|[[File:Decorations White Picket Fence.png|center|80x60px|White Picket Fence]]
+|White Picket Fence
+|Unlock the [[Garden]]
+|Garden
+|{{$|300}}
+|-
+|[[File:Decorations Fruitful Apple Trees.png|center|80x60px|Fruitful Apple Trees]]
+|Fruitful Apple Trees
+|Unlock the [[Garden]]
+|Garden
+|{{$|320}}
+|-
+|[[File:Decorations Hedgehog Harvest Baskets.png|center|80x60px|Hedgehog Harvest Baskets]]
+|Hedgehog Harvest Baskets
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+* Interactable
+|Garden
+|US$0.99
+|-
+|[[File:Decorations Cottage Bird House.png|center|80x60px|Cottage Bird House]]
+|Cottage Bird House
+|
+* In-app purchase
+
+* Unlock the [[garden]]
+* Animated
+|Garden
+|US$0.99
+|-
+|[[File:Decorations Golden Harvest Set.png|center|80x60px|Golden Harvest Set]]
+|Golden Harvest Set
+|In-app purchase
+|Set
+|US$2.99
+|-
+|[[File:Decorations Rustic Retreat Set.png|center|80x60px|Rustic Retreat Set]]
+|Rustic Retreat Set
+|In-app purchase
+|Set
+|US$4.99
+|-
+|[[File:Decorations Countryside Charm Set.png|center|80x60px|Countryside Charm Set]]
+|Countryside Charm Set
+|In-app purchase
+|Set
+|US$4.99
+|-
+|[[File:Decorations Golden Season Savings.png|center|80x60px|Golden Season Savings]]
+|Golden Season Savings!
+|In-app purchase
+|Set
+|US$7.99
+|}
+
+
+== [[Chapter 4 Release Event|Chapter 4 Release]] ==
+These decorations were available as rewards for completing tasks in the [[Chapter 4 Release Event]], which was available from September 24-October 7, 2021.<ref>[https://twitter.com/goodpizzagame/status/1441493603822358531?s=20 Chapter 4 Release Event promotion (Twitter)]</ref>
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! scope="col" |Cost
+|-
+|[[File:Decorations_Dark_Pink_Frame.png|center|80x60px|Dark Pink Frame]]
+|Dark Pink Frame
+|Play 48 in-game days during the [[Chapter 4 Release Event]]
+|Free
+|-
+|[[File:Garden_Flamingo_Statue.png|center|80x60px|Flamingo Statue]]
+|Flamingo Statue
+|Harvest 60 plants in the [[Garden]] during the [[Chapter 4 Release Event]] and unlock the [[Garden]]
+|Free
+|}
+
+== [[Grand Pi]] ==
+These decorations were available during the [[Grand Pi]] tournament. They were available August 10–23, 2022 <ref name="grandpi20222">[https://twitter.com/goodpizzagame/status/1557444348257521664 Grand Pi 2022 promotion (Twitter)]</ref>
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Information
+! scope="col" |Cost
+|-
+|[[File:Decorations_Pizza_Boy.png|center|80x60px|Pizza Boy]]
+|Pizza Boy
+|Win level 5 in [[Grand Pi]] event tasks
+|Free
+|-
+|[[File:Decorations_Caped_Pizza_Boy.png|center|80x60px|Caped Pizza Boy]]
+|Caped Pizza Boy
+|
+* Win level 15 in [[Grand Pi]] event tasks
+* Upgrades Pizza Boy, not an extra item
+|Free
+|-
+|[[File:Decorations Bronze Pi Trophy Displayed Version.png|center|80x60px|Bronze Pi Trophy Displayed Version]]
+|Bronze Pi Trophy
+|Awarded to the third place player in the Pi-Day contest
+|Free
+|-
+|[[File:Decorations Silver Pi Trophy.png|center|80x60px|Silver Pi Trophy Displayed Version]]
+|Silver Pi Trophy
+|Awarded to the second place player in the Pi-Day contest
+|Free
+|-
+|[[File:Decorations Gold Pi Trophy Displayed Version.png|center|80x60px|Gold Pi Trophy Displayed Version]]
+|Gold Pi Trophy
+|Awarded to the winning player in the Pi-Day contest.
+|Free
+|}
+
+== [[Ovenist Challenge]] ==
+These decorations were available as rewards for completing tasks in the [[Ovenist Challenge]], which was available from October 1-October 7, 2022.<ref name="ovenist20222">[https://twitter.com/goodpizzagame/status/1575921883991535617?s=20&t=8ZU0aWxUMYhgXvJ-AEcCOA Ovenist Challenge promo (Twitter)]</ref>
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Information
+! scope="col" |Cost
+|-
+|[[File:Decorations_Antique_Ceiling_Lights.png|center|80x60px|Antique Ceiling Lights]]
+|Antique Ceiling Lights
+|Serve 60 pizzas
+|Free
+|-
+|[[File:Decorations_Pizza_Pole.png|center|80x60px|Pizza Pole]]
+|Pizza Pole
+|Put 1800 pieces of toppings
+|Free
+|}
+
+== Our Deepest Thanks ==
+These decorations were available in the Our Deepest Thanks item drop. They were available August 17–30, 2023.<ref name="ourthanks">[https://twitter.com/goodpizzagame/status/1691695501769593076 Our Deepest Thanks promotion (Twitter)]</ref>
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! scope="col" |Cost
+|-
+|[[File:Decorations_Eid_Lanterns.png|center|80x60px|Eid Lanterns]]
+|Eid Lanterns
+|
+|{{$|250}}
+|-
+|[[File:Decorations_Sand_Art_Bottle.png|center|80x60px|Sand Art Bottle]]
+|Sand Art Bottle
+|Use the gift code '''TYForNo1'''<ref name="giftcode4" group="note">Expires August 30, 2023</ref><ref name="giftcode4">[https://twitter.com/goodpizzagame/status/1691909906201477425 The gift code, its requirements and expiry date (Twitter)]</ref>
+|Free
+|}
+
+== [[New Beginnings Mini Event|New Beginnings]] ==
+These decorations were available as rewards for completing tasks in the [[New Beginnings Mini Event]], which were available from January 18–24, 2024.<ref name="newyear-2024">[https://twitter.com/goodpizzagame/status/1747333443468267536 New Beginnings Mini Event announcement (Twitter)]</ref>
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! scope="col" |Cost
+|-
+|[[File:Decorations_2024_Balloon_Arch.png|center|80x60px|2024 Balloon Arch]]
+|2024 Balloon Arch
+|Serve 90 happy customers
+|Free
+|-
+|[[File:Decorations_Festive_Garland.png|center|80x60px|Festive Garland]]
+|Festive Garland
+|Play 24 in-game days
+|Free
+|}
+
+== [[10th Year Anniversary]] ==
+These decorations were available during [[TapBlaze|TapBlaze's]] celebration of '''Good Pizza, Great Pizza's''' 10 year anniversary of being published. The event lasted from November 22-December 12, 2024<ref>[https://x.com/goodpizzagame/status/1854966793812549751?t=b98VwQhswYXq3X2xUNDopg&s=19 10th Year Anniversary Event Promotion (X)]</ref>
+
+Decorations can be viewed in their respective locations under the ''ANNIVERSARY'' tab.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Midnight_Brick_Wall.png|center|80x60px|Midnight Brick Wall]]
+|Midnight Brick Wall
+|
+|Interior
+|{{$|800}}
+|-
+|[[File:Decorations_Table_Party_Numbers.png|center|80x60px|Table Party Numbers]]
+|Table Party Numbers
+|
+|Interior
+|{{$|6|PG}}
+|-
+|[[File:Decorations_Party_Stage.png|center|80x60px|Party Stage]]
+|Party Stage
+|
+|Interior
+|{{$|10|PG}}
+|-
+|[[File:Decorations_Best_Buds_Bouquet.png|center|80x60px|Best Buds Bouquet]]
+|Best Buds Bouquet
+|
+|Interior
+|{{$|20|PG}}
+|-
+|[[File:Decorations_Receipt_Collection.png|center|80x60px|Receipt Collection]]
+|Receipt Collection
+|
+|Interior
+|{{$|180}}
+|-
+|[[File:Decorations_Classy_Curtains.png|center|80x60px|Classy Curtains]]
+|Classy Curtains
+|
+|Interior
+|{{$|330}}
+|-
+|[[File:Decorations_Twinkling_Drapes.png|center|80x60px|Twinkling Drapes]]
+|Twinkling Drapes
+|
+|Interior
+|{{$|600}}
+|-
+|[[File:Decorations_Crystal_Chandelier.png|center|80x60px|Crystal Chandelier]]
+|Crystal Chandelier
+|
+|Interior
+|{{$|880}}
+|-
+|[[File:Decorations_Gala_Table_Set.png|center|80x60px|Gala Table Set]]
+|Gala Table Set
+|
+|Interior
+|{{$|980}}
+|-
+|[[File:Decorations_Polished_Counter.png|center|80x60px|Polished Counter]]
+|Polished Counter
+|
+|Interior
+|{{$|1250}}
+|-
+|[[File:Decorations_Midnight_Blue_Frame.png|center|80x60px|Midnight Blue Frame]]
+|Midnight Blue Frame
+|
+|Interior
+|{{$|1500}}
+|-
+|[[File:Decorations_10-Year_Box.png|center|80x60px|10-Year Box]]
+|10-Year Box
+|Reach 2,000 Party Points in the After-Party Challenge
+|Interior
+|Free
+|-
+|[[File:Decorations_Art_Deco_Floor.png|center|80x60px|Art Deco Floor]]
+|Art Deco Floor
+|Earn 12 '''Star Rewards'''
+|Interior
+|Free
+|-
+|[[File:Decorations_Luxury_MyPad.png|center|80x60px|Luxury MyPad]]
+|Luxury MyPad
+|Earn 48 '''Star Rewards'''
+|Interior
+|Free
+|-
+|[[File:Decorations_10-Year_Music_Box.png|center|80x60px|10-Year Music Box]]
+|10-Year Music Box
+|Finish Level 16 in the 10th Anniversary Event
+Music player<ref name="Music" group="note" />
+|Interior
+|Free
+|-
+|[[File:Decorations_Pizza_Sampler.png|center|80x60px|Pizza Sampler]]
+|Pizza Sampler
+|In-app Purchase
+|Interior
+|US$2.99
+|-
+|[[File:Decorations_Pizza_Mascot_Cutout.png|center|80x60px|Pizza Mascot Cutout]]
+|Pizza Mascot Cutout
+|In-app Purchase
+|Interior
+|US$2.99
+|}
+
+== [[:Category:Pizza Pass|Pizza Pass Seasons]] ==
+As of now content from older pass seasons are not returning, TapBlaze is actively working on bringing these items back in another format.
+
+Currently full Pizza Pass collections are not displayed fully in their tabs. You can view items you have already unlocked, if nothing was bought the event tab will not be visible.
+
+=== [[Pizza Pass - Season 1|Pizza Pass - Season 1 (Truffle)]] ===
+These decorations were available in the Pizza Pass Event. They were available March 8-April 5, 2023,<ref name="pizzapass_s12">[https://twitter.com/goodpizzagame/status/1631398145669365761 Pizza Pass Event S1 announcement (Twitter)]</ref> May 23-June 19, 2024,<ref>[https://x.com/goodpizzagame/status/1791123168448393500?s=20 Pizza Pass Event s2 announcement (Twitter)]</ref> and April 3–30, 2025.<ref name=":32">[https://x.com/goodpizzagame/status/1903476456920867042?s=20 Pizza Pass Event S3 announcement (Twitter)]</ref>
+
+Decorations can be viewed in their respective locations under the ''Truffle Pizza Pass'' tab.
+{| class="article-table sortable"
+! scope="col" class="unsortable" |Image
+! scope="col" |Item
+! scope="col" class="unsortable" |Information
+! scope="col" |Cost
+|-
+| rowspan="3" |[[File:Decorations_Opulent_Pot.png|center|80x60px|Opulent Pot]]
+| rowspan="3" |Opulent Pot
+|Reach Level 6 in Pizza Pass ('''Chef Pass''' required) (Season 1)
+|Free
+|-
+|Pass Shop (Season 2)
+|{{$|400|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|200|PPT3}}
+|-
+| rowspan="3" |[[File:Decorations_Luxurious_Chandelier.png|center|80x60px|Luxurious Chandelier]]
+| rowspan="3" |Luxurious Chandelier
+|Reach Level 13 in Pizza Pass ('''Chef Pass''' required) (Season 1)
+|Free
+|-
+|Pass Shop (Season 2)
+|{{$|240|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|120|PPT3}}
+|-
+| rowspan="3" |[[File:Decorations_Lavish_Table_Set.png|center|80x60px|Lavish Table Set]]
+| rowspan="3" |Lavish Table Set
+|Reach level 16 in the Pizza Pass (Season 1)
+|Free
+|-
+|Pass Shop (Season 2)
+|{{$|280|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|140|PPT3}}
+|-
+| rowspan="3" |[[File:Decorations_Classic_Telephone.png|center|80x60px|Classic Telephone]]
+| rowspan="3" |Classic Telephone
+|Reach Level 18 in Pizza Pass ('''Chef Pass''' required) (Season 1)
+|Free
+|-
+|Pass Shop (Season 2)
+|{{$|480|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|240|PPT3}}
+|}
+
+=== [[Pizza Pass - Season 2|Pizza Pass - Season 2 (Duck)]] ===
+These decorations were available in the Pizza Pass Event. They were available from May 23-June 19, 2024<ref name="pizzapass_s2">[https://x.com/goodpizzagame/status/1791123168448393500 Pizza Pass Event S2 announcement (Twitter)]</ref> and April 3–30, 2025.<ref name=":32"/>
+
+Decorations can be viewed in their respective locations under the ''Duck Pizza Pass'' tab.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! scope="col" |Cost
+|-
+| rowspan="2" |[[File:Decorations_Techno_Register.png|center|80x60px|Techno Register]]
+| rowspan="2" |Techno Register
+|Pass Shop (Season 2)
+|{{$|240|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|240|PPT3}}
+|-
+| rowspan="2" |[[File:Decorations_Media_Shelf.png|center|80x60px|Media Shelf]]
+| rowspan="2" |Media Shelf
+|Pass Shop (Season 2)
+|{{$|120|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|120|PPT3}}
+|-
+| rowspan="2" |[[File:Decorations_Bean_Bag_Table_Set.png|center|80x60px|Bean Bag Table Set]]
+| rowspan="2" |Bean Bag Table Set
+|Pass Shop (Season 2)
+|{{$|150|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|150|PPT3}}
+|-
+| rowspan="2" |[[File:Decorations_Table_CD_Display.png|center|80x60px|Table CD Display]]
+| rowspan="2" |Table CD Display
+|Pass Shop (Season 2)
+|{{$|70|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|70|PPT3}}
+|-
+| rowspan="2" |[[File:Decorations_Vinyl_Gallery.png|center|80x60px|Vinyl Gallery]]
+| rowspan="2" |Vinyl Gallery
+|Pass Shop (Season 2)
+|{{$|110|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|110|PPT3}}
+|-
+| rowspan="2" |[[File:Decorations_Retro_TV.png|center|80x60px|Retro TV]]
+| rowspan="2" |Retro TV
+|Pass Shop (Season 2)
+|{{$|220|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|220|PPT3}}
+|-
+| rowspan="2" |[[File:Decorations_Music_Notes_Neon.png|center|80x60px|Music Notes Neon]]
+| rowspan="2" |Music Notes Neon
+|Pass Shop (Season 2)
+|{{$|90|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|90|PPT3}}
+|-
+| rowspan="2" |[[File:Decorations_Dance_Party_Machine.png|center|80x60px|Dance Party Machine]]
+| rowspan="2" |Dance Party Machine
+|Pass Shop (Season 2)
+|{{$|280|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|280|PPT3}}
+|-
+| rowspan="2" |[[File:Decorations_Vinyl_Storage.png|center|80x60px|Vinyl Storage]]
+| rowspan="2" |Vinyl Storage
+|Pass Shop (Season 2)
+|{{$|120|PPT2}}
+|-
+|Legacy Shop (Season 3)
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations_Rubber_Duck_Mascot.png|center|80x60px|Rubber Duck Mascot]]
+|Rubber Duck Mascot
+|Reach level 10 in Pizza Pass - Season 2.
+(Free unlock is temporary. Permanent unlock requires '''Chef Pass''')
+|Free
+|-
+|[[File:Decorations_Disco_Lights.png|center|80x60px|Disco Lights]]
+|Disco Lights
+|Reach Level 15 in Pizza Pass - Season 2.
+('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations_LED_Dance_Floor.png|center|80x60px|LED Dance Floor]]
+|LED Dance Floor
+|Reach Level 25 in Pizza Pass - Season 2.
+('''Chef Pass''' required)
+|Free
+|}
+
+=== [[Pizza Pass - Season 3|Pizza Pass - Season 3 (Peach)]] ===
+These decorations are available during the third Pizza Pass event. They were available from April 3–30, 2025.<ref name="pizzapass_s3">[https://x.com/goodpizzagame/status/1903476456920867042 Pizza Pass Event S3 announcement (Twitter)]</ref>
+
+Decorations can be viewed in their respective locations under the ''Peach Pizza Pass'' tab.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Peach_Sconce.png|center|80x60px|Peach Sconce]]
+|Peach Sconce
+|
+|Interior
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations_Peach_TV.png|center|80x60px|Peach TV]]
+|Peach TV
+|
+|Interior
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations_Peach_Neon.png|center|80x60px|Peach Neon]]
+|Peach Neon
+|
+|Interior
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations_Peach_Curtains.png|center|80x60px|Peach Curtains]]
+|Peach Curtains
+|
+|Interior
+|{{$|80|PPT3}}
+|-
+|[[File:Decorations_Table_Peaches.png|center|80x60px|Table Peaches]]
+|Table Peaches
+|
+|Interior
+|{{$|75|PPT3}}
+|-
+|[[File:Decorations_Peach_Table_Set.png|center|80x60px|Peach Table Set]]
+|Peach Table Set
+|
+|Interior
+|{{$|300|PPT3}}
+|-
+|[[File:Decorations_Peach_Wall.png|center|80x60px|Peach Wall]]
+|Peach Wall
+|
+|Interior
+|{{$|100|PPT3}}
+|-
+|[[File:Decorations_Pastel_Register.png|center|80x60px|Pastel Register]]
+|Pastel Register
+|
+|Interior
+|{{$|250|PPT3}}
+|-
+|[[File:Decorations_Peach_Tip_Jar.png|center|80x60px|Peach Tip Jar]]
+|Peach Tip Jar
+|
+|Interior
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations_Peach_Swing.png|center|80x60px|Peach Swing]]
+|Peach Swing
+|Reach Level 10 in Pizza Pass
+|Interior
+|Free
+|-
+|[[File:Decorations_Leaf_Pot.png|center|80x60px|Leaf Pot]]
+|Leaf Pot
+|Reach Level 20 in Pizza Pass
+|Interior
+|Free
+|-
+|[[File:Decorations_Peach_Mascot.png|center|80x60px|Peach Mascot]]
+|Peach Mascot
+|Reach Level 10 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Spring_Wind_Chimes.png|center|80x60px|Spring Wind Chimes]]
+|Spring Wind Chimes
+|Reach Level 15 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Peach_Harvest_Bunny.png|center|80x60px|Peach Harvest Bunny]]
+|Peach Harvest Bunny
+|Reach Level 25 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Pink_Blossom_Bushes.png|center|80x60px|Pink Blossom Bushes]]
+|Pink Blossom Bushes
+|
+|Garden
+|{{$|180|PPT3}}
+|-
+|[[File:Decorations_Pink_Blossom_Fence.png|center|80x60px|Pink Blossom Fence]]
+|Pink Blossom Fence
+|
+|Garden
+|{{$|240|PPT3}}
+|-
+|[[File:Decorations_Pink_Blossom_Vase.png|center|80x60px|Pink Blossom Vase]]
+|Pink Blossom Vase
+|
+|Exterior
+|{{$|75|PPT3}}
+|-
+|[[File:Decorations_Peach_Mat.png|center|80x60px|Peach Mat]]
+|Peach Mat
+|
+|Exterior
+|{{$|60|PPT3}}
+|-
+|[[File:Decorations_Peach_Flower_Banner.png|center|80x60px|Peach Flower Banner]]
+|Peach Flower Banner
+|
+|Exterior
+|{{$|130|PPT3}}
+|-
+|[[File:Decorations_Floral_Yellow_Awning.png|center|80x60px|Floral Yellow Awning]]
+|Floral Yellow Awning
+|
+|Exterior
+|{{$|150|PPT3}}
+|-
+|[[File:Decorations_Peachy_Shop_Frame.png|center|80x60px|Peachy Shop Frame]]
+|Peachy Shop Frame
+|
+|Exterior
+|{{$|300|PPT3}}
+|-
+|[[File:Decorations_Pink_Blooming_Tree.png|center|80x60px|Pink Blooming Tree]]
+|Pink Blooming Tree
+|
+|Exterior
+|{{$|180|PPT3}}
+|-
+|[[File:Decorations_Peach_Lampposts.png|center|80x60px|Peach Lampposts]]
+|Peach Lampposts
+|Reach Level 20 in Pizza Pass ('''Chef Pass''' required)
+|Exterior
+|Free
+|-
+|[[File:Decorations_Spring_Blossom_Railing.png|center|80x60px|Spring Blossom Railing]]
+|Spring Blossom Railing
+|Reach Level 30 in Pizza Pass ('''Chef Pass''' required)
+|Exterior
+|Free
+|}
+
+=== [[Pizza Pass - Season 4|Pizza Pass - Season 4 (Apple)]] ===
+These decorations are available during the fourth Pizza Pass event. They were available from August 21-September 17, 2025.<ref name="pizzapass_s4">[https://x.com/goodpizzagame/status/1953834840521941372 Pizza Pass Event S4 announcement (Twitter)]</ref>
+
+Decorations can be viewed in their respective locations under the ''Apple Pizza Pass'' tab.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+! class="unsortable" scope="col" |Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Apple_Shelves.png|center|80x60px|Apple Shelves]]
+|Apple Shelves
+|
+|Interior
+|{{$|165|PPT4}}
+|-
+|[[File:Decorations_Angled_Wood_Floor.png|center|80x60px|Angled Wood Floor]]
+|Angled Wood Floor
+|
+|Interior
+|{{$|140|PPT4}}
+|-
+|[[File:Decorations_Table_Lamps.png|center|80x60px|Table Lamps]]
+|Table Lamps
+|
+|Interior
+|{{$|60|PPT4}}
+|-
+|[[File:Decorations_Apple_Table_Set.png|center|80x60px|Apple Table Set]]
+|Apple Table Set
+|
+|Interior
+|{{$|250|PPT4}}
+|-
+|[[File:Decorations_Apple_Cabinet.png|center|80x60px|Apple Cabinet]]
+|Apple Cabinet
+|
+|Interior
+|{{$|110|PPT4}}
+|-
+|[[File:Decorations_Apple_Clock.png|center|80x60px|Apple Clock]]
+|Apple Clock
+|
+|Interior
+|{{$|65|PPT4}}
+|-
+|[[File:Decorations_Cottage_Frame.png|center|80x60px|Cottage Frame]]
+|Cottage Frame
+|
+|Interior
+|{{$|300|PPT4}}
+|-
+|[[File:Decorations_Apple_Wall.png|center|80x60px|Apple Wall]]
+|Apple Wall
+|
+|Interior
+|{{$|120|PPT4}}
+|-
+|[[File:Decorations_Apple_Vase.png|center|80x60px|Apple Vase]]
+|Apple Vase
+|Reach Level 30 in Pizza Pass
+|Interior
+|{{$|130|PPT4}}
+|-
+|[[File:Decorations_Apple_Neon.png|center|80x60px|Apple Neon]]
+|Apple Neon
+|Reach Level 30 in Pizza Pass
+|Interior
+|{{$|90|PPT4}}
+|-
+|[[File:Decorations_Cottage_Chandelier.png|center|80x60px|Cottage Chandelier]]
+|Cottage Chandelier
+|Reach Level 10 in Pizza Pass
+|Interior
+|Free
+|-
+|[[File:Decorations_Apple_MyPad.png|center|80x60px|Apple MyPad]]
+|Apple MyPad
+|Reach Level 20 in Pizza Pass
+|Interior
+|Free
+|-
+|[[File:Decorations_Apple_Mascot.png|center|80x60px|Apple Mascot]]
+|Apple Mascot
+|Reach Level 10 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Apple_Register.png|center|80x60px|Apple Register]]
+|Apple Register
+|Reach Level 15 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Apple_Basket.png|center|80x60px|Apple Basket]]
+|Apple Basket
+|Reach Level 25 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Apple_Box.png|center|80x60px|Apple Box]]
+|Apple Box
+|'''Master Pass''' required
+|Interior
+|Free
+|-
+|[[File:Decorations_Yellow_Striped_Awning.png|center|80x60px|Yellow Striped Awning]]
+|Yellow Striped Awning
+|
+|Exterior
+|{{$|150|PPT4}}
+|-
+|[[File:Decorations_Apple_Arch_Swing.png|center|80x60px|Apple Arch Swing]]
+|Apple Arch Swing
+|
+|Exterior
+|{{$|140|PPT4}}
+|-
+|[[File:Decorations_Cottage_Fence.png|center|80x60px|Cottage Fence]]
+|Cottage Fence
+|
+|Exterior
+|{{$|160|PPT4}}
+|-
+|[[File:Decorations_Fruity_Table_Set.png|center|80x60px|Fruity Table Set]]
+|Fruity Table Set
+|
+|Exterior
+|{{$|220|PPT4}}
+|-
+|[[File:Decorations_Apple_Rug.png|center|80x60px|Apple Rug]]
+|Apple Rug
+|
+|Exterior
+|{{$|80|PPT4}}
+|-
+|[[File:Decorations_Cottage_Shop_Frame.png|center|80x60px|Cottage Shop Frame]]
+|Cottage Shop Frame
+|
+|Exterior
+|{{$|300|PPT4}}
+|-
+|[[File:Decorations_Apple_Banner.png|center|80x60px|Apple Banner]]
+|Apple Banner
+|
+|Exterior
+|{{$|120|PPT4}}
+|-
+|[[File:Decorations_Sweet_Apple_Trees.png|center|80x60px|Sweet Apple Trees]]
+|Sweet Apple Trees
+|Reach Level 20 in Pizza Pass ('''Chef Pass''' required)
+|Exterior
+|Free
+|-
+|[[File:Decorations_Apple_Rooftop.png|center|80x60px|Apple Rooftop]]
+|Apple Rooftop
+|Reach Level 30 in Pizza Pass ('''Chef Pass''' required)
+|Exterior
+|Free
+|}
+
+=== [[Pizza Pass - Season 5|Pizza Pass - Season 5 (Scallop)]] ===
+These decorations were available during the fourth Pizza Pass event. It was available from April 1-May 1, 2026.<ref>[https://www.reddit.com/r/GoodPizzaGreatPizza/comments/1s933cy/pizza_pass_season_5_begins_41_51_2026/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button Pizza Pass S5 announcement (Reddit)]</ref>
+
+Decorations can be viewed in their respective locations under the ''Scallop Pizza Pass'' tab.
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Information
+!Location
+! scope="col" |Cost
+|-
+|[[File:Decorations_Striped_Sea_Vase.png|center|80x60px|Striped Sea Vase]]
+|Striped Sea Vase
+|Reach Level 30 in Pizza Pass
+|Interior
+|{{$|125|PPT5}}
+|-
+|[[File:Decorations_Shell_Tip_Jar.png|center|80x60px|Shell Tip Jar]]
+|Shell Tip Jar
+|Reach Level 30 in Pizza Pass
+|Interior
+|{{$|90|PPT5}}
+|-
+|[[File:Decorations_Sea_Glass_Counter.png|center|80x60px|Sea Glass Counter]]
+|Sea Glass Counter
+|
+|Interior
+|{{$|210|PPT5}}
+|-
+|[[File:Decorations_Nautical_Fishing_Crates.png|center|80x60px|Nautical Fishing Crates]]
+|Nautical Fishing Crates
+|
+|Interior
+|{{$|110|PPT5}}
+|-
+|[[File:Decorations_Sea_Shell_Ornaments.png|center|80x60px|Sea Shell Ornaments]]
+|Sea Shell Ornaments
+|
+|Interior
+|{{$|100|PPT5}}
+|-
+|[[File:Decorations_Tranquil_Seagull.png|center|80x60px|Tranquil Seagull]]
+|Tranquil Seagull
+|
+|Interior
+|{{$|80|PPT5}}
+|-
+|[[File:Decorations_Hanging_Lifebuoy.png|center|80x60px|Hanging Lifebuoy]]
+|Hanging Lifebuoy
+|
+|Interior
+|{{$|90|PPT5}}
+|-
+|[[File:Decorations_Vintage_Sand_Floor.png|center|80x60px|Vintage Sand Floor]]
+|Vintage Sand Floor
+|
+|Interior
+|{{$|120|PPT5}}
+|-
+|[[File:Decorations_Bleached_Stone_Windows.png|center|80x60px|Bleached Stone Windows]]
+|Bleached Stone Windows
+|
+|Interior
+|{{$|210|PPT5}}
+|-
+|[[File:Decorations_Seafloor_Lights.png|center|80x60px|Seafloor Lights]]
+|Seafloor Lights
+|
+|Interior
+|{{$|140|PPT5}}
+|-
+|[[File:Decorations_Jellyfish_Table_Set.png|center|80x60px|Jellyfish Table Set]]
+|Jellyfish Table Set
+|
+|Interior
+|{{$|170|PPT5}}
+|-
+|[[File:Decorations_Oceanic_Trinkets.png|center|80x60px|Oceanic Trinkets]]
+|Oceanic Trinkets
+|
+|Interior
+|{{$|75|PPT5}}
+|-
+|[[File:Decorations_Sea_Shell_Chandelier.png|center|80x60px|Sea Shell Chandelier]]
+|Sea Shell Chandelier
+|Reach Level 10
+|Interior
+|Free
+|-
+|[[File:Decorations_Beach_Breeze_Case.png|center|80x60px|Beach Breeze MyPad]]
+|Beach Breeze Case
+|Reach Level 20
+|Interior
+|Free
+|-
+|[[File:Decorations_Otter_Box.png|center|80x60px|Otter Box]]
+|Otter Box
+|'''Master Pass''' required
+|Interior
+|US$9.99
+|-
+|[[File:Decorations_Otter_Mascot.png|center|80x60px|Otter Mascot]]
+|Otter Mascot
+|Reach Level 10 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Aquatic_Aquarium_Register.png|center|80x60px|Aquatic Aquarium Register]]
+|Aquatic Aquarium Register
+|Reach Level 15 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Ocean_Dive_Wall.png|center|80x60px|Ocean Dive Wall]]
+|Ocean Dive Wall
+|Reach Level 20 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Otter_Companion.png|center|80x60px|Otter Companion]]
+|Otter Companion
+|Reach Level 25 in Pizza Pass ('''Chef Pass''' required)
+|Interior
+|Free
+|-
+|[[File:Decorations_Playful_Otter.png|center|80x60px|Playful Otter]]
+|Playful Otter
+|Reach Level 30 in Pizza Pass ('''Chef Pass''' required)
+|Exterior
+|Free
+|-
+|[[File:Decorations_Bleached_Stone_Frame.png|center|80x60px|Bleached Stone Frame]]
+|Bleached Stone Frame
+|
+|Exterior
+|{{$|240|PPT5}}
+|-
+|[[File:Decorations_Seafloor_Awning.png|center|80x60px|Seafloor Awning]]
+|Seafloor Awning
+|
+|Exterior
+|{{$|125|PPT5}}
+|-
+|[[File:Decorations_Hanging_Sea_Trinkets.png|center|80x60px|Hanging Sea Trinkets]]
+|Hanging Sea Trinkets
+|
+|Exterior
+|{{$|130|PPT5}}
+|-
+|[[File:Decorations_Wooden_Beach_Table_Set.png|center|80x60px|Wooden Beach Table Set]]
+|Wooden Beach Table Set
+|
+|Exterior
+|{{$|160|PPT5}}
+|-
+|[[File:Decorations_Sand_Bottles.png|center|80x60px|Sand Bottles]]
+|Sand Bottles
+|
+|Exterior
+|{{$|50|PPT5}}
+|-
+|[[File:Decorations_Seashell_Doormat.png|center|80x60px|Seashell Doormat]]
+|Seashell Doormat
+|
+|Exterior
+|{{$|75|PPT5}}
+|-
+|[[File:Decorations_Shell_Collection_Bucket.png|center|80x60px|Shell Collection Bucket]]
+|Shell Collection Bucket
+|
+|Exterior
+|{{$|10|PPT5}}
+|-
+|[[File:Decorations_Coral_Swing_Chair.png|center|80x60px|Coral Swing Chair]]
+|Coral Swing Chair
+|
+|Exterior
+|{{$|90|PPT5}}
+|-
+|[[File:Decorations_Giant_Conch_Shell.png|center|80x60px|Giant Conch Shell]]
+|Giant Conch Shell
+|
+|Exterior
+|{{$|90|PPT5}}
+|-
+|[[File:Decorations_Lighthouse_Posts.png|center|80x60px|Lighthouse Posts]]
+|Lighthouse Posts
+|
+|Exterior
+|{{$|100|PPT5}}
+|-
+|[[File:Decorations_Beach_White_Fence.png|center|80x60px|Beach White Fence]]
+|Beach White Fence
+|
+|Exterior
+|{{$|60|PPT5}}
+|}
+
+==Notes==
+<references group="note"/>
+
+==References==
+<references/>
+[[Category:Items]]

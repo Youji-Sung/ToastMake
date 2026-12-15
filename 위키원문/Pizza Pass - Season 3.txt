@@ -1,0 +1,721 @@
+TITLE: Pizza Pass - Season 3
+TS: 2025-09-17T20:09:07Z
+The '''Third Season''' of the '''Pizza Pass Event''' is a month-long [[event]] available from April 3 (12:00 AM) to April 30, 2025 (11:59 PM) local time.<ref name="pps3-promo">[https://x.com/goodpizzagame/status/1903476456920867042 Pizza Pass - Season 3 announcement (Twitter)]</ref><ref name="pps3-requirements">[https://x.com/goodpizzagame/status/1903476460574388670 Pizza Pass - Season 3 requirements (Twitter)]</ref> This event features a new topping: [[Peach]].
+
+== Story ==
+[[Oats]]' house is littered with [[Peach]]es, so she sends some to you to keep her house clean.
+
+== Gameplay ==
+=== Pizza Pass ===
+In this event, you have to gain as many Pass Points ({{$||PPP3}}) as possible by completing quests (Daily, Weekly, and Pass Quests) to increase your Pizza Pass level and get rewards, such as Pass Tokens ({{$||PPT3}}) to use in the [[#Pass Shop|Pass Shop]]. You can jump to higher levels using gems, which cost {{$|20|PG}} a level. The Chef Pass, purchasable with actual money, boosts your progress and unlocks milestones with exclusive rewards.
+
+{| class="fandom-table article-table"
+!Level
+!Points
+!Rewards
+!Chef Pass Rewards
+|-
+|0
+|{{$|0|PPP3}}
+|Peach topping unlocked (temporary)
+|Peach topping unlocked (permanent)
+|-
+|1
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|2
+|{{$|100|PPP3}}
+|{{$|60}}
+|{{$|180}}
+|-
+|3
+|{{$|100|PPP3}}
+|{{$|3|AT}}
+|{{$|6|AT}}
+|-
+|4
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|5
+|{{$|100|PPP3}}
+|{{$|10|PG}}
+|
+*{{$|20|PG}}
+*{{Icon|Ingredients Skins Peach Flower.PNG}} '''Peach Flower''' skin
+|-
+|6
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|7
+|{{$|100|PPP3}}
+|{{$|75}}
+|{{$|225}}
+|-
+|8
+|{{$|100|PPP3}}
+|{{$|5|PT}}
+|{{$|10|PT}}
+|-
+|9
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|10
+|{{$|100|PPP3}}
+|{{Icon|Decorations Peach Swing.png}} '''Peach Swing'''
+|
+*{{Icon|Decorations Peach Mascot.png}} '''Peach Mascot'''
+*{{$|200|PPT3}}
+|-
+|11
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|12
+|{{$|100|PPP3}}
+|{{$|90}}
+|{{$|270}}
+|-
+|13
+|{{$|100|PPP3}}
+|{{$|4|AT}}
+|{{$|8|AT}}
+|-
+|14
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|15
+|{{$|100|PPP3}}
+|{{$|10|PG}}
+|
+*{{$|20|PG}}
+*{{Icon|Decorations Spring Wind Chimes.png}} '''Spring Wind Chimes'''
+|-
+|16
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|17
+|{{$|100|PPP3}}
+|{{$|120}}
+|{{$|360}}
+|-
+|18
+|{{$|100|PPP3}}
+|{{$|7|AT}}
+|{{$|14|AT}}
+|-
+|19
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|20
+|{{$|100|PPP3}}
+|{{Icon|Decorations Leaf Pot.png}} '''Leaf Pot'''
+|
+*{{$|200|PPT3}}
+*{{Icon|Decorations Peach Lampposts.png}} '''Peach Lampposts'''
+|-
+|21
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|22
+|{{$|100|PPP3}}
+|{{$|180}}
+|{{$|540}}
+|-
+|23
+|{{$|100|PPP3}}
+|{{$|5|AT}}
+|{{$|10|AT}}
+|-
+|24
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|25
+|{{$|100|PPP3}}
+|{{$|10|PG}}
+|
+*{{$|20|PG}}
+*{{Icon|Decorations Peach Harvest Bunny.png}} '''Peach Harvest Bunny'''
+|-
+|26
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|27
+|{{$|100|PPP3}}
+|{{$|240}}
+|{{$|720}}
+|-
+|28
+|{{$|100|PPP3}}
+|{{$|10|PT}}
+|{{$|20|PT}}
+|-
+|29
+|{{$|100|PPP3}}
+|{{$|100|PPT3}}
+|{{$|150|PPT3}}
+|-
+|30
+|{{$|100|PPP3}}
+|Peach topping unlocked (permanent)
+|
+*{{$|200|PPT3}}
+*{{Icon|Decorations Spring Blossom Railing.png}} '''Spring Blossom Railing'''
+|-
+|31
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|32
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|33
+|{{$|100|PPP3}}
+|{{$|25|PPT3}}
+|{{$|25|PPT3}}
+|-
+|34
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|35
+|{{$|100|PPP3}}
+|{{$|25|PPT3}}
+|{{$|25|PPT3}}
+|-
+|36
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|37
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|38
+|{{$|100|PPP3}}
+|{{$|25|PPT3}}
+|{{$|25|PPT3}}
+|-
+|39
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|40
+|{{$|100|PPP3}}
+|{{$|25|PPT3}}
+|{{$|25|PPT3}}
+|-
+|41
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|42
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|43
+|{{$|100|PPP3}}
+|{{$|25|PPT3}}
+|{{$|25|PPT3}}
+|-
+|44
+|{{$|100|PPP3}}
+| -
+|{{$|25|PPT3}}
+|-
+|45
+|{{$|100|PPP3}}
+|{{$|25|PPT3}}
+|{{$|25|PPT3}}
+|}
+
+=== Daily Quests ===
+{{main|Quest app}}
+In Pizza Pass events, [[Quest app|Daily Quests]] allow you to earn {{$||PPP3}}. Like in Season 2, watching ads will no longer double {{$||PPP3}} rewards (i.e. only Pizza Gems or Pizza Funds can get doubled).
+
+=== Weekly Quests ===
+You can also win even more {{$||PPP3}} by completing quests that refresh weekly. Examples are in the table below.
+
+{| class="article-table"
+! Image
+! Description
+! Reward
+|-
+| [[File:Quest Serve Peach Pizza.png|80px]]
+| Serve 40 perfect peach pizzas.
+| {{$|100|PPP3}}
+|-
+| [[File:Quest Meet Oats.png|80px]]
+| Meet a bunny named Oats
+| {{$|75|PPP3}}
+|-
+| [[File:Quest Play Days.png|80px]]
+| Play 15 in-game days
+| {{$|75|PPP3}}
+|-
+| [[File:Quest Send Stars.png|80px]]
+| Send 20 stars to friends in BakedIn
+| {{$|75|PPP3}}
+|-
+| [[File:Quest Finish Quests.png|80px]]
+| Finish 20 daily quests.
+| {{$|75|PPP3}}
+|}
+
+=== Pass Quests ===
+Pass quests last the entire event and are the same for every player.
+{| class="article-table"
+! Image
+! Description
+! Reward
+|-
+| [[File:Quest Serve Peach Pizza.png|80px]]
+| Serve 100 perfect peach pizzas.
+| {{$|150|PPP3}}
+|-
+| [[File:Quest Use Oven Booster.png|80px]]
+| Use oven booster 50 times
+| {{$|100|PPP3}}
+|-
+| [[File:Quest Make Profits in A Row.png|80px]]
+| Make a {{$|100}} profit for 10 game days in a row
+| {{$|100|PPP3}}
+|-
+| [[File:Quest Make Profit.png|80px]]
+| Make a {{$|2500}} profit
+| {{$|100|PPP3}}
+|-
+| [[File:Quest No Refunds in A Row.png|80px]]
+| Do not give refunds for 30 orders in a row
+| {{$|125|PPP3}}
+|-
+| [[File:Quest Serve Customers in A Row.png|80px]]
+| Serve 20 happy customers in a row
+| {{$|125|PPP3}}
+|}
+
+== Pass Shop ==
+=== Decorations ===
+==== Interior ====
+{| class="sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Peach Sconce.png|80x60px|center|Peach Sconce]]
+|Peach Sconce
+|
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations Peach TV.png|80x60px|center|Peach TV]]
+|Peach TV
+|
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations Peach Neon.png|80x60px|center|Peach Neon]]
+|Peach Neon
+|
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations Peach Curtains.png|80x60px|center|Peach Curtains]]
+|Peach Curtains
+|
+|{{$|80|PPT3}}
+|-
+|[[File:Decorations Table Peaches.png|80x60px|center|Table Peaches]]
+|Table Peaches
+|
+|{{$|75|PPT3}}
+|-
+|[[File:Decorations Peach Table Set.png|80x60px|center|Peach Table Set]]
+|Peach Table Set
+|
+|{{$|300|PPT3}}
+|-
+|[[File:Decorations Peach Wall.png|80x60px|center|Peach Wall]]
+|Peach Wall
+|
+|{{$|100|PPT3}}
+|-
+|[[File:Decorations Pastel Register.png|80x60px|center|Pastel Register]]
+|Pastel Register
+|
+|{{$|250|PPT3}}
+|-
+|[[File:Decorations Peach Tip Jar.png|80x60px|center|Peach Tip Jar]]
+|Peach Tip Jar
+|
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations Peach Swing.png|80x60px|center|Peach Swing]]
+|Peach Swing
+|Reach Level 10 in Pizza Pass
+|Free
+|-
+|[[File:Decorations Leaf Pot.png|80x60px|center|Leaf Pot]]
+|Leaf Pot
+|Reach Level 20 in Pizza Pass
+|Free
+|-
+|[[File:Decorations Peach Mascot.png|80x60px|center|Peach Mascot]]
+|Peach Mascot
+|Reach Level 10 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations Spring Wind Chimes.png|80x60px|center|Spring Wind Chimes]]
+|Spring Wind Chimes
+|Reach Level 15 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations Peach Harvest Bunny.png|80x60px|center|Peach Harvest Bunny]]
+|Peach Harvest Bunny
+|Reach Level 25 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|}
+
+==== Garden ====
+{| class="sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Pink Blossom Bushes.png|80x60px|center|Pink Blossom Bushes]]
+|Pink Blossom Bushes
+|
+|{{$|180|PPT3}}
+|-
+|[[File:Decorations Pink Blossom Fence.png|80x60px|center|Pink Blossom Fence]]
+|Pink Blossom Fence
+|
+|{{$|240|PPT3}}
+|}
+
+==== Exterior ====
+{| class="sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Pink Blossom Vase.png|80x60px|center|Pink Blossom Vase]]
+|Pink Blossom Vase
+|
+|{{$|75|PPT3}}
+|-
+|[[File:Decorations Peach Mat.png|80x60px|center|Peach Mat]]
+|Peach Mat
+|
+|{{$|60|PPT3}}
+|-
+|[[File:Decorations Peach Flower Banner.png|80x60px|center|Peach Flower Banner]]
+|Peach Flower Banner
+|
+|{{$|130|PPT3}}
+|-
+|[[File:Decorations Floral Yellow Awning.png|80x60px|center|Floral Yellow Awning]]
+|Floral Yellow Awning
+|
+|{{$|150|PPT3}}
+|-
+|[[File:Decorations Peachy Shop Frame.png|80x60px|center|Peachy Shop Frame]]
+|Peachy Shop Frame
+|
+|{{$|300|PPT3}}
+|-
+|[[File:Decorations Pink Blooming Tree.png|80x60px|center|Pink Blooming Tree]]
+|Pink Blooming Tree
+|
+|{{$|180|PPT3}}
+|-
+|[[File:Decorations Peach Lampposts.png|80x60px|center|Peach Lampposts]]
+|Peach Lampposts
+|Reach Level 20 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|-
+|[[File:Decorations Spring Blossom Railing.png|80x60px|center|Spring Blossom Railing]]
+|Spring Blossom Railing
+|Reach Level 30 in Pizza Pass ('''Chef Pass''' required)
+|Free
+|}
+
+===Toppings===
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! scope="col" |Cost
+|-
+|[[File:Ingredients Peach.PNG|center|62x62px]]
+|Hire Peach Buddy
+|{{$|600|PPT3}}
+|}
+
+=== Avatar customizations ===
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! scope="col" |Cost
+|-
+| [[File:BakedIn Avatar Hair Braided Pigtails Bows.png|80x60px|center|Braided pigtails with pink bows]]
+| Braided pigtails with pink bows
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Clothes Pink Floral Jacket.png|80x60px|center|Pink floral jacket]]
+| Pink floral jacket
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Pink Heart Sunglasses.png|80x60px|center|Pink heart sunglasses]]
+| Pink heart sunglasses
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Peach Beret.png|80x60px|center|Peach beret]]
+| Peach Beret
+| {{$|80|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Peach Earrings.png|80x60px|center|Peach Earrings]]
+| Peach Earrings
+| {{$|80|PPT3}}
+|}
+
+===Resources===
+{| class="article-table sortable"
+|-
+! scope="col" | Item
+! class="unsortable" scope="col" |Limit
+! scope="col" |Cost
+|-
+|{{$|10}}
+| -
+|{{$|20|PPT3}}
+|-
+|{{$|16}}
+|20
+|{{$|20|PPT3}}
+|-
+|{{$|3|PG}}
+|5
+|{{$|30|PPT3}}
+|}
+
+== Legacy Shop ==
+=== Decorations ===
+{| class="sortable article-table"
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Season
+! scope="col" |Cost
+|-
+|[[File:Decorations Vinyl Storage.png|80x60px|center|Vinyl Storage]]
+|Vinyl Storage
+|Season 2
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations Dance Party Machine.png|80x60px|center|Dance Party Machine]]
+|Dance Party Machine
+|Season 2
+|{{$|280|PPT3}}
+|-
+|[[File:Decorations Music Notes Neon.png|80x60px|center|Music Notes Neon]]
+|Music Notes Neon
+|Season 2
+|{{$|90|PPT3}}
+|-
+|[[File:Decorations Retro TV.png|80x60px|center|Retro TV]]
+|Retro TV
+|Season 2
+|{{$|220|PPT3}}
+|-
+|[[File:Decorations Vinyl Gallery.png|80x60px|center|Vinyl Gallery]]
+|Vinyl Gallery
+|Season 2
+|{{$|110|PPT3}}
+|-
+|[[File:Decorations Table CD Display.png|80x60px|center|Table CD Display]]
+|Table CD Display
+|Season 2
+|{{$|70|PPT3}}
+|-
+|[[File:Decorations Bean Bag Table Set.png|80x60px|center|Bean Bag Table Set]]
+|Bean Bag Table Set
+|Season 2
+|{{$|150|PPT3}}
+|-
+|[[File:Decorations Media Shelf.png|80x60px|center|Media Shelf]]
+|Media Shelf
+|Season 2
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations Techno Register.png|80x60px|center|Techno Register]]
+|Techno Register
+|Season 2
+|{{$|240|PPT3}}
+|-
+|[[File:Decorations Lavish Table Set.png|80x60px|center|Lavish Table Set]]
+|Lavish Table Set
+|Season 1
+|{{$|140|PPT3}}
+|-
+|[[File:Decorations Opulent Pot.png|80x60px|center|Lavish Table Set]]
+|Opulent Pot
+|Season 1
+|{{$|200|PPT3}}
+|-
+|[[File:Decorations Luxurious Chandelier.png|80x60px|center|Lavish Table Set]]
+|Luxurious Chandelier
+|Season 1
+|{{$|120|PPT3}}
+|-
+|[[File:Decorations Classic Telephone.png|80x60px|center|Classic Telephone]]
+|Classic Telephone
+|Season 1
+|{{$|240|PPT3}}
+|}
+
+===Toppings===
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Season
+! scope="col" |Cost
+|-
+|[[File:Ingredients Truffle-Box.png|80x60px|center|Truffle]]
+|Truffle
+|Season 1
+|{{$|450|PPT3}}
+|-
+|[[File:Ingredients Truffle.png|80x60px|center|Hire Truffle Buddy]]
+|Hire Truffle Buddy
+|Season 1
+|{{$|600|PPT3}}
+|-
+|[[File:Ingredients Duck-Box.png|80x60px|center|Duck]]
+|Duck
+|Season 2
+|{{$|450|PPT3}}
+|-
+|[[File:Ingredients Duck.png|80x60px|center|Hire Duck Buddy]]
+|Hire Duck Buddy
+|Season 2
+|{{$|600|PPT3}}
+|}
+
+=== Avatar customizations ===
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Season
+! scope="col" |Cost
+|-
+| [[File:BakedIn Avatar Hair Braids Pigtails.png|80x60px|center|Braids with pigtails]]
+| Braids with pigtails
+| Season 2
+| {{$|100|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Red Sunglasses.png|80x60px|center|Red Sunglasses]]
+| Red sunglasses
+| Season 2
+| {{$|100|PPT3}}
+|-
+| [[File:BakedIn Avatar Clothes Purple T-Shirt Overalls.png|80x60px|center|Purple T-shirt with yellow sleeve under half-undone overalls]]
+| Purple T-shirt with yellow sleeve under half-undone overalls
+| Season 2
+| {{$|100|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Green and Yellow Necklaces.png|80x60px|center|Green and yellow necklaces]]
+| Green and yellow necklaces
+| Season 2
+| {{$|75|PPT3}}
+|-
+| [[File:BakedIn Avatar Accessories Multi Green Piercings.png|80x60px|center|Multiple green piercings]]
+| Multiple green piercings
+| Season 2
+| {{$|75|PPT3}}
+|-
+| [[File:BakedIn Avatar Clothes Dark Gray Suit Vest and Tie.png|80x60px|center|Dark gray suit with gray vest and yellow tie]]
+| Dark gray suit with gray vest and yellow tie
+| Season 1
+| {{$|75|PPT3}}
+|-
+| [[File:BakedIn Avatar Clothes Leather Jacket.png|80x60px|center|Leather Jacket]]
+| Leather Jacket
+| Season 1
+| {{$|75|PPT3}}
+|-
+| [[File:BakedIn Avatar Hair Lhort Wavy Bangs.png|80x60px|center|Long and wavy with bangs]]
+| Long and wavy with bangs
+| Season 1
+| {{$|75|PPT3}}
+|}
+
+== Related achievements ==
+{{ACHTH|{{ACHTR|name=Peachy Keen!|description=Reach the last Peach Pass level.|reward=2}}}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Pizza Pass S3 Oats in pizzeria.png|[[Oats]] visiting your pizzeria
+Pizza Pass S3 Oats goodbye.png|Oats finally got rid of the Peaches in her house
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Pizza Pass S3 intro.png|The event's introduction
+Pizza Pass S3 game start screen.png|The game's start screen during the event
+Pizza Pass S3 deco promo.png|Promo for event decorations
+Pizza Pass S3 Story app.png|The Pizza Pass event in the [[Story app]]
+Pizza Pass S3 Pizza Pass Level 0.png|The Pizza Pass at level 0
+Pizza Pass S3 Pass Shop.png|The Pass Shop, where you can spend Pizza Pass Tokens
+Pizza Pass S3 Chef Pass promo.png|Promo for the Chef Pass
+Pizza Pass S3 almost over.png|An announcement telling you the event is almost over
+Pizza Pass S3 ending.png|The event's ending
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+File:Pizza Pass S3 doctor customer.png|A doctor as a special customer
+File:Pizza Pass S3 historian customer.png|A historian as a special customer
+File:Pizza Pass S3 customer eating peach.png|[[Lacey]] eating a [[Peach]]
+File:Pizza Pass S3 customer peach hat.png|A customer wearing a peach-themed hat
+File:Pizza Pass S3 Fashion Designer Customer.PNG|A fashion designer as a special customer
+File:Pizza Pass S3 Garland returns.png|[[Garland]] from [[Pizza Pass - Season 1]] returns as a special customer
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2025 events]]
+[[Category:Pizza Pass]]

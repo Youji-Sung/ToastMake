@@ -1,0 +1,51 @@
+TITLE: Edgar Allan Poe
+TS: 2025-04-06T03:59:30Z
+{{Retired}}
+{{Character
+| title = Edgar Allan Poe
+| image = Character Profile Edgar Allan Poe.png
+| caption =
+| nicknames =
+| species = Human
+| age =
+| gender = Male
+| relationships =
+| likes =
+| dislikes =
+| affiliation =
+| occupation = Writer • poet • editor • literary critic
+| allies =
+| enemies =
+| appearances = * Any chapter (player determined)
+* [[Monster Mash]]
+}}
+{{Quote|I like writing on rainy days at cafes with plenty of tables.}}
+'''Edgar Allan Poe''' is a [[:Category:Picture Wall characters|special customer]] that appears under certain conditions. He also appeared in the [[Monster Mash (2020)|2020]], [[Monster Mash (2021)|2021]], [[Monster Mash (2022)|2022]], [[Monster Mash (2023)|2023 Monster Mash]] [[event]]s.
+
+== Conditions ==
+* '''Tables''' [[Upgrades|upgrade]]	
+* In-game weather must be rainy
+
+== Appearance ==
+
+== Personality ==
+
+== History ==
+
+== Plot ==
+
+== Gallery ==
+<gallery spacing="small">
+Old picture wall retirement announcement.png|In-game announcement regarding the retirement of the current Picture Wall
+PictureWall EdgarAllenPoe.png
+Character Edgar Allan Poe Monster Mash.jpg|Poe ordering a pizza during [[Monster Mash]]
+</gallery>
+
+== Trivia ==
+* This character was retired on January 29, 2025 (see above gallery or the [[Picture Wall]] page for in-game announcement)
+* In addition to the game's toppings, the real-life Edgar Allan Poe pizza also has Fontina cheese, garlic, tomatoes and parsley.
+[[Category:Picture Wall characters]]
+[[Category:Event characters]]
+[[Category:Characters based on real-life figures]]
+[[pt-br: Edgar Allan Poe]]
+[[Category:Deleted characters]]

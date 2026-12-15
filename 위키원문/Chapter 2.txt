@@ -1,0 +1,61 @@
+TITLE: Chapter 2
+TS: 2026-07-25T21:15:03Z
+{{About|the second chapter in ''Good Pizza, Great Pizza''|a walkthrough of this chapter|Walkthrough:Chapter 2}}
+
+{{Chapter
+| title = Chapter 2
+| image = Chapter 2.png
+| start = Day 22
+| end = Day 44+ (varies)
+| previous = [[Chapter 1]]
+| next = [[Chapter 3]]
+}}
+'''Chapter 2: The Sacred Saucesayers''' introduces you to your new neighbors, [[Stewards of Sacred Ingredients|a mysterious pizza cult]] on the search for the elusive "transcendent za." [[Rufus Goldworthy]] also returns as he attempts to get a new app idea off the ground.
+
+== Prerequisites ==
+Chapter 2 is automatically triggered after Day 21 in Chapter 1 and will begin on Day 22 for all players. If players didn't purchase certain Chapter 1 ingredients up to this point, [[Alicante]] will offer giving the missing Chapter 1 ingredients in exchange of hanging a poster of his face in the window, and then Chapter 2 will still trigger regardless.
+
+== Appearances ==
+=== Main characters ===
+* [[Stewards of Sacred Ingredients]]
+* [[Peppertiti]]
+* [[Rufus Goldworthy]]
+
+=== Groups and organizations ===
+* [[Deep Dish Gang]]
+* [[Pie Chart app|Pie Chart]]
+
+== Festivals ==
+* [[Anchovy Festival]]
+* [[Basil Festival]]
+* [[Pork Festival]]
+* [[Wheat Festival]]
+* [[Pineapple Festival]]
+* [[Hawaiian Festival]]
+
+== List of unlocks ==
+=== [[Ingredients]] ===
+Chapter 2 ingredients are made available in the store immediately on Night 24, instead of becoming available gradually over several in-game days.
+
+* [[Pesto Sauce]]
+* [[Anchovy]]
+* [[Basil]]
+* [[Bacon]]
+* [[Ham]]
+* [[Wheat Dough]]
+* [[Pineapple]]
+
+=== Items ===
+* [[Pie Chart app]] (located on the [[MyPad]])
+* Pizzaria Protector
+* ZaZoom Poster
+
+=== [[Upgrades]] ===
+* Wide Counter
+
+== See also ==
+* [[Walkthrough:Chapter 2]]
+[[Category:Chapters]]
+[[Category:Chapter 2]]
+[[pl:Rozdział 2]]
+[[pt-br: Capítulo 2]]

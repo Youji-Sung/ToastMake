@@ -1,0 +1,77 @@
+TITLE: Nasir
+TS: 2026-03-16T19:02:27Z
+{{Stub}}
+{{Character
+| image = <gallery>
+Character Profile Nasir.png|Default
+Character Profile Nasir2.png|Casual
+</gallery>
+| title = Nasir Amin
+| species = Human
+| gender = Male
+| relationships = 
+| affiliation = * [[World Pizza Association]]
+* [[Big Data Pizza]] (formerly)
+| occupation = * Intelligence officer
+* Analyst (formerly)<ref name="bdp-website">[https://bigdatapizza.com Big Data Pizza website]</ref>
+| appearances = * [[Chapter 4]]
+* [[Chapter 5]]
+* [[Pizza City Festival (2026)]]
+| birthday = February 9
+| alias = Agent N
+| height = 6'1" (185&nbsp;cm){{Ref|Artbook|55}}
+}}
+{{Quote|The sooner WPA takes down BDP, the better.}}
+'''Nasir Amin'''<ref name="bdp-website"/> is a [[:Category:Supporting characters|supporting character]] in [[Chapter 4]] and Chapter 5. He is an undercover agent working in the intelligence department at [[World Pizza Association|World Pizza Association (WPA)]].
+
+== Appearance ==
+Nasir first appears wearing big dark sunglasses that cover his eyes and eyebrows along with his hair being put back into a low ponytail. He has a bit of a darker skin color with long light brown hair. Once Angelica Bechámel is shown for her true intentions, he takes off his sunglasses, revealing smaller eye and thick short eyebrows. He also lets his hair down. He always wears a navy blue double-breasted coat and a light yellow button-up shirt.
+
+== Personality ==
+
+== History ==
+Nasir works for the intelligence department of WPA and has been undercover as an analyst<ref name="bdp-website"/> at [[Big Data Pizza|Big Data Pizza (BDP)]] for months to stop it from monopolizing the markets.
+
+== Plot ==
+
+=== Chapter 4 ===
+Just as your pizzeria closes for the day, a mysterious customer, later revealed to be Nasir, appears and orders a pizza. Failing to specify what he wants, you make him a random pizza and get a "tip" from him in return. The tip comes in the form of a warning to not give the [[Megabyte|robot]] any pizza.
+
+The next time Nasir appears, he reveals Megabyte's true purpose at BDP: to steal recipes from other pizzerias. He only figured it out, but he is sure that Megabyte should not have that ability, which means someone tampered with its programming and bypassed its self-check protocol. He needs more evidence before he can reveal this to the public, so he asks you to get some more intel the next time Megabyte stops by for a visit. You then advise Nasir to investigate either [[Angelica Béchamel]] or BDP. If he investigates Béchamel, he will agree that something seems off about her and promises to meet up again soon.
+
+Nasir later discloses his true identity to you, introducing himself as undercover WPA intelligence. He was able to find a trace inside BDP's database indicating Béchamel overrode Megabyte's algorithm. You must choose to either send him to the factory, where all the intel related to Megabyte and the R&D department may be, or BDP's headquarters across the street.
+
+Nasir reports that he was able to sneak into BDP's factory and find some crucial evidence: an operation log listing stolen pizza recipes with the names of all the local pizzerias that recently closed. If you stop Nasir from reporting Béchamel and BDP to the public, both will still face consequences, but the [[Pizza News Network|media]] will only be able to speculate about what happened.
+
+=== Chapter 5 ===
+After the [[ZArena]] is burgled, Nasir shows up with its keeper, [[Octavia Bell]], in search of answers, announcing that the WPA is taking over the case and asks for your help in finding the thief.
+
+The following day, Nasir says there are four suspects: the three contestants, [[Alicante]], [[Dr. Michael Keh|Dr. Keh]], and [[Cicero Burrata]], along with another person that was caught on camera near the ZArena. He says you can investigate the other Ovenists at their shops and asks you to start with your old rival, Alicante. After calling up Nasir, he says he also suspected the [[Deep Dish Gang|same group]], but said not to jump to conclusions yet. He tasks you with searching the ZArena for more clues, and says you can call him whenever you need help or have evidence to show him.
+
+After gathering the '''Lockpick''' [[Collection app#Evidence Section|evidence]] from the ZArena and showing it to all the suspects to get their statement, you call on Nasir, who is surprised he missed it at the crime scene. He mentions the [[Flash|thief]] who owns it has eluded capture for years. The next day, he says the WPA found the thief and brings him into the pizzeria for questioning. You show the evidence the thief gives you of his innocence to Nasir, who suggests you search the Artifact Room at the ZArena next.
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Character Nasir first meeting.jpg|First appearance
+Character Nasir note.jpg|Nasir's "tip" after ordering a pizza
+Character Nasir about Megabyte.jpg|Revealing [[Megabyte]]'s true purpose
+Character Nasir about BDP.jpg|Taking down [[BDP]]
+</gallery>
+
+== Trivia ==
+* Nasir's name is not revealed during [[Chapter 4]] but is listed on the BDP website.<ref name="bdp-website"/>
+* The masculine name ''Nasir'' means "helper" or "one who gives victory" in Arabic.<ref name="wiki-nasir">[[Wikipedia:Nasir|Nasir]] at Wikipedia</ref>
+* The masculine name ''Amin'' is an Arabic and Persian given name and surname meaning "devoted, honest, straightforward, trusty, worth of belief (believable), loyal, faithful, obedient."<ref name="wiki-amin">[[Wikipedia:Amin (name)|Amin]] at Wikipedia</ref>
+* In the Collection App during Chapter 5, Nasir's name on his mugshot appears as 'N', likely to not give away his identity. However, clicking through his profile shows his full name.
+
+== References ==
+<references />
+
+[[Category:Supporting characters]]
+[[Category:Chapter 4 characters]]
+[[Category:Allies]]
+[[pl:Nasir]]
+[[pt-br:Nasir]]

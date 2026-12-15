@@ -1,0 +1,30 @@
+TITLE: Pork Festival
+TS: 2026-07-25T21:19:13Z
+{{Outdated}}
+{{Stub}}
+{{Chapter event
+| image = Chapter 2 Events Pork Festival.png
+| occurs = [[Chapter 2]], Day 31-33
+| requires =
+* [[Bacon]]
+* [[Ham]]
+| prev = [[Basil Festival]]
+| next = [[Wheat Festival]]
+}}
+The '''Pork Festival''' is a [[:Category:Chapter events|chapter event]] which happens in [[Chapter 2]]. The event will take place after the player has purchased the [[Bacon]] and [[Ham]] toppings.
+
+In this event, customers will order any pizzas with pork toppings: [[Pepperoni]], [[Sausage]], [[Bacon]] and [[Ham]]. You must also complete the [[Stewards of Sacred Ingredients|Pork Steward]]'s [[List of orders#Pork Steward|trial]].
+
+== Theme ==
+[[File:Chapter 2 Events Pork Festival decor.jpg|right|200px]]
+Pink and yellow streamers are set up and a poster depicting a pig will be taped to the storefront window.
+
+== See also ==
+* [[Anchovy Festival]]
+* [[Basil Festival]]
+* [[Wheat Festival]]
+* [[Pineapple Festival]]
+* [[Hawaiian Festival]]
+
+[[Category:Chapter events]]
+[[Category:Article stubs]]

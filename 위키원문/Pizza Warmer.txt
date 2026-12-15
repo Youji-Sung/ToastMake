@@ -1,0 +1,15 @@
+TITLE: Pizza Warmer
+TS: 2025-10-26T11:48:39Z
+[[File:Upgrades PizzaWarmer.png|alt=to keep the pizza warm|thumb|Pizza warmer]]
+
+The '''Pizza Warmer''' is an upgrade given to the player in [[Chapter 3]]. 
+
+== Acquisition ==
+You will get the Pizza Warmer at the beginning of [[Chapter 3]] for free, when a [[ZaZoom app|ZaZoom]] representative will teach you how to use the app and the warmer. The Pizza Warmer can be turned off in [[Upgrades]].
+
+== Function ==
+The function of the Pizza Warmer is to keep the pizzas warm. If the player makes a costumer's order and instead puts it in the pizza warmer, they can tap on the pizza warmer, choose the pizza, and serve it to the customer.
+
+== Repair ==
+Just like the Oven, the player must occasionally repair the warmer every 5 in-game days. The player repairs the Warmer by paying {{$|30}} in the shop. If they don't repair it, the pizza meant for the [[ZaZoom app|ZaZoom]] delivery will become cold and the player will get half the money they should earn from the order.
+[[Category:Upgrades]]

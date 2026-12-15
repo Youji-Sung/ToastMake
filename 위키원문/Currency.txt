@@ -1,0 +1,71 @@
+TITLE: Currency
+TS: 2025-02-25T20:50:03Z
+{{Stub}}
+'''Currency''' is used to purchase or unlock items. The main currencies used are Pizza Funds and Pizza Gems.
+
+== Standard currencies ==
+=== Pizza Funds ===
+[[File:Currency Stack-Cash.png|right|150px]]
+Pizza Funds are used to purchase additional [[ingredients]], [[upgrades]], and [[decorations]]. Special offers can also be bought using Pizza Gems to purchase in-game cash.
+
+Players can gain more funds by serving customers, completing [[List of orders|orders]] correctly to increase [[Profit|tips]], fulfilling [[ZaZoom app|ZaZoom]] orders, and watching ads to increase tips after completing a game day.
+
+{| class="article-table"
+|+ Special Offers
+! scope="col"|{{$|5}}
+! scope="col"|{{$|50}}
+! scope="col"|{{$|250}}
+! scope="col"|{{$|1000}}
+|-
+|{{$|1|PG}}
+|{{$|10|PG}}
+|{{$|50|PG}}
+|{{$|200|PG}}
+|}
+
+=== Pizza Gems ===
+Pizza Gems are used to purchase certain upgrades and decorations. They can be obtained by completing [[List of achievements|achievements]], watching ads after [[Pizza News Network|Pizza News Network (PNN)]] [[Pizza News Network/Broadcasts|broadcasts]] and in the [[Sponsor app]], or purchasing them with real money. They can also be obtained as rewards from completing event activities.
+
+{| class="article-table"
+|+ Special Offers
+! scope="col"|{{$|10|PG}}
+! scope="col"|{{$|30|PG}}
+! scope="col"|{{$|55|PG}}
+! scope="col"|{{$|120|PG}}
+! scope="col"|{{$|325|PG}}
+! scope="col"|{{$|675|PG}}
+! scope="col"|{{$|1500|PG}}
+|-
+|US$0.99
+|US$2.99
+|US$4.99
+|US$9.99
+|US$24.99
+|US$49.99
+|US$99.99
+|}
+
+== Event currencies ==
+{{See also|Event}}
+
+=== Wintermints ===
+
+== Others ==
+
+=== Pizza Coins ===
+Pizza Coins were the old premium currency in good pizza great pizza. Contrary to pizza gems, pizza coins could only be spent on cosmetics in the decoration store. They were added sometime in 2019 and later replaced by pizza gems in version 3.9.0.
+
+=== Oven Coins ===
+Oven Coins are used to activate the Oven Booster. To activate it, players can use {{$|1|OT}}, as opposed to {{$|7}} or watching an advertisement. They can be obtained as rewards from completing event activities.
+
+=== Ad Tickets ===
+Ad Tickets ({{$||AT}}) are a form of premium currency, where you can buy a set of them to skip watching an ad for its reward (e.g. Daily Sponsors, ad for Fertilizers, etc.). Each ticket is used to skip one advertisement. They can be found on sale on the Daily Deals for US$4.99 per {{$|60|AT}}.
+
+=== Reject Tickets ===
+Added in version 4.24.0,<ref name="mother2023">[https://twitter.com/goodpizzagame/status/1653856140651032577 Mother's Day Event announcement (Twitter)]</ref> You can now use Reject Tickets ({{$||RT}}) whenever you do not wish to do an order. When used, the customer will leave feeling upset and instantly leave a bad review on the [[Pie Chart app]]. You can reject only when you have a ticket. As of version 4.24.0, tickets can only be obtained through completing activities in the [[Mother's Day Event (2023)|Mother's Day Event]].<ref name="mother2023"/>
+
+== References ==
+<references/>
+
+[[Category:Game mechanics]]
+[[pl:Waluta]]

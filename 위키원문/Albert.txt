@@ -1,0 +1,45 @@
+TITLE: Albert
+TS: 2026-12-11T19:21:44Z
+{{Character
+| title = Albert
+| image = Character Profile Albert.png
+| caption =
+| nicknames =
+| species = Seal
+| birthday = 
+| gender = Male
+| relationships =
+| likes = *Singing
+*[[Eggplant]] pizzas
+| dislikes =
+| affiliation =
+| occupation =
+| allies =
+| enemies =
+| appearances = Winter Festival ([[Winter Festival (2023)|2023]], [[Winter Festival (2024)|2024]], [[Winter Festival (2025)|2025]], [[Winter Festival (2026)|2026]])
+}}
+'''Albert''' the Singing Seal is one of the seven animal friends brought by [[Jingles]] from the North Pole to Pizza City first in [[Winter Festival (2023)]]. You must unlock the [[Eggplant]] topping in order for him to visit your pizzeria.
+
+== Appearance ==
+Albert is a beige anthropomorphic seal with pale brown spots on the back side of his body, which are partially visible from the front. He also has pale brown flippers. He has a white snout with four whiskers, two on each side of the snout.
+
+He wears a black top hat with a narrow crown, wide brim, and a red band. He also wears a light green scarf patterned with dark green stripes and decorated with three holly berries and two holly leaves.
+
+== Plot ==
+Albert would occasionally come to your pizzeria, ordering eggplant pizzas. During his time in Pizza City, he liked to carol around town. [[Pizza News Network|PNN]] even reports that he would be caroling at the Pizza City Music Hall.
+
+In [[Winter Festival (2023)]], if you gave him {{$|45|HE}}, he would give you a poster featuring himself. Giving him {{$|45|HE}} in [[Winter Festival (2024)]] will give you '''Table Albert'''.
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Albert Thanks 01.png|Albert saying thank you 1
+Albert Thanks 02.png|Albert saying thank you 2
+Albert Thanks 03.png|Albert saying thank you 3
+Albert Thanks 04.png|Albert saying thank you 4
+</gallery>
+
+[[Category:Event characters]]
+[[Category:Christmas]]

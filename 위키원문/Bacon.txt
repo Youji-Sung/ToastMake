@@ -1,0 +1,72 @@
+TITLE: Bacon
+TS: 2026-02-02T16:42:20Z
+{{Needs image}}
+{{Ingredient
+| title = Bacon
+| image = <gallery>
+Ingredients Bacon.png|Default
+Ingredients Skins Bacon Bow.png|Skin 1
+Ingredients Skins Mustache Bacon.png|Skin 2
+Ingredient Skins Bacon Foliage.png|Skin 3
+Ingredients Skins Bacon and Arrows.png|Skin 4
+Ingredients Bacon-Box.png|Box
+Recipe Bacon.png|Recipe
+</gallery>
+| name = Bacon
+| type = Meat
+| type2 = Red
+| unlocked = [[Chapter 2]]
+| cost_to_unlock = {{$|115}}
+| value = {{$|2.20}}/pizza
+| cost = {{$|1.98}}/pizza
+| previous = [[Pesto Sauce]]
+| next = [[Pineapple]]
+}}
+'''Bacon''' is a [[:Category:Meats|Meat]] [[Ingredients|ingredient]] unlocked in [[Chapter 2]].
+
+== Acquisition ==
+Bacon becomes available for {{$|115}} in the '''Toppings''' section of the shop on Night 28, one day after meeting the [[Stewards of Sacred Ingredients]].
+
+== Pricing ==
+* Costs {{$|1.98}} per pizza ({{$|0.11}} a piece).
+* Sells for {{$|2.20}} per pizza.
+
+== Upgrade ==
+The '''Bacon Autobuddy''' can be purchased in the [[Upgrades]] section of the shop. The pricing for the upgrades are:
+* Mobile: {{$|40|PG}}
+* Steam: {{$|500}}
+
+== Topping skins ==
+{| class="article-table"
+! Image !! Name !! Initial release !! Also included
+|-
+| [[File:Ingredients Skins Bacon Bow.png|80x60px|center|Bacon Bow]] || Bacon Bow || [[Winter Festival (2022)]] - '''Jingles' Topping Skins''' || [[Bell Pepper]], [[Pineapple]]
+|-
+| [[File:Ingredients Skins Mustache Bacon.png|80x60px|center|Mustache Bacon]] || Mustache Bacon || [[St. Patrick's Day Event (2023)]] - '''Leprechaun's Topping Skins''' || [[Bell Pepper]], [[Basil]]
+|-
+|[[File:Ingredient Skins Bacon Foliage.png|center|80x60px|Bacon Foliage]]
+|Bacon Foliage
+|[[Pumpkin Harvest (2025)]] - '''Cozy Topping Skins'''
+|[[Pineapple]], [[Zucchini]]
+|-
+|[[File:Ingredients Skins Bacon and Arrows.png|center|80x60px|Bacon and Arrows.png]]
+|Bacon and Arrows
+|[[Valentine's Day Event (2026)]] - '''Cupid's Topping Skins'''
+|[[Fig]], [[Sliced Tomato]]
+|}
+
+== Related events ==
+* [[Pork Festival]]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+
+{{Navbox ingredients}}
+
+[[Category:Meats]]
+[[Category:Red ingredients]]
+[[Category:Chapter 2 ingredients]]
+[[fr:Bacon]]
+[[id:Bacon]]

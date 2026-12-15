@@ -1,0 +1,347 @@
+TITLE: Earth Day Event (2024)
+TS: 2025-08-29T23:36:53Z
+The '''2024 Earth Day Event''' is an [[event]] available from April 17 (12:00 AM, local time) until April 23 (11:59, local time). It is available in version 5.9.0.<ref>[https://twitter.com/goodpizzagame/status/1777714930440863963 Earth Day 2024 event requirements (Twitter)]</ref>
+
+== Event Activities ==
+There are three activities you can do during the span of the event: serve 15 happy customers, play 4 in-game days, and use 5 Oven Boosts.
+<table-progress-tracking table-id="1" unique-column-index="1">
+{| class="article-table"
+! Level
+! Serve 15 Happy Customers
+! Play 4 in-game Days
+! Use 5 Oven Boosts
+|-
+| 1 || {{$|20}} || {{$|20}} || {{$|20}}
+|-
+| 2 || {{$|3|OT}} || {{$|3|OT}} || {{$|3|OT}}
+|-
+| 3 || {{$|3|PG}} || {{$|3|PG}} || {{$|3|PG}}
+|-
+| 4 || {{$|50}} || {{$|50}} || {{$|50}}
+|-
+| 5 || {{$|5|PG}} || {{$|5|PG}} || {{$|5|PG}}
+|-
+| 6 || {{Icon|Decorations Eco-Friendly Wall.png}} '''Eco-Friendly Wall''' ||  {{Icon|Decorations Earth Buddy Box.png}} '''Earth Buddy Box''' || {{$|10|PG}}
+|}
+</table-progress-tracking>
+== Decorations ==
+<table-progress-tracking table-id="2" unique-column-index="1">
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" | Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Fiddle Tree Left.png|80x60px|center|Fiddle Tree Left]]
+|Fiddle Tree Left
+|
+|{{$|150}}
+|-
+|[[File:Decorations Fiddle Tree Right.png|80x60px|center|Fiddle Tree Right]]
+|Fiddle Tree Right
+|
+|{{$|150}}
+|-
+|[[File:Decorations Ceiling Vines.png|80x60px|center|Ceiling Vines]]
+|Ceiling Vines 
+|
+|{{$|350}}
+|-
+|[[File:Decorations Under the Sea Sticker.png|80x60px|center|Under the Sea Sticker]]
+|Under the Sea Sticker
+|
+|{{$|120}}
+|-
+|[[File:Decorations Starfish Clock.png|80x60px|center|Starfish Clock]]
+|Starfish Clock
+|
+|{{$|120}}
+|-
+|[[File:Decorations Blue Algae Wall.png|80x60px|center|Blue Algae Wall]]
+| Blue Algae Wall
+|
+|{{$|150}}
+|-
+|[[File:Decorations Sea Blue Carpet.png|80x60px|center|Sea Blue Carpet]]
+| Sea Blue Carpet
+|
+|{{$|200}}
+|-
+|[[File:Decorations Pandan Leaf Box.png|80x60px|center|Pandan Leaf Box]]
+| Pandan Leaf Box
+|
+|{{$|100}}
+|-
+|[[File:Decorations Love Earth Box.png|80x60px|center|Love Earth Box]]
+|Love Earth Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Log Tables.png|80x60px|center|Log Tables]]
+|Log Tables
+|
+|{{$|120}}
+|-
+|[[File:Decorations Pancake Plant.png|80x60px|center|Pancake Plant]]
+|Pancake Plant
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Table Seaweed Plant.png|80x60px|center|Table Seaweed Plant]]
+|Table Seaweed Plant
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Octopus Open.png|80x60px|center|Octopus Open]]
+|Octopus Open
+|
+|{{$|100}}
+|-
+|[[File:Decorations Baby Blue Counter.png|80x60px|center|Baby Blue Counter]]
+|Baby Blue Counter
+|
+|{{$|500}}
+|-
+|[[File:Decorations Blooming Hedgehog.png|80x60px|center|Blooming Hedgehog]]
+|Blooming Hedgehog
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Fishy Coral Planter.png|80x60px|center|Fishy Coral Planter]]
+|Fishy Coral Planter
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Honeycomb.png|80x60px|center|Honeycomb]]
+|Honeycomb
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Dark Wood Frame.png|80x60px|center|Dark Wood Frame]]
+| Dark Wood Frame 
+|
+|{{$|250}}
+|-
+|[[File:Decorations Snuggly Rhino Jar.png|80x60px|center|Snuggly Rhino Jar]]
+|Snuggly Rhino Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Sleepy Polar Bear.png|80x60px|center|Sleepy Polar Bear]]
+|Sleepy Polar Bear
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Playful Porpoises.png|80x60px|center|Playful Porpoises]]
+|Playful Porpoises
+|
+|{{$|300}}
+|-
+|[[File:Decorations Dodo Bird Poster.png|80x60px|center|Dodo Bird Poster]]
+|Dodo Bird Poster
+|
+|{{$|160}}
+|-
+|[[File:Decorations Crabby Case.png|80x60px|center|Crabby Case]]
+|Crabby Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Peaceful Planet Set.png|80x60px|center|Peaceful Planet Set]]
+| Peaceful Planet Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Big Globe Mascot.png|80x60px|center|Big Globe Mascot]]
+|Big Globe Mascot
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations Cuddly Panda Bear.png|80x60px|center|Cuddly Panda Bear]]
+|Cuddly Panda Bear
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Earth Care Companion.png|80x60px|center|Earth Care Companion]]
+|Earth Care Companion
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Chia the Sheep.png|80x60px|center|Chia the Sheep]]
+|Chia the Sheep
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Rainbow Forest Elephant.png|80x60px|center|Rainbow Forest Elephant]]
+|Rainbow Forest Elephant
+|In-app purchase, unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Deep Dish Sea Set.png|80x60px|center|Deep Dish Sea Set]]
+|Deep Dish Sea Set
+|In-app purchase
+|US$6.99
+|-
+|[[File:Decorations Forest Friends Set.png|80x60px|center|Forest Friends Set]]
+|Forest Friends Set
+|In-app purchase
+|US$5.99
+|-
+|[[File:Decorations Table Bottle Vases.png|80x60px|center|Table Bottle Vases]]
+|Table Bottle Vases
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Protect Wildlife Vase.png|80x60px|center|Protect Wildlife Vase]]
+|Protect Wildlife Vase
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Planet Earth Neon.png|80x60px|center|Planet Earth Neon]]
+|Planet Earth Neon
+|
+|{{$|160}}
+|-
+|[[File:Decorations Oil Barrel Table Set.png|80x60px|center|Oil Barrel Table Set]]
+|Oil Barrel Table Set
+|
+|{{$|240}}
+|-
+|[[File:Decorations Recycled Light Bulbs.png|80x60px|center|Recycled Light Bulbs]]
+| Recycled Light Bulbs
+|
+|{{$|270}}
+|-
+|[[File:Decorations Homemade Cloth Clock.png|80x60px|center|Homemade Cloth Clock]]
+| Homemade Cloth Clock
+|
+|{{$|275}}
+|-
+|[[File:Decorations Globe Lamp.png|80x60px|center|Globe Lamp]]
+|Globe Lamp
+|
+|{{$|325}}
+|-
+|[[File:Decorations Sustainable Plant Holders.png|80x60px|center|Sustainable Plant Holders]]
+|Sustainable Plant Holders
+|
+|{{$|340}}
+|-
+|[[File:Decorations Ocean Blue Frame.png|80x60px|center|Ocean Blue Frame]]
+|Ocean Blue Frame
+|
+|{{$|350}}
+|-
+|[[File:Decorations Reclaimed Wood Floor.png|80x60px|center|Reclaimed Wood Floor]]
+|Reclaimed Wood Floor
+|
+|{{$|200}}
+|-
+|[[File:Decorations Sparkling Porpoises.png|80x60px|center|Sparkling Porpoises]]
+|Sparkling Porpoises ''(Rare)''
+|
+|{{$|2,500}}
+|-
+|[[File:Decorations Shiny Fishy Planter.png|80x60px|center|Shiny Fishy Planter]]
+|Shiny Fishy Planter ''(Rare)''
+|
+|{{$|3,000}}
+|-
+|[[File:Decorations Eco-Friendly Wall.png|80x60px|center|Eco-Friendly Wall]]
+|Eco-Friendly Wall 
+| Serve 90 happy customers
+|Free
+|-
+|[[File:Decorations Earth Buddy Box.png|80x60px|center|Earth Buddy Box]]
+|Earth Buddy Box
+|Play 24 in-game days
+|Free
+|-
+|[[File:Decorations Edging Conches.png|80x60px|center|Edging Conches]]
+|Edging Conches
+|Unlock the [[Garden]]
+|{{$|50}}
+|-
+|[[File:Decorations Sea Rocks.png|80x60px|center|Sea Rocks]]
+|Sea Rocks
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Glitter Whale Statue.png|80x60px|center|Glitter Whale Statue]]
+|Glitter Whale Statue
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Orange Coral Reef.png|80x60px|center|Orange Coral Reef]]
+|Orange Coral Reef
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Sea Turtle Rug.png|80x60px|center|Sea Turtle Rug]]
+|Sea Turtle Rug
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Starfish Pathway.png|80x60px|center|Starfish Pathway]]
+| Starfish Pathway
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Celebrated Saola.png|80x60px|center|Celebrated Saola]]
+|Celebrated Saola
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Ferny Bushes.png|80x60px|center|Ferny Bushes]]
+|Ferny Bushes
+|Unlock the [[Garden]]
+|{{$|30|PG}}
+|-
+|[[File:Decorations Log Edging.png|80x60px|center|Log Edging]]
+|Log Edging
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Logscape Deck.png|80x60px|center|Logscape Deck]]
+| Logscape Deck
+|Unlock the [[Garden]]
+|{{$|180}}
+|-
+|[[File:Decorations Monarch Butterfly Rug.png|80x60px|center|Monarch Butterfly Rug]]
+|Monarch Butterfly Rug
+|Unlock the [[Garden]]
+|{{$|180}}
+|-
+|[[File:Decorations Feathered Fence.png|80x60px|center|Feathered Fence]]
+|Feathered Fence
+|Unlock the [[Garden]]
+|{{$|190}}
+|-
+|[[File:Decorations Critter Trail.png|80x60px|center|Critter Trail]]
+|Critter Trail
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Vine Covered Trees.png|80x60px|center|Vine Covered Trees]]
+|Vine Covered Trees
+|Unlock the [[Garden]]
+|{{$|240}}
+|}
+</table-progress-tracking>
+==Related achievements==
+{{Related achievements}}
+==Gallery==
+<gallery spacing="small">
+Earth Day 2024 promo.png|Announcement for the event
+Earth Day 2024 intro.png|The event's introduction
+Earth Day 2024 Deco promo.png|Promo for Earth day and sustainable decorations
+Earth Day 2024 event uncompleted.png|Event activity map (uncompleted)
+File:Earth Day 2023 ending.png|The event's ending.
+</gallery>
+
+==References==
+<references />
+[[Category:Events]]
+[[Category:Earth Day]]
+[[Category:2024 events]]

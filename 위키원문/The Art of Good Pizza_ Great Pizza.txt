@@ -1,0 +1,16 @@
+TITLE: The Art of Good Pizza, Great Pizza
+TS: 2025-06-13T18:09:57Z
+{{Stub}}
+{{Book
+| image =
+| author = [[TapBlaze]]
+| pages = 310
+| isbn = ISBN 979-8-9918290-6-9
+}}
+'''''The Art of Good Pizza, Great Pizza''''' is the official artbook for ''[[Good Pizza, Great Pizza]]''. It is available to purchase from [[TapBlaze]]'s [https://store.tapblaze.com online shop].
+
+==Description==
+: Celebrate a decade of dough, dreams, and delightful storytelling with the Good Pizza, Great Pizza 10th Year Anniversary Art Book. This lovingly crafted collection takes you behind the counter and into the oven with never-before-seen concept art, character sketches, and heartfelt developer notes from the team that brought your favorite pizza shop to life.<ref name="prod">[https://store.tapblaze.com/products/art-book-10-years Good Pizza, Great Pizza 10th Year Anniversary Art Book product page]</ref>
+
+==References==
+<references/>

@@ -1,0 +1,49 @@
+TITLE: Amelia
+TS: 2025-06-13T17:34:45Z
+{{Character
+| title = Amelia
+| image = Character Profile Traveler.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Female
+| relationships = 
+| likes = 
+| dislikes =
+| affiliation = 
+| occupation = Globetrotter
+| allies =
+| enemies = 
+| appearances = 
+| height = 
+}}
+'''Amelia''',{{Ref|Artbook|66}} also known as the '''Traveler''', is a special character who occasionally appears in your pizzeria.
+
+== Appearance ==
+Amelia is a medium-height lady with white skin and small eyes, nose, mouth and ears. She has a black hair that is covered with a large red hat. She wears a red dress, a yellow kerchief, and sunglasses. She also brings along a suitcase with her when she visits your pizzeria.
+
+== Plot ==
+After reaching [[Chapter 3]], Amelia will visit the pizzeria randomly and she will order pizza recipes from around the world.
+
+During  [[Lunar New Year Event (2022)]], she visited the pizzeria randomly ordering pizza recipes inspired by Chinese dishes.
+
+== Related orders ==
+[https://good-pizza-great-pizza.fandom.com/wiki/List_of_orders#Traveler/Carmen_Sandiego Related list of orders]
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery hideaddbutton="true" spacing="small">
+Traveler China Order.png|The Traveler ordering a Chinese inspired pizza
+Traveler Order Thailand.png|The Traveler ordering a Thai inspired pizza
+</gallery>
+
+== Trivia ==
+* She is inspired by the fictional character Carmen Sandiego.
+
+==References==
+<references/>
+
+[[Category:Minor characters]]

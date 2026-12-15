@@ -1,0 +1,334 @@
+TITLE: Mother's Day Event (2023)
+TS: 2025-09-03T10:38:58Z
+The '''2023 Mother's Day Event''' was an [[event]] available from May 10 (12:00 AM) to May 23, 2023 (11:59 PM) local time.<ref name="mother2023">[https://twitter.com/goodpizzagame/status/1653856140651032577 Mother's Day 2023 announcement (Twitter)]</ref> It was released in version 4.24.0.<ref name="mother2023-requirements">[https://twitter.com/goodpizzagame/status/1653856142886592513 Requirements for playing the Mother's Day 2023 event (Twittwe)]</ref> The story was accessible through the [[Story app]].
+
+== Gameplay ==
+=== Plot ===
+The story is a repeat of the [[Mother's Day Event (2022)|2022 Mother's Day Event]]. If you did not complete the 2022 event, please see [[Mother's Day Event (2022)#Plot|this section]] for a walkthrough on completing Alicante and Valentina's story. If you completed the 2022 event, Alicante said that he and his mother were not getting along again; however, the requirements of the story remain the same.
+
+== Event Activities ==
+There were three activities you could do during the span of the event: serve 25 happy customers, serve 60 pizzas, and use 8 Oven Boosts.
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Achieved?">
+{| class="article-table"
+! Level
+! Serve 25 Happy Customers
+! Serve 60 Pizzas
+! Use 8 Oven Boosts
+|-
+| 1 || {{$|20}} || {{$|20}} || {{$|20}}
+|-
+| 2 || {{$|3|OT}} || {{$|3|OT}} || {{$|3|OT}}
+|-
+| 3 || {{$|4|PG}} || {{$|4|PG}} || {{$|4|PG}}
+|-
+| 4 || {{$|2|RT}} || {{$|2|RT}} || {{$|2|RT}}
+|-
+| 5 || {{$|6|PG}} || {{$|6|PG}} || {{$|6|PG}}
+|-
+| 6 || {{Icon|Decorations Floral Delight Box.png}} Floral Delight Box || {{$|6|RT}} || {{$|12|PG}}
+|}</table-progress-tracking>
+
+== Decorations ==
+<table-progress-tracking table-id="2" unique-column-index="2" header-label="Collected?">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost 
+|-
+|[[File:Decorations Cuckoo Clock.png|80x60px|center|Cuckoo Clock]]
+|Cuckoo Clock
+|
+|{{$|120}}
+|-
+|[[File:Decorations Floral Door Decor.png|80x60px|center|Floral Door Decor]]
+|Floral Door Decor
+|
+|{{$|150}}
+|-
+|[[File:Decorations Orchid Plant.png|80x60px|center|Orchid Plant]]
+|Orchid Plant
+|
+|{{$|120}}
+|-
+|[[File:Decorations Balloon Flowers.png|80x60px|center|Balloon Flowers]]
+|Balloon Flowers
+|
+|{{$|80}}
+|-
+|[[File:Decorations Hanging Flower Balls.png|80x60px|center|Hanging Flower Balls]]
+|Hanging Flower Balls
+|
+| {{$|100}}
+|-
+|[[File:Decorations Fig Tree Pot.png|80x60px|center|Fig Tree Pot]]
+|Fig Tree Pot
+|
+|{{$|250}}
+|-
+| [[File:Decorations Party Side Table.png|80x60px|center|Party Side Table]]
+|Party Side Table
+|
+|{{$|250}}
+|-
+|[[File:Decorations I Love Mom Poster.png|80x60px|center|I Love Mom Poster]]
+|I Love Mom Poster
+|
+|{{$|120}}
+|-
+|[[File:Decorations Yellow Floral Wall.png|80x60px|center|Yellow Floral Wall]]
+|Yellow Floral Wall
+|
+|{{$|150}}
+|-
+|[[File:Decorations Vintage.png|80x60px|center|Vintage]]
+|Vintage
+|
+|{{$|150}}
+|-
+|[[File:Decorations Tulip Accent Wall.png|80x60px|center|Tulip Accent Wall]]
+|Tulip Accent Wall 
+|
+|{{$|150}}
+|-
+|[[File:Decorations Alicante's Box.png|80x60px|center|Alicante's Box]]
+|Alicante's Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Pizza My Heart Box.png|80x60px|center|Pizza My Heart Box]]
+|Pizza My Heart Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Lilipad Box.png|80x60px|center|Lilipad Box]]
+|Lilipad Box
+|
+|{{$|150}}
+|-
+|[[File:Decorations Yellow Cloth.png|80x60px|center|Yellow Cloth]]
+|Yellow Cloth
+|
+|{{$|100}}
+|-
+|[[File:Decorations Green Bottles.png|80x60px|center|Green Bottles]]
+|Green Bottles
+|
+| {{$|4|PG}}
+|-
+|[[File:Decorations Table Tulips.png|80x60px|center|Table Tulips]]
+|Table Tulips
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Table Flower Basket.png|80x60px|center|Table Flower Basket]]
+|Table Flower Basket
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Butterfly Open.png|80x60px|center|Butterfly Open]]
+|Butterfly Open
+|
+|{{$|125}}
+|-
+|[[File:Decorations Love Mom Neon.png|80x60px|center|Love Mom Neon]]
+|Love Mom Neon
+|
+|{{$|125}}
+|-
+|[[File:Decorations Bouquet Neon.png|80x60px|center|Bouquet Neon]]
+|Bouquet Neon
+|
+|?
+|-
+|[[File:Decorations Bear Figures.png|80x60px|center|Bear Figures]]
+|Bear Figures
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Momma Duck.png|80x60px|center|Momma Duck]]
+|Momma Duck 
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Sleepy Bears.png|80x60px|center|Sleepy Bears]]
+|Sleepy Bears
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Flower Pot.png|80x60px|center|Flower Pot]]
+|Flower Pot 
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Default Vase.png|80x60px|center|Default Vase]]
+|Default Vase
+|Play 5 days in the event
+|Free
+|-
+|[[File:Decorations Valentina's Vase.png|80x60px|center|Valentina's Vase]]
+|Valentina's Vase
+|Complete [[Mother's Day Event (2022)]]
+|Free
+|-
+|[[File:Decorations Floral Delight Box.png|80x60px|center|Floral Delight Box]]
+|Floral Delight Box
+|Serve 150 happy customers
+|Free
+|-
+|[[File:Decorations Carnation Tip Jar.png|80x60px|center|Carnation Tip Jar]]
+|Carnation Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Letter Bouquet.png|80x60px|center|Letter Bouquet]]
+|Letter Bouquet
+|
+|{{$|120}}
+|-
+|[[File:Decorations Floral Applique Case.png|80x60px|center|Floral Applique Case]]
+|Floral Applique Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Confetti Balloons.png|80x60px|center|Confetti Balloons]]
+|Confetti Balloons
+|
+|{{$|200}}
+|-
+|[[File:Decorations Afternoon Table Set.png|80x60px|center|Afternoon Table Set]]
+|Afternoon Table Set
+|
+|{{$|200}}
+|-
+|[[File:Decorations Playtime Wonderland.png|80x60px|center|Playtime Wonderland]]
+|Playtime Wonderland
+|
+|{{$|360}}
+|-
+|[[File:Decorations Chalk Flower Wall.png|80x60px|center|Chalk Flower Wall]]
+|Chalk Flower Wall
+|
+|{{$|125}}
+|-
+|[[File:Decorations Floral Sunshine.png|80x60px|center|Floral Sunshine]]
+|Floral Sunshine
+|
+|{{$|140}}
+|-
+|[[File:Decorations Nurturing Nest Vase.png|80x60px|center|Nurturing Nest Vase]]
+|Nurturing Nest Vase
+|Complete Mother's Day Event (2023)
+|Free
+|-
+|[[File:Decorations Tulip Symphony.png|80x60px|center|Tulip Symphony]]
+|Tulip Symphony
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Baby Roo's Home.png|80x60px|center|Baby Roo's Home]]
+|Baby Roo's Home
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Playful Fox Family.png|80x60px|center|Playful Fox Family]]
+|Playful Fox Family
+|In-app purchase, unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Heartwarming Harmony Set.png|80x60px|center|Heartwarming Harmony Set]]
+|Heartwarming Harmony Set
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Vintage Sunshine Set.png|80x60px|center|Vintage Sunshine Set]]
+|Vintage Sunshine Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Orchid Dreams Set.png|80x60px|center|Orchid Dreams Set]]
+|Orchid Dreams Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Floral Nostalgia Set.png|80x60px|center|Floral Nostalgia Set]]
+|Floral Nostalgia Set
+|In-app purchase
+|US$5.99
+|-
+|[[File:Decorations Garden Soiree Set.png|80x60px|center|Garden Soiree Set]]
+|Garden Soiree Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Wind Chimes.png|80x60px|center|Wind Chimes]]
+|Wind Chimes
+|Unlock the [[Garden]]
+| {{$|25|PG}}
+|-
+|[[File:Decorations Cherry Blossom Trees.png|80x60px|center|Cherry Blossom Trees]]
+|Cherry Blossom Trees
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Bouquet of Red Flowers.png|80x60px|center|Bouquet of Red Flowers]] 
+|Bouquet of Red Flowers 
+|Unlock the [[Garden]]
+| {{$|200}}
+|-
+|[[File:Decorations Flower Petal Pathway.png|80x60px|center|Flower Petal Pathway]]
+|Flower Petal Pathway
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Antique Floor Rug.png|80x60px|center|Antique Floor Rug]]
+|Antique Floor Rug
+|Unlock the [[Garden]] 
+|{{$|200}}
+|-
+|[[File:Decorations Spring Flower Fence.png|80x60px|center|Spring Flower Fence]]
+| Spring Flower Fence
+|Unlock the [[Garden]]
+|{{$|250}}
+|-
+|[[File:Decorations Blooming Vase.png|80x60px|center|Blooming Vase]]
+|Blooming Vase
+|Unlock the [[Garden]]
+| {{$|25|PG}}
+|-
+|[[File:Decorations Flower Field Rug.png|80x60px|center|Flower Field Rug]]
+|Flower Field Rug
+|Unlock the [[Garden]]
+|{{$|200}}
+|}</table-progress-tracking>
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Mother's Day 2023 Valentina in Pizzeria.png|[[Valentina]] visiting the pizzeria
+Mother's Day 2023 Alicante in Pizzeria.png|[[Alicante]] visiting the pizzeria
+Mother's Day 2023 Kevin in Pizzeria.png|[[Kevin]] visiting the pizzeria
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Mother's Day 2023 promo.png|In-game announcement of the event
+Mother's Day 2023 intro.png|The event's introduction
+Mother's Day 2023 Deco promo.png|Promo for Mother's Day decoration
+Mother's Day 2023 event uncompleted.png|The event activities for Mother's Day 2023 (uncompleted)
+Mother's Day 2023 ending.png|The event's ending
+</gallery>
+
+=== Miscellaneous ===
+<gallery captionalign="center" hideaddbutton="true" spacing="small" orientation="landscape" widths="150">
+Mother's Day 2023 customer.png|A customer says they will share the pizza with their mother
+</gallery>
+
+== References ==
+<references/>
+[[Category:Events]]
+[[Category:2023 events]]
+[[Category:Mother's Day]]

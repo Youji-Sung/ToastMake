@@ -1,0 +1,156 @@
+TITLE: Women's Day Mini Event (2025)
+TS: 2026-05-14T02:50:40Z
+The '''Women's Day Mini Event''' is a mini-event available from March 4 (12:00 AM, local time) until March 10, 2025 (11:59 PM, local time). It was released in version 5.24.0.<ref>[https://x.com/goodpizzagame/status/1895143480910921890 Women's Day 2025 Mini Event announcement (Twitter)]</ref>
+
+== Story ==
+=== Synopsis ===
+[[Luna]], [[Simone]]'s best friend, dreams of being an astronaut. Help Luna meet her idol, [[Christina Starfield]].
+
+=== Plot ===
+Simone visits your pizzeria with her best friend Luna, whom she introduces to you. After hearing the [[Pizza News Network|PNN]] [[Pizza News Network/Broadcasts|broadcast]] about Christina Starfield, Luna asks for your help to get the astronaut to visit by making space-themed pizza and posting it to [[Pizzagram]]. After a few attempts, Christina finally visits your pizzeria and you tell her that Luna wants to meet her. She agrees and they both meet the next day.
+
+== List of orders ==
+{{main|List of orders#Women's Day Mini Event 2025}}
+
+== Decorations ==
+===New items===
+<table-progress-tracking table-id="1" unique-column-index="2" header-label="Collected?">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Celestial Register.png|80x60px|center|Celestial Register]]
+|Celestial Register
+|Finish the event story
+|Free
+|-
+|[[File:Decorations Friend On The Moon.png|80x60px|center|Friend On The Moon]]
+|Friend On The Moon
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Satellite Receiver.png|80x60px|center|Satellite Receiver]]
+|Satellite Receiver
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Spacecraft Edging.png|80x60px|center|Spacecraft Edging]]
+|Spacecraft Edging
+|Unlock the [[Garden]]
+|{{$|280}}
+|-
+|[[File:Decorations Solar System Rug.png|80x60px|center|Solar System Rug]]
+|Solar System Rug
+|Unlock the [[Garden]]
+|{{$|420}}
+|-
+|[[File:Decorations Starry Pond.png|80x60px|center|Starry Pond]]
+|Starry Pond
+|Unlock the [[Garden]]
+|{{$|480}}
+|-
+|[[File:Decorations Astral Floor.png|80x60px|center|Astral Floor]]
+|Astral Floor
+|Unlock the [[Garden]]
+|{{$|560}}
+|-
+|[[File:Decorations Spacecraft Fence.png|80x60px|center|Spacecraft Fence]]
+|Spacecraft Fence
+|Unlock the [[Garden]]
+|{{$|1,080}}
+|-
+|[[File:Decorations Planet Installation.png|80x60px|center|Planet Installation]]
+|Planet Installation
+|In-app purchase, unlock the [[Garden]]
+|US$2.99
+|-
+|[[File:Decorations Stargazer Rocket.png|80x60px|center|Stargazer Rocket]]
+|Stargazer Rocket
+|In-app purchase, unlock the [[Garden]]
+|US$2.99
+|-
+|[[File:Decorations Space Topping Skins.png|80x60px|center|Space Topping Skins]]
+|Space Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Dream Big Set.png|80x60px|center|Dream Big Set]]
+|Dream Big Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Outer Space Set.png|80x60px|center|Outer Space Set]]
+|Outer Space Set
+|In-app purchase, unlock the [[Garden]]
+|US$9.99
+|}</table-progress-tracking>
+
+===Returning items===
+<table-progress-tracking table-id="2" unique-column-index="2" header-label="Collected?">
+{| class="article-table sortable"
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Friendship Box.png|80x60px|center|Friendship Box]]
+|Friendship Box
+|
+|{{$|240}}
+|-
+|[[File:Decorations Table Notes.png|80x60px|center|Table Notes]]
+|Table Notes
+|
+|{{$|4|PG}}
+|-
+|[[File:Decorations Blast Off! Sticker.png|80x60px|center|Blast Off! Sticker]]
+|Blast Off! Sticker
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Book Tower.png|80x60px|center|Book Tower]]
+|Book Tower
+|
+|{{$|240}}
+|-
+|[[File:Decorations Pizza Binary Poster.png|80x60px|center|Pizza Binary Poster]]
+|Pizza Binary Poster
+|
+|{{$|170}}
+|-
+|[[File:Decorations Collaboration Table Set.png|80x60px|center|Collaboration Table Set]]
+|Collaboration Table Set
+|
+|{{$|320}}
+|-
+|[[File:Decorations Lavender Circuit Wall.png|80x60px|center|Lavender Circuit Wall]]
+|Lavender Circuit Wall
+|
+|{{$|300}}
+|-
+|[[File:Decorations ZA-01 Robot.png|80x60px|center|ZA-01 Robot]]
+|ZA-01 Robot
+|In-app purchase
+|US$2.99
+|-
+|[[File:Decorations A Star Among Stars.png|80x60px|center|A Star Among Stars]]
+|A Star Among Stars
+|In-app purchase
+|US$1.99
+|}</table-progress-tracking>
+
+== Gallery ==
+<gallery spacing="small">
+Women's Day 2025 intro.png|The event's intro
+Women's Day 2025 deco promo.png|Promo for space-themed decorations
+Women's Day 2025 Simone introducing Luna.png|[[Simone]] introduces [[Luna]] to you
+Women's Day 2025 ending.png|The event's ending
+</gallery>
+
+==References==
+<references/>
+[[Category:Events]]
+[[Category:2025 events]]
+[[Category:Women's Day]]

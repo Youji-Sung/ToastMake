@@ -1,0 +1,45 @@
+TITLE: Home
+TS: 2024-11-23T22:05:26Z
+The '''Home''' is a new feature and quality of life (QoL) improvement that was introduced in version 5.18.0. This version was released between November 17–20, 2024.<ref>[https://x.com/goodpizzagame/status/1858179087216312361 Version 5.18.0 Rollout Schedule (X)]</ref> '''Home''' replaces the welcome screen of the game. Below is a summary of the changes and improvements to this screen. Since this is a revamp for the game, it is now also much more readily able to accept new features implemented by [[TapBlaze]].
+
+While the menu button on the top right-hand side of the screen still has the third-party achievements and leaderboards, they are not updated. TapBlaze has stated previously that these buttons cannot be removed at this time without causing serious impacts to the game.
+
+After an in-game day is finished, you can select '''Home''' from the end-of-day summary screen to return to the main screen. The button has been added to the left side next to the '''Results''' button.
+
+== Appearance ==
+Below you will find a summary of the changes to this screen within ''[[Good Pizza, Great Pizza]]''.
+
+* The screen now shows more of the cityscape along with a zoomed out view of your pizzeria
+* Your pizzeria is now smaller on the screen to accommodate your new [[Decorations#Exterior Decorations|Exterior Decorations]] that can be purchased in the shop
+* The button to launch a game day has been moved to the right side of the screen
+* The [[BakedIn app]] button has been reduced in size
+* [[Buddy]] has been slightly reduced in size and moved more to the left
+* The '''Good Pizza, Great Pizza''' logo briefly displays and then fades out
+* You can now access your [[MyPad]] directly from '''Home'''
+* A new button, '''[[Ingredients#Customizable Topping Arrangement|Kitchen]]''' has been added to take you to your kitchen to customize your topping bin contents
+* The [[Garden]] and Shop buttons have relocated to the bottom left section
+
+== Exterior decorations ==
+The new '''Home''' allows you to decorate the exterior of your pizzeria to attract more customers into your establishment. The decorations that you purchase are then viewable here. These are some of the very rare decorations that have a tangible effect in the game.
+
+To get the new decorations, you have to play an in-game day after updating the game for the [[Landlord]] to visit. Once they have visited and explained the new feature, and once you have completed the day, you will then get the new category '''Exterior''' found in the main shop menu. A continuously updated list of the exterior items can be found on the main [[Decorations#Exterior Decorations|decorations page]]. You can purchase exterior decorations for the:
+
+* Storefront
+* Table Area
+* Sidewalk
+* Side Area
+* Rear
+
+== Gallery ==
+<gallery spacing="small">
+Home Welcome Splash.png|The splash screen alerting you to the new Home feature
+Home Previous.png|The previous version of the welcome screen
+Home New.png|The new version of the Home screen
+Home Landlord Announcement.png|Your [[Landlord]] drops by to give you good news
+Home Landlord Attract Customers.png|Your [[Landlord]] announces that you can attract more customers
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Game mechanics]]

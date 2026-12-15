@@ -1,0 +1,30 @@
+TITLE: Medusa
+TS: 2025-10-23T20:37:56Z
+{{Character
+| image = Character Profile Medusa.png
+| species = Gorgon
+| gender = Female
+| appearances = *Monster Mash ([[Monster Mash (2025)|2025]] (first appearance)
+}}
+
+'''Medusa''' is a Gorgon who made her first debut in the [[Monster Mash (2025)|2025 Monster Mash event]] based on a female figure in Greek Mythology with the same name.
+
+== Appearance ==
+Medusa has pale green skin with green snakes as hair. She wears a dark green dress and a gold snake necklace around her neck, and dark sunglasses to prevent herself from accidentally petrifying others. She also has a metal cuff around her left arm. 
+
+== Plot ==
+=== Monster Mash 2025 ===
+Medusa makes her debut and bumps into [[Van Helsing|Abraham Van Helsing]] at Dracula's Castle. He is irritated with her because she (temporarily) petrified him for hours during a past encounter, causing him to miss a movie, and advises the player to use anti-petrification glasses like he is wearing to protect against her gaze.
+
+Medusa also periodically visits the player's pizzeria during normal gameplay to order simple pizzas, while discussing her annoyance with and short-tempered petrifications of others. Though she is initially worried about being too much and trying to tone herself down, she eventually decides accept herself for what she is.
+
+== Powers ==
+=== Petrification ===
+If the player gets her order wrong, she will turn them into stone temporarily, leaving the player unable to move. The player will also see Medusa with her sunglasses off. However, if the player has equipped the Anti-petrification Glasses on their [[BakedIn app|Bakedin]] avatar, they will prevent it from happening. 
+
+== Gallery ==
+<gallery>
+File:Medusa petrification.jpeg|Player's sight after petrification
+File:Medusa anti petrification glasses equipped.PNG|Outcome when Anti-Petrification glasses are equipped 
+</gallery>
+[[Category:Event characters]]

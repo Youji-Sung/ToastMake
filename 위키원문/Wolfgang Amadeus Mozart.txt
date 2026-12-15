@@ -1,0 +1,47 @@
+TITLE: Wolfgang Amadeus Mozart
+TS: 2025-04-06T03:59:47Z
+{{Retired}}
+{{Character
+|title=Wolfgang Amadeus Mozart
+| based on = [[Wikipedia:Wolfgang Amadeus Mozart|Wolfgang Amadeus Mozart]]
+|image=Character Profile Wolfgang Amadeus Mozart.png
+|caption=
+|nicknames=
+|species=Human
+|age=
+|gender=Male
+|relationships=
+|likes=
+|dislikes=
+|affiliation=
+|occupation=
+|allies=
+|enemies=
+|appearances=* Any chapter (player determined)}}
+{{Quote|One pizza with salami. Because sometimes, the best things are the classics.}}
+'''Wolfgang Amadeus Mozart''' is a [[:Category:Picture Wall characters|special customer]] that appears under certain conditions. He is based on the musician of the same name.
+
+==Conditions ==
+* Mute all in-game sounds in the Settings menu
+*Remove the '''Jukebox''' [[Decorations|decoration]] if it is displayed (not required)
+
+==Appearance ==
+==Personality==
+==History==
+==Plot==
+
+==Gallery ==
+<gallery spacing="small">
+Old picture wall retirement announcement.png|In-game announcement regarding the retirement of the current Picture Wall
+PictureWall Mozart.png
+Mozart PictureWall.jpg
+MozartOrder1.jpg
+MozartOrder2.jpg
+MozartOrderDetails.png
+</gallery>
+
+==Trivia==
+* This character was retired on January 29, 2025 (see above gallery or the [[Picture Wall]] page for in-game announcement)
+[[Category:Picture Wall characters]]
+[[Category:Characters based on real-life figures]]
+[[Category:Deleted characters]]

@@ -1,0 +1,42 @@
+TITLE: Scallop
+TS: 2026-06-23T21:32:30Z
+{{Ingredient
+| title = 
+| image = <gallery> 
+Ingredients Scallop.png|Default
+Ingredients Skins Coral Scallops.png|Skin
+Ingredients Scallop-Box.png|Box 
+Recipe Scallop.png|Recipe </gallery>
+| type = Meat
+| type2 = Seafood
+| type3 = White
+| unlocked = [[Pizza Pass - Season 5]]
+| cost_to_unlock = Free
+| cost = {{$|4.86}}/pizza
+| value = {{$|5.40}}/pizza
+| previous = [[Apple]]
+| next = 
+}}
+
+'''Scallop''' is a [[:Category:Seafood|seafood]] [[Ingredients|ingredient]] that was introduced in [[Pizza Pass - Season 5]]. It is the  thirty-second topping overall and the third seafood topping in the game.
+
+== Acquisition ==
+Scallops are first introduced by [[Pebble]], who visits your pizzeria after being lured over by the smell of pizza. He gives you 100 pieces on his first visit, after which the topping is available temporarily. During the fifth season of Pizza Pass, he will visit you to give you more scallop.
+
+Scallops are permanently unlocked if you reach level 30 of the standard Pizza Pass, or immediately if you buy the '''Chef Pass''' or the '''Master Pass'''. Purchasing either of these premium passes also allows you to unlock the '''Coral Scallops''' skin. Its Autobuddy can be bought in the Pass Shop for {{$|600|PPT5}}, regardless of whether you own the topping permanently.
+
+== Topping Skin ==
+{| class="article-table"
+!Image
+!Name
+!Initial release
+|-
+|[[File:Ingredients Skins Coral Scallops.png|80x80px|center|Coral Scallops]]
+|Coral Scallops
+|[[Pizza Pass - Season 5]] - '''Chef Pass''' and '''Master pass'''
+|}
+{{Navbox ingredients}}
+[[Category:Seafood]]
+[[Category:Meats]]
+[[Category:White ingredients]]
+[[Category:Missable ingredients]]

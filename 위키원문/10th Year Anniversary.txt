@@ -1,0 +1,949 @@
+TITLE: 10th Year Anniversary
+TS: 2025-12-07T23:42:28Z
+'''10th Year Anniversary Event''' was the name of [[TapBlaze|TapBlaze's]] Good Pizza, Great Pizza special event celebrating the game's 10 year anniversary. Requirements were a stable internet connection through the event, version 5.18.0+, and users past in-game day 8. It was available to play from 12:00 AM (local time) November 22 to 11:59 PM (local time) December 12, 2024.<ref>[https://x.com/goodpizzagame/status/1854966793812549751?t=b98VwQhswYXq3X2xUNDopg&s=19 10th Year Anniversary Event Promotion (X)]</ref>
+
+== New Features ==
+The below new features were introduced with the '''10th Year Anniversary Event''' update.<ref name="10YRUpdates">While the new features and QoL updates are not part of the event, they were released at the same time and are listed here for reference. These features are permanent regardless of the event.</ref>
+* [[Home]]
+* [[Decorations#Exterior Decorations|Exterior Decorations]]
+
+== Quality of Life (QoL) Improvements ==
+The below enhancements to already implemented features were made available with the '''10th Year Anniversary Event''' update.<ref name="10YRUpdates" />
+* [[Ingredients#Customizable Topping Arrangement|Customizable Topping Arrangement]]
+* Ability to access [[MyPad]] from [[Home]]
+* New [[Garden]] and Shop buttons on [[Home]]
+
+== Plot ==
+[[Pizza News Network|PNN]] announces that there will be a celebration for the 10th Anniversary of Pizza City being the pizza capital of the world. The [[Plant Lady]] stops by your shop to wish you a happy anniversary and invite you to her grand gala that she is organizing. You also find out that her full name is '''Eleanor Greenfield'''.
+
+Eleanor then asks you to assist her in helping her friends with completing their tasks for the event. She asks you to take your pizza truck to different areas of the city and help them while serving your famous pizzas. She will provide the toppings as they may change for different locations.
+
+=== Kimmy Slice in the Dough District ===
+:Your first stop is the '''[[:File:10th Anniversary Dough District.png|Dough District]]''' where you meetup with [[Kimmy Slice]]. There you help her with interviewing people for her promotional video for the gala. She will interview various people as they order pizza from you.
+
+=== Kevin and Flora in the Pizza Plaza ===
+:Your second stop along the way is with [[Kevin]] and [[Flora]] in the city's '''[[:File:10th Anniversary Pizza Plaza.png|Pizza Plaza]]'''. They ask you to help them deliver floral arrangements when people come to order pizzas, as their truck is currently full.
+
+=== Parker in Havarti Park ===
+:Your third stop along your journey to the gala is with [[Parker McDough]] in '''[[:File:10th Anniversary Havarti Park.png|Havarti Park]]'''. When you arrive, Parker lets you in on a secret plan to choreograph a dance with the townsfolk to surprise [[Eleanor Greenfield|Eleanor]]. He wants to ask people when they come to purchase a pizza from you.
+
+=== Greenfield Gala ===
+:Finally you meet up with [[Eleanor Greenfield]] at the '''[[:File:10th Anniversary Greenfield Gala.png|Greenfield Gala venue]]''' to cook pizzas for everyone and celebrate with everyone.
+
+== Gameplay ==
+The event mechanics are similar to [[Monster Mash (2024)]] and [[Bonfyre Fest (2024)]]. This event sees the introduction of '''Balloons''' {{$||BA}} and '''Party Points''' {{$||PP}}.
+
+=== Balloons ===
+Balloons {{$||BA}} are earned at 1 every 30 minutes, to a maximum of 50. Each level costs a certain amount of {{$||BA}}. You can obtain {{$||BA}} faster by either watching an advertisement or pay {{$||PG}}.
+
+=== Party Points ===
+To get Party Points {{$||PP}}, all you need to do is serve pizzas to guests. However, you'll need to be quick as {{$||PP}} decrease as customers wait for their pizza.
+
+You can earn bonus {{$||PP}} by one of the following:
+* Make perfect pizzas by placing all required toppings correctly.
+* Serve the correct pizza with customer happiness at 70% or higher.
+* Activate the bonus booster before starting the level.
+
+If you run out of {{$||PP}}, the level ends and you'll need to spend more {{$||BA}} to retry.
+
+=== City Levels ===
+Each level costs a certain amount of {{$||BA}} and has varying degrees of difficulty. You can activate any combination of four [[#Boosters|boosters]] before the start of a level (except on '''hard''' levels). Levels get more challenging the farther you progress, but boosters can be used to help you complete a level.
+{|class="article-table"
+! Level
+! Available
+! Cost
+! Missions
+! Challenge
+|-
+|1
+|November 22
+|{{$|15|BA}}
+|
+* Finish level with {{$|500|PP}}.
+* Do not throw away any pizza.
+* Do not ask "what?"
+|None
+|-
+|2
+|November 22
+|{{$|15|BA}}
+|
+* Finish level with {{$|600|PP}}.
+* Do not throw away any pizza.
+* Serve 3 perfect pizza orders.
+|None
+|-
+|3
+|November 22
+|{{$|15|BA}}
+|
+* Finish level with {{$|700|PP}}.
+* Do not ask "what?"
+* Keep 3 orders above 70 percent happiness.
+|None
+|-
+|4
+|November 22
+|{{$|15|BA}}
+|
+* Finish level with {{$|900|PP}}.
+* Finish under 04:30.
+* Serve 4 perfect pizza orders.
+|Autobuddies are '''''disabled''''' for this level
+|-
+|5
+|November 23
+|{{$|18|BA}}
+|
+* Finish level with {{$|1,000|PP}}.
+* Do not throw away any pizzas.
+* Serve 5 perfect pizza orders.
+|None
+|-
+|6
+|November 23
+|{{$|18|BA}}
+|
+* Finish level with {{$|1,100|PP}}.
+* Finish under 05:00.
+* Do not ask "what?"
+|None
+|-
+|7
+|November 23
+|{{$|18|BA}}
+|
+* Finish level with {{$|1,200|PP}}.
+* Serve 5 perfect pizza orders.
+* Keep 5 orders above 70 percent happiness.
+|None
+|-
+|8
+|November 23
+|{{$|18|BA}}
+|
+* Finish level with {{$|1,350|PP}}.
+* Finish under 06:30.
+* Do not ask "what?"
+|Autobuddies are '''''disabled''''' for this level
+|-
+|9
+|November 24
+|{{$|21|BA}}
+|
+* Finish level with {{$|1,400|PP}}.
+* Do not ask "what?"
+* Keep 5 orders above 70 percent happiness.
+|None
+|-
+|10
+|November 24
+|{{$|21|BA}}
+|
+* Finish level with {{$|1,450|PP}}.
+* Finish under 6:30.
+* Do not ask "what?"
+|None
+|-
+|11
+|November 24
+|{{$|21|BA}}
+|
+* Finish level with {{$|1,500|PP}}.
+* Do not ask "what?"
+* Serve 7 perfect pizza orders.
+|None
+|-
+|12
+|November 24
+|{{$|21|BA}}
+|
+* Finish level with {{$|1,700|PP}}.
+* Finish under 6:30.
+* Keep 7 orders above 70 percent happiness.
+|Autobuddies are '''''disabled''''' for this level
+|-
+|13
+|November 24
+|{{$|24|BA}}
+|
+* Finish level with {{$|1,750|PP}}
+* Do not ask "what?"
+* Keep 7 orders above 70 percent happiness.
+|None
+|-
+|14
+|November 24
+|{{$|24|BA}}
+|
+* Finish level with {{$|1,800|PP}}
+* Do not ask "what?"
+* Serve 7 perfect pizza orders.
+|None
+|-
+|15
+|November 24
+|{{$|24|BA}}
+|
+* Finish level with {{$|1,850|PP}}
+* Serve 7 perfect pizza orders.
+* Keep 7 orders above 70 percent happiness.
+|None
+|-
+|16
+|November 24
+|{{$|24|BA}}
+|
+* Finish level with {{$|2,000|PP}}
+* Finish under 07:00
+* Do not ask "what?"
+|Autobuddies are '''''disabled''''' for this level
+|-
+|}
+
+=== Boosters ===
+Each boost only works in a level. Winning or losing the level will cause them to expire and you have to use or get more. '''''Boosters will expire after the event ends.'''''
+* '''Cupcakes''': Gain an additional 50 {{$||PP}} per order.
+** {{$|2|PG}} for 1
+** {{$|5|PG}} for 3
+* '''Party Hats''': Increase happiness meter by 25%.
+** {{$|2|PG}} for 1
+** {{$|5|PG}} for 3
+* '''Oven Accelerator''': Grants faster oven for entire level.
+** {{$|2|PG}} for 1
+** {{$|5|PG}} for 3
+** You can also purchase the oven accelerator in the level for the regular prices, but the booster only lasts for the normal 120 seconds.
+* '''Autobuddy Helper''': Provides all autobuddies needed for the level
+** {{$|4|PG}} for 1
+** {{$|8|PG}} for 3
+** If you have purchased autobuddies in the normal gameplay, they will transfer to the event.
+
+Each level has 3 missions to complete which will earn you stars that can be used to claim rewards from the Star Reward section. The missions are shown in the dialog box before you start a level, and can also be referred to while playing the level by clicking the stars icon at the bottom right of the screen.
+
+=== Star Rewards ===
+Earn rewards by collecting as many stars as possible. You can view and claim the rewards by tapping the icon on the bottom, right-hand side corner of the screen.  You must complete the normal game-day for the collected rewards to be saved to inventory. If you do not complete the normal game day, your progress will be lost.
+{|class="article-table"
+! Stars Earned
+! Reward
+|-
+|3
+|{{$|150}}
+|-
+|6
+|{{$|5|AT}}
+|-
+|9
+|{{$|10|PG}}
+|-
+|12
+|{{Icon|Decorations Art Deco Floor.png}} '''Art Deco Floor'''
+|-
+|15
+|{{$|3|PT}}
+|-
+|18
+|{{$|200}}
+|-
+|21
+|{{$|5|AT}}
+|-
+|24
+|{{$|15|PG}}
+|-
+|27
+|{{$|3|PT}}
+|-
+|30
+|{{$|250}}
+|-
+|33
+|{{$|5|AT}}
+|-
+|36
+|{{$|20|PG}}
+|-
+|39
+|{{$|3|PT}}
+|-
+|42
+|{{$|5|AT}}
+|-
+|45
+|{{$|300}}
+|-
+|48
+|{{Icon|Decorations Luxury MyPad.png}} '''Luxury MyPad'''
+|}
+
+=== After-Party Challenge ===
+The After-Party Challenge level unlocks once you complete all 16 [[#City Levels|City Levels]]. In this challenge, you attempt to earn as many {{$||PP}} as you can in a limited amount of time. You may use any combination of boosters to assist in your challenge. As you earn {{$||PP}}, you earn rewards along with achievements. {{$||PP}} are not able to be combined with previous attempts, so the faster and more accurately your work the higher the point level and rewards you earn.
+
+There are two ways that the After-Party Challenge can end:
+* Failing an order.
+* Running out of time. 
+
+=== After-Party Challenge Rewards ===
+You must complete the normal game-day for the collected rewards to be saved to inventory. If you do not complete the normal game day, your progress will be lost.
+
+{|class="article-table"
+! Pizza Points Earned
+! Reward
+|-
+|1,000
+|{{$|200}}
+|-
+|1,100
+|{{$|6|AT}}
+|-
+|1,200
+|{{$|200}}
+|-
+|1,300
+|{{$|3|PT}}
+|-
+|1,400
+|{{$|15|PG}}
+|-
+|1,500
+|{{$|200}}
+|-
+|1,600
+|{{$|6|AT}}
+|-
+|1,700
+|{{$|200}}
+|-
+|1,800
+|{{$|3|PT}}
+|-
+|1,900
+|{{$|15|PG}}
+|-
+|2,000
+|{{Icon|Decorations 10-Year Box.png}} '''10-Year Box'''
+|-
+|2,300
+|{{$|75}}
+|-
+|2,600
+|{{$|75}}
+|-
+|2,900
+|{{$|75}}
+|-
+|3,200
+|{{$|75}}
+|-
+|3,500
+|{{$|3|PG}}
+|-
+|3,800
+|{{$|75}}
+|-
+|4,100
+|{{$|75}}
+|-
+|4,400
+|{{$|75}}
+|-
+|4,700
+|{{$|75}}
+|-
+|5,000
+|{{$|3|PG}}
+|-
+|5,200
+|{{$|50}}
+|-
+|5,400
+|{{$|50}}
+|-
+|5,600
+|{{$|50}}
+|-
+|5,800
+|{{$|50}}
+|-
+|6,000
+|{{$|2|PG}}
+|-
+|6,200
+|{{$|50}}
+|-
+|6,400
+|{{$|50}}
+|-
+|6,600
+|{{$|50}}
+|-
+|6,800
+|{{$|50}}
+|-
+|7,000
+|{{$|2|PG}}
+|-
+|7,200
+|{{$|50}}
+|-
+|7,400
+|{{$|50}}
+|-
+|7,600
+|{{$|50}}
+|-
+|7,800
+|{{$|50}}
+|-
+|8,000
+|{{$|2|PG}}
+|}
+
+== List of Orders ==
+{{main|List of orders/Archive#10th Year Anniversary}}
+
+== Decorations ==
+All previous event topping skins, mascot costumes, and kitchen items are available for purchase during the event and will be a permanent addition to your account once purchased.<ref>[https://x.com/goodpizzagame/status/1859629407268176347 10th Year Anniversary Returning Items Promotion (X)]</ref>
+
+=== Pizzeria ===
+The below ''new'' items are for the interior of your store.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" | Image
+! scope="col" | Item
+! class="unsortable" scope="col" | Available
+! scope="col" | Cost
+|-
+|[[File:Decorations Midnight Brick Wall.png|80x60px|center|Midnight Brick Wall]]
+|Midnight Brick Wall
+|
+|{{$|800}}
+|-
+|[[File:Decorations Table Party Numbers.png|80x60px|center|Table Party Numbers]]
+|Table Party Numbers
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Party Stage.png|80x60px|center|Party Stage]]
+|Party Stage
+|
+|{{$|10|PG}}
+|-
+|[[File:Decorations Best Buds Bouquet.png|80x60px|center|Best Buds Bouquet]]
+|Best Buds Bouquet
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Receipt Collection.png|80x60px|center|Receipt Collection]]
+|Receipt Collection
+|
+|{{$|180}}
+|-
+|[[File:Decorations Classy Curtains.png|80x60px|center|Classy Curtains]]
+|Classy Curtains
+|
+|{{$|330}}
+|-
+|[[File:Decorations Twinkling Drapes.png|80x60px|center|Twinkling Drapes]]
+|Twinkling Drapes
+|
+|{{$|600}}
+|-
+|[[File:Decorations Crystal Chandelier.png|80x60px|center|Crystal Chandelier]]
+|Crystal Chandelier
+|
+|{{$|880}}
+|-
+|[[File:Decorations Gala Table Set.png|80x60px|center|Gala Table Set]]
+|Gala Table Set
+|
+|{{$|980}}
+|-
+|[[File:Decorations Polished Counter.png|80x60px|center|Polished Counter]]
+|Polished Counter
+|
+|{{$|1,250}}
+|-
+|[[File:Decorations Midnight Blue Frame.png|80x60px|center|Midnight Blue Frame]]
+|Midnight Blue Frame
+|
+|{{$|1,500}}
+|-
+|[[File:Decorations Art Deco Floor.png|80x60px|center|Art Deco Floor]]
+|Art Deco Floor
+|Earn 12 '''Star Rewards'''
+|Free
+|-
+|[[File:Decorations Luxury MyPad.png|80x60px|center|Luxury MyPad]]
+|Luxury MyPad
+|Earn 48 '''Star Rewards'''
+|Free
+|-
+|[[File:Decorations 10-Year Music Box.png|80x60px|center|10-Year Music Box]]
+|10-Year Music Box
+|Finish Level 16 in the 10th Anniversary Event
+|Free
+|-
+|[[File:Decorations 10-Year Box.png|80x60px|center|10-Year Box]]
+|10-Year Box
+|Reach 2,000 Party Points in the After-Party Challenge
+|Free
+|}
+
+=== Premium ===
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" | Image
+! scope="col" | Item
+! class="unsortable" scope="col" | Available
+! scope="col" | Cost
+! scope="col" | New
+|-
+|[[File:Decorations Pizza Sampler.png|80x60px|center|Pizza Sampler]]
+|Pizza Sampler
+|In-app Purchase
+|US$2.99
+|Yes
+|-
+|[[File:Decorations Pizza Mascot Cutout.png|80x60px|center|Pizza Mascot Cutout]]
+|Pizza Mascot Cutout
+|In-app Purchase
+|US$2.99
+|Yes
+|-
+|[[File:Decorations Spooky Topping Skins.png|80x60px|center|Spooky Topping Skins]]
+|Spooky Topping Skins
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Autumn Topping Skins.png|80x60px|center|Autumn Topping Skins]]
+|Autumn Topping Skins
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Halloween Topping Trio.png|80x60px|center|Halloween Topping Trio]]
+|Halloween Topping Trio
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Devoted Topping Skins.png|80x60px|center|Devoted Topping Skins]]
+|Devoted Topping Skins
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Tropical Topping Skins.png|80x60px|center|Tropical Topping Skins]]
+|Tropical Topping Skins
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Botanical Topping Skins.png|80x60px|center|Botanical Topping Skins]]
+|Botanical Topping Skins
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Leprechaun's Topping Skins.png|80x60px|center|Leprechaun's Topping Skins]]
+|Leprechaun's Topping Skins
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Pet-Friendly Topping Skins.png|80x60px|center|Pet-Friendly Topping Skins]]
+|Pet-Friendly Topping Skins
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Romantic Topping Skins.png|80x60px|center|Romantic Topping Skins]]
+|Romantic Topping Skins
+|In-app Purchase
+|US$3.99
+|
+|-
+|[[File:Decorations Blooming Mascot.png|80x60px|center|Blooming Mascot]]
+|Blooming Mascot
+|In-app Purchase
+|US$2.99
+|
+|-
+|[[File:Decorations Carnival Peacock Mascot.png|80x60px|center|Peacock Mascot]]
+|Peacock Mascot
+|In-app Purchase
+|US$2.99
+|
+|-
+|[[File:Decorations Big Globe Mascot.png|80x60px|center|Big Globe Mascot]]
+|Big Globe Mascot
+|In-app Purchase
+|US$2.99
+|
+|-
+|[[File:Decorations Pumpkin Mascot.png|80x60px|center|Pumpkin Mascot]]
+|Pumpkin Mascot
+|In-app Purchase
+|US$2.99
+|
+|-
+|[[File:Decorations Dog Mascot.png|80x60px|center|Dog Mascot]]
+|Dog Mascot
+|In-app Purchase
+|US$2.99
+|
+|-
+|[[File:Decorations Cat Mascot.png|80x60px|center|Cat Meowscot]]
+|Cat Meowscot
+|In-app Purchase
+|US$2.99
+|
+|-
+|[[File:Decorations Bunny Mascot.png|80x60px|center|Bunny Mascot]]
+|Bunny Mascot
+|In-app Purchase
+|US$2.99
+|
+|-
+|[[File:Decorations Wooden Set.png|80x60px|center|Wooden Set]]
+|Wooden Set
+|In-app Purchase
+|US$9.99
+|
+|-
+|[[File:Decorations Cook In Gold Set.png|80x60px|center|Cook In Gold Set]]
+|Cook In Gold Set
+|In-app Purchase
+|US$7.99
+|
+|-
+|[[File:Decorations Marble Set.png|80x60px|center|Marble Set]]
+|Marble Set
+|In-app Purchase
+|US$9.99
+|
+|-
+|[[File:Decorations Marquina Marble Set.png|80x60px|center|Marquina Marble Set]]
+|Marquina Marble Set
+|In-app Purchase
+|US$9.99
+|
+|-
+|[[File:Decorations Crystal Set.png|80x60px|center|Crystal Set]]
+|Crystal Set
+|In-app Purchase
+|US$9.99
+|
+|-
+|[[File:Decorations Kitty Kitchenette Set.png|80x60px|center|Kitty Kitchenette Set]]
+|Kitty Kitchenette Set
+|In-app Purchase
+|US$9.99
+|
+|}
+
+=== Kitchen Items ===
+These below ''returning'' kitchen items are from previous drops.
+{| class="article-table sortable"
+|-
+! class="unsortable" scope="col" | Image
+! scope="col" | Item
+! class="unsortable" scope="col" | Available
+! scope="col" | Cost
+|-
+|[[File:Decorations Wooden Dough Bin.png|80x60px|center|Wooden Dough Bin]]
+|Wooden Dough Bin
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Wooden Pizza Cutter.png|80x60px|center|Wooden Pizza Cutter]]
+|Wooden Pizza Cutter
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Wooden Board.png|80x60px|center|Wooden Board]]
+|Wooden Board
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Wooden Topping Bin.png|80x60px|center|Wooden Topping Bin]]
+|Wooden Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Wooden Prep Table.png|80x60px|center|Wooden Prep Table]]
+|Wooden Prep Table
+|
+|{{$|250}}
+|-
+|[[File:Decorations Wooden Boxing Table.png|80x60px|center|Wooden Boxing Table]]
+|Wooden Boxing Table
+|
+|{{$|250}}
+|-
+|[[File:Decorations Wooden Garbage Can.png|80x60px|center|Wooden Garbage Can]]
+|Wooden Garbage Can
+|
+|{{$|250|PG}}
+|-
+|[[File:Decorations Wooden Cutting Table.png|80x60px|center|Wooden Cutting Table]]
+|Wooden Cutting Table
+|
+|{{$|500}}
+|-
+|[[File:Decorations Golden Dough Bin.png|80x60px|center|Golden Dough Bin]]
+|Golden Dough Bin
+|
+|{{$|200}}
+|-
+|[[File:Decorations Golden Pizza Cutter.png|80x60px|center|Golden Pizza Cutter]]
+|Golden Pizza Cutter
+|
+|{{$|200}}
+|-
+|[[File:Decorations Golden Topping Bin.png|80x60px|center|Golden Topping Bin]]
+|Golden Topping Bin
+|
+|{{$|300}}
+|-
+|[[File:Decorations Golden Garbage Can.png|80x60px|center|Golden Garbage Can]]
+|Golden Garbage Can
+|
+|{{$|200}}
+|-
+|[[File:Decorations Golden Pizza Warmer.png|80x60px|center|Golden Pizza Warmer]]
+|Golden Pizza Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Tan Dough Bin.png|80x60px|center|Tan Dough Bin]]
+|Tan Dough Bin
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Tan Topping Bin.png|80x60px|center|Tan Topping Bin]]
+|Tan Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Paw Pizza Cutter.png|80x60px|center|Paw Pizza Cutter]]
+|Paw Pizza Cutter
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Paw Ladle.png|80x60px|center|Paw Ladle]]
+|Paw Ladle
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Kitty Board.png|80x60px|center|Kitty Board]]
+|Kitty Board
+|
+|{{$|40|PG}}
+|-
+|[[File:Decorations Kitty Oven.png|80x60px|center|Kitty Oven]]
+|Kitty Oven
+|
+|{{$|60|PG}}
+|-
+|[[File:Decorations Cream Prep Table.png|80x60px|center|Cream Prep Table]]
+|Cream Prep Table
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Kitty Garbage Can.png|80x60px|center|Kitty Garbage Can]]
+|Kitty Garbage Can
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Paw Print Cutting Table.png|80x60px|center|Paw Print Cutting Table]]
+|Paw Print Cutting Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Kitty Boxing Table.png|80x60px|center|Kitty Boxing Table]]
+|Kitty Boxing Table
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Kitty Warmer.png|80x60px|center|Kitty Warmer]]
+|Kitty Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|60|PG}}
+|-
+|[[File:Decorations Crystal Dough Bin.png|80x60px|center|Crystal Dough Bin]]
+|Crystal Dough Bin
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Crystal Pizza Cutter.png|80x60px|center|Crystal Pizza Cutter]]
+|Crystal Pizza Cutter
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Crystal Ladle.png|80x60px|center|Crystal Ladle]]
+|Crystal Ladle
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Crystal Board.png|80x60px|center|Crystal Board]]
+|Crystal Board
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Crystal Topping Bin.png|80x60px|center|Crystal Topping Bin]]
+|Crystal Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Crystal Oven.png|80x60px|center|Crystal Oven]]
+|Crystal Oven
+|
+|{{$|40|PG}}
+|-
+|[[File:Decorations Crystal Boxing Table.png|80x60px|center|Crystal Boxing Table]]
+|Crystal Boxing Table
+|
+|{{$|250}}
+|-
+|[[File:Decorations Crystal Prep Table.png|80x60px|center|Crystal Prep Table]]
+|Crystal Prep Table
+|
+|{{$|250}}
+|-
+|[[File:Decorations Crystal Garbage Can.png|80x60px|center|Crystal Garbage Can]]
+|Crystal Garbage Can
+|
+|{{$|250}}
+|-
+|[[File:Decorations Crystal Cutting Table.png|80x60px|center|Crystal Cutting Table]]
+|Crystal Cutting Table
+|
+|{{$|500}}
+|-
+|[[File:Decorations Crystal Warmer.png|80x60px|center|Crystal Warmer]]
+|Crystal Warmer
+|Unlock the [[Pizza Warmer]]
+|{{$|40|PG}}
+|-
+|[[File:Decorations Marble Dough Bin.png|80x60px|center|Marble Dough Bin]]
+|Marble Dough Bin
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Marble Pizza Cutter.png|80x60px|center|Marble Pizza Cutter]]
+|Marble Pizza Cutter
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Marble Board.png|80x60px|center|Marble Board]]
+|Marble Board
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Marble Topping Bin.png|80x60px|center|Marble Topping Bin]]
+|Marble Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Marble Boxing Table.png|80x60px|center|Marble Boxing Table]]
+|Marble Boxing Table
+|
+|{{$|250}}
+|-
+|[[File:Decorations Marble Prep Table.png|80x60px|center|Marble Prep Table]]
+|Marble Prep Table
+|
+|{{$|250}}
+|-
+|[[File:Decorations Marble Garbage Can.png|80x60px|center|Marble Garbage Can]]
+|Marble Garbage Can
+|
+|{{$|250}}
+|-
+|[[File:Decorations Marble Cutting Table.png|80x60px|center|Marble Cutting Table]]
+|Marble Cutting Table
+|
+|{{$|500}}
+|-
+|[[File:Decorations Marquina Pizza Cutter.png|80x60px|center|Marquina Pizza Cutter]]
+|Marquina Pizza Cutter
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Marquina Dough Bin.png|80x60px|center|Marquina Dough Bin]]
+|Marquina Dough Bin
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Marquina Topping Bin.png|80x60px|center|Marquina Topping Bin]]
+|Marquina Topping Bin
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Marquina Board.png|80x60px|center|Marquina Board]]
+|Marquina Board
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Marquina Boxing Table.png|80x60px|center|Marquina Boxing Table]]
+|Marquina Boxing Table
+|
+|{{$|600}}
+|-
+|[[File:Decorations Marquina Prep Table.png|80x60px|center|Marquina Prep Table]]
+|Marquina Prep Table
+|
+|{{$|600}}
+|-
+|[[File:Decorations Marquina Garbage Can.png|80x60px|center|Marquina Garbage Can]]
+|Marquina Garbage Can
+|
+|{{$|600}}
+|-
+|[[File:Decorations Marquina Cutting Table.png|80x60px|center|Marquina Cutting Table]]
+|Marquina Cutting Table
+|
+|{{$|1000}}
+|}
+
+== Related achievements==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+10th Anniversary Kimmy in Dough District.png|[[Kimmy Slice]] in Dough District
+10th Anniversary Kevin and Flora at Pizza Plaza.png|[[Kevin]] and [[Flora]] spotting you at Pizza Plaza
+10th Anniversary Parker in Havarti Park.png|[[Parker McDough|Parker]] meets you in Havarti Park
+10th Anniversary Eleanor at the Gala.png|[[Eleanor Greenfield|Eleanor]] Greets you at the Greenfield Gala.
+10th Anniversary Dough District.png|The Pizza City Dough District
+10th Anniversary Pizza Plaza.png|Pizza Plaza in Pizza City
+10th Anniversary Havarti Park.png|Havarti Park
+10th Anniversary Greenfield Gala.png|Greenfield Gala Venue
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+10th Anniversary Promo.png|In-game promotion of anniversary event
+10th Anniversary intro.png|Introduction for the event
+10th Anniversary deco return promo.png|Promo for returning kitchen decorations and mascot costumes
+10th Anniversary deco promo.png|Promo for party-themed pizzeria decorations
+10th Anniversary Farewell.png|Farewell message for the event
+</gallery>
+
+=== Miscellaneous ===
+<gallery spacing="small">
+10 Year Anniversary External Promotion.png|Screenshot of video promoting the event
+10 Year Anniversary Exterior Promo.png|Promotional still of the exterior of the pizzeria
+10 Year Anniversary Group Promo.png|Promotional still of your friends
+10 Year Anniversary Interior Promo.png|Promotional still of the pizzeria interior
+10th Anniversary 4th wall break.png|[[Miles]] doing a fourth-wall break
+</gallery>
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:2024 events]]

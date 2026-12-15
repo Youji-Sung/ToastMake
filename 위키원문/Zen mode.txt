@@ -1,0 +1,8 @@
+TITLE: Zen mode
+TS: 2026-02-18T22:12:59Z
+{{Needs image}}
+'''Zen Mode''' is a game mode that is exclusive to the Steam version of ''Good Pizza, Great Pizza''. While similar to the defunct '''Free Mode''', which was removed from the game prior to the release of [[Chapter 2]], Zen Mode has several features that differ from its predecessor.
+
+There are no pizza funds or happiness meters for customers. Every pizza is scored 0–100, and the high score is stored for next time.
+
+[[Category:Game mechanics]]

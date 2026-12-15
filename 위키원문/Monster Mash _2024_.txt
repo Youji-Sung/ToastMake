@@ -1,0 +1,1026 @@
+TITLE: Monster Mash (2024)
+TS: 2025-10-10T23:53:31Z
+'''Monster Mash''' was the name of the 2024 Halloween [[event]] available from October 18 (12:00 AM, local time) until October 31, 2024 (11:59 PM, local time). It was available in version 5.16.0 for iOS/Android and Steam.<ref name="mm2024">[https://x.com/goodpizzagame/status/1844050653980570035 2024 Monster Mash promo (X)]</ref>
+
+== Plot ==
+To start the event, Dracula visits your pizzeria and invites you to be the master ovenist for his party where he has invited all his ghoulish friends. Once you agree, Dracula informs you of some strange occurrences that are happening at his castle, flickering lights and objects moving by themselves. He believes he is being watched.
+
+At his castle, you encounter a new character [[Gemma]] who has not been invited, a broken-hearted [[Sir Harry Wolflord]], and the entire crew of spookishly frightening characters. It is up to you to provide food for all the guests, while assisting Dracula and [[Van Helsing|Abraham Van Helsing]] in catching and solving the mystery of the appearing ghosts.
+
+== Gameplay ==
+[[Dracula]]'s Castle was accessible to players past Day 3. During Monster Mash, not only will you help Dracula serve his supernatural guests, but you'll uncover the mystery of the strange things that have been going on in Dracula's Castle!
+
+=== Spooky Points ===
+{{$||SP}} Spooky Points are new to Monster Mash but function the same as {{$||HY}} Hype from [[Bonfyre Fest (2024)|Bonfyre Fest]]. They can be used to earn Spooky Rewards.
+
+To get {{$||SP}}, all you need to do is serve pizzas to guests. However, you'll need to be quick as {{$||SP}} decrease as customers wait for their pizza.
+
+To gain bonus {{$||SP}}:
+* Make perfect pizzas by placing all required toppings correctly.
+* Serve the correct pizza with customer happiness at 70% or higher.
+
+If you run out of {{$||SP}}, the level ends and you'll need to spend more {{$||EE}} to retry.
+
+=== Castle Levels ===
+Each level requires a certain amount of {{$||EE}} Energy Elixir to start. {{$|1|EE}} is gained every hour, with a maximum of 50. Additional {{$||EE}} can be gained by spending {{$||PG}} Pizza Gems or watching ads.
+
+Each level has 3 missions to complete which will earn you stars that can be used to claim rewards from the Star Reward section. The missions are shown in the dialog box before you start a level, and can also be referred to while playing the level by clicking the stars icon at the bottom of the screen.
+
+Levels get more challenging the farther you progress, but boosters can be used to help you complete a level. Levels were unlocked in a staggered order as with last year's event. The original version 5.16.0 had a bug in level 5 that was fixed in version 5.16.1 and was released on October 19.<ref name="mm2024bugfix">[https://x.com/goodpizzagame/status/1847682506809630853 2024 Monster Mash Level 5 Hot Fix (X)]</ref>
+<table-progress-tracking table-id="1" unique-column-index="1" header-label="Achieved?">
+{|class="article-table"
+! Level
+! Available
+! Cost
+! Missions
+! Challenge
+|-
+|1
+|October 18
+|{{$|15|EE}}
+|
+* Finish level with {{$|500|SP}}.
+* Do not throw away any pizza.
+* Do not ask "what?"
+|None
+|-
+|2
+|October 18
+|{{$|15|EE}}
+|
+* Finish level with {{$|600|SP}}.
+* Do not throw away any pizza.
+* Serve 3 perfect pizza orders.
+|None
+|-
+|3
+|October 18
+|{{$|15|EE}}
+|
+* Finish level with {{$|600|SP}}.
+* Do not ask "what?"
+* Keep 3 orders above 70 percent happiness.
+|None
+|-
+|4
+|October 18
+|{{$|15|EE}}
+|
+* Finish level with {{$|800|SP}}.
+* Finish under 05:00.
+* Serve 4 perfect pizza orders.
+|None
+|-
+|5
+|October 19
+|{{$|18|EE}}
+|
+* Finish level with {{$|850|SP}}.
+* Catch 5 ghosts.
+* Do not ask "what?"
+|None
+|-
+|6
+|October 19
+|{{$|18|EE}}
+|
+* Finish level with {{$|950|SP}}.
+* Finish under 05:30.
+* Serve 4 perfect pizza orders.
+|None
+|-
+|7
+|October 19
+|{{$|18|EE}}
+|
+* Finish level with {{$|1000|SP}}.
+* Catch 5 ghosts.
+* Do not ask "what?"
+|None 
+|-
+|8
+|October 19
+|{{$|18|EE}}
+|
+* Finish level with {{$|1250|SP}}.
+* Finish under 06:30.
+* Do not ask "what?"
+|Autobuddies are '''''disabled''''' for this level
+|-
+|9
+|October 20
+|{{$|21|EE}}
+|
+* Finish level with {{$|1300|SP}}.
+* Do not ask "what?"
+* Keep 5 orders above 70 percent happiness.
+|None
+|-
+|10
+|October 20
+|{{$|21|EE}}
+|
+* Finish level with {{$|1300|SP}}.
+* Catch 10 ghosts.
+* Do not ask "what?"
+|None
+|-
+|11
+|October 20
+|{{$|21|EE}}
+|
+* Finish level with {{$|1300|SP}}.
+* Catch 10 ghosts.
+* Serve 5 perfect pizza orders.
+|Autobuddies are '''''disabled''''' for this level
+|-
+|12
+|October 20
+|{{$|21|EE}}
+|
+* Finish level with {{$|1500|SP}}.
+* Do not ask "what?"
+* Keep 6 orders above 70 percent happiness.
+|None
+|-
+|13
+|October 20
+|{{$|21|EE}}
+|
+* Finish level with {{$|175|SP}}.
+* Do not ask "what?"
+* Serve 6 perfect pizza orders.
+|None
+|-
+|14
+|October 20
+|{{$|21|EE}}
+|
+* Finish level with {{$|2000|SP}}.
+* Finish under 07:30.
+* Do not ask "what?"
+|Autobuddies are '''''disabled''''' for this level
+|-
+|}</table-progress-tracking>
+
+=== Boosters ===
+You can use boosters to help you in a level. There are four different boosters:
+*'''Candy''': gives extra {{$|50|SP}} per order.
+*'''Magic Wand''': increases each customer's happiness by 25%.
+*'''Oven Accelerator''': makes the oven faster.
+*'''Autobuddy Helper''': allows you to have all autobuddies.
+You can earn a boost by watching an advertisement or three by paying {{$|5|PG}}, except for the Autobuddy Helper boost, where you can only get with gems (one for {{$|3|PG}}, three for {{$|8|PG}}). Each boost only works in a level. Winning or losing the level will cause them to expire and you have to use or get more. '''Boosters will expire after event ends.'''
+
+
+=== Star Rewards ===
+Earn rewards by collecting as many stars as possible. You can view and claim the rewards by tapping the icon on the bottom, right-hand-side corner of the screen.
+<table-progress-tracking table-id="2" unique-column-index="1" header-label="Achieved?">
+{|class="article-table"
+! Stars Earned
+! Reward
+|-
+|3
+|{{$|100}}
+|-
+|6
+|{{$|3|AT}}
+|-
+|9
+|{{$|6|PG}}
+|-
+|12
+|{{Icon|Decorations Dracula's Castle Floor.png}} '''Dracula's Castle Floor'''
+|-
+|15
+|{{$|2|PT}}
+|-
+|18
+|{{$|150}}
+|-
+|21
+|{{$|4|AT}}
+|-
+|24
+|{{$|12|PG}}
+|-
+|27
+|{{$|3|PT}}
+|-
+|30
+|{{$|200}}
+|-
+|33
+|{{$|5|AT}}
+|-
+|36
+|{{$|18|PG}}
+|-
+|39
+|{{$|4|PT}}
+|-
+|42
+|{{Icon|Decorations Wizard's Scale.png}} '''Wizard's Scale'''
+|}</table-progress-tracking>
+
+=== Spooky Challenge ===
+The Spooky Challenge level unlocks once you complete levels 1–14. In this challenge, you attempt to earn as many {{$||SP}} as you can in a limited amount of time. You may use any combination of boosters to assist in your challenge. As you earn {{$||SP}}, you earn rewards along with achievements. {{$||SP}} are not able to be combined with previous attempts, so the faster and more accurately your work the higher the point level and rewards you earn.
+
+There are two ways that the Spooky Challenge can end:
+* Failing an order.
+* Running out of time. 
+
+=== Spooky Challenge Rewards ===
+<table-progress-tracking table-id="3" unique-column-index="1" header-label="Achieved?">
+{|class="article-table"
+! Spooky Points Earned
+! Reward
+|-
+|1000
+|{{$|120}}
+|-
+|1100
+|{{$|6|AT}}
+|-
+|1200
+|{{$|120}}
+|-
+|1300
+|{{$|3|PT}}
+|-
+|1400
+|{{$|12|PG}}
+|-
+|1500
+|{{$|120}}
+|-
+|1600
+|{{$|6|AT}}
+|-
+|1700
+|{{$|120}}
+|-
+|1800
+|{{$|3|PT}}
+|-
+|1900
+|{{$|12|PG}}
+|-
+|2000
+|{{Icon|Decorations Witchy Night Box.png}} '''Witchy Night Box'''
+|-
+|2300
+|{{$|40}}
+|-
+|2600
+|{{$|40}}
+|-
+|2900
+|{{$|40}}
+|-
+|3200
+|{{$|40}}
+|-
+|3500
+|{{$|2|PG}}
+|-
+|3800
+|{{$|40}}
+|-
+|4100
+|{{$|40}}
+|-
+|4400
+|{{$|40}}
+|-
+|4700
+|{{$|40}}
+|-
+|5000
+|{{$|2|PG}}
+|-
+|5200
+|{{$|25}}
+|-
+|5400
+|{{$|25}}
+|-
+|5600
+|{{$|25}}
+|-
+|5800
+|{{$|25}}
+|-
+|6000
+|{{$|1|PG}}
+|-
+|6200
+|{{$|25}}
+|-
+|6400
+|{{$|25}}
+|-
+|6600
+|{{$|25}}
+|-
+|6800
+|{{$|25}}
+|-
+|7000
+|{{$|1|PG}}
+|-
+|7200
+|{{$|25}}
+|-
+|7400
+|{{$|25}}
+|-
+|7600
+|{{$|25}}
+|-
+|7800
+|{{$|25}}
+|-
+|8000
+|{{$|1|PG}}
+|}</table-progress-tracking>
+
+== List of orders ==
+{{Main|List of orders/Archive#Monster Mash (2024)}}
+
+== Decorations ==
+<table-progress-tracking table-id="4" unique-column-index="2" header-label="Collected?">
+{|class="article-table sortable"
+|-
+! class="unsortable" scope="col" |Image
+! scope="col" |Item
+! class="unsortable" scope="col" |Available
+! scope="col" |Cost
+|-
+|[[File:Decorations Nightmare Box.png|80x60px|center|Nightmare Box]]
+|Nightmare Box
+|
+|{{$|180}}
+|-
+|[[File:Decorations Gothic Checkers.png|80x60px|center|Gothic Checkers]]
+|Gothic Checkers
+|
+|{{$|150}}
+|-
+|[[File:Decorations Victorian Orange.png|80x60px|center|Victorian Orange]]
+|Victorian Orange
+|
+|{{$|175}}
+|-
+|[[File:Decorations Halloween Stripes.png|80x60px|center|Halloween Stripes]]
+|Halloween Stripes
+|
+|{{$|150}}
+|-
+|[[File:Decorations Gothic Walls.png|80x60px|center|Gothic Wall]]
+|Gothic Wall
+|
+|{{$|140}}
+|-
+|[[File:Decorations Victorian Blue.png|80x60px|center|Victorian Blue]]
+|Victorian Blue
+|
+|{{$|150}}
+|-
+|[[File:Decorations Gothic Candles.png|80x60px|center|Gothic Candles]]
+|Gothic Candles
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Dia de los Muertos Poster.png|80x60px|center|Dia de los Muertos Poster]]
+|Dia de los Muertos Poster
+|
+|{{$|100}}
+|-
+|[[File:Decorations Table Pumpkins.png|80x60px|center|Table Pumpkins]]
+|Table Pumpkins
+|
+|{{$|150}}
+|-
+|[[File:Decorations Bone Witch.png|80x60px|center|Bone Witch]]
+|Bone Witch
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Cat-o'-lantern.png|80x60px|center|Cat-o'-lantern]]
+|Cat-o'-lantern 
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Skull Pot.png|80x60px|center|Skull Pot]]
+|Skull Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Gothic Table.png|80x60px|center|Gothic Table Set]]
+|Gothic Table Set
+|
+|{{$|175}}
+|-
+|[[File:Decorations Mysterious Cat Clock.png|80x60px|center|Mysterious Cat Clock]]
+|Mysterious Cat Clock
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Halloween Table Set.png|80x60px|center|Halloween Table Set]]
+|Halloween Table Set
+|
+|{{$|150}}
+|-
+|[[File:Decorations Halloween Stickers.png|80x60px|center|Halloween Stickers]]
+|Halloween Stickers
+|
+|{{$|120}}
+|-
+|[[File:Decorations Neon Brain.png|80x60px|center|Neon Brain]]
+|Neon Brain
+|
+|{{$|140}}
+|-
+|[[File:Decorations Witch's Broom.png|80x60px|center|Witch's Broom]]
+|Witch's Broom
+|
+|{{$|120}}
+|-
+|[[File:Decorations Hanging Bats.png|80x60px|center|Hanging Bats]] 
+|Hanging Bats
+|
+|{{$|180}}
+|-
+|[[File:Decorations Halloween Door Ribbons.png|80x60px|center|Halloween Door Ribbons]]
+|Halloween Door Ribbons
+|
+|{{$|100}}
+|-
+|[[File:Decorations Witch's Pot Open.png|80x60px|center|Witch's Pot Open]]
+|Witch's Pot Open
+|
+|{{$|125}}
+|-
+|[[File:Decorations Dark Frame.png|80x60px|center|Dark Frame]]
+|Dark Frame
+|
+|{{$|300}}
+|-
+|[[File:Decorations Skeleton Open.png|80x60px|center|Skeleton Open]]
+|Skeleton Open
+|
+|{{$|250}}
+|-
+|[[File:Decorations Purple Eye Pansies.png|80x60px|center|Purple Eye Pansies]]
+|Purple Eye Pansies
+|
+|{{$|250}} 
+|-
+|[[File:Decorations Otiose Ghost.png|80x60px|center|Otiose Ghost]]
+|Otiose Ghost
+|
+|{{$|150}}
+|-
+|[[File:Decorations Gothic Chandelier.png|80x60px|center|Gothic Chandelier]]
+|Gothic Chandelier
+|
+|{{$|250}}
+|-
+|[[File:Decorations Wall Photos.png|80x60px|center|Wall Photos]]
+|Wall Photos
+|
+|{{$|200}}
+|-
+|[[File:Decorations Vintage Register.png|80x60px|center|Vintage Register]]
+|Vintage Register
+|
+|{{$|500}}
+|-
+|[[File:Decorations Pumpkin Pot.png|80x60px|center|Pumpkin Pot]]
+|Pumpkin Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Lazy Bone Bud.png|80x60px|center|Lazy Bone Bud]]
+|Lazy Bone Bud
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Eye Pad.png|80x60px|center|Eye Pad]]
+|Eye Pad
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Bat Case.png|80x60px|center|Bat Case]]
+|Bat Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Library.png|80x60px|center|Library]]
+|Library
+|
+|{{$|300}}
+|-
+|[[File:Decorations Mummy Box.png|80x60px|center|Mummy Box]]
+|Mummy Box
+|
+|{{$|10|PG}}
+|-
+|[[File:Decorations Hanging Ghosts.png|80x60px|center|Hanging Ghosts]]
+|Hanging Ghosts
+|
+|{{$|10|PG}}
+|-
+|[[File:Decorations Creepy Cuddly Toy.png|80x60px|center|Creepy Cuddly Toy]]
+|Creepy Cuddly Toy
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Oil Lamps.png|80x60px|center|Oil Lamps]]
+|Oil Lamps
+|
+|{{$|15|PG}}
+|-
+|[[File:Decorations Batwing Plant.png|80x60px|center|Batwing Plant]]
+|Batwing Plant
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Neon Spiderweb.png|80x60px|center|Neon Spiderweb]]
+|Neon Spiderweb
+|
+|{{$|140}}
+|-
+|[[File:Decorations Spooky Fireplace.png|80x60px|center|Spooky Fireplace]]
+|Spooky Fireplace
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Victorian Table Set.png|80x60px|center|Victorian Table Set]]
+|Victorian Table Set
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Cracked Doorframe.png|80x60px|center|Cracked Doorframe]]
+|Cracked Doorframe
+|
+|{{$|350}}
+|-
+|[[File:Decorations Gothic Brick.png|80x60px|center|Gothic Brick]]
+|Gothic Brick
+|
+|{{$|170}}
+|-
+|[[File:Decorations Victorian Floor.png|80x60px|center|Victorian Floor]]
+|Victorian Floor
+|
+|{{$|150}}
+|-
+|[[File:Decorations Coat Rack.png|80x60px|center|Coat Rack]]
+|Coat Rack
+|
+|{{$|200}}
+|-
+|[[File:Decorations Looking Glass.png|80x60px|center|Looking Glass]]
+|Looking Glass
+|
+|{{$|250}}
+|-
+|[[File:Decorations Halloween Topping Trio.png|80x60px|center|Halloween Topping Trio]]
+|Halloween Topping Trio 
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Spectral Souls Set.png|80x60px|center|Spectral Souls Set]]
+|Spectral Souls Set
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Spooky Bite Set.png|80x60px|center|Spooky Bite Set]]
+|Spooky Bite Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations T-Rex Wall Mount.png|80x60px|center|T-Rex Wall Mount]]
+|T-Rex Wall Mount
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Scaredy Cat.png|80x60px|center|Scaredy Cat]]
+|Scaredy Cat
+|In-app purchase
+|US$0.99
+|-
+|[[File:Decorations Supernatural Charm Set.png|80x60px|center|Supernatural Charm Set]]
+|Supernatural Charm Set
+|In-app purchase
+|US$5.99
+|-
+|[[File:Decorations Spooky Topping Skins.png|80x60px|center|Spooky Topping Skins]]
+|Spooky Topping Skins
+|In-app purchase
+|US$3.99
+|-
+|[[File:Decorations Haunted Garden Set.png|80x60px|center|Haunted Garden Set]]
+|Haunted Garden Set
+|In-app purchase
+|US$8.99
+|-
+|[[File:Decorations Bat Pot.png|80x60px|center|Bat Pot]]
+|Bat Pot
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Grimoire.png|80x60px|center|Grimoire]]
+|Grimoire
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Spectral Portal.png|80x60px|center|Spectral Portal]]
+|Spectral Portal
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Ghostly Magic Set.png|80x60px|center|Ghostly Magic Set]]
+|Ghostly Magic Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Bewitched Garden Set.png|80x60px|center|Bewitched Garden Set]]
+|Bewitched Garden Set
+|In-app purchase
+|US$4.99
+|-
+|[[File:Decorations Mysterious Antiques Set.png|80x60px|center|Mysterious Antiques Set]]
+|Mysterious Antiques Set
+|In-app purchase
+|US$6.99
+|-
+|[[File:Decorations Twisty Garden Set.png|80x60px|center|Twisty Garden Set]]
+|Twisty Garden Set
+|In-app purchase
+|US$6.99
+|-
+|[[File:Decorations Eerily Elegant Set.png|80x60px|center|Eerily Elegant Set]]
+|Eerily Elegant Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Nightmare Za Set.png|80x60px|center|Nightmare Za Set]]
+|Nightmare Za Set
+|In-app purchase
+|US$7.99
+|-
+|[[File:Decorations Classic Goth Set.png|80x60px|center|Classic Goth Set]]
+|Classic Goth Set
+|In-app purchase
+|US$9.99
+|-
+|[[File:Decorations Spirit Kitty Witch.png|80x60px|center|Spirit Kitty Witch]]
+|Spirit Kitty Witch
+|In-app purchase, unlock the [[Garden]]
+|US$1.99
+|-
+|[[File:Decorations Witch's Hideout.png|80x60px|center|Witch's Hideout]]
+|Witch's Hideout
+|In-app purchase, unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Magic Broom.png|80x60px|center|Magic Broom]]
+|Magic Broom
+|In-app purchase, unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Sweet Specter Table Set.png|80x60px|center|Sweet Specter Table Set]]
+|Sweet Specter Table Set
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Owl Seer's Crystal.png|80x60px|center|Owl Seer's Crystal]]
+|Owl Seer's Crystal
+|In-app purchase
+|US$1.99
+|-
+|[[File:Decorations Melting Skelly.png|80x60px|center|Melting Skelly]]
+|Melting Skelly
+|In-app purchase, unlock the [[Garden]]
+|US$0.99
+|-
+|[[File:Decorations Candy Chest Critter.png|80x60px|center|Candy Chest Critter]]
+|Candy Chest Critter
+|In-app purchase, unlock the [[Garden]]
+|US$1.99
+|-
+|[[File:Decorations Garden Spotlights.png|80x60px|center|Garden Spotlights]]
+|Garden Spotlights
+|Unlock the [[Garden]]
+|{{$|50}}<ref name="cost">Item cost may have changed and need confirmation</ref>
+|-
+|[[File:Decorations Moon and Stars Rug.png|80x60px|center|Moon and Stars Rug]]
+|Moon and Stars Rug
+|Unlock the [[Garden]]
+|{{$|100}}
+|-
+|[[File:Decorations Fence Spider Webs.png|80x60px|center|Fence Spider Webs]]
+|Fence Spider Webs
+|Unlock the [[Garden]]
+|{{$|120}}
+|-
+|[[File:Decorations Friendly Witch Statue.png|80x60px|center|Friendly Witch Statue]]
+|Friendly Witch Statue
+|Unlock the [[Garden]]
+|{{$|20|PG}}
+|-
+|[[File:Decorations Victorian Tile Deck.png|80x60px|center|Victorian Tile Deck]]
+|Victorian Tile Deck
+|Unlock the [[Garden]]
+|{{$|150}}
+|-
+|[[File:Decorations Bone Path.png|80x60px|center|Bone Path]]
+|Bone Path
+|Unlock the [[Garden]]
+|{{$|200}}
+|-
+|[[File:Decorations Broken Bat Fence.png|80x60px|center|Broken Bat Fence]]
+|Broken Bat Fence
+|Unlock the [[Garden]]
+|{{$|250}}<ref name="cost" />
+|-
+|[[File:Decorations Garden Jack-O-Lanterns.png|80x60px|center|Garden Jack-o'-Lanterns]]
+|Garden Jack-o'-Lanterns
+|Unlock the [[Garden]]
+|{{$|20|PG}}
+|-
+|[[File:Decorations Venus Flytrap Pot.png|80x60px|center|Venus Flytrap Pot]]
+|Venus Flytrap Pot
+|Unlock the [[Garden]] 
+|{{$|20|PG}}
+|-
+|[[File:Decorations Twisted Trees.png|80x60px|center|Twisted Trees]]
+|Twisted Trees
+|Unlock the [[Garden]]
+|{{$|120}}<ref name="cost" />
+|-
+|[[File:Decorations Skeleton Hands.png|80x60px|center|Skeleton Hands]]
+|Skeleton Hands
+|Unlock the [[Garden]] 
+|{{$|15|PG}}
+|-
+|[[File:Decorations Witch's Altar.png|80x60px|center|Witch's Altar]]
+|Witch's Altar
+|Unlock the [[Garden]]
+|{{$|20|PG}}
+|-
+|[[File:Decorations Zombie Vines.png|80x60px|center|Zombie Vines]]
+|Zombie Vines
+|Unlock the [[Garden]]
+|{{$|135}}
+|-
+|[[File:Decorations Funeral Flower.png|80x60px|center|Funeral Flower]]
+|Funeral Flower
+|Unlock the [[Garden]] 
+|{{$|200}}
+|-
+|[[File:Decorations Pallbearer's Prints.png|80x60px|center|Pallbearer's Prints]]
+|Pallbearer's Prints
+|Unlock the [[Garden]]
+|{{$|220}}
+|-
+|[[File:Decorations Pine Trees.png|80x60px|center|Pine Trees]] 
+|Pine Trees
+|Unlock the [[Garden]]
+|{{$|240}}
+|-
+|[[File:Decorations Cemetery Gate.png|80x60px|center|Cemetery Gate]]
+|Cemetery Gate
+|Unlock the [[Garden]]
+|{{$|300}}
+|-
+|[[File:Decorations Enchanted Night Rug.png|80x60px|center|Enchanted Night Rug]]
+|Enchanted Night Rug
+|Unlock the [[Garden]]
+|{{$|5500}}
+|-
+|[[File:Decorations Enchanted Rose Bush.png|80x60px|center|Enchanted Rose Bush]]
+|Enchanted Rose Bush
+|Unlock the [[Garden]]
+|{{$|6000}}
+|-
+|[[File:Decorations Boo Buddy Pathway.png|80x60px|center|Boo Buddy Pathway]]
+|Boo Buddy Pathway
+|Unlock the [[Garden]]
+|{{$|20|PG}}
+|-
+|[[File:Decorations Midnight Pumpkin Carriage.png|80x60px|center|Midnight Pumpkin Carriage]]
+|Midnight Pumpkin Carriage
+|Unlock the [[Garden]]
+|{{$|25|PG}}
+|-
+|[[File:Decorations Edging Skulls.png|80x60px|center|Edging Skulls]]
+|Edging Skulls
+|Unlock the [[Garden]]
+|{{$|180}}
+|-
+|[[File:Decorations Purrfect Cat Rug.png|80x60px|center|Purrfect Cat Rug]]
+|Purrfect Cat Rug
+|Unlock the [[Garden]]
+|{{$|280}}
+|-
+|[[File:Decorations Trees of Despair.png|80x60px|center|Trees of Despair]]
+|Trees of Despair
+|Unlock the [[Garden]]
+|{{$|360}}
+|-
+|[[File:Decorations Glowing Pumpkin Fence.png|80x60px|center|Glowing Pumpkin Fence]]
+|Glowing Pumpkin Fence
+|Unlock the [[Garden]]
+|{{$|500}}
+|-
+|[[File:Decorations Black Rose Bushes.png|80x60px|center|Black Rose Bushes]]
+|Black Rose Bushes
+|Unlock the [[Garden]]
+|{{$|??}}
+|-
+|[[File:Decorations Flagstone Deck.png|80x60px|center|Flagstone Deck]]
+|Flagstone Deck
+|Unlock the [[Garden]]
+|{{$|??}}
+|-
+|[[File:Decorations Sorcerer's Glitter Wall.png|80x60px|center|Sorcerer's Glitter Wall]]
+|Sorcerer's Glitter Wall
+|
+|{{$|460}}
+|-
+|[[File:Decorations Silly Mummy Tip Jar.png|80x60px|center|Silly Mummy Tip Jar]]
+|Silly Mummy Tip Jar
+|
+|{{$|30|PG}}
+|-
+|[[File:Decorations Ghost Pizza Box.png|80x60px|center|Ghost Pizza Box]]
+|Ghost Pizza Box
+|
+|{{$|300}}
+|-
+|[[File:Decorations Dark Academia Rug.png|80x60px|center|Dark Academia Rug]]
+|Dark Academia Rug
+|
+|{{$|550}}
+|-
+|[[File:Decorations Dark Academia Wall.png|80x60px|center|Dark Academia Wall]]
+|Dark Academia Wall
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Table Writing Set.png|80x60px|center|Table Writing Set]]
+|Table Writing Set
+|
+|{{$|6|PG}}
+|-
+|[[File:Decorations Candle Tip Jar.png|80x60px|center|Candle Tip Jar]]
+|Candle Tip Jar
+|
+|{{$|20|PG}}
+|-
+|[[File:Decorations Bewitched Cage.png|80x60px|center|Bewitched Cage]]
+|Bewitched Cage
+|
+|{{$|35|PG}}
+|-
+|[[File:Decorations Protection Flowers.png|80x60px|center|Protection Flowers]]
+|Protection Flowers
+|
+|{{$|180}}
+|-
+|[[File:Decorations Pizza Spell Scroll.png|80x60px|center|Pizza Spell Scroll]]
+|Pizza Spell Scroll
+|
+|{{$|210}}
+|-
+|[[File:Decorations Spellbound Tree.png|80x60px|center|Spellbound Tree]]
+|Spellbound Tree
+|
+|{{$|450}}
+|-
+|[[File:Decorations Bookish Table Set.png|80x60px|center|Bookish Table Set]]
+|Bookish Table Set
+|
+|{{$|1000}}
+|-
+|[[File:Decorations Wizard's Runner.png|80x60px|center|Wizard's Runner]]
+|Wizard's Runner
+|
+|{{$|1200}}
+|-
+|[[File:Decorations Gothic Bat Frame.png|80x60px|center|Gothic Bat Frame]]
+|Gothic Bat Frame
+|
+|{{$|1500}}
+|-
+|[[File:Decorations Spellbound Rug.png|80x60px|center|Spellbound Rug]]
+|Spellbound Rug
+|
+|{{$|280}}
+|-
+|[[File:Decorations Nocturnal Rose Case.png|80x60px|center|Nocturnal Rose Case]]
+|Nocturnal Rose Case
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Bubbly Cauldron Pot.png|80x60px|center|Bubbly Cauldron Pot]]
+|Bubbly Cauldron Pot
+|
+|{{$|25|PG}}
+|-
+|[[File:Decorations Ceiling Ritual Candles.png|80x60px|center|Ceiling Ritual Candles]]
+|Ceiling Ritual Candles
+|
+|{{$|185}}
+|-
+|[[File:Decorations Table Witch Hats.png|80x60px|center|Table Witch Hats]]
+|Table Witch Hats
+|
+|{{$|200}}
+|-
+|[[File:Decorations Pumpkin Wall Light.png|80x60px|center|Pumpkin Wall Light]]
+|Pumpkin Wall Light
+|
+|{{$|270}}
+|-
+|[[File:Decorations Cage of Sprites.png|80x60px|center|Cage of Sprites]]
+|Cage of Sprites
+|
+|{{$|300}}
+|-
+|[[File:Decorations Alchemist's Bookcase.png|80x60px|center|Alchemist's Bookcase]]
+|Alchemist's Bookcase
+|
+|{{$|800}}
+|-
+|[[File:Decorations Dracula's Castle Floor.png|80x60px|center|Dracula's Castle Floor]]
+|Dracula's Castle Floor
+|
+|Earn 12 event Star Rewards
+|-
+|[[File:Decorations Wizard's Scale.png|80x60px|center|Wizard's Scale]]
+|Wizard's Scale
+|
+|Earn 42 event Star Rewards
+|-
+|[[File:Decorations Witchy Night Box.png|80x60px|center|Witchy Night Box]]
+|Witchy Night Box
+|
+|Earn 2000 event Spooky Rewards
+|}</table-progress-tracking>
+
+== Related achievements ==
+{{Related achievements}}
+
+== Gallery ==
+=== Story ===
+<gallery spacing="small">
+Monster Mash 2024 Dracula's castle.png|Dracula greets you at his castle
+Monster Mash 2024 Dracula goodbye.png|Dracula bidding farewell to the player
+</gallery>
+
+=== Interface ===
+<gallery spacing="small">
+Monster Mash 2024 announcement.png|The event's in-game teaser
+Monster Mash 2024 start.png|Bulletin about the start of the event.
+Monster Mash 2024 deco promo.png|Promo for Halloween-themed decorations
+Monster Mash 2024 game start screen.png|The game's start screen during the event
+Monster Mash 2024 progression.png|The event's progression screen
+</gallery>
+
+=== Attendees ===
+<gallery class="halloween" widths="140" spacing="small" navigation="true" bordersize="none" position="center" captionalign="center" caption="Listed in order of appearance">
+Character Profile Dracula.png|link=Dracula|[[Dracula]]
+Character Profile Van Helsing.png|link=Van Helsing|[[Van Helsing]]
+Character Profile Zack B Reins.png|link=Zack B. Reins|[[Zack B. Reins]]
+Character Profile Ollie Gaden Halloween.png|link=Ollie Gaden|[[Ollie Gaden]]
+Character Profile Harry Wolford.png|link=Sir Harry Wolford|[[Sir Harry Wolford]]
+Character Profile Erik (The Phantom of the Opera).png|link=Erik, The Phantom of the Opera|[[Erik, The Phantom of the Opera]]
+Character Profile Gemma.png|link=Gemma|[[Gemma]]
+Character Profile Frankie Jr.png|link=Frankie Jr.|[[Frankie Jr.]]
+Character Profile Lola Buttons.png|link:Lola Buttons|[[Lola Buttons]]
+Character Profile Kelpie Myer.png|link=Kelpie Myer|[[Kelpie Myer]]
+Character Profile Skully Holz.png|link=Skully Holz|[[Skully Holz]]
+Character Profile Blair Wagstaff.png|link=Blair Wagstaff|[[Blair Wagstaff]]
+Character Profile Mason Voorhees.png|link=Mason Voorhees|[[Mason Vorhees]]
+Character Profile Griffin Gatsby.png|link=Griffin Gatsby|[[Griffin Gatsby]]
+Character Profile Headless Horseman.png|link=Headless Horseman|[[Headless Horseman]]
+Character Profile Kiki.png|link=Kiki|[[Kiki]]
+Character Profile Sadako.png|link=Sadako|[[Sadako]]
+</gallery>
+
+=== Miscellaneous ===
+
+
+=== Trivia ===
+*The maximum number of ghosts that can be spawned on the screen at once is three.
+
+== References ==
+<references/>
+
+[[Category:Events]]
+[[Category:2024 events]]
+[[Category:Halloween]]

@@ -1,0 +1,39 @@
+TITLE: Peach
+TS: 2026-04-07T09:50:04Z
+{{Ingredient
+| title = Peach
+| image = <gallery>
+Ingredients Peach.PNG|Default
+Ingredients Skins Peach Flower.PNG|Skin
+Ingredients Peach-Box.png|Box
+Recipe Peach.png|Recipe
+</gallery>
+| name = Peach
+| type = Fruit
+| unlocked = [[Pizza Pass - Season 3]]
+| cost_to_unlock = Free
+| value = {{$|5.40}}/pizza
+| cost = Free (via [[garden]]ing)<br/>{{$|4.86}}/pizza
+| previous = [[Duck]]
+| next = [[Apple]]
+}}
+'''Peach''' is a [[:Category:Fruits|fruit]] [[Ingredients|ingredient]] introduced in [[Pizza Pass - Season 3]]. It is the thirtieth topping in the game.
+
+== Acquisition ==
+Peaches are first introduced at the end of the first in-game day of [[Pizza Pass - Season 3]], where [[Oats]] gives you 100 pieces of it and she will give you another 100 pieces the next in-game day. It immediately becomes available temporarily for free in the Pizza Pass and you can unlock it permanently by reaching level 30 of the Pizza Pass. Buying the '''Chef Pass''' or '''Master Pass''' with real money will allow you to unlock it permanently without having to get to level 30. Its Autobuddy can be bought in the Pass Shop for {{$|600|PPT3}}.
+
+== Topping skin ==
+{| class="article-table"
+! Image !! Name !! Initial release
+|-
+| [[File:Ingredients Skins Peach Flower.PNG|center|80x80px|Peach Flowers]]|| Peach Flowers || [[Pizza Pass - Season 3]] - '''Chef Pass''' and '''Master Pass'''
+|}
+
+== References ==
+<references/>
+
+{{Navbox ingredients}}
+
+[[Category:Pizza Pass]]
+[[Category:Missable ingredients]]
+[[Category:Fruits]]

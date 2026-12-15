@@ -1,0 +1,43 @@
+TITLE: Clyde McDough
+TS: 2025-03-09T03:00:29Z
+{{stub}}
+{{Character
+| title = Clyde McDough
+| image = Character Profile Clyde McDough.png
+| caption =
+| nicknames =
+| species = Human
+| birthday = 
+| gender = Male
+| relationships = [[Parker McDough]] (grandson)
+| likes = Pizza
+| dislikes =
+| affiliation = 
+| occupation = Pizzeria mascot (retired)
+| allies =
+| enemies = 
+| appearances = 
+| height = }}
+'''Clyde McDough''' is a [[:Category:Characters|character]] introduced in the [[Pizza Pass - Season 2|second season of Pizza Pass]]. He is [[Parker McDough]]'s grandfather, as well as one of the first pizzeria mascots in Pizza City.
+
+== Appearance ==
+Clyde is an old man of average build and is shown to be shorter than his grandson. He has a fair skin tone and thick, wavy gray hair. He also has small eyes, a large nose, and large, round ears.
+
+He wears a black fedora with an orange band featuring a slice of pepperoni pizza on it on his head and large, round-framed eyeglasses. He has on a white t-shirt patterned with pepperoni slices with a yellow top and bottom hem. Over his shirt he wears a thick teal jacket with a round pin on the right side of a pepperoni pizza. He also wears a pair of black trousers.
+
+== Personality ==
+
+== History ==
+Clyde was one of the first pizzeria mascots in Pizza City. A PNN broadcast reports that he was best known for his signature dance move, "The Rolling Dough".
+
+== Plot ==
+=== Pizza Pass - Season 2 ===
+{{main|Pizza Pass - Season 2}}
+In the fourth week of the second Pizza Pass event, Parker McDough brought Clyde along and introduced him to you.
+
+== Gallery ==
+<gallery hideaddbutton="true" captionalign="center" spacing="small" orientation="landscape" widths="150">
+Pizza Pass S2 Parker introduces Clyde.png|Parker introducing Clyde
+</gallery>
+[[Category:Event characters]]
+[[Category:Pizza Pass]]

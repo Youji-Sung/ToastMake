@@ -1,0 +1,43 @@
+TITLE: Garlan
+TS: 2026-02-05T21:42:42Z
+{{Character
+| image = <gallery>
+Character Profile Pizza Pass Food Critic.png|Default
+Character Profile Garlan Valentine's Day.png|Valentine's Day
+</gallery>
+| title = Garlan
+| species = Human
+| gender = Male
+| occupation = Food Critic
+| appearances = * [[Pizza Pass - Season 1]]
+* [[Pizza Pass - Season 3]] (briefly)
+* [[Bonfyre Fest (2025)]]
+* [[Pizza Pass - Season 4]]
+* [[Valentine's Day Event (2026)]]
+| relationships = [[Kimmy Slice]] (friend)}}
+'''Garlan''', also known as the '''Food Critic''', is a [[:Category:Characters|character]] introduced in the [[Pizza Pass - Season 1|first season]] of the Pizza Pass event. He made a return appearance as a customer in the [[Pizza Pass - Season 3|third season]] as well.
+
+== Appearance ==
+Garlan has dark brown skin and cropped platinum blond hair. He has a long face, long angular nose, and a circle beard. He wears a dark gray suit jacket featuring a vertical, light-gray striped pattern and turned up collar over his shoulders, and a gray vest with olive green buttons underneath it. Underneath the vest, he has a black dress shirt on and a yellow tie with a metallic clip.
+
+When he returned as a special customer in the third Pizza Pass season, his yellow tie was swapped for a pink one and he wore a pocket boutonnière with a single peach blossom in his left breast pocket.
+
+== Plot ==
+=== Pizza Pass Season 1 ===
+Garlan first came to your pizzeria asking you to make him a pizza. After being given the pizza, the critic said that he had lost his senses of taste and smell, adding that he would investigate what or who caused it. Afterward, he visited you more often and eventually recovered his taste and smell. As thanks, he helped supply truffles to your shop. At the end of the story, he bid his goodbyes, mentioning he wanted to visit a coffee shop abroad.
+
+=== Bonfyre Fest (2025) ===
+Garlan is one of the attendees in Bonfyre Fest.
+
+=== Pizza Pass Season 4 (2025) ===
+Garlan appears during Pizza Pass Season 4 (Apple Event) as a customer. 
+
+== Gallery ==
+<gallery>
+File:Screenshot 20230306 091051 Google Play Store.jpg|Garlan's excerpt from the official ''Good Pizza, Great Pizza'' art book.
+</gallery>
+
+== Trivia ==
+*Garlan's name was incorrectly shown in Google Play Store's description of the first season of the Pizza Pass event as "'''Garland'''." The official ''Good Pizza, Great Pizza'' art book confirms his true name.
+[[Category:Event characters]]
+[[Category:Pizza Pass]]

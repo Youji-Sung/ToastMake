@@ -1,0 +1,597 @@
+TITLE: List of achievements
+TS: 2026-11-17T14:36:07Z
+{{About|the achievements available in the game|the Achievement app located on the [[MyPad]]|Achievement app}}
+This page lists achievements available in the '''mobile''' version of the game. Different platforms (Steam, Switch) may have differing achievements and are not listed here. Third party platform (e.g. Google Play) achievements are also not included.
+
+== Story ==
+The below achievements are part of the '''Story''' collection.
+<table-progress-tracking table-id="1" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|image=Wheat Steward|name=...|description=Pass Wheat steward.|reward=1|hid=y}}
+{{ACHTR|name=A Curious Ovenist|description=Learn all the Flash facts about Alicante.|reward=1|hid=y}}
+{{ACHTR|name=All the Fruit, Hold the Meat|description=Pass Pineapple steward.|reward=1|hid=y}}
+{{ACHTR|name=Bark Bark!|description=See the dog.|reward=1|hid=y}}
+{{ACHTR|name=Bear Buddy|description=Help a friend in need.|reward=1|hid=y}}
+{{ACHTR|name=Caught in a Lie|description=Take 1 BDP customer's order.|reward=1}}
+{{ACHTR|name=Diary Decoder|description=Unlock Octavia's Diary.|reward=1}}
+{{ACHTR|name=Dig Around for Information|description=Learn all the Flash facts about Cicero.|reward=1|hid=y}}
+{{ACHTR|name=Elementary, My Dear Ovenist!|description=Find all clues.|reward=1|hid=y}}
+{{ACHTR|name=Expert Puzzle Solver|description=Fix the stone tablet.|reward=1}}
+{{ACHTR|name=Have a Heart, Buddy|description=Feed two friends in need.|reward=1|hid=y}}
+{{ACHTR|name=Helping Hand|description=Help Sasha's business!|reward=1}}
+{{ACHTR|name=History Buff|description=Collect all ZArena artifacts.|reward=1|hid=y}}
+{{ACHTR|name=Investor|num=I|description=Give Elliot St. Claire money for startup.|reward=1}}
+{{ACHTR|name=Investor|num=II|description=Invest in either PizzaToken or Rocket|reward=1}}
+{{ACHTR|name=Knowledge is Power|description=Learn all the Flash facts about Dr. Keh.|reward=1|hid=y}}
+{{ACHTR|name=No Pizzeria Above|description=Reach No.1 on OrderUp.|reward=1|hid=y}}
+{{ACHTR|name=Phone a Friend|description=Ask Nasir for help.|reward=1}}
+{{ACHTR|name=Pizza of Peace|description=Pass Basil steward.|reward=1|hid=y}}
+{{ACHTR|name=Pizza Parlor Expedition|description=Find all items in Cicero's shop.|reward=1|hid=y}}
+{{ACHTR|name=Pizza Poet|description=Help the poet.|reward=1|hid=y}}
+{{ACHTR|name=Respect|description=Serve the fireman.|reward=1|hid=y}}
+{{ACHTR|name=Saddle Up, Buckaroo|description=Pass Pork steward.|reward=1|hid=y}}
+{{ACHTR|name=Scientific Discoveries|description=Find all items in Dr. Keh's shop.|reward=1|hid=y}}
+{{ACHTR|name=Snoop Bear|description=Find all items in Alicante's shop|reward=1|hid=y}}
+{{ACHTR|name=Social Network Star|description=Pizza shared by the famous athlete.|reward=1|hid=y}}
+{{ACHTR|name=Something Fishy|description=Pass Anchovy steward.|reward=1|hid=y}}
+{{ACHTR|name=Student of Sauce|description=Help the math student.|reward=1|hid=y}}
+{{ACHTR|name=The Saucemaker|description=Help out the daters.|reward=1|hid=y}}
+{{ACHTR|name=The Truth Hurts|description=Turn down 1 BDP customer.|reward=1}}
+{{ACHTR|name=Transcendent Za|description=Pass Transcendent Za.s|reward=1|hid=y}}
+{{ACHTR|name=Travel Buddy|description=Befriend the traveler.|reward=1|hid=y}}
+{{ACHTR|name=Two Sides Balanced|description=Help out Peppertiti.|reward=1|hid=y}}
+{{ACHTR|name=Who Would've Thought|description=Identify the secret agent.|reward=1}}
+}}
+</table-progress-tracking>
+
+== Progression ==
+The below achievements are part of the '''Progression''' collection.
+<table-progress-tracking table-id="2" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=A Hatching Fruit|num=I|description=Place eggplant on 25 pizzas.|reward=1}}
+{{ACHTR|name=A Hatching Fruit|num=II|description=Place eggplant on 50 pizzas.|reward=1}}
+{{ACHTR|name=A Hatching Fruit|num=III|description=Place eggplant on 100 pizzas.|reward=1}}
+{{ACHTR|name=A Hatching Fruit|num=IV|description=Place eggplant on 250 pizzas.|reward=1}}
+{{ACHTR|name=A Hatching Fruit|num=V|description=Place eggplant on 500 pizzas.|reward=3}}
+{{ACHTR|name=A Hatching Fruit|num=VI|description=Place eggplant on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Basil Power|num=I|description=Place basil on 25 pizzas.|reward=1}}
+{{ACHTR|name=Basil Power|num=II|description=Place basil on 50 pizzas.|reward=1}}
+{{ACHTR|name=Basil Power|num=III|description=Place basil on 100 pizzas.|reward=1}}
+{{ACHTR|name=Basil Power|num=IV|description=Place basil on 250 pizzas.|reward=1}}
+{{ACHTR|name=Basil Power|num=V|description=Place basil on 500 pizzas.|reward=3}}
+{{ACHTR|name=Basil Power|num=VI|description=Place basil on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Breakfast Pizza|num=I|description=Place bacon pizzas on 25 pizzas.|reward=1}}
+{{ACHTR|name=Breakfast Pizza|num=II|description=Place bacon pizzas on 50 pizzas.|reward=1}}
+{{ACHTR|name=Breakfast Pizza|num=III|description=Place bacon pizzas on 100 pizzas.|reward=1}}
+{{ACHTR|name=Breakfast Pizza|num=IV|description=Place bacon pizzas on 250 pizzas.|reward=1}}
+{{ACHTR|name=Breakfast Pizza|num=V|description=Place bacon pizzas on 500 pizzas.|reward=3}}
+{{ACHTR|name=Breakfast Pizza|num=VI|description=Place bacon pizzas on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Cheese Please!|num=I|description=Spread cheese on 25 pizzas.|reward=1}}
+{{ACHTR|name=Cheese Please!|num=II|description=Spread cheese on 50 pizzas.|reward=1}}
+{{ACHTR|name=Cheese Please!|num=III|description=Spread cheese on 100 pizzas.|reward=1}}
+{{ACHTR|name=Cheese Please!|num=IV|description=Spread cheese on 250 pizzas.|reward=1}}
+{{ACHTR|name=Cheese Please!|num=V|description=Spread cheese on 500 pizzas.|reward=3}}
+{{ACHTR|name=Cheese Please!|num=VI|description=Spread cheese on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Delivery Fail|description=Deliver 25 bad pizzas.|reward=1}}
+{{ACHTR|name=Delivery Master|num=I|description=Deliver 25 good pizzas.|reward=1}}
+{{ACHTR|name=Delivery Master|num=II|description=Deliver 50 good pizzas.|reward=1}}
+{{ACHTR|name=Delivery Master|num=III|description=Deliver 100 good pizzas.|reward=1}}
+{{ACHTR|name=Delivery Master|num=IV|description=Deliver 250 good pizzas.|reward=1}}
+{{ACHTR|name=Delivery Master|num=V|description=Deliver 500 good pizzas.|reward=3}}
+{{ACHTR|name=Delivery Master|num=VI|description=Deliver 1000 good pizzas.|reward=5}}
+{{ACHTR|name=Designer|num=I|description=Purchase 5 decor items.|reward=1}}
+{{ACHTR|name=Designer|num=II|description=Purchase 10 decor items.|reward=1}}
+{{ACHTR|name=Designer|num=III|description=Purchase 20 decor items.|reward=1}}
+{{ACHTR|name=Ding Dong!|num=I|description=Place bell pepper on 25 pizzas.|reward=1}}
+{{ACHTR|name=Ding Dong!|num=II|description=Place bell pepper on 50 pizzas.|reward=1}}
+{{ACHTR|name=Ding Dong!|num=III|description=Place bell pepper on 100 pizzas.|reward=1}}
+{{ACHTR|name=Ding Dong!|num=IV|description=Place bell pepper on 250 pizzas.|reward=1}}
+{{ACHTR|name=Ding Dong!|num=V|description=Place bell pepper on 500 pizzas.|reward=3}}
+{{ACHTR|name=Ding Dong!|num=VI|description=Place bell pepper on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Eat Wheat|num=I|description=Make 25 wheat dough pizzas.|reward=1}}
+{{ACHTR|name=Eat Wheat|num=II|description=Make 50 wheat dough pizzas.|reward=1}}
+{{ACHTR|name=Eat Wheat|num=III|description=Make 100 wheat dough pizzas.|reward=1}}
+{{ACHTR|name=Eat Wheat|num=IV|description=Make 250 wheat dough pizzas.|reward=1}}
+{{ACHTR|name=Eat Wheat|num=V|description=Make 500 wheat dough pizzas.|reward=3}}
+{{ACHTR|name=Eat Wheat|num=VI|description=Make 1000 wheat dough pizzas.|reward=5}}
+{{ACHTR|name=Figgy Pizza|num=I|description=Place fig on 25 pizzas.|reward=1}}
+{{ACHTR|name=Figgy Pizza|num=II|description=Place fig on 50 pizzas.|reward=1}}
+{{ACHTR|name=Figgy Pizza|num=III|description=Place fig on 100 pizzas.|reward=1}}
+{{ACHTR|name=Figgy Pizza|num=IV|description=Place fig on 250 pizzas.|reward=1}}
+{{ACHTR|name=Figgy Pizza|num=V|description=Place fig on 500 pizzas.|reward=3}}
+{{ACHTR|name=Figgy Pizza|num=VI|description=Place fig on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Good Equipments|num=I|description=Unlock 3 upgrades.|reward=1}}
+{{ACHTR|name=Good Equipments|num=II|description=Unlock 5 upgrades.|reward=1}}
+{{ACHTR|name=Good Equipments|num=III|description=Unlock 10 upgrades.|reward=1}}
+{{ACHTR|name=Good Equipments|num=IV|description=Unlock 20 upgrades.|reward=1}}
+{{ACHTR|image=Grain Veggie Fruit|name=Grain? Veggie? Fruit?|num=I|description=Place corn on 25 pizzas.|reward=1}}
+{{ACHTR|image=Grain Veggie Fruit|name=Grain? Veggie? Fruit?|num=II|description=Place corn on 50 pizzas.|reward=1}}
+{{ACHTR|image=Grain Veggie Fruit|name=Grain? Veggie? Fruit?|num=III|description=Place corn on 100 pizzas.|reward=1}}
+{{ACHTR|image=Grain Veggie Fruit|name=Grain? Veggie? Fruit?|num=IV|description=Place corn on 250 pizzas.|reward=1}}
+{{ACHTR|image=Grain Veggie Fruit|name=Grain? Veggie? Fruit?|num=V|description=Place corn on 500 pizzas.|reward=3}}
+{{ACHTR|image=Grain Veggie Fruit|name=Grain? Veggie? Fruit?|num=VI|description=Place corn on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Green Thumb|num=I|description=Grow 15 plants in the garden.|reward=1}}
+{{ACHTR|name=Green Thumb|num=II|description=Grow 25 plants in the garden.|reward=1}}
+{{ACHTR|name=Green Thumb|num=III|description=Grow 50 plants in the garden.|reward=1}}
+{{ACHTR|name=Green Thumb|num=IV|description=Grow 100 plants in the garden.|reward=2}}
+{{ACHTR|name=Green Thumb|num=V|description=Grow 200 plants in the garden.|reward=5}}
+{{ACHTR|name=Happy Customers|num=I|description=Keep all customers happy for 1 day.|reward=1}}
+{{ACHTR|name=Happy Customers|num=II|description=Keep all customers happy for 5 days.|reward=1}}
+{{ACHTR|name=Happy Customers|num=III|description=Keep all customers happy for 10 days.|reward=1}}
+{{ACHTR|name=Happy Customers|num=IV|description=Keep all customers happy for 25 days.|reward=2}}
+{{ACHTR|name=Happy Customers|num=V|description=Keep all customers happy for 50 days.|reward=5}}
+{{ACHTR|name=Happy Customers|num=VI|description=Keep all customers happy for 100 days.|reward=10}}
+{{ACHTR|name=Have an Artichoke Heart|num=I|description=Place artichoke heart on 25 pizzas.|reward=1}}
+{{ACHTR|name=Have an Artichoke Heart|num=II|description=Place artichoke heart on 50 pizzas.|reward=1}}
+{{ACHTR|name=Have an Artichoke Heart|num=III|description=Place artichoke heart on 100 pizzas.|reward=1}}
+{{ACHTR|name=Have an Artichoke Heart|num=IV|description=Place artichoke heart on 250 pizzas.|reward=1}}
+{{ACHTR|name=Have an Artichoke Heart|num=V|description=Place artichoke heart on 500 pizzas.|reward=3}}
+{{ACHTR|name=Have an Artichoke Heart|num=VI|description=Place artichoke heart on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Hot Pepper Challenge|num=I|description=Place jalapeno on 25 pizzas.|reward=1}}
+{{ACHTR|name=Hot Pepper Challenge|num=II|description=Place jalapeno on 50 pizzas.|reward=1}}
+{{ACHTR|name=Hot Pepper Challenge|num=III|description=Place jalapeno on 100 pizzas.|reward=1}}
+{{ACHTR|name=Hot Pepper Challenge|num=IV|description=Place jalapeno on 250 pizzas.|reward=1}}
+{{ACHTR|name=Hot Pepper Challenge|num=V|description=Place jalapeno on 500 pizzas.|reward=3}}
+{{ACHTR|name=Hot Pepper Challenge|num=VI|description=Place jalapeno on 1000 pizzas.|reward=5}}
+{{ACHTR|name=I Live for Olive!|num=I|description=Place olive on 25 pizzas.|reward=1}}
+{{ACHTR|name=I Live for Olive!|num=II|description=Place olive on 50 pizzas.|reward=1}}
+{{ACHTR|name=I Live for Olive!|num=III|description=Place olive on 100 pizzas.|reward=1}}
+{{ACHTR|name=I Live for Olive!|num=IV|description=Place olive on 250 pizzas.|reward=1}}
+{{ACHTR|name=I Live for Olive!|num=V|description=Place olive on 500 pizzas.|reward=3}}
+{{ACHTR|name=I Live for Olive!|num=VI|description=Place olive on 1000 pizzas.|reward=5}}
+{{ACHTR|name=In Business|num=I|description=Complete 1 game day.|reward=1}}
+{{ACHTR|name=In Business|num=II|description=Complete 7 game days.|reward=1}}
+{{ACHTR|name=In Business|num=III|description=Complete 15 game days.|reward=1}}
+{{ACHTR|name=In Business|num=IV|description=Complete 30 game days.|reward=3}}
+{{ACHTR|name=In Business|num=V|description=Complete 80 game days.|reward=5}}
+{{ACHTR|name=In Business|num=VI|description=Complete 200 game days.|reward=5}}
+{{ACHTR|name=In Business|num=VII|description=Complete 500 game days.|reward=5}}
+{{ACHTR|name=In Business|num=VIII|description=Complete 1000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=IX|description=Complete 1500 game days.|reward=10}}
+{{ACHTR|name=In Business|num=X|description=Complete 2000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XI|description=Complete 2500 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XII|description=Complete 3000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XIII|description=Complete 3500 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XIV|description=Complete 4000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XV|description=Complete 4500 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XVI|description=Complete 5000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XVII|description=Complete 6000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XVIII|description=Complete 7000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XIX|description=Complete 8000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XX|description=Complete 9000 game days.|reward=10}}
+{{ACHTR|name=In Business|num=XXI|description=Complete 10000 game days.|reward=10}}
+{{ACHTR|name=It's Actually a Fruit|num=I|description=Place sliced tomato on 25 pizzas.|reward=1}}
+{{ACHTR|name=It's Actually a Fruit|num=II|description=Place sliced tomato on 50 pizzas.|reward=1}}
+{{ACHTR|name=It's Actually a Fruit|num=III|description=Place sliced tomato on 100 pizzas.|reward=1}}
+{{ACHTR|name=It's Actually a Fruit|num=IV|description=Place sliced tomato on 250 pizzas.|reward=1}}
+{{ACHTR|name=It's Actually a Fruit|num=V|description=Place sliced tomato on 500 pizzas.|reward=3}}
+{{ACHTR|name=It's Actually a Fruit|num=VI|description=Place sliced tomato on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Keep Going!|description=Play for 1 hour.|reward=3}}
+{{ACHTR|image=Keep Going!|name=Take a Break!|description=Play for 5 hours.|reward=5}}
+{{ACHTR|name=Make It Special|num=I|description=Make 25 House Specials.|reward=1}}
+{{ACHTR|name=Make It Special|num=II|description=Make 50 House Specials.|reward=1}}
+{{ACHTR|name=Make It Special|num=III|description=Make 100 House Specials.|reward=1}}
+{{ACHTR|name=Make It Special|num=IV|description=Make 250 House Specials.|reward=1}}
+{{ACHTR|name=Make It Special|num=V|description=Make 500 House Specials.|reward=3}}
+{{ACHTR|name=Make It Special|num=VI|description=Make 1000 House Specials.|reward=5}}
+{{ACHTR|name=Not a Cucumber|num=I|description=Place zucchini on 25 pizzas.|reward=1}}
+{{ACHTR|name=Not a Cucumber|num=II|description=Place zucchini on 50 pizzas.|reward=1}}
+{{ACHTR|name=Not a Cucumber|num=III|description=Place zucchini on 100 pizzas.|reward=1}}
+{{ACHTR|name=Not a Cucumber|num=IV|description=Place zucchini on 250 pizzas.|reward=1}}
+{{ACHTR|name=Not a Cucumber|num=V|description=Place zucchini on 500 pizzas.|reward=3}}
+{{ACHTR|name=Not a Cucumber|num=VI|description=Place zucchini on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Oh My Gourd|num=I|description=Place pumpkin on 25 pizzas.|reward=1}}
+{{ACHTR|name=Oh My Gourd|num=II|description=Place pumpkin on 50 pizzas.|reward=1}}
+{{ACHTR|name=Oh My Gourd|num=III|description=Place pumpkin on 100 pizzas.|reward=1}}
+{{ACHTR|name=Oink!|num=I|description=Place ham on 25 pizzas.|reward=1}}
+{{ACHTR|name=Oink!|num=II|description=Place ham on 50 pizzas.|reward=1}}
+{{ACHTR|name=Oink!|num=III|description=Place ham on 100 pizzas.|reward=1}}
+{{ACHTR|name=Oink!|num=IV|description=Place ham on 250 pizzas.|reward=1}}
+{{ACHTR|name=Oink!|num=V|description=Place ham on 500 pizzas.|reward=3}}
+{{ACHTR|name=Oink!|num=VI|description=Place ham on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=I|description=Serve 10 pizzas.|reward=1}}
+{{ACHTR|name=Ovenist|num=II|description=Serve 50 pizzas.|reward=1}}
+{{ACHTR|name=Ovenist|num=III|description=Serve 200 pizzas.|reward=1}}
+{{ACHTR|name=Ovenist|num=IV|description=Serve 500 pizzas.|reward=3}}
+{{ACHTR|name=Ovenist|num=V|description=Serve 1000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=VI|description=Serve 2000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=VII|description=Serve 5000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=VIII|description=Serve 10000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=IX|description=Serve 15000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=X|description=Serve 20000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=XI|description=Serve 25000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=XII|description=Serve 30000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=XIII|description=Serve 35000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=XIV|description=Serve 40000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=XV|description=Serve 45000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=XVI|description=Serve 50000 pizzas.|reward=5}}
+{{ACHTR|name=Ovenist|num=XVII|description=Serve 60000 pizzas.|reward=10}}
+{{ACHTR|name=Ovenist|num=XVIII|description=Serve 70000 pizzas.|reward=10}}
+{{ACHTR|name=Ovenist|num=XIX|description=Serve 80000 pizzas.|reward=10}}
+{{ACHTR|name=Ovenist|num=XX|description=Serve 90000 pizzas.|reward=10}}
+{{ACHTR|name=Ovenist|num=XXI|description=Serve 100000 pizzas.|reward=10}}
+{{ACHTR|name=Picky People|num=I|description=Make 25 half and half pizzas.|reward=1}}
+{{ACHTR|name=Picky People|num=II|description=Make 50 half and half pizzas.|reward=1}}
+{{ACHTR|name=Picky People|num=III|description=Make 100 half and half pizzas.|reward=1}}
+{{ACHTR|name=Picky People|num=IV|description=Make 250 half and half pizzas.|reward=1}}
+{{ACHTR|name=Picky People|num=V|description=Make 500 half and half pizzas.|reward=3}}
+{{ACHTR|name=Picky People|num=VI|description=Make 1000 half and half pizzas.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=I|description=Earn 50 pizza funds.|reward=1}}
+{{ACHTR|name=Pizza Entrepreneur|num=II|description=Earn 500 pizza funds.|reward=1}}
+{{ACHTR|name=Pizza Entrepreneur|num=III|description=Earn 1500 pizza funds.|reward=2}}
+{{ACHTR|name=Pizza Entrepreneur|num=IV|description=Earn 5000 pizza funds.|reward=3}}
+{{ACHTR|name=Pizza Entrepreneur|num=V|description=Earn 10000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=VI|description=Earn 20000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=VII|description=Earn 30000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=VIII|description=Earn 40000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=IX|description=Earn 50000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=X|description=Earn 60000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=XI|description=Earn 70000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=XII|description=Earn 80000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=XIII|description=Earn 90000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=XIV|description=Earn 100000 pizza funds.|reward=5}}
+{{ACHTR|name=Pizza Entrepreneur|num=XV|description=Earn 125000 pizza funds.|reward=10}}
+{{ACHTR|name=Pizza Entrepreneur|num=XVI|description=Earn 150000 pizza funds.|reward=10}}
+{{ACHTR|name=Pizza Entrepreneur|num=XVII|description=Earn 175000 pizza funds.|reward=10}}
+{{ACHTR|name=Pizza Entrepreneur|num=XVIII|description=Earn 200000 pizza funds.|reward=10}}
+{{ACHTR|name=Pizza Pineapple Apple Pizza|num=I|description=Place pineapple on 25 pizzas.|reward=1}}
+{{ACHTR|name=Pizza Pineapple Apple Pizza|num=II|description=Place pineapple on 5O pizzas.|reward=1}}
+{{ACHTR|name=Pizza Pineapple Apple Pizza|num=III|description=Place pineapple on 100 pizzas.|reward=1}}
+{{ACHTR|name=Pizza Pineapple Apple Pizza|num=IV|description=Place pineapple on 250 pizzas.|reward=1}}
+{{ACHTR|name=Pizza Pineapple Apple Pizza|num=V|description=Place pineapple on 500 pizzas.|reward=3}}
+{{ACHTR|name=Pizza Pineapple Apple Pizza|num=VI|description=Place pineapple on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Saus|num=I|description=Place sausage on 25 pizzas.|reward=1}}
+{{ACHTR|name=Saus|num=II|description=Place sausage on 50 pizzas.|reward=1}}
+{{ACHTR|name=Saus|num=III|description=Place sausage on 100 pizzas.|reward=1}}
+{{ACHTR|name=Saus|num=IV|description=Place sausage on 250 pizzas.|reward=1}}
+{{ACHTR|name=Saus|num=V|description=Place sausage on 500 pizzas.|reward=3}}
+{{ACHTR|name=Saus|num=VI|description=Place sausage on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Sea Fruit|num=I|description=Place shrimp on 25 pizzas.|reward=1}}
+{{ACHTR|name=Sea Fruit|num=II|description=Place shrimp on 50 pizzas.|reward=1}}
+{{ACHTR|name=Sea Fruit|num=III|description=Place shrimp on 100 pizzas.|reward=1}}
+{{ACHTR|name=Sea Fruit|num=IV|description=Place shrimp on 250 pizzas.|reward=1}}
+{{ACHTR|name=Sea Fruit|num=V|description=Place shrimp on 500 pizzas.|reward=3}}
+{{ACHTR|name=Sea Fruit|num=VI|description=Place shrimp on 1000 pizzas.|reward=5}}
+{{ACHTR|image=Super Mushroom Bros|name=Super Mushroom Bros!|num=I|description=Place mushroom on 25 pizzas.|reward=1}}
+{{ACHTR|image=Super Mushroom Bros|name=Super Mushroom Bros!|num=II|description=Place mushroom on 50 pizzas.|reward=1}}
+{{ACHTR|image=Super Mushroom Bros|name=Super Mushroom Bros!|num=III|description=Place mushroom on 100 pizzas.|reward=1}}
+{{ACHTR|image=Super Mushroom Bros|name=Super Mushroom Bros!|num=IV|description=Place mushroom on 250 pizzas.|reward=1}}
+{{ACHTR|image=Super Mushroom Bros|name=Super Mushroom Bros!|num=V|description=Place mushroom on 500 pizzas.|reward=3}}
+{{ACHTR|image=Super Mushroom Bros|name=Super Mushroom Bros!|num=VI|description=Place mushroom on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Supreme Pizzeria|description=Make 25 supreme pizzas.|reward=1}}
+{{ACHTR|name=The Spice Crew|num=I|description=Place pepperoni on 25 pizzas.|reward=1}}
+{{ACHTR|name=The Spice Crew|num=II|description=Place pepperoni on 50 pizzas.|reward=1}}
+{{ACHTR|name=The Spice Crew|num=III|description=Place pepperoni on 100 pizzas.|reward=1}}
+{{ACHTR|name=The Spice Crew|num=IV|description=Place pepperoni on 250 pizzas.|reward=1}}
+{{ACHTR|name=The Spice Crew|num=V|description=Place pepperoni on 500 pizzas.|reward=3}}
+{{ACHTR|name=The Spice Crew|num=VI|description=Place pepperoni on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Toppings for Days|num=I|description=Unlock 3 toppings.|reward=1}}
+{{ACHTR|name=Toppings for Days|num=II|description=Unlock 5 toppings.|reward=1}}
+{{ACHTR|name=Toppings for Days|num=III|description=Unlock 11 toppings.|reward=1}}
+{{ACHTR|name=Toppings for Days|num=IV|description=Unlock 13 toppings.|reward=1}}
+{{ACHTR|name=Toppings for Days|num=V|description=Unlock 16 toppings.|reward=3}}
+{{ACHTR|name=Toppings for Days|num=VI|description=Unlock 18 toppings.|reward=5}}
+{{ACHTR|name=Toppings for Days|num=VII|description=Unlock 21 toppings.|reward=5}}
+{{ACHTR|name=Turnip Pizza|num=I|description=Place onion on 25 pizzas.|reward=1}}
+{{ACHTR|name=Turnip Pizza|num=II|description=Place onion on 50 pizzas.|reward=1}}
+{{ACHTR|name=Turnip Pizza|num=III|description=Place onion on 100 pizzas.|reward=1}}
+{{ACHTR|name=Turnip Pizza|num=IV|description=Place onion on 250 pizzas.|reward=1}}
+{{ACHTR|name=Turnip Pizza|num=V|description=Place onion on 500 pizzas.|reward=3}}
+{{ACHTR|name=Turnip Pizza|num=VI|description=Place onion on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Under the Sea|num=I|description=Place anchovy on 25 pizzas.|reward=1}}
+{{ACHTR|name=Under the Sea|num=II|description=Place anchovy on 50 pizzas.|reward=1}}
+{{ACHTR|name=Under the Sea|num=III|description=Place anchovy on 100 pizzas.|reward=1}}
+{{ACHTR|name=Under the Sea|num=IV|description=Place anchovy on 250 pizzas.|reward=1}}
+{{ACHTR|name=Under the Sea|num=V|description=Place anchovy on 500 pizzas.|reward=3}}
+{{ACHTR|name=Under the Sea|num=VI|description=Place anchovy on 1000 pizzas.|reward=5}}
+{{ACHTR|name=Vampire Hunter|num=I|description=Place garlic on 25 pizzas.|reward=1}}
+{{ACHTR|name=Vampire Hunter|num=II|description=Place garlic on 50 pizzas.|reward=1}}
+{{ACHTR|name=Vampire Hunter|num=III|description=Place garlic on 100 pizzas.|reward=1}}
+{{ACHTR|name=Vampire Hunter|num=IV|description=Place garlic on 250 pizzas.|reward=1}}
+{{ACHTR|name=Vampire Hunter|num=V|description=Place garlic on 500 pizzas.|reward=3}}
+{{ACHTR|name=Vampire Hunter|num=VI|description=Place garlic on 1000 pizzas.|reward=5}}
+{{ACHTR|image=What|name=What?|num=I|description=Ask "What?" 5 times.|reward=1}}
+{{ACHTR|image=What|name=What?|num=II|description=Ask "What?" 10 times.|reward=1}}
+{{ACHTR|image=What|name=What?|num=III|description=Ask "What?" 50 times.|reward=1}}
+{{ACHTR|image=What|name=What?|num=IV|description=Ask "What?" 100 times.|reward=1}}
+{{ACHTR|image=What|name=What?|num=V|description=Ask "What?" 200 times.|reward=1}}
+{{ACHTR|image=What|name=What?|num=VI|description=Ask "What?" 500 times.|reward=3}}
+{{ACHTR|image=What|name=What?|num=VII|description=Ask "What?" 1000 times.|reward=5}}
+{{ACHTR|name=Winner Dinner|num=I|description=Place chicken on 25 pizzas.|reward=1}}
+{{ACHTR|name=Winner Dinner|num=II|description=Place chicken on 50 pizzas.|reward=1}}
+{{ACHTR|name=Winner Dinner|num=III|description=Place chicken on 100 pizzas.|reward=1}}
+{{ACHTR|name=Winner Dinner|num=IV|description=Place chicken on 250 pizzas.|reward=1}}
+{{ACHTR|name=Winner Dinner|num=V|description=Place chicken on 500 pizzas.|reward=3}}
+{{ACHTR|name=Winner Dinner|num=VI|description=Place chicken on 1000 pizzas.|reward=5}}
+}}
+</table-progress-tracking>
+
+== Event ==
+The below achievements are part of the '''Event''' collection.
+
+=== Valentine's Day ===
+'''<big>2021</big>'''<table-progress-tracking table-id="valentines" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=A Pizza My Heart|description=Finish the "Secret Crush" story.|reward=1|hid=y}}
+{{ACHTR|name=I'm Your Biggest Fan|description=Finish the "I'm Your Biggest Fan" story|reward=1|hid=y}}
+}}
+</table-progress-tracking><big>'''2024-2025'''</big><table-progress-tracking table-id="valentines 2024" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Happily Ever After|description=Finish the "Happily Ever After" event.|reward=1|hid=n}}
+{{ACHTR|name=Master Caterer|description=Collect all stars in the Happily Ever After event.|reward=1|hid=n}}
+{{ACHTR|name=Pizza Lover|num=I|description=Reach 2000 HEART POINTS in the Happily Ever After Heart Challenge Level.|reward=1|hid=n}}
+{{ACHTR|name=Pizza Lover|num=II|description=Reach 4000 HEART POINTS in the Happily Ever After Heart Challenge Level.|reward=3|hid=n}}
+{{ACHTR|name=Pizza Lover|num=III|description=Reach 6000 HEART POINTS in the Happily Ever After Heart Challenge Level.|reward=5|hid=n}}
+}}
+</table-progress-tracking><big>'''2026'''</big><table-progress-tracking table-id="valentines 2026" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=All You Knead Is Love|description=Collect all stars in the Baked With Love event|reward=1|hid=n}}
+{{ACHTR|name=Baked With Love|description=Finish the "Baked With Love" event|reward=1|hid=n}}
+{{ACHTR|name=Heartful Baker|num=I|description=Reach 2000 HEART POINTS in the Baked With Love Challenge Level.|reward=1|hid=n}}
+{{ACHTR|name=Heartful Baker|num=II|description=Reach 4000 HEART POINTS in the Baked With Love Heart Challenge Level.|reward=3|hid=n}}
+{{ACHTR|name=Heartful Baker|num=III|description=Reach 6000 HEART POINTS in the Baked With Love Heart Challenge Level.|reward=5|hid=n}}
+}}
+</table-progress-tracking>
+
+=== Pizza City Festival (2026) ===
+<table-progress-tracking table-id="pizza city festival" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=I've Made My Choice|description=Rank all 4 groups in the Pizza City Fest.|reward=1|hid=y}}
+}}
+</table-progress-tracking>
+
+=== Bunny Basket  ===
+'''<big>2023-2024</big>'''<table-progress-tracking table-id="bunny basket" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Born To Hunt|description=In a session, find 5 eggs within 10 seconds.|reward=1|hid=y}}
+{{ACHTR|name=Egg Hoarder|description=Collect all rewards from the Bunny Basket event.|reward=1|hid=y}}
+}}
+</table-progress-tracking>
+
+=== Little Ovenists Event (2025) ===
+'''<big>2023-2024</big>'''<table-progress-tracking table-id="little ovenist 2023" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Child At Heart|description=Collect all rewards from the Little Ovenists Event.|reward=1}}
+}}
+</table-progress-tracking><big>'''2025'''</big><table-progress-tracking table-id="little ovenist 2025" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Candy Collector|description=In a session, find 5 pieces of candy within 10 seconds.|reward=1}}
+{{ACHTR|name=Doughland Fan|description=Collect all rewards from the Little Ovenist Event.|reward=1}}
+}}
+</table-progress-tracking>
+
+=== Earth Day (2024) ===
+<table-progress-tracking table-id="earth day" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Environmental Advocate|description=Collect all rewards from the Earth Day event.|reward=1|hid=y}}
+}}
+</table-progress-tracking>
+
+=== Mother's Day ===
+'''<big>2022-2023</big>'''<table-progress-tracking table-id="mothers day 22/23" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Momma's Boy|description=Finish the "Momma's Boy" story.|reward=3|hid=y}}
+}}
+</table-progress-tracking><big>'''2024-2025'''</big><table-progress-tracking table-id="mothers day 2024/2025" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Granny's Girl|description=Collect all rewards from the Mother's Day event.|reward=1|hid=n}}
+}}
+</table-progress-tracking><big>'''2026'''</big><table-progress-tracking table-id="mothers day 2026" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Made With Love|description=Finish the "Made With Love" story.|reward=1|hid=n}}
+}}
+</table-progress-tracking>
+
+=== Bonfyre Fest (2022-2026) ===
+<table-progress-tracking table-id="bonfyre 2022-2026" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Beach Superstar|num=I|description=Reach 2000 HYPE in the Bonfyre Fest Challenge Level.|reward=1|hid=y}}
+{{ACHTR|name=Beach Superstar|num=II|description=Reach 4000 HYPE in the Bonfyre Fest Challenge Level.|reward=3|hid=y}}
+{{ACHTR|name=Beach Superstar|num=III|description=Reach 6000 HYPE in the Bonfyre Fest Challenge Level.|reward=5|hid=y}}
+{{ACHTR|name=Bonfyre Champion|description=Collect all stars in Bonfyre Fest.|reward=1|hid=y}}
+{{ACHTR|name=Bonfyre Fest|description=Finish all Bonfyre Fest challenge sessions.|reward=3|hid=y}}
+{{ACHTR|name=Summer Survivor|description=Collect all stars in 2026 Bonfyre Fest.|reward=2|hid=y}}
+}}
+</table-progress-tracking>
+
+=== Pet Spectacular Event (2024-2025) ===
+<table-progress-tracking table-id="pet spectacular 24/25" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Pet Whisperer|description=Collect all rewards from the Pet Spectacular event.|reward=1}}
+}}
+</table-progress-tracking>
+
+=== Oven and Orcs (2026) ===
+<table-progress-tracking table-id="OnO 2026" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Campaign Master|description=Complete all main campaign contracts|reward=1}}
+{{ACHTR|name=Party of Legends|description=Raise every guild member to the max level.|reward=1|hid=y}}
+{{ACHTR|name=One Final Spin|description=Complete the Oven and Orcs event.|reward=2|hid=y}}
+}}
+</table-progress-tracking>
+
+=== Pizza Party (2026) ===
+<table-progress-tracking table-id="Multiplayer 2026" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Life of the Party|description=Play 20 rounds of Pizza Party.|reward=1}}
+{{ACHTR|name=Sharp Eye|description=Spot the imposter 5 times in Pizza Party.|reward=2}}
+}}
+</table-progress-tracking>
+
+=== 10th Year Anniversary ===
+<table-progress-tracking table-id="10th anniversary" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=10th Anniversary Event Champion|description=Collect all stars in the 2024 10th Anniversary Event.|reward=1}}
+{{ACHTR|name=Pizza Party Host|num=I|description=Reach 2000 PARTY POINTS in the 10th Anniversary After-Party Challenge Level.|reward=1}}
+{{ACHTR|name=Pizza Party Host|num=II|description=Reach 4000 PARTY POINTS in the 10th Anniversary After-Party Challenge Level.|reward=3}}
+{{ACHTR|name=Pizza Party Host|num=III|description=Reach 6000 PARTY POINTS in the 10th Anniversary After-Party Challenge Level.|reward=5}}
+}}
+</table-progress-tracking>
+
+=== Pizza Pass Season 2 ===
+<table-progress-tracking table-id="pps2" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Dedicated Competitor|description=Finish all weekly stories from Duck Pass.|reward=2}}
+{{ACHTR|name=Lucky Duck!|description=Reach the last Duck Pass level.|reward=2|hid=n}}
+}}
+</table-progress-tracking>
+
+=== Pizza Pass Season 3 ===
+<table-progress-tracking table-id="pps3" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Peachy Keen!|description=Reach the last Peach Pass level.|reward=2}}
+}}
+</table-progress-tracking>
+
+=== Pizza Pass Season 4 ===
+<table-progress-tracking table-id="pps4" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Apple Advocate|description=Reach the last Apple Pass level.|reward=2|hid=n}}
+}}
+</table-progress-tracking>
+
+=== Pizza Pass Season 5 ===
+<table-progress-tracking table-id="pps5" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Rock Solid Friendship|description=Reach the last Scallop Pass level.|reward=2|hid=n}}
+}}
+</table-progress-tracking>
+
+=== Halloween ===
+<table-progress-tracking table-id="halloween" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Monster Mash Champion|description=Collect all the stars in Monster Mash.|reward=1|hid=n}}
+{{ACHTR|name=Party Monster|num=I|description=Reach 2000 SPOOKY POINTS in the Monster Mash Spooky Challenge Level.|reward=1|hid=n}}
+{{ACHTR|name=Party Monster|num=II|description=Reach 4000 SPOOKY POINTS in the Monster Mash Spooky Challenge Level.|reward=3|hid=n}}
+{{ACHTR|name=Party Monster|num=III|description=Reach 6000 SPOOKY POINTS in the Monster Mash Spooky Challenge Level.|reward=5|hid=n}}
+{{ACHTR|name=Party People|description=Serve all special guests in the Halloween Event.|reward=1|hid=y}}
+{{ACHTR|name=This Is Halloween|description=Complete the Halloween Event.|reward=1|hid=y}}
+{{ACHTR|name=Monster Mash Sleuth|description=Collect all stars in 2026 Monster Mash.|reward=2|hid=n}}
+}}
+</table-progress-tracking>
+
+=== Autumn Event ===
+'''<big>2022</big>'''<table-progress-tracking table-id="autumn 2022" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Thankful Hearts|description=Finish the "Thankful Hearts" story.|reward=3|hid=y}}
+}}
+</table-progress-tracking>
+
+'''<big>2023-2025</big>'''<table-progress-tracking table-id="autumn 2023-2025" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Autumn Harvest|description=Serve a Fruity Fall pizza.|reward=1|hid=n}}
+{{ACHTR|name=Influencer Status|description=Reach Pizzagram's Top Three.|reward=2|hid=y}}
+{{ACHTR|name=Jack's No. 1 Fan|description=Serve a Jack's Special pizza.|reward=1|hid=n}}
+{{ACHTR|name=Pumpkin Harvest|description=Finish the "Pumpkin Harvest" story.<ref group="note" name="pumpkin">Previous to 2024 this achievement was called the Pumpkin Pizza Palooza.</ref>|reward=1|hid=n}}
+{{ACHTR|name=On Top of the World|description=Reach Pizzagram's Top Trending Topic.|reward=3|hid=y}}
+{{ACHTR|name=Pumpkin Trendsetter|description=Serve a Pumpkin Pep pizza.|reward=1|hid=n}}
+{{ACHTR|name=Rising Ovenist|description=Reach Pizzagram's Top Ten.|reward=1|hid=y}}
+}}
+
+</table-progress-tracking>
+
+'''<big>2026</big>'''<table-progress-tracking table-id="autumn 2026" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Trading Partners|description=Complete 15 pumpkin trades.|reward=1|hid=n}}
+{{ACHTR|name=Patch Work|description=Exchange all 20 pumpkin Patches.|reward=2|hid=n}}
+}}
+</table-progress-tracking>
+
+=== Winter Festival (2023-2025) ===
+<table-progress-tracking table-id="winter 2023-2025" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=Capybara Family|num=I|description=Meet Mama and Little Capy.|reward=1|hid=y}}
+{{ACHTR|name=Capybara Family|num=II|description=Reach max hearts with Mama and Little Capy.|reward=2|hid=y}}
+{{ACHTR|name=Elusive Friend|num=I|description=Meet Mira the snow leopard.|reward=1|hid=y}}
+{{ACHTR|name=Elusive Friend|num=II|description=Reach max hearts with Mira.|reward=2|hid=y}}
+{{ACHTR|name=Foxy Friend|num=I|description=Meet Felix the Arctic fox.|reward=1|hid=y}}
+{{ACHTR|name=Foxy Friend|num=II|description=Reach max hearts with Felix.|reward=2|hid=y}}
+{{ACHTR|name=Not a Tree|num=I|description=Meet Holly the snowy owl.|reward=1|hid=y}}
+{{ACHTR|name=Not a Tree|num=II|description=Reach max hearts with Holly.|reward=2|hid=y}}
+{{ACHTR|name=Oh Deer!|num=I|description=Meet Winston the reindeer.|reward=1|hid=y}}
+{{ACHTR|name=Oh Deer!|num=II|description=Reach max hearts with Winston|.reward=2|hid=y}}
+{{ACHTR|name=Rawr!|num=I|description=Meet Chester the grizzly bear.|reward=1}}
+{{ACHTR|name=Rawr!|num=II|description=Reach max hearts with Chester.|reward=2}}
+{{ACHTR|name=Seagull Bros|num=I|description=Meet the Gull brothers.|reward=1|hid=y}}
+{{ACHTR|name=Seagull Bros|num=II|description=Reach max hearts with the Gull brothers.|reward=2|hid=y}}
+{{ACHTR|name=Seal of Approval|num=I|description=Meet Albert the seal.|reward=1|hid=y}}
+{{ACHTR|name=Seal of Approval|num=II|description=Reach max hearts with Albert.|reward=2|hid=y}}
+{{ACHTR|name=Waddle Waddle|num=I|description=Meet Pippin the penguin.|reward=1|hid=y}}
+{{ACHTR|name=Waddle Waddle|num=II|description=Reach max hearts with Pippin.|reward=2|hid=y}}
+}}
+</table-progress-tracking>
+
+== Other ==
+The below achievements are part of the '''Other''' collection.
+<table-progress-tracking table-id="25" unique-column-index="2">
+{{ACHTH|
+{{ACHTR|name=A New Language|description=Complete Iris's order without hint.|reward=1|hid=y}}
+{{ACHTR|name=A Pleasant Surprise|description=Be visited by a special customer.<ref group="note">This achievement was removed from the game and is no longer obtainable.</ref>|reward=1}}
+{{ACHTR|name=Branded|description=Rename the store in Pie Chart.|reward=1}}
+{{ACHTR|name=Break Time|num=I|description=Watch ad 5 times.|reward=1}}
+{{ACHTR|name=Break Time|num=II|description=Watch ad 10 times.|reward=1}}
+{{ACHTR|name=Break Time|num=III|description=Watch ad 20 times.|reward=1}}
+{{ACHTR|name=Break Time|num=IV|description=Watch ad 50 times.|reward=1}}
+{{ACHTR|name=Break Time|num=V|description=Watch ad 100 times.|reward=1}}
+{{ACHTR|name=Consistency|num=I|description=Log in for 3 days.|reward=1}}
+{{ACHTR|name=Consistency|num=II|description=Log in for 7 days.|reward=1}}
+{{ACHTR|name=Consistency|num=III|description=Log in for 10 days.|reward=3}}
+{{ACHTR|name=Consistency|num=IV|description=Log in for 15 days.|reward=5}}
+{{ACHTR|name=Consistency|num=V|description=Log in for 30 days.|reward=5}}
+{{ACHTR|name=Consistency|num=VI|description=Log in for 50 days.|reward=5}}
+{{ACHTR|name=Consistency|num=VII|description=Log in for 100 days.|reward=10}}
+{{ACHTR|name=Consistency|num=VIII|description=Log in for 150 days.|reward=10}}
+{{ACHTR|name=Consistency|num=IX|description=Log in for 200 days.|reward=10}}
+{{ACHTR|name=Consistency|num=X|description=Log in for 250 days.|reward=10}}
+{{ACHTR|name=Consistency|num=XI|description=Log in for 300 days.|reward=10}}
+{{ACHTR|name=Consistency|num=XII|description=Log in for 350 days.|reward=10}}
+{{ACHTR|name=Consistency|num=XIII|description=Log in for 400 days.|reward=10}}
+{{ACHTR|name=Consistency|num=XIV|description=Log in for 450 days.|reward=10}}
+{{ACHTR|name=Consistency|num=XV|description=Log in for 500 days.|reward=10}}
+{{ACHTR|name=Consistent, Yet Intense|description=Get a 5 star critic review.<ref group="note">This achievement was removed from the game and is no longer obtainable.</ref>|reward=1|hid=y}}
+{{ACHTR|name=Deep Dish Intimidation|description=Ignore the Deep Dish Gang.|reward=1|hid=y}}
+{{ACHTR|image=Do It Myself|name=Do it Myself|description=Not activating any auto buddies for 10 days.|reward=5|hid=y}}
+{{ACHTR|image=Don't You Guys Have TV|name=Don't You Guys Have TV?|description=Activate TV.|reward=1}}
+{{ACHTR|image=Ovenist|name=Good Service|description=Serve 8 customers in 1 day.|reward=1}}
+{{ACHTR|image=Ovenist|name=Great Service|description=Serve 10 customers in 1 day.|reward=2}}
+{{ACHTR|name=I Know You|description=Satisfy a special customer without asking what.|reward=1|hid=y}}
+{{ACHTR|name=Jackson Pie-llock|description=Make some pizza art.|reward=1|hid=y}}
+{{ACHTR|name=Lazy Day|description=Make 0 pizzas on a single day.|reward=1|hid=y}}
+{{ACHTR|name=Meow Meow Meow|num=I|description=Activate 2 cat decorations.|reward=1}}
+{{ACHTR|name=Meow Meow Meow|num=II|description=Activate 5 cat decorations.|reward=1}}
+{{ACHTR|name=Meow Meow Meow|num=III|description=Activate 9 cat decorations.|reward=1}}
+{{ACHTR|name=Night Encounter|description=Satisfy the vampire.|reward=1|hid=y}}
+{{ACHTR|name=Oh Shiny!|description=Activate Gold Pizzabox.|reward=1}}
+{{ACHTR|name=Perfect Day|num=I|description=Have no refunds for 1 day.|reward=1}}
+{{ACHTR|name=Perfect Day|num=II|description=Have no refunds for 10 days.|reward=1}}
+{{ACHTR|name=Perfect Day|num=III|description=Have no refunds for 20 days.|reward=1}}
+{{ACHTR|name=Perfect Day|num=IV|description=Have no refunds for 50 days.|reward=3}}
+{{ACHTR|name=Perfect Day|num=V|description=Have no refunds for 100 days.|reward=5}}
+{{ACHTR|name=Plant Protector|description=Weed your garden 100 times.|reward=1|hid=y}}
+{{ACHTR|name=Popular Store|description=Have 5 star rating for your store.|reward=1}}
+{{ACHTR|name=Share with the World|description=Share your store once.<ref group="note">This achievement was removed from the game and is no longer obtainable.</ref>|reward=1}}
+{{ACHTR|name=Show Me the Face|description=Reveal the magician's identity.|reward=1|hid=y}}
+{{ACHTR|name=Songs Sung and Pies Flung|description=Have 5 stars on Pie Chart.|reward=1}}
+{{ACHTR|image=Wanna Be Pizza Pals||name=Wanna Be Pizza Pals?|description=Befriend a new buddy.|reward=1}}
+{{ACHTR|name=Workaholic|num=I|description=Log in for 3 consecutive days.|reward=3}}
+{{ACHTR|name=Workaholic|num=II|description=Log in for 7 consecutive days.|reward=5}}
+{{ACHTR|name=Workaholic|num=III|description=Log in for 15 consecutive days.|reward=10}}
+{{ACHTR|name=Workaholic|num=IV|description=Log in for 30 consecutive days.|reward=10}}
+{{ACHTR|name=ZA Facts|num=I|description=Watch 5 different PNN ZA Facts segments.|reward=1}}
+{{ACHTR|name=ZA Facts|num=II|description=Watch 10 different PNN ZA Facts segments.|reward=1}}
+{{ACHTR|name=ZA Facts|num=III|description=Watch 20 different PNN ZA Facts segments.|reward=1}}
+{{ACHTR|name=ZA Facts|num=IV|description=Watch 30 different PNN ZA Facts segments.|reward=2}}
+{{ACHTR|name=ZA Facts|num=V|description=Watch 50 different PNN ZA Facts segments.|reward=2}}
+}}
+</table-progress-tracking>
+
+== Notes ==
+<references group="note" />
+
+== References ==
+<references/>
+
+
+[[Category:Achievements]]
+[[fr:Liste des succès]]
+[[id:Daftar pencapaian]]

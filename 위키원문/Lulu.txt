@@ -1,0 +1,59 @@
+TITLE: Lulu
+TS: 2025-10-17T12:47:13Z
+{{Stub}}
+{{Needs image}}
+{{Character
+| title = Lulu
+| image = Character Profile Lulu.png
+| caption =
+| nicknames =
+| species = Human
+| gender = Female
+| relationships =
+| affiliation =
+| occupation = Student
+| allies =
+| enemies =
+| appearances = * [[Valentine's Day Event (2020)]]
+* [[Valentine's Day Event (2021)]]
+* [[Valentine's Day Event (2024)]]
+* [[10th Year Anniversary]]
+}}
+{{Quote|Hi, um, I have a special request.}}
+'''Lulu''' is a [[:Category:Event characters|character]] who appeared in the [[Valentine's Day Event (2020)|Valentine's Day Event]] and again in its [[Valentine's Day Event (2021)|rerelease]] the following year. As of [[Valentine's Day Event (2024)]], Lulu is also [[Nic]]'s bandmate. It's also revealed in the [[10th Year Anniversary]] event that she plays the keyboard.
+
+== Appearance ==
+Lulu has a medium skin tone and long, wavy, dark-brown hair. She wears a pair of rectangular glasses, a gray coat, and yellow t-shirt.
+
+== Personality ==
+
+== History ==
+
+== Plot ==
+=== Valentine's Day Event (2020–2021) ===
+{{Main|Valentine's Day Event (2020)|Valentine's Day Event (2021)}}
+In the "I'm Your Biggest Fan" event story, Lulu wanted to order a pizza to deliver during the band rehearsal of Nic, a girl who goes to her school. She mentioned that your pizzeria is the band's go-to hangout after practice, and she asked if you could find out what kind of pizza Nic liked from her bandmates.
+
+From her bandmates, you found out:
+* Nic loves plants and has a green thumb
+* Nic's favorite color is blue
+
+After making Nic a Vegetarian pizza and putting it in a '''Blue Box''', Nic showed up in person and thanked you for the pizza, also mentioning that she invited Lulu to their next show. She gave you the '''Vinyl Record''' [[decoration]] as thanks.
+
+=== Valentine's Day Event (2024) ===
+{{Main|Valentine's Day Event (2024)}}
+Lulu appeared in Level 3 of the wedding levels, alongside [[Nic]]. Their band performed in [[Kevin]] and [[Flora]]'s wedding.
+
+=== 10th Year Anniversary ===
+{{Main|10th Year Anniversary}}
+Lulu appeared in Level 4, with her other bandmates, in Dough District. They also performed at the Greenfield Gala.
+
+== Related achievement ==
+{{Related achievements}}
+
+== Gallery ==
+<gallery spacing="small">
+Valentine's Day 2024 Nic and Lulu in venue.png|[[Nic]] and Lulu about to order a pizza before performing
+</gallery>
+[[Category:Event characters]]
+[[Category:Regular characters]]

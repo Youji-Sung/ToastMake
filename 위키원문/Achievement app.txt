@@ -1,0 +1,45 @@
+TITLE: Achievement app
+TS: 2024-05-25T17:04:00Z
+{{About|the Achievement app located on the [[MyPad]]|a list of achievements available in the game|List of achievements}}
+
+{{App
+|title = Achievement app
+|image = Achievement app-icon.png
+|location = [[MyPad]]
+|features = Ability to earn [[Pizza Gem]]s by completing in-game tasks
+|unlocked = [[Chapter 1]]
+}}
+The '''Achievement app''' is one of {{Count}} available apps for the [[MyPad]]. It lists all available and completed achievements by the player. Achievements are special tasks players can complete to get extra [[Pizza Gem]]s.
+
+Many achievements will be completed through natural progression in the game while others require the player to earn them by fulfilling special requirements. Certain achievements have additional milestones with higher requirements that the player can continue working toward.
+
+There are some achievements that can only be completed when special customers visit the cafe, many of which appear randomly and are not story-based, sometimes requiring the player to continue playing the game even after all available chapters have been completed.
+
+== Acquisition ==
+After receiving and unlocking the MyPad on Day 3 of [[Chapter 1]], players will have access to the Achievement app. It is the only app apart from the [[Quest app|Quest]] and [[Story app|Story]] apps that is made immediately available after receiving the MyPad on Day 3.
+
+== Sections ==
+As of update 4.25.0 (Mobile; 1.25.0 on Steam), the Achievement app is now divided into five sections:<ref>[https://twitter.com/goodpizzagame/status/1663721022829510657 Version 4.25.0 new features (Twitter)]</ref>
+*'''The Home section''': Shows the types of achievements and how many of each of them the player has completed.
+*'''Story Achievements''': Achievements gotten from following the main story.
+*'''Progression Achievements''': Achievements gotten from making streaks, e.g. serving as many pizzas with a certain topping, playing as many in-game days overall, and unlocking as many toppings as possible.
+*'''Event Achievements''': Achievements gotten from playing events, e.g. completing an event or getting as many or all rewards from an event.
+*'''Other Achievements''': Any other achievements other than the types mentioned above, e.g. watching as many different "ZA Facts" segments as possible or logging into the game as many real-life days in a row as possible.
+
+== Gallery ==
+<gallery spacing="small">
+Achievement App Story.png|The Story achievements section
+Achievement App Progression.png|The Progression achievements section
+Achievement App Event.png|The Event achievements section
+Achievement App Others.png|The Other achievements section
+</gallery>
+
+== See also ==
+* [[List of achievements]]
+
+== Trivia ==
+* Achievements were introduced in Version 3.1.0.
+
+== References ==
+<references/>
+[[Category:Game mechanics]]

@@ -1,0 +1,74 @@
+TITLE: Walkthrough:Chapter 4
+TS: 2024-08-05T05:10:00Z
+<!--
+Note: Walkthroughs are not meant to go into detail about the story. Do not include story details unless mentioning them leads to a reward, achievement, or specific ending. Story details can instead be included in the appropriate sections of character pages.
+-->
+{{WNAV|Walkthrough:Chapter 3|Walkthrough:Chapter 5}}
+
+This is a walkthrough for [[Chapter 4]] in ''[[Good Pizza, Great Pizza]]''.
+
+In this chapter, the story continues after [[Chapter 3]]. You will meet [[Angelica Béchamel]], the founder and CEO of [[Big Data Pizza|Big Data Pizza (BDP)]], whose headquarters will replace the former convention center across the street, along with her robot assistant [[Megabyte]]. [[Alicante]] and [[Plant Lady]] from [[Chapter 1]] will remake return appearances, along with the [[Farmer]] from [[Chapter 2]]. Other characters introduced this chapter are [[Dr. Price]], [[Elliot St. Claire]], [[Nasir]], and [[Sasha]].
+
+New [[ingredients]] in this chapter are [[Garlic]], [[Sliced Tomato]], and [[Jalapeno]].
+
+Plant Lady will introduce the [[Garden]], which will be needed throughout the chapter to harvest the aforementioned ingredients. Additionally, Dr. Price's Promotional Ads will affect your sales and the costs of ingredients on certain days.
+
+== Festivals ==
+Similar to the previous chapter, Chapter 4 does not have any festivals. The main objectives are tending to the Garden and planning for ingredient price hikes.
+
+== Investigating Béchamel or BDP ==
+What inevitably happens to BDP and Béchamel depends on your choices at the beginning and end of the chapter, and whether you choose to reveal the results of the [[World Pizza Association|World Pizza Association (WPA)]] investigation to the public. This part of the walkthrough is divided based on the three possible endings for this chapter.
+
+=== Shutting down BDP ===
+* When asked to investigate BDP or Béchamel, choose BDP.
+* When asked to expose BDP or keep the results of the investigation from the public, choose to expose BDP.
+You will get a '''WPA Plaque''' from the WPA as a reward.
+
+=== Getting Béchamel fired ===
+* When asked to investigate BDP or Béchamel, choose Béchamel.
+* When asked to expose Béchamel or keep the results of the investigation from the public, choose to expose Béchamel.
+* To make Elliot St. Claire become the new CEO of BDP after Béchamel's termination, you will need to tell him to invest in BDP.
+You will get a '''WPA Plaque''' from the WPA as a reward.
+
+=== Not exposing BDP or Béchamel ===
+* When asked to investigate BDP or Béchamel, choose either one.
+* When asked to expose BDP/Béchamel or keep the results of the investigation from the public, choose to keep it from the public.
+You will get a '''Record Player''' from Béchamel as a reward.
+
+== Price hikes ==
+There are 5 price hikes in the chapter where you will need to choose the best Promotional Ad from Dr. Price to make the most income. You also have the option of not picking one by closing out the dialog box.
+*For the first price hike, where classic meat toppings are affected, choose the '''Go Veggie''' Promotional Ad.
+*For the second price hike, where all meat toppings are affected, choose the '''Meatless Lover''' Promotional Ad.
+*For the third price hike, where fruit, vegetable, and fungus toppings are affected, choose the '''Meat Lover''' Promotional Ad.
+*For the fourth price hike, where all green toppings are affected, choose the '''Crimson Flavor''' Promotional Ad.
+*For the fifth price hike, where all purchased toppings are affected, choose the '''Fresh Produce''' Promotional Ad.
+Alternatively, you can edit your House Special at the start of each game day using toppings not included in the price hikes, then choosing the '''Here Only!''' Promotional Ads.
+
+Keep in mind that the price hikes also affect your ZaZoom orders while the ads do not. Orders can be reset by restarting the day if necessary.
+
+== Investing with Elliot St. Claire ==
+=== First investment: Mozza cars ===
+Elliot St. Claire will ask you to invest in Mozza cars. If you give him {{$|200}}, he will return your investment with {{$|400}}.
+
+You do not need to invest in Mozza cars to unlock the second investment opportunity.
+
+=== Second investment: PizzaToken or Rocket ===
+After handing over your share of the profits from Mozza cars, Elliot St. Claire will ask if you want to invest {{$|250}} in another idea of his, PizzaToken or Rocket.
+* By investing in PizzaToken, you will get {{$|500}} back from your investment.
+* By investing in Rocket, you will get {{$|250}} back from your investment.
+
+== Helping Sasha ==
+Sasha will initially ask you for {{$|50}}, but you can keep donating more until you give her a total of {{$|200}}. Helping her business and her son's medical bills will complete the '''Helping Hand''' [[List of achievements|achievement]] for {{$|1|PG}}. At the end of the chapter, you will get {{$|300}}, Sasha's Box, 5 Garlic Seeds, 5 Tomato Seeds, and 5 Jalapeno Seeds.
+
+== Related achievements ==
+* Helping Hand - {{$|1|PG}}
+* Toppings for Days VI - {{$|5|PG}}
+
+== See also ==
+{{Guide list}}
+
+{{WNAV|Walkthrough:Chapter 3|Walkthrough:Chapter 5}}
+
+[[Category:Walkthroughs]]
+[[Category:Chapter 4]]
+[[pt-br: Tutorial:Capítulo 4]]
