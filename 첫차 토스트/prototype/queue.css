@@ -1,0 +1,62 @@
+/* 검토안 비교판 화면. 기본 모양은 style.css(본편 실험 화면), 여기서는 줄 표시와 선조리 표시, 그림 크기만 정한다. */
+body.queue { overflow: hidden; }
+.intro ul, .intro ol { margin: 4px 0; padding-left: 20px; line-height: 1.6; }
+.intro .panel { flex: 1; min-width: 300px; }
+.intro a { color: #8a4a10; }
+.conds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.conds .cond { display: flex; flex-direction: column; gap: 6px; padding: 12px; text-align: left; line-height: 1.5; }
+.conds .cond b { font-size: 17px; }
+.scale button { min-width: 40px; }
+
+#topbar .line { display: flex; align-items: center; gap: 8px; margin-left: 10px; padding: 2px 10px; border-radius: 18px; background: #0004; }
+#topbar .line.has { background: #e98d3a; }
+#topbar .line span { display: flex; align-items: center; gap: 4px; font-size: 13px; }
+#topbar .line img.face { width: 30px; height: 30px; object-fit: cover; object-position: top; border-radius: 50%; background: #fffaf2; }
+#topbar .line .more { font-weight: bold; }
+
+#left .who { display: flex; align-items: center; gap: 8px; }
+#left img.mini { width: 54px; height: 54px; object-fit: cover; object-position: top; border-radius: 8px; background: #fff; }
+
+/* 굽는 동안 글자가 바뀌어도 칸과 버튼 자리가 움직이지 않게 높이를 고정한다. */
+#work { grid-template-rows: auto auto minmax(0, 1fr) auto; }
+#work .slot { height: 166px; min-height: 0; align-items: stretch; justify-content: center; }
+#work .slot .place { align-self: center; color: #8d8070; font-size: 26px; font-weight: bold; }
+#work .item { display: flex; align-items: center; gap: 6px; position: relative; }
+#work .item img { width: 40px; height: 40px; object-fit: contain; pointer-events: none; flex: none; }
+#work .slot .item { flex: 1; flex-direction: column; align-items: stretch; gap: 3px; cursor: pointer; border: 3px solid transparent; }
+#work .slot .item img { width: 100%; height: 44px; }
+#work .slot .faces { display: grid; grid-template-rows: 20px 20px; gap: 2px; justify-items: center; align-items: center; white-space: nowrap; }
+#work .gauge { margin-top: 0; }
+#work .item.pre-next { border-color: #7a52c7; background: #e9defa; }
+#work .item.pre-mine { border-color: #4f9b5d; }
+#work i.pre { font-style: normal; font-size: 11px; font-weight: bold; padding: 0 5px; border-radius: 8px; background: #7a52c7; color: #fff; }
+#work i.pre.mine { background: #4f9b5d; }
+#work .slot i.pre { position: absolute; top: 3px; right: 3px; }
+#work .tray { height: 58px; min-height: 0; overflow: hidden; }
+#work .zone.board { min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+#work .asmrow { flex: 1; min-height: 0; }
+#work .asm { min-height: 0; overflow: hidden; }
+#work .muted { color: #cbbfae; }
+#work .stack .ly { display: flex; align-items: center; gap: 5px; padding: 1px 5px; }
+#work .stack .ly img { width: 24px; height: 24px; object-fit: contain; }
+#work .tools { width: 96px; }
+#work .prodhandle.sel, #work .bag.sel, #bins .bin.sel { outline: 3px solid #39f; }
+#work .bag { display: flex; align-items: center; gap: 6px; height: 54px; overflow: hidden; cursor: grab; }
+#work .bag img { width: 38px; height: 38px; object-fit: contain; pointer-events: none; flex: none; }
+#work .rack, #work .bags, #work .trash { height: 66px; min-height: 0; flex-wrap: nowrap; overflow: hidden; }
+img.heat-바삭 { filter: brightness(.8) saturate(1.25); }
+img.heat-탐 { filter: brightness(.28); }
+img.heat-알맞음 { filter: saturate(1.25) brightness(.95); }
+
+#bins { flex-wrap: nowrap; }
+#bins .bin { flex: 1; display: flex; align-items: center; gap: 6px; min-width: 0; white-space: nowrap; overflow: hidden; }
+#bins .bin img { width: 40px; height: 40px; object-fit: contain; pointer-events: none; flex: none; }
+#bins .nextbin { flex: 1.8; border: 2px dashed #7a52c7; }
+#bins .nextbin.open { background: #e9defa; border-style: solid; }
+#bins .nextbin.shut { opacity: .45; cursor: default; }
+
+#overlay .guest { display: flex; gap: 16px; align-items: flex-start; }
+#overlay .guest img.face { width: 190px; height: 190px; object-fit: contain; flex: none; }
+#overlay .guest > div { flex: 1; min-width: 0; }
+.ghost { white-space: nowrap; overflow: hidden; }
+.ghost img { width: 40px; height: 40px; object-fit: contain; }
