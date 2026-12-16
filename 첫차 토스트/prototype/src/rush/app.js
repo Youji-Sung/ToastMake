@@ -184,7 +184,7 @@ function showIntro() {
       ${Object.keys(CFG.pace).map((p) => `<button data-pace="${p}" class="${p === paceName ? 'primary' : ''}">${p}</button>`).join('')}
       <span class="muted">손님이 오는 간격만 바뀝니다. 토스트 수와 첫차 시각은 같습니다.</span>
       <span style="flex:1"></span><button class="primary" id="go" style="font-size:18px">문 열기</button></div>
-    <p class="muted">기록: ${esc(logState)} · <a href="./">본편으로</a></p></div>`;
+    <p class="muted">기록: ${esc(logState)} · <a href="play.html">세 버전 안내로</a></p></div>`;
   app.querySelectorAll('[data-pace]').forEach(
     (b) =>
       (b.onclick = () => {
@@ -488,7 +488,7 @@ function showSummary() {
     </div>
     <div class="panel" style="margin-top:10px"><b>방금 판에서 “내가 줄을 쳐내고 있다”고 느꼈나요?</b>
       <div class="row" id="felt">${[1, 2, 3, 4, 5].map((n) => `<button data-felt="${n}">${n}</button>`).join('')}<span class="muted">1 전혀 · 5 확실히</span></div></div>
-    <div class="row" style="margin-top:10px"><button class="primary" id="again">다시 하기</button><button id="dl">CSV 내려받기</button><a href="./">본편으로</a></div>
+    <div class="row" style="margin-top:10px"><button class="primary" id="again">다시 하기</button><button id="dl">CSV 내려받기</button><a href="play.html">세 버전 안내로</a></div>
     <p class="muted" id="logst">기록: ${esc(logState)}</p></div>`;
   const run = S;
   app.querySelectorAll('[data-felt]').forEach(

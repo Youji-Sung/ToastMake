@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>첫차 토스트 · 세 버전 해 보기</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { touch-action: auto; user-select: text; -webkit-user-select: text; }
+  .screen { max-width: 1180px; margin: 0 auto; line-height: 1.6; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .cards .panel { display: flex; flex-direction: column; gap: 6px; }
+  .cards h3 { margin: 0; }
+  .cards ul { margin: 0; padding-left: 18px; }
+  .cards .go { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px; }
+  a.btn { display: inline-block; padding: 6px 12px; border: 1px solid #b86218; border-radius: 6px; background: #e98d3a; color: #fff; font-weight: bold; text-decoration: none; }
+  a.btn.sub { background: #f7f1e6; color: #222; border-color: #777; font-weight: normal; }
+  .q { display: grid; grid-template-columns: 300px 1fr; gap: 6px 12px; align-items: center; }
+  .q input[type=text], .q select { font: inherit; padding: 4px; width: 100%; }
+  .scale button { min-width: 40px; }
+  table.res { border-collapse: collapse; width: 100%; }
+  table.res td, table.res th { padding: 4px 10px; border-bottom: 1px solid #ddd; text-align: right; }
+  table.res td:first-child, table.res th:first-child { text-align: left; }
+  .notes { font-size: 13px; color: #444; }
+  @media (max-width: 900px) { .cards { grid-template-columns: 1fr; } .q { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="screen">
+  <h1>첫차 토스트 · 세 버전 해 보기</h1>
+  <p class="panel"><b>이 게임이 주려는 것</b> — 쏟아지는 주문에도 씩씩하게 주문을 쳐내는 주인공. 쉴 새 없이 들어오는 주문을 막힘없이 처리하는 손놀림과, 바쁜데도 침착한 태도입니다. 아래 세 버전은 같은 가게를 서로 다른 구조로 만든 것이고, 직접 해 본 느낌으로 어느 쪽의 무엇을 살릴지 정하려고 나란히 두었습니다.</p>
+
+  <div class="cards">
+    <div class="panel">
+      <h3>① 기존 버전 · 한 주문씩</h3>
+      <div class="muted">첫 3일 데모(본편)</div>
+      <ul>
+        <li>손님을 한 명씩 받습니다. 주문을 읽고 수락한 뒤 만들어 건넵니다.</li>
+        <li>읽는 동안에는 시간이 멈춥니다. 재료와 철판은 그 주문 안에서만 씁니다.</li>
+        <li>인물, 이야기, 말을 해석하는 주문, 상점이 들어 있습니다. 3일 동안 12건.</li>
+      </ul>
+      <div><b>볼 것</b> 한 사람의 말을 알아듣고 맞춰 주는 재미. 조작을 처음 익히는 곳이기도 합니다.</div>
+      <div class="go"><a class="btn" href="./">3일 데모 열기</a></div>
+    </div>
+    <div class="panel">
+      <h3>② 검토안 버전 · 줄과 선조리</h3>
+      <div class="muted">둘째 날 한 장면, 조건 A·B·C</div>
+      <ul>
+        <li>본편 규칙을 그대로 두고 한 가지씩만 바꿉니다.</li>
+        <li><b>A</b> 현재판 그대로 · <b>B</b> 뒤 손님의 줄이 보임 · <b>C</b> 식힘망이 도는 동안 다음 손님의 빵을 미리 구울 수 있음.</li>
+        <li>기다린다고 손님이 떠나거나 돈이 깎이지 않습니다. 조건마다 네 건.</li>
+      </ul>
+      <div><b>볼 것</b> 줄이 보이기만 해도 가게가 살아나는가(A↔B). 다음 손님을 위해 일할 수 있으면 더 재미있는가(B↔C).</div>
+      <div class="go"><a class="btn" href="queue.html?c=A">A</a><a class="btn" href="queue.html?c=B">B</a><a class="btn" href="queue.html?c=C">C</a></div>
+    </div>
+    <div class="panel">
+      <h3>③ 러시 버전 · 큰 철판 한 판</h3>
+      <div class="muted">본편 밖의 한 판, 쓸기 끔·켬</div>
+      <ul>
+        <li>첫차가 떠나기 전 4분 동안 손님 12명이 몰려옵니다. 읽기 화면과 결과 창이 없습니다.</li>
+        <li>철판 12칸을 모든 주문이 같이 쓰고 철판 위에서 조립합니다.</li>
+        <li>손기술 '쓸기'를 켜면 재료나 뒤집개를 들고 그어 여러 칸을 한 번에 처리합니다.</li>
+      </ul>
+      <div><b>볼 것</b> 내가 줄을 쳐내고 있다는 느낌이 나는가. 쓸기를 켜면 그 느낌이 달라지는가.</div>
+      <div class="go"><a class="btn" href="rush.html">러시 열기</a></div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:12px">
+    <b>권하는 순서</b> ① 3일 데모의 첫날(조작 익히기) → ② 검토안 A, B, C → ③ 러시를 쓸기 끔으로 한 판, 켬으로 한 판. 한 버전을 마칠 때마다 이 화면으로 돌아와 아래 평가를 남깁니다. 검토안의 세 조건은 같은 대본을 다시 읽게 되므로, 여러 사람이 해 본다면 사람마다 A·B·C 순서를 바꿔 주세요.
+  </div>
+
+  <div class="panel" style="margin-top:12px">
+    <h3>평가 남기기</h3>
+    <div class="q">
+      <label>방금 한 버전</label><select id="e-version"></select>
+      <label>누가 <span class="muted">(구분할 이름이나 별명, 비워도 됨)</span></label><input type="text" id="e-who">
+      <label><b>현장감</b> — 가게가 살아 있다고 느꼈다</label><div class="row scale" data-scale="presence"></div>
+      <label><b>부담</b> — 쫓기거나 재촉받는다고 느꼈다</label><div class="row scale" data-scale="burden"></div>
+      <label><b>손맛</b> — 내가 주문을 쳐내고 있다고 느꼈다</label><div class="row scale" data-scale="flow"></div>
+      <label><b>다시</b> — 한 판 더 하고 싶다</label><div class="row scale" data-scale="again"></div>
+      <label>가장 좋았던 순간</label><input type="text" id="e-best">
+      <label>가장 막혔거나 바꾸고 싶은 것</label><input type="text" id="e-change">
+    </div>
+    <div class="row" style="margin-top:10px"><button class="primary" id="e-save">평가 남기기</button><span class="muted" id="e-state">점수는 1 전혀 아니다 · 5 매우 그렇다</span></div>
+  </div>
+
+  <div class="panel" style="margin-top:12px">
+    <h3>지금까지의 평가</h3>
+    <div id="results" class="muted">읽는 중…</div>
+    <p class="muted">평가는 이 컴퓨터의 <code>prototype/logs/eval.csv</code>에 쌓입니다(저장소에는 올라가지 않습니다). 검토안과 러시는 판이 끝날 때 묻는 질문의 답과 조작 기록이 같은 폴더의 <code>queue_*.csv</code>, <code>rush_*.csv</code>에 따로 남습니다. 이 기록을 읽고 무엇을 고칠지는 저장소의 <code>CLAUDE.md</code>에 적힌 절차를 따릅니다.</p>
+  </div>
+</div>
+<script type="module" src="src/hub.js"></script>
+</body>
+</html>
