@@ -1,0 +1,82 @@
+/* 러시 실험 화면. 기본 모양은 style.css, 여기서는 창구·공유 작업대 배치만 정한다. */
+body.rush { overflow: hidden; }
+.intro ul, .intro ol { margin: 4px 0; padding-left: 20px; line-height: 1.6; }
+.intro .menus { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 14px; margin: 4px 0; }
+.intro .panel { flex: 1; min-width: 300px; }
+.intro a { color: #8a4a10; }
+
+#rush { display: grid; grid-template-rows: auto 172px minmax(0, 1fr) auto; gap: 6px; height: 100vh; padding: 6px 8px; background: #3a4252; }
+#rush.over { filter: saturate(.6); }
+
+#rtop { display: flex; gap: 12px; align-items: center; color: #fff; }
+#rtop .clock { font-size: 22px; font-weight: bold; font-variant-numeric: tabular-nums; min-width: 56px; }
+#rtop .clock.warn { color: #ffcf5a; } #rtop .clock.over { color: #ff7d6e; }
+#rtop .busbar { flex: 1; height: 8px; background: #0005; border-radius: 4px; overflow: hidden; }
+#rtop .busbar i { display: block; height: 100%; background: #e98d3a; }
+#rtop .muted { color: #c9ccd6; }
+
+/* 창구 */
+#window { position: relative; display: grid; grid-template-columns: 120px repeat(3, minmax(0, 1fr)) 170px; gap: 8px; padding: 6px; border-radius: 8px; background: #1f2633 url(assets/window0.webp) center 38% / cover; }
+.queue { background: #1f2633cc; color: #fff; border-radius: 8px; padding: 6px; font-size: 12px; overflow: hidden; }
+.queue div { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.queue span { display: flex; flex-direction: column; align-items: center; width: 50px; }
+.queue img { width: 46px; height: 46px; object-fit: cover; object-position: top; border-radius: 50%; background: #fffaf2; }
+.seat { display: flex; gap: 6px; align-items: flex-end; min-width: 0; padding: 4px 6px 4px 2px; border-radius: 8px; background: #fffaf2e6; border: 2px solid transparent; }
+.seat.empty { background: #fffaf21f; border: 2px dashed #fff6; }
+.seat img.face { height: 152px; width: 118px; object-fit: contain; object-position: bottom; flex: none; pointer-events: none; }
+.seat .talk { flex: 1; min-width: 0; align-self: stretch; display: flex; flex-direction: column; gap: 4px; }
+.seat .talk > b { font-size: 15px; }
+.seat .talk p { flex: 1; margin: 0; padding: 6px 8px; border-radius: 8px; background: #fff; border-left: 4px solid #e98d3a; line-height: 1.4; font-size: 14px; overflow: hidden; }
+.seat.miss { border-color: #c9483b; } .seat.miss .talk p { background: #ffe9e5; border-left-color: #c9483b; }
+.seat.leaving { background: #e9f6e6e6; border-color: #4f9b5d; } .seat.leaving .talk p { border-left-color: #4f9b5d; }
+.seat .wait { height: 8px; background: #0002; border-radius: 4px; overflow: hidden; }
+.seat .wait i { display: block; height: 100%; background: #5aa469; }
+.seat.slow .wait i { background: #d9a441; }
+.pips i { display: inline-block; width: 11px; height: 11px; margin-left: 4px; border-radius: 50%; border: 2px solid #b86218; vertical-align: middle; }
+.pips i.on { background: #e98d3a; }
+.board { background: #263326ee; color: #f3f0e0; border-radius: 8px; padding: 4px 8px; font-size: 11.5px; line-height: 1.3; overflow: hidden; }
+.board .list { display: grid; grid-template-columns: 1fr; gap: 0; }
+.board .list span { white-space: nowrap; }
+.board .muted { color: #b9c2ad; font-size: 11px; margin-top: 2px; white-space: nowrap; }
+.shout { position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); padding: 5px 16px; border-radius: 16px; background: #e98d3a; color: #fff; font-weight: bold; font-size: 16px; white-space: nowrap; box-shadow: 0 2px 6px #0006; z-index: 5; pointer-events: none; }
+
+/* 작업대: 철판 한 판과 봉투. 굽는 동안 글자가 바뀌어도 칸 자리가 움직이지 않게 크기를 고정한다. */
+#rwork { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 6px; min-height: 0; }
+#rwork .zone.iron { display: flex; flex-direction: column; min-height: 0; background: #40372f; }
+#rwork .plate { flex: 1; min-height: 0; display: grid; gap: 6px; padding: 6px; border-radius: 8px; background: #1b1715; }
+#rwork .cell { position: relative; min-width: 0; min-height: 0; overflow: hidden; display: flex; border: 2px dashed #5d5247; border-radius: 8px; background: #2a2421; }
+#rwork .cell .place { margin: auto; color: #5d5247; font-size: 24px; font-weight: bold; }
+#rwork .piece { flex: 1; min-width: 0; display: grid; grid-template-columns: 58px minmax(0, 1fr); grid-template-rows: 1fr 22px 14px; gap: 2px 6px; align-items: center; padding: 5px 7px; border: 3px solid transparent; border-radius: 6px; background: #f6e7c4; color: #222; font-size: 12.5px; cursor: grab; touch-action: none; white-space: nowrap; overflow: hidden; }
+#rwork .piece > img { grid-row: 1 / 3; width: 58px; height: 58px; object-fit: contain; pointer-events: none; }
+#rwork .piece > b { grid-column: 2; grid-row: 2; overflow: hidden; }
+#rwork .piece .gauge { grid-column: 1 / 3; grid-row: 3; height: 12px; margin: 0; }
+#rwork .piece .tops { grid-column: 2; grid-row: 1; display: flex; flex-wrap: wrap; gap: 1px; align-content: center; }
+#rwork .piece.pan { background: #f4d0c9; }
+#rwork .piece.coat { background: #f7dc7a; }
+#rwork .piece.toast { background: #ffe9a8; border-color: #b86218; }
+#rwork .piece.toast small { grid-column: 1 / 3; grid-row: 3; color: #8a4a10; }
+#rwork .piece.ready { border-color: #4f9b5d; }
+#rwork .piece.burnt { border-color: #c9483b; background: #6b5c4b; color: #fff; }
+#rwork .piece.sel, #rwork .bag.sel, #rwork .tool.sel, #rbins .bin.sel { outline: 3px solid #39f; }
+body.brushing .ghost { display: none; }
+.tops img { width: 24px; height: 24px; object-fit: contain; pointer-events: none; }
+#rwork .side { display: flex; flex-direction: column; gap: 6px; min-height: 0; }
+#rwork .side .zone.grow { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+#rwork .tool { padding: 10px 8px; border-radius: 6px; background: #d7dbe2; color: #222; font-weight: bold; text-align: center; cursor: grab; touch-action: none; }
+#rwork .bags { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr; grid-auto-rows: minmax(0, 1fr); gap: 4px; padding: 4px; border: 2px dashed #8d8070; border-radius: 8px; }
+#rwork .bag { display: flex; align-items: center; gap: 6px; min-width: 0; min-height: 0; padding: 2px 6px; overflow: hidden; white-space: nowrap; cursor: grab; }
+#rwork .bag > img { width: 34px; height: 34px; object-fit: contain; pointer-events: none; flex: none; }
+#rwork .bag .tops img { width: 18px; height: 18px; }
+#rwork .bagslot { border: 1px dashed #8d8070; border-radius: 6px; }
+#rwork .trash { height: 54px; min-height: 0; }
+img.heat-바삭 { filter: brightness(.8) saturate(1.25); }
+img.heat-탐 { filter: brightness(.28); }
+img.heat-알맞음 { filter: saturate(1.25) brightness(.95); }
+
+#rbins { display: flex; gap: 6px; background: #2a2f3a; padding: 6px; border-radius: 8px; }
+#rbins .bin { flex: 1; display: flex; align-items: center; gap: 6px; min-width: 0; white-space: nowrap; overflow: hidden; }
+#rbins .bin.kind-bread { background: #f6e7c4; } #rbins .bin.kind-pan { background: #f4d0c9; } #rbins .bin.kind-cold { background: #dfeedd; }
+#rbins .bin.coat { background: #f7dc7a; }
+#rbins .bin img { width: 40px; height: 40px; object-fit: contain; pointer-events: none; flex: none; }
+.ghost { white-space: nowrap; overflow: hidden; }
+.ghost img { width: 40px; height: 40px; object-fit: contain; }

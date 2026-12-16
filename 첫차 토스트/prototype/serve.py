@@ -16,7 +16,7 @@ from threading import Lock
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 LOGS = HERE / 'logs'
-TABLES = {'actions', 'cook', 'orders', 'days'}
+TABLES = {'actions', 'cook', 'orders', 'days', 'rush_actions', 'rush_guests', 'rush_runs'}
 lock = Lock()
 
 
